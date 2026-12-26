@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ o [label="Before: nightly\ncleaning in warehouse"]; s [class="focal", label="Supplier portal:\nunits required,\ntwo dimension fields"]; w [label="Warehouse overrides\nflow back"]; c [label="Supplier scorecards"]; o -> s; s -> c; w -> s;
+}

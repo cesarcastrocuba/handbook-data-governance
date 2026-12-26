@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ q [class="focal", label="Fit for a\nnamed use"]; a [label="Accuracy"]; c [label="Completeness"]; t [label="Timeliness"]; s [label="Consistency"]; v [label="Validity"]; u [label="Uniqueness"]; a -> q; c -> q; t -> q; s -> q; v -> q; u -> q;
+}

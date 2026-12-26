@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ e [label="Critical data\nelement"]; r [class="focal", label="Rule:\ncondition on data"]; t [label="Threshold:\nacceptable score"]; s [label="Score and\nstatus"]; a [label="Action:\nalert, block,\nfix"]; e -> r -> s; t -> s; s -> a;
+}
