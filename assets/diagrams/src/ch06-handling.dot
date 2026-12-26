@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [class="focal", label="Class and tags"]; a [label="Access"]; s [label="Storage and\nencryption"]; t [label="Transfer and\nsharing"]; u [label="Use, including\nAI and testing"]; d [label="Retention and\ndisposal"]; c -> a; c -> s; c -> t; c -> u; c -> d;
+}

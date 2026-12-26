@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="12 million files"]; b [label="960,000 with\npersonal data"]; c [class="focal", label="120 open folders:\n41,000 files with\npersonal data"]; d [label="Locked in a week,\nreviewed by owners"]; a -> b -> c -> d;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="Scan content\nand metadata"]; c [class="focal", label="Classifiers:\npatterns, dictionaries,\nmachine learning"]; l [label="Suggested label\nwith confidence"]; r [label="Steward review\nfor low confidence"]; e [label="Label applied;\ncontrols enforced"]; s -> c -> l; l -> r; l -> e [label="high confidence"]; r -> e;
+}
