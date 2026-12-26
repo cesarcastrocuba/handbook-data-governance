@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="Party:\ncustomers, suppliers,\nemployees"]; p [label="Product and\nservice"]; l [label="Location:\nstores, warehouses,\naddresses"]; a [label="Asset and\naccount"]; m [class="focal", label="Master data:\nshared core entities"]; c -> m; p -> m; l -> m; a -> m;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ r [class="focal", label="Reference data:\ncode lists"]; e [label="External:\ncountries, currencies,\nunits"]; i [label="Internal:\ncategories, reasons,\nstatuses"]; m [label="Mappings between\nsystem codes"]; s [label="Systems use\nthe same codes"]; e -> r; i -> r; r -> m -> s;
+}

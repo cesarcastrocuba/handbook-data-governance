@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="Record in CRM"]; b [label="Record in web shop"]; c [label="Record in loyalty"]; m [label="Match:\nsame person?"]; s [label="Survivorship rules\nper attribute"]; g [class="focal", label="Golden record\nwith cross-references"]; a -> m; b -> m; c -> m; m -> s -> g;
+}

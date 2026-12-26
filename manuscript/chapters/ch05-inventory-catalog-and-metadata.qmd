@@ -40,7 +40,7 @@ discover it and how deep to go.
 
 ### 5.1.1 Data Asset
 
-**Definition.** A data asset is a body of data that the enterprise manages as a unit, such as a
+**Definition.** A data asset is a body of data that the enterprise manages as a unit. Examples are a
 table, a file collection or a report.
 
 **Purpose.** Naming the unit makes it possible to assign owners, classes and rules.

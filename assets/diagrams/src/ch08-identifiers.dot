@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ e [class="focal", label="Enterprise identifier:\npersistent, meaningless"]; s1 [label="CRM id"]; s2 [label="Web shop id"]; s3 [label="Loyalty number"]; x [label="External identifiers:\nGTIN, GLN, LEI"]; e -> s1; e -> s2; e -> s3; e -> x;
+}
