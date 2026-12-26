@@ -70,7 +70,7 @@ usable: restored, consistent with related data, checked for integrity and availa
 Dependencies on other data sets and services, which may lengthen the real time. Different objectives
 for different events. The objective must fit inside the maximum tolerable downtime of the business
 service, which business continuity sets. Chapter 15 of the *Enterprise Architecture Handbook*
-({EA:15.3}) describes impact tolerances for important business services.
+({EA:15.6}) describes impact tolerances for important business services.
 
 **Why it is needed.** Recovery time is often estimated from the speed of copying data back. Real
 recoveries take longer: data must be checked, related systems aligned and applications restarted. An
@@ -600,9 +600,9 @@ policy. Every objective was recorded in the catalog.
 
 | Data set | Owner | Tier | Notes |
 | :--- | :--- | :--- | :--- |
-| Order database | Commerce director | 1 | Point-in-time recovery; restore from backup within 4 hours |
+| Order database | Commerce director | 1 | Point-in-time recovery within 1 hour; full restore from backup within 4 hours as fallback |
 | Available stock | Supply chain director | 1 | Rebuilt from events and store systems; 60-second freshness after recovery |
-| Payments reconciliation | Finance director | 1 | Assigned to finance by the executive committee (Chapter 1) |
+| Payments reconciliation | Finance director | 1 | Assigned to Finance by the executive committee (Section 3.6) |
 | Customer data product | Commerce director | 1 | Keys escrowed after the first vault exercise |
 | Product and price | Merchandising director | 1 | Needed by every channel |
 | Payroll export | Human resources director | 1 | Package with dated key exception (Chapter 12) |

@@ -249,8 +249,8 @@ lines from personalization features.
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Assuming pseudonymized data is not personal data. A team replaces names with customer numbers and
 shares the data with a supplier as "anonymous". The supplier can link it with other data and
-identify people. Pseudonymized data is personal data; only properly anonymized data is not (Chapter
-11).
+identify people. Pseudonymized data is personal data for anyone who can re-identify it; only
+properly anonymized data is not (Chapter 11).
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}

@@ -658,10 +658,12 @@ assessment. The records of processing were updated. The privacy notice for membe
 describe support from outside the European Economic Area with pseudonymized data. The keys stayed
 with the retailer, and the exit plan was refreshed with a tested export of the member base.
 
-**Results.** No member data in identifiable form left the European Economic Area. Support tickets
-handled abroad rose to 70 % of second-level volume, with escalations to European staff for the rest.
-The assessment and its evidence were later requested by a supervisory authority in an unrelated
-inquiry and were accepted without questions.
+**Results.** No member data in identifiable form left the European Economic Area. Pseudonymized
+views did reach the support centre, so the route kept processor-to-processor standard contractual
+clauses. The keys to re-identify stayed in the EU. Support tickets handled abroad rose to 70 % of
+second-level volume, with escalations to European staff for the rest. The assessment and its
+evidence were later requested by a supervisory authority in an unrelated inquiry and were accepted
+without questions.
 
 **What went wrong.** The provider's announcement had reached the retailer through a newsletter, not
 through the contract notice process. It was found by chance by a loyalty manager. Had she missed it,

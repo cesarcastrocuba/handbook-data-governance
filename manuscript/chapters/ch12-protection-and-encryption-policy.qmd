@@ -467,7 +467,7 @@ Attributes such as country, department, data class and device state. Purposes su
 service case" or "fraud investigation", recorded with each access. Row-level and column-level
 security that applies attributes inside a table. Policy engines that evaluate the rules in the data
 platform. NIST SP 800-162 defines attribute-based access control and its considerations. The
-*Security Architecture Handbook* ({SEC:7.2}) describes authorization models in detail.
+*Security Architecture Handbook* ({SEC:7.1}) describes authorization models in detail.
 
 **Why it is needed.** Roles alone explode in number when every combination of country, department
 and class needs its own role. Attributes let one rule cover many cases. Purpose makes access
@@ -501,7 +501,7 @@ sensitive data.
 elevation for a limited time. Approval or a second person for access to Restricted data. Session
 recording for the most sensitive systems. Break-glass accounts sealed, monitored and reviewed after
 each use. Database administrators who manage systems without reading their content, where the
-platform supports it. Chapter 7 of the *Security Architecture Handbook* ({SEC:7.3}) treats
+platform supports it. Chapter 7 of the *Security Architecture Handbook* ({SEC:7.4}) treats
 privileged access.
 
 **Why it is needed.** Attackers seek administrator rights first because they open everything.
@@ -669,16 +669,18 @@ Choose the source of truth for where sensitive data lives.
 
 ## 12.6 Worked Example — An Encryption Standard for All Stores {#sec-worked-example-encryption-standard}
 
-The retailer had encryption, but no standard for it. Each platform team had chosen its own settings
-over fifteen years. The cloud teams used platform defaults, and the database team used transparent
-encryption on some engines. The file shares relied on disk encryption in the data centre. The vault
-exercise in the *Security Architecture Handbook* ({SEC:21.6}) had shown what this meant. Nobody had
-a complete list of keys, and one missing key stopped a recovery for nine hours.
+The policy set of Chapter 4 had a short protection standard with an 18-month transition for legacy
+systems. When the transition ended, nobody could show where it was met. Each platform team had
+chosen its own settings over fifteen years. The cloud teams used platform defaults, and the database
+team used transparent encryption on some engines. The file shares relied on disk encryption in the
+data centre. The vault exercise in the *Security Architecture Handbook* ({SEC:21.6}) had shown what
+this meant. Nobody had a complete list of keys, and one missing key stopped a recovery for nine
+hours.
 
 **Context.** The chief data officer and the chief information security officer agreed on one goal.
-Every store holding classified data would follow one standard, with keys owned by data owners and
-proved recoverable. The estate covered about 310 database instances on nine engines and object
-storage in two cloud regions. It also covered the lakehouse and about 12 million files. A
+Every store holding classified data would follow one revised standard, with keys owned by data
+owners and proved recoverable. The estate covered about 310 database instances on nine engines and
+object storage in two cloud regions. It also covered the lakehouse and about 12 million files. A
 regulator's questionnaire on encryption and key control was due in six months.
 
 **Step 1 — Inventory.** The platform teams exported encryption settings and key details from every

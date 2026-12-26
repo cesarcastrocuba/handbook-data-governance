@@ -147,10 +147,10 @@ Handbook* ({AIG:2}), so that both read alike.
 **Why it is needed.** Long strategy documents are approved and forgotten. A short one can be put on
 the wall of every project room and quoted in every funding request.
 
-**Example.** The retailer's executives chose seven strategic data questions in one workshop. Three
-concerned stock and replenishment, two concerned customers and one each concerned prices and
-suppliers. None of them could be answered reliably at the time. The data strategy was built around
-those seven questions and fitted on two pages.
+**Example.** The retailer's executives chose seven strategic data questions in one workshop. Two
+concerned stock and replenishment. One each concerned customers, delivery cost, suppliers,
+promotions and prices. None of them could be answered reliably at the time. The data strategy was
+built around those seven questions and fitted on two pages.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Writing a technology plan and calling it a data strategy. The document lists a lake, a catalog, a

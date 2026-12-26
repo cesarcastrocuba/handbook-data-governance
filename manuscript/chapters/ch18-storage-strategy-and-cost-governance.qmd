@@ -574,9 +574,10 @@ Examples, not recommendations; check the provider's current documentation.
 
 **Example.** The retailer's portfolio had five storage platforms in its data centres and three cloud
 object stores. The on-premises Hadoop cluster used triple replication: about 1.1 petabytes of raw
-capacity for about 370 terabytes of data. It was retired into the lakehouse. Two on-premises file
-platforms were consolidated into the collaboration suite. The lakehouse used an open table format,
-which made its exit plan credible. A test export of the largest table took two days.
+capacity for about 370 terabytes of data, which the 2.1 petabyte total counts as stored data, not
+raw capacity. It was retired into the lakehouse. Two on-premises file platforms were consolidated
+into the collaboration suite. The lakehouse used an open table format, which made its exit plan
+credible. A test export of the largest table took two days.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Consolidating platforms without cleaning the data. A migration moves every file and table from three
@@ -600,8 +601,8 @@ Choose the level of dependence on one storage provider.
 
 The retailer's storage bill was about 1.9 million euros a year and growing by about 12 % a year. The
 chief financial officer asked for a plan to reduce it by a third over two years without risking
-recovery, compliance or analytics. The data platform budget was about 4.2 million euros a year, so
-storage was close to half of it.
+recovery, compliance or analytics. The bill sat in the infrastructure budget, beside a data platform
+budget of about 4.2 million euros a year.
 
 **Context.** The portfolio review gave the baseline. About 2.1 petabytes were stored, with storage
 multipliers of five to seven for the main databases. Tag coverage was 61 % of cost. Nobody had ever

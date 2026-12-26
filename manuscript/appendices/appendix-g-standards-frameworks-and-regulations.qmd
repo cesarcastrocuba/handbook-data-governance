@@ -46,7 +46,7 @@ detail. Check the current edition before you rely on a clause or a date.
 
 | Reference | Issuer and edition | Use for data governance | See |
 | :--- | :--- | :--- | :--- |
-| GDPR | Regulation (EU) 2016/679 | Lawful basis, rights, records, assessments, transfers, breaches | 4, 10, 11, 13, 14, 15, 16, 19, 20, 21 |
+| GDPR | Regulation (EU) 2016/679 | Lawful basis, rights, records, assessments, transfers, breaches | 4, 10, 11, 13, 14, 15, 16, 19, 20, 21, 23 |
 | Swiss FADP | Swiss Confederation, in force 2023 | Data protection in Switzerland | 10 |
 | OECD Privacy Guidelines | OECD, 2013 | International privacy principles | 10 |
 | EDPB guidelines | European Data Protection Board, 2020–2025 | Consent, access, deceptive design, transfers, breaches, pseudonymization | 10, 11, 13, 14, 19, 21 |

@@ -307,7 +307,7 @@ frameworks instead of writing every requirement from scratch.
 **What it includes.** ISO/IEC 27001:2022 and ISO/IEC 27002:2022 for security controls. ISO/IEC 27701
 for privacy management. ISO/IEC 25012 for data quality. ISO 8000 for data quality and master data
 exchange. ISO 15489-1:2016 for records management. The NIST Privacy Framework for privacy risk.
-Sector standards such as PCI DSS 4.0 for card data. The enterprise standard cites the clause it
+Sector standards such as PCI DSS 4.0.1 for card data. The enterprise standard cites the clause it
 adopts and states any tailoring.
 
 **Why it is needed.** Writing requirements that duplicate an external standard wastes effort and
@@ -372,7 +372,7 @@ people doubt the others.
 
 **Example.** The retailer's eight standards cited 14 external documents. The classification standard
 adopted the information labelling controls of ISO/IEC 27001 Annex A. It added four classes of its
-own, defined in Chapter 6. The card data rules referred to PCI DSS 4.0 instead of restating its
+own, defined in Chapter 6. The card data rules referred to PCI DSS 4.0.1 instead of restating its
 requirements.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -683,8 +683,8 @@ were decided by owners within five working days.
 closed all three earlier findings. Evidence for 41 requirements came from automated logs and took
 one day to assemble instead of three weeks.
 
-**What went wrong.** The protection standard required encryption with enterprise-managed keys for
-all restricted data from the first day. Forty-two legacy systems could not comply, and exceptions
+**What went wrong.** The protection standard required encryption with customer-managed keys for all
+restricted data from the first day. Forty-two legacy systems could not comply, and exceptions
 flooded the forum. The standard was revised with a transition period of 18 months for existing
 systems and immediate compliance for new ones.
 

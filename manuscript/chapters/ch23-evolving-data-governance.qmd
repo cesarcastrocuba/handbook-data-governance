@@ -409,10 +409,10 @@ into approved paths.
 
 : Data risks and controls in boundary events
 
-**Example.** When the retailer acquired its competitor, the data office ran a check of the acquired
-marketing consents. About a third of the acquired consents covered only the old brand's newsletters.
-They could not be used for the retailer's own campaigns without new consent. The marketing team ran
-a consent campaign instead of using the lists directly.
+**Example.** When the retailer acquired the regional chain, the data office ran a check of the
+acquired marketing consents. About a third of the acquired consents covered only the old brand's
+newsletters. They could not be used for the retailer's own campaigns without new consent. The
+marketing team ran a consent campaign instead of using the lists directly.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Moving everything in a migration to meet the date. The project migrates fifteen years of order
@@ -694,10 +694,9 @@ Choose how to respond to an emerging direction.
 
 ## 23.6 Worked Example — Governance after a Divestment {#sec-worked-example-divestment}
 
-A year after it acquired its competitor, the retailer sold the competitor's small wholesale unit.
-The *Enterprise Architecture Handbook* ({EA:19.3}) describes the carve-out and its transition
-service agreement of nine months for order processing and finance. This example follows the data
-side.
+A year after it acquired the regional chain, the retailer sold the chain's small wholesale unit. The
+*Enterprise Architecture Handbook* ({EA:19.3}) describes the carve-out and its transition service
+agreement of nine months for order processing and finance. This example follows the data side.
 
 **Context.** The wholesale unit served about 1,300 business customers. Its data had been partly
 merged into the retailer's systems during the integration. Some business customers also bought in
@@ -748,9 +747,11 @@ catalog and retention schedule were updated on the day of exit.
 **What went wrong.** Two of the extracts had to be redone. The buyer found records of retail
 customers in them, because a shared address table linked some business contacts to their private
 orders. The check had searched for loyalty numbers but not for retail orders linked through
-addresses. The retailer informed its data protection officer, who judged the risk low because the
-buyer had not processed the records. The buyer deleted the records and confirmed it in writing. The
-check was extended to all links between business and retail records.
+addresses. The retailer informed its data protection officer and recorded the event in its breach
+log under GDPR Article 33(5). The officer judged the risk unlikely to harm the people concerned,
+because the buyer had not processed the records, so the authority was not notified. The buyer
+deleted the records and confirmed it in writing. The check was extended to all links between
+business and retail records.
 
 **Lessons.** A divestment is a governance event, and its data plan should start before signature.
 Rules for shared data must be written per data set by the owners. Checks must look for every path by

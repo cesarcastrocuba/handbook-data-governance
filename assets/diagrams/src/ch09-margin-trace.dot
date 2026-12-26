@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- b [label="Board pack:\nfranchise margin"]; d [label="Sales data\nproduct"]; s [label="Spreadsheet:\nrebates"]; f [label="Supplier\nrebate file"]; c [class="focal", label="Cause: monthly\nto quarterly change"]; b -> d; b -> s; s -> f; f -> c;
+ b [label="Board pack:\nfranchise margin"]; d [label="Sales data\nproduct"]; s [label="Spreadsheet:\nrebates"]; f [label="Billing provider's\nrebate file"]; c [class="focal", label="Cause: monthly\nto quarterly settlement"]; b -> d; b -> s; s -> f; f -> c;
 }

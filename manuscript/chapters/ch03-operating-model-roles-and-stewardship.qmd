@@ -518,8 +518,9 @@ them. Policies that link to their approval. A channel for questions and appeals.
 reused and challenged with arguments.
 
 **Example.** The retailer's matrix had 14 decision types. In the first year, 212 decisions were
-taken. Stewards took 168 under rules, owners 29, the forum 13 and the executive committee 2. Both
-executive decisions concerned shared data between commerce and finance.
+taken. Stewards took 168 under rules, owners 29, the forum 13 and the executive committee 2. One of
+them was the escalation that settled the owners of eight shared data sets between Commerce and
+Finance (Section 3.6).
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Escalating everything to the top. The executive committee is asked to decide definitions and access

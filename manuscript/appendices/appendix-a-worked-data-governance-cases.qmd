@@ -41,8 +41,8 @@ and leads a privacy office of four (Section 10.1).
 | Year | Main steps | Chapters |
 | :--- | :--- | :--- |
 | First year | Scope and strategy, owners for 60 critical data sets, policy set, catalog, classification of files, product data quality, customer matching, privacy request programme | 1–11 |
-| Second year | Encryption standard, loyalty transfer review, footfall ethics review, lifecycle and retention, recovery tiers, storage savings, procedures library for the assistant, obligations map, inspection, second-year review | 12–22 |
-| Third year | Divestment of the wholesale unit, scaling governance with domains | 23 |
+| Second year | Encryption standard, loyalty transfer review, footfall ethics review, lifecycle and retention, recovery tiers, storage savings, procedures library for the assistant, obligations map, inspection, second-year review, divestment of the wholesale unit | 12–23 |
+| Third year | Scaling governance with domains, automation and AI in governance | 23 |
 
 : The retailer's data governance over three years
 

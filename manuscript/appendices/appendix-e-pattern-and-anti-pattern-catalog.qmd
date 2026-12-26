@@ -61,7 +61,7 @@ and the better course.
 | Buying a catalog to start governance | Name owners and agree on key terms first, then use the catalog to scale them. | 5.4 |
 | Measuring the catalog by the number of assets loaded | Measure findability and use, and prune assets that nobody needs. | 5.5 |
 | Designing a scheme with too many classes | Keep four levels, and use tags for legal and regulatory attributes. | 6.1 |
-| Assuming pseudonymized data is not personal data | Pseudonymized data is personal data; only properly anonymized data is not (Chapter 11). | 6.2 |
+| Assuming pseudonymized data is not personal data | Pseudonymized data is personal data for anyone who can re-identify it; only properly anonymized data is not (Chapter 11). | 6.2 |
 | Trusting a vendor's accuracy figures | Test every classifier on a sample of your own data before relying on it. | 6.3 |
 | Writing handling rules that the platform cannot enforce | Check what platforms can enforce before writing rules, and plan changes where they cannot. | 6.4 |
 | Pointing an assistant at shared drives before cleaning them | Classify, fix permissions and exclude restricted collections before indexing. | 6.5 |

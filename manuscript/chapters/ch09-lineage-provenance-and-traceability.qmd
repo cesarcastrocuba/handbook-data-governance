@@ -646,16 +646,17 @@ not happen again.
 
 **Step 1 — Upstream analysis.** Stewards followed the lineage of the board measure. Automated
 lineage covered the path from the ledger and the sales data product to the board pack. One step was
-missing: a spreadsheet that added franchise rebates.
+missing: a spreadsheet that subtracted the volume rebates paid to franchisees.
 
-**Step 2 — Finding the cause.** The spreadsheet took rebates from a supplier file. Three months
-earlier, the supplier had changed the file to report rebates per quarter instead of per month. The
-spreadsheet still divided by one, so only a third of the rebates reached the margin.
+**Step 2 — Finding the cause.** The spreadsheet read the current month's row from a file sent by the
+franchise billing provider. Three months earlier, the provider had switched to quarterly settlement.
+The row was now filled only in the last month of each quarter. In the other two months, no rebates
+were subtracted, so franchise margin came out too high.
 
 | Step | Finding | Action |
 | :--- | :--- | :--- |
 | Upstream lineage | Spreadsheet step not in automated lineage | Curated edge added |
-| Source of the spreadsheet | Supplier rebate file | Provenance and contact recorded |
+| Source of the spreadsheet | Billing provider's rebate file | Provenance and contact recorded |
 | Change in the file | Monthly to quarterly reporting | No data contract existed |
 | Effect on the measure | About 1.8 points too high | Three months restated |
 | Missing control | No reconciliation with the ledger | Daily reconciliation added |
@@ -663,8 +664,8 @@ spreadsheet still divided by one, so only a third of the rebates reached the mar
 : Tracing the franchise margin error
 
 **Step 3 — Fixing the flow.** The rebate calculation moved from the spreadsheet into a lakehouse
-pipeline with runtime lineage. A data contract with the supplier defined the file format and a
-notice period for changes. A daily reconciliation compared franchise margin with the ledger.
+pipeline with runtime lineage. A data contract with the billing provider defined the file format and
+a notice period for changes. A daily reconciliation compared franchise margin with the ledger.
 
 ![Figure 9.6 — Tracing the franchise margin figure](../../assets/diagrams/rendered/ch09-margin-trace.png){#fig-9-6 width="100%"}
 
