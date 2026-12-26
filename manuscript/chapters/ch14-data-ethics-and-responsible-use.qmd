@@ -333,23 +333,21 @@ deceive or manipulate users.
 have fined companies for refusal paths that took more clicks than acceptance. Customers who discover
 them stop trusting every other promise of the brand.
 
-### 14.3.4 Consent and Preference Management
+### 14.3.4 Consent Rates as an Ethics Signal
 
-**Definition.** Consent and preference management is the capture, storage and enforcement of
-people's choices about the use of their data across systems.
+**Definition.** Consent rates as an ethics signal means reading how people answer consent requests
+to detect pressure, confusion or fatigue.
 
-**Purpose.** It ensures that a choice made in one channel is respected in every system that uses the
-data.
+**Purpose.** It turns the consent records of Section 10.1.4 into evidence about whether choices are
+real.
 
-**What it includes.** A central record of consents and preferences per person and purpose.
-Interfaces that let systems check choices before use. Propagation of withdrawals to marketing,
-analytics and partners within set times. Audit trails of changes. Reports on consent rates by
-channel and purpose, watched for signs of manipulation. Tests that a withdrawal actually stops the
-use.
+**What it includes.** Acceptance rates by channel, screen version and purpose. Sudden rises after a
+design change, which may show a dark pattern. Withdrawal rates and the time between consent and
+withdrawal. Complaints that mention consent. Comparison of the accept and refuse paths by number of
+clicks. Tests that a withdrawal actually stops the use in every system.
 
-**Why it is needed.** A customer withdraws consent in the app and still receives e-mails from a
-campaign tool. To that customer, the withdrawal was a lie. Choices must flow to every system that
-uses the data.
+**Why it is needed.** A consent rate of 98 percent rarely means that people want tracking. It
+usually means that refusing is hard. An ethics review reads the numbers before it trusts them.
 
 **Market examples (as of December 2026).** Consent and preference management platforms:
 
@@ -392,13 +390,13 @@ both.
 
 ![Figure 14.4 — Monitoring ranges from aggregate counts to continuous tracking of individuals](../../assets/diagrams/rendered/ch14-monitoring-scale.png){#fig-14-4 width="100%"}
 
-### 14.4.1 Employee Data
+### 14.4.1 Monitoring of Staff
 
-**Definition.** Employee data is personal data about applicants, employees, contractors and former
-staff, collected in the context of employment.
+**Definition.** Monitoring of staff is the collection of data about how employees work, where they
+are and what they do with workplace systems.
 
-**Purpose.** Treating it as a distinct category reflects the imbalance of power and the special
-legal rules that apply.
+**Purpose.** It is the use of employee data (Section 10.5.4) that raises the sharpest ethical
+questions, because of the imbalance of power.
 
 **What it includes.** Recruitment data, contracts, payroll, performance and absence records. Data
 from workplace systems: logins, devices, e-mail, handheld scanners and productivity tools. Data from

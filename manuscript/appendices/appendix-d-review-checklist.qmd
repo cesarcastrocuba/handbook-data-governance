@@ -19,7 +19,7 @@ For data used by AI, add Chapter 19. For the whole practice, go through every pa
 - [ ] Are governance, data management and architecture roles kept apart?
 - [ ] Are the principles short, testable and used in reviews?
 - [ ] Has the current state been assessed in weeks, not months?
-- [ ] Does the minimum viable governance cover owners, policy, classification, glossary, retention
+- [ ] Does the minimum viable governance cover owners, policy, classification, glossary, retention and issues?
 - [ ] Are progress measures about outcomes rather than activities?
 
 **Chapter 2 — Data Strategy and Value.**
@@ -30,7 +30,7 @@ For data used by AI, add Chapter 19. For the whole practice, go through every pa
 - [ ] Are foundations funded through or alongside the use cases that need them?
 - [ ] Are the ambition and red lines for sharing and monetization decided?
 - [ ] Is there a *Not now* list, and is it respected?
-- [ ] Is the portfolio reviewed regularly, and are failed initiatives stopped and their data
+- [ ] Is the portfolio reviewed regularly, and are failed initiatives stopped and their data deleted?
 
 **Chapter 3 — Operating Model, Roles and Stewardship.**
 
@@ -118,7 +118,7 @@ For data used by AI, add Chapter 19. For the whole practice, go through every pa
 
 **Chapter 11 — De-identification and Obfuscation.**
 
-- [ ] Is pseudonymized data treated as personal data, with keys held separately?
+- [ ] Is pseudonymized data treated as personal data inside the enterprise, with keys held separately?
 - [ ] Are claims of anonymity backed by a documented risk assessment?
 - [ ] Is the technique chosen by purpose and recipient?
 - [ ] Is production personal data kept out of development and test?
@@ -129,12 +129,12 @@ For data used by AI, add Chapter 19. For the whole practice, go through every pa
 **Chapter 12 — Protection and Encryption Policy.**
 
 - [ ] Does each class have a baseline of protection controls, applied to every copy?
-- [ ] Do derived data sets inherit the highest class of their inputs until an owner reclassifies
+- [ ] Do derived data sets inherit the highest class of their inputs until an owner reclassifies them?
 - [ ] Does the encryption policy cover data at rest, in transit and, where justified, in use?
 - [ ] Have data sets with confidentiality needs beyond 2035 been named for post-quantum migration?
 - [ ] Does every key group have a data owner and a custodian?
 - [ ] Are keys for backups escrowed, and has a restore used only escrowed keys?
-- [ ] Are access rights reviewed by owners, with removal by default, for people and for service
+- [ ] Are access rights reviewed by owners, with removal by default, for people and for service accounts?
 - [ ] Is monitoring sized to what the organization can respond to?
 
 **Chapter 13 — Sovereignty, Transfers and Sharing.**
@@ -154,8 +154,8 @@ For data used by AI, add Chapter 19. For the whole practice, go through every pa
 - [ ] Is the "no surprises" test applied to new uses of personal data?
 - [ ] Are data sets used for decisions about people checked for representativeness and proxies?
 - [ ] Are fairness requirements stated and tested where outcomes affect groups?
-- [ ] Do consent designs offer equal choices without dark patterns, and do withdrawals reach every
-- [ ] Are monitoring features and location tracking treated as decisions with a proportionality
+- [ ] Do consent designs offer equal choices without dark patterns, and do withdrawals reach every system?
+- [ ] Are monitoring features and location tracking treated as decisions with a proportionality assessment?
 - [ ] Does the ethics review triage proposals and decide hard cases within a target time?
 - [ ] Are conditions of approvals recorded, owned and checked, including after vendor updates?
 
@@ -163,7 +163,7 @@ For data used by AI, add Chapter 19. For the whole practice, go through every pa
 
 **Chapter 15 — Data Lifecycle Management.**
 
-- [ ] Does every critical data set have lifecycle metadata: purpose, retention class, trigger event
+- [ ] Does every critical data set have lifecycle metadata: purpose, retention class, trigger event and stage?
 - [ ] Do systems record the events that end each lifecycle stage?
 - [ ] Is new collection reviewed for purpose, necessity and retention before it is built?
 - [ ] Are archives kept in readable formats, with context, access rules and disposal rules?
@@ -185,12 +185,12 @@ For data used by AI, add Chapter 19. For the whole practice, go through every pa
 
 **Chapter 17 — Backup, Recovery and Continuity Policy.**
 
-- [ ] Does every critical data set have recovery objectives set by its owner and recorded in the
+- [ ] Does every critical data set have recovery objectives set by its owner and recorded in the catalog?
 - [ ] Do recovery objectives fit inside the tolerances of the services that depend on the data?
 - [ ] Does the backup policy follow 3-2-1-1-0, including software-as-a-service data?
 - [ ] Is at least one copy immutable and isolated, with keys escrowed separately?
 - [ ] Is the scope of the recovery vault decided by owners, with gaps visible and accepted?
-- [ ] Are restores tested by tier, with written procedures, escrowed keys and someone other than the
+- [ ] Are restores tested by tier, with written procedures, escrowed keys and someone other than the builder?
 - [ ] Do continuity plans name the data each service needs and the degraded procedure without it?
 - [ ] Are recovery priorities and recovery point decisions agreed before a crisis?
 

@@ -54,7 +54,8 @@ data, risk and compliance assurance, measures and the evolution of governance.
 the *Data Engineering Handbook* covers. Security controls in depth, which the *Security Architecture
 Handbook* covers in Chapters 14 to 16 and 21. The governance of AI systems as a whole, which the
 *Enterprise AI Governance Handbook* covers. Legal advice: regulation is explained for practitioners,
-not interpreted for a case.
+not interpreted for a case. Privacy law outside Europe is mentioned only where it changes a
+decision, because the reference retailer operates in the European Economic Area and Switzerland.
 
 ## Data Governance and the Data Trilogy
 

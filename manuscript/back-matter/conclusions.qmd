@@ -29,8 +29,7 @@ to begin.
 7. **Purpose decides.** The purpose sets the lawful basis, the minimum data, the de-identification
    technique and the retention period. Without a purpose, none of them can be chosen (Chapters 10,
    11 and 15).
-8. **Pseudonymized is still personal.** Anonymity must be shown in the release context, not assumed
-   from the removal of names (Chapter 11).
+8. **Pseudonymized stays personal for the key holder.** Anonymity must be shown in the release context, not assumed from the removal of names (Chapter 11).
 9. **Sensitivity and criticality are different.** Classes set protection; recovery tiers set
    resilience. A public price list may be tier 1, and a confidential archive tier 4 (Chapters 6, 12
    and 17).

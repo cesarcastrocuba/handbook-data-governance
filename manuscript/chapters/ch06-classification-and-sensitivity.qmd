@@ -152,19 +152,20 @@ map to classes.
 
 ![Figure 6.2 — Legal categories add obligations on top of the sensitivity class](../../assets/diagrams/rendered/ch06-categories.png){#fig-6-2 width="100%"}
 
-### 6.2.1 Personal Data
+### 6.2.1 Personal Data in the Classification Scheme
 
-**Definition.** Personal data is any information relating to an identified or identifiable natural
-person.
+**Definition.** In the classification scheme, personal data is a category recorded beside the class,
+because it triggers data protection law whatever its class.
 
-**Purpose.** Recognizing it triggers the obligations of data protection law.
+**Purpose.** It lets handling rules combine sensitivity with privacy obligations. Section 10.1.1
+gives the legal definition.
 
 **What it includes.** Direct identifiers: names, e-mail addresses, account numbers. Indirect
 identifiers: device identifiers, location, purchase patterns that single out a person. Pseudonymized
-data, which remains personal data under the General Data Protection Regulation. Data about
-employees, customers, suppliers' contacts and visitors. The definition is in Article 4 of the
-regulation and is wider than "personally identifiable information" in some other laws. NIST SP
-800-122 gives guidance on protecting such information.
+data, which remains personal data under the General Data Protection Regulation for anyone able to
+re-identify it (Chapter 11). Data about employees, customers, suppliers' contacts and visitors. The
+definition is in Article 4 of the regulation and is wider than "personally identifiable information"
+in some other laws. NIST SP 800-122 gives guidance on protecting such information.
 
 **Why it is needed.** Teams often think only of names and addresses. A loyalty card number with a
 purchase history is personal data, and so is a camera image of a shopper.
@@ -194,7 +195,7 @@ by the Payment Card Industry Data Security Standard.
 **Purpose.** It carries contractual obligations from card schemes and severe consequences if stolen.
 
 **What it includes.** The primary account number, cardholder name, expiry date and service code.
-Sensitive authentication data, which must not be stored after authorization. PCI DSS version 4.0,
+Sensitive authentication data, which must not be stored after authorization. PCI DSS version 4.0.1,
 whose future-dated requirements became mandatory on 31 March 2025, sets the controls. Tokenization
 and outsourcing to payment providers reduce the scope, as at the retailer.
 

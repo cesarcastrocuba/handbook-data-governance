@@ -142,6 +142,25 @@ also shown a rapid rise in sites that reserve rights against AI crawlers.
 A web crawl may include content whose owners opted out. The enterprise that uses it carries the
 risk.
 
+### 19.1.6 Personal Data in Trained Models
+
+**Definition.** Personal data in trained models is information about people that a model has
+absorbed from its training or fine-tuning data and may reproduce.
+
+**Purpose.** Governing it decides how erasure, objection and retention apply once data has shaped a
+model.
+
+**What it includes.** Tests for memorization and extraction before release, such as prompts that try
+to recover training records. A register of the data sets used for each model and version, so that a
+request can be traced. Rules for erasure: remove the person from the training set, then retrain or
+fine-tune again at the next scheduled version, with output filters meanwhile. A retention period for
+model versions, aligned with that of their training data. The EDPB's Opinion 28/2024 on AI models
+says that a model trained on personal data is not anonymous by default; anonymity must be shown case
+by case. Chapter 11 covers inference and membership attacks.
+
+**Why it is needed.** Deleting a record from a table does not delete what a model learned from it.
+Without a register and a retraining rule, an erasure request cannot be answered honestly for models.
+
 **Example.** The retailer's marketing team proposed tuning a language model on four years of
 customer service transcripts to draft replies. The owner and the privacy officer reviewed the
 proposal. The transcripts held names, addresses, health details mentioned by customers and payment

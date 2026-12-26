@@ -501,13 +501,12 @@ many enterprises. This section applies lifecycle rules to them, starting with ow
 
 ![Figure 15.5 — Unstructured data needs owners, labels and default expiry like any data set](../../assets/diagrams/rendered/ch15-unstructured.png){#fig-15-5 width="100%"}
 
-### 15.5.1 Unstructured Data
+### 15.5.1 Unstructured Data in the Lifecycle
 
-**Definition.** Unstructured data is data without a predefined data model, such as documents,
-e-mails, chat messages, images, audio and video.
+**Definition.** Unstructured data in the lifecycle is the application of lifecycle rules to
+documents, mail, chat, images, audio and video, which Section 6.5.1 defines.
 
-**Purpose.** Recognizing it as data, not as "files", brings it under the same governance as
-databases.
+**Purpose.** It brings files under the same collection, archiving and disposal rules as databases.
 
 **What it includes.** File shares on servers. Shared drives and sites in collaboration suites.
 Mailboxes and chat histories. Scanned documents. Recordings from contact centres and meetings.
@@ -572,7 +571,7 @@ A clear rule protects both sides.
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Lifecycle features of collaboration suites | Google Vault, Microsoft Purview Data Lifecycle Management | Retention labels and policies inside the suite |
-| File analysis and data access governance | Varonis, Netwrix | Ownership, permissions and stale data across file shares |
+| File analysis and data access governance | Netwrix, Varonis | Ownership, permissions and stale data across file shares |
 | Records management for documents | Gimmal, OpenText Content Management | Retention schedules applied to document repositories |
 
 Examples, not recommendations; check the provider's current documentation.

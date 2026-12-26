@@ -207,7 +207,7 @@ Three patterns recur. Automation trusted without review produced wrong results a
 | 15 | Ending Keep-Everything | About 95 TB freed |
 | 16 | The Retention Schedule in Practice | 54 of 60 critical data sets with automated disposal |
 | 17 | Recovery Objectives for Forty Data Sets | Minimum viable company in about 22 hours |
-| 18 | Cutting the Storage Bill by a Third | About 29 percent saved |
+| 18 | Aiming to Cut the Storage Bill by a Third | About 29 percent saved against a target of a third |
 | 19 | Opening the Procedures Library to an Assistant | Every indexed document owned and reviewed |
 | 20 | One Map of Data Obligations | 150 obligations to 52 controls |
 | 21 | Preparing for the Regulator's Visit | Two minor findings, no fine |

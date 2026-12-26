@@ -193,13 +193,13 @@ suggestions cover the volume, while confirmation keeps accountability with owner
 confirmation, a default or wrong class spreads silently, as the classification coverage of Chapter
 22 showed.
 
-### 23.2.2 Policy as Code
+### 23.2.2 Policy as Code at Scale
 
-**Definition.** Policy as code expresses governance rules in machine-readable form, so that
-platforms can enforce and test them automatically.
+**Definition.** Policy as code at scale extends the coded rules of Section 4.4 from one platform to
+every domain, store and pipeline.
 
-**Purpose.** It makes rules consistent across systems and checks them on every change, not only at
-review.
+**Purpose.** It keeps rules consistent as the number of domains and platforms grows, and checks them
+on every change.
 
 **What it includes.** Access rules by class and purpose, enforced by policy engines and data
 platforms. Retention rules that drive lifecycle actions. Checks in pipelines that block data
@@ -605,13 +605,12 @@ partners and customers that request enterprise data.
 readers and approvals by e-mail will not scale. Governance that is machine-readable and enforced at
 the interface will.
 
-### 23.5.3 Privacy-Enhancing Technologies
+### 23.5.3 Watching Privacy-Enhancing Technologies
 
-**Definition.** Privacy-enhancing technologies allow data to be analysed or shared while limiting
-what any party can learn about individuals.
+**Definition.** Watching privacy-enhancing technologies means tracking their maturity and cost so
+that governance knows when a blocked use becomes possible.
 
-**Purpose.** They open uses of data that would otherwise be refused for privacy or confidentiality
-reasons.
+**Purpose.** It turns the techniques of Section 11.5 into a horizon item for the governance roadmap.
 
 **What it includes.** Confidential computing, which protects data while it is processed. Federated
 learning, which trains models without moving raw data. Secure multi-party computation and

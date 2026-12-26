@@ -46,8 +46,8 @@ person.
 **What it includes.** Direct identifiers, such as names and e-mail addresses. Indirect identifiers,
 such as customer numbers, device identifiers and location data. Data that identifies a person in
 combination, such as postcode, date of birth and gender. Opinions and inferences about a person.
-Under the EU General Data Protection Regulation, pseudonymized data remains personal data (Chapter
-11).
+Under the EU General Data Protection Regulation, pseudonymized data remains personal data for
+whoever can re-identify it (Chapter 11).
 
 **Why it is needed.** Many teams think personal data means names and addresses. A loyalty number, a
 device identifier or a basket history is personal data too, and the rules apply in full.
@@ -77,8 +77,8 @@ personal data.
 **What it includes.** Under the GDPR: consent, contract, legal obligation, vital interests, public
 task and legitimate interests. A lawful basis chosen per purpose before processing starts. A
 legitimate interests assessment, balancing the organization's interests against the person's rights,
-when that basis is used. Records of the basis chosen. Special rules for special category data
-(Section 10.5).
+when that basis is used. The EDPB's Guidelines 1/2024 describe the test. Records of the basis
+chosen. Special rules for special category data (Section 10.5).
 
 **Why it is needed.** Choosing the basis after processing starts invites disputes. Consent chosen by
 default, where contract or legitimate interests fit better, creates obligations to stop when consent
@@ -343,9 +343,11 @@ profile people or make decisions about them.
 **Purpose.** It addresses the specific privacy risks of AI.
 
 **What it includes.** Profiling and automated decisions with legal or similarly significant effects,
-which GDPR Article 22 restricts. Training data with personal data. Inferences that reveal sensitive
-traits. Transparency about logic and effects. Human review of decisions. Coordination with AI impact
-assessments under the AI Act and the *Enterprise AI Governance Handbook*.
+which GDPR Article 22 restricts. In C-203/22, *Dun & Bradstreet Austria*, of 27 February 2025, the
+Court of Justice required an explanation of the procedure and principles actually applied. Training
+data with personal data. Inferences that reveal sensitive traits. Transparency about logic and
+effects. Human review of decisions. Coordination with AI impact assessments under the AI Act and the
+*Enterprise AI Governance Handbook*.
 
 **Why it is needed.** AI systems can infer sensitive facts from innocent data. Assessments catch
 these risks before a model is deployed.
@@ -553,8 +555,8 @@ such as health conditions inferred from purchases.
 **What it includes.** Inferences from baskets, such as dietary needs, pregnancy or medical
 conditions. Inferences from location, such as visits to places of worship. Model features that act
 as proxies for sensitive traits. Rules that ban or restrict such inferences. Review in impact
-assessments. European courts have held that data revealing sensitive traits indirectly can itself be
-special category data.
+assessments. In C-184/20, *OT*, of 1 August 2022, the Court of Justice held that data revealing
+sensitive traits indirectly can itself be special category data.
 
 **Why it is needed.** A marketing segment of "likely diabetic" customers is health data, whatever
 the team calls it. Rules on inference stop it before it is built.
@@ -731,6 +733,12 @@ the systems with most requests. Always review exports for data about others.
 - Cavoukian, A. *Privacy by Design: The 7 Foundational Principles*. Information and Privacy
   Commissioner of Ontario, 2009.
 - Information Commissioner's Office. *Age Appropriate Design Code*. ICO, 2020.
+- European Data Protection Board. *Guidelines 1/2024 on processing of personal data based on Article
+  6(1)(f) GDPR*. EDPB, 2024.
+- Court of Justice of the European Union. Judgment of 1 August 2022, *OT v Vyriausioji tarnybinės
+  etikos komisija*, C-184/20.
+- Court of Justice of the European Union. Judgment of 27 February 2025, *CK v Dun & Bradstreet
+  Austria*, C-203/22.
 - BigID. *BigID Documentation*.
 - DataGrail. *DataGrail Documentation*.
 - Ethyca. *Fides Documentation*.

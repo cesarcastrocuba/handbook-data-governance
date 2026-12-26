@@ -25,9 +25,9 @@ the retailer sharing basket data with a large supplier.
 :::
 
 ::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
-Choose the de-identification technique by purpose and recipient, assess re-identification risk
-before release, and remember that pseudonymized data is still personal data. Govern the keys, the
-release decisions and the residual risk.
+Choose the de-identification technique by purpose and recipient, and assess re-identification risk
+before release. Pseudonymized data stays personal data for whoever can re-identify it. Govern the
+keys, the release decisions and the residual risk.
 :::
 
 ## 11.1 Pseudonymization, Anonymization and Masking {#sec-pseudonymization-anonymization}
@@ -61,11 +61,14 @@ attributed to a person without additional information kept separately.
 **What it includes.** Replacing identifiers with tokens, hashes with secret keys or random values.
 Keeping the key or mapping table separately, under strict access. Consistent pseudonyms across data
 sets when linking is needed, or different pseudonyms per use to prevent linking. Under the GDPR,
-pseudonymized data remains personal data. European guidance from 2025 sets out how pseudonymization
-reduces risk and supports compliance.
+pseudonymized data remains personal data for the controller and anyone else with reasonable means to
+re-identify it. In *EDPS v SRB* (C-413/23 P, 4 September 2025), the Court of Justice found it may
+not be personal for recipients lacking them. The EDPB's Guidelines 01/2025 set out how
+pseudonymization reduces risk and supports compliance.
 
 **Why it is needed.** Pseudonymization is the workhorse of analytics: it keeps histories linked
-without names. Teams that treat it as anonymization skip safeguards that the law still requires.
+without names. Inside the enterprise, which holds the key, it is always personal data. Teams that
+treat it as anonymization skip safeguards that the law still requires.
 
 ### 11.1.3 Anonymization
 
@@ -121,10 +124,12 @@ applies to it.
 
 **Purpose.** It decides which rules govern the data after de-identification.
 
-**What it includes.** Pseudonymized data: personal data under the GDPR, with reduced risk. Anonymous
-data: outside the GDPR. Other laws use other terms, such as "de-identified" information under some
-US state laws, with conditions. The Swiss law follows a similar logic to the GDPR. Records of the
-assessment and the decision.
+**What it includes.** Pseudonymized data: personal data under the GDPR for the controller and anyone
+able to re-identify it, with reduced risk. For a recipient without reasonable means of
+re-identification, the 2025 *EDPS v SRB* judgment allows a different conclusion, which must be
+assessed and recorded. Anonymous data: outside the GDPR. Other laws use other terms, such as
+"de-identified" information under some US state laws, with conditions. The Swiss law follows a
+similar logic to the GDPR. Records of the assessment and the decision.
 
 **Why it is needed.** Status determines obligations. A data set wrongly classified as anonymous is
 shared without contracts, notices or rights. Recording the reasoning protects the enterprise.
@@ -698,7 +703,8 @@ the regions were merged with neighbours.
 considering record-level sharing. Set output controls in clean rooms and review new templates.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — De-identification and Obfuscation"}
-- [ ] Is pseudonymized data treated as personal data, with keys held separately?
+- [ ] Is pseudonymized data treated as personal data inside the enterprise, with keys held
+  separately?
 - [ ] Are claims of anonymity backed by a documented risk assessment?
 - [ ] Is the technique chosen by purpose and recipient?
 - [ ] Is production personal data kept out of development and test?
@@ -712,7 +718,7 @@ considering record-level sharing. Set output controls in clean rooms and review 
 ### 11.7.1 Key Takeaways
 
 - De-identification is a family of techniques; each protects against some risks and not others.
-- Pseudonymized data is still personal data; anonymity must be shown, not assumed.
+- Pseudonymized data stays personal for the key holder; anonymity must be shown, not assumed.
 - Choose the technique by purpose and recipient, removing as much identity as the purpose allows.
 - Quasi-identifiers and linkage re-identify data that has no names.
 - Assess re-identification risk in the release context and approve releases formally.
@@ -721,7 +727,7 @@ considering record-level sharing. Set output controls in clean rooms and review 
 
 ### 11.7.2 Review Questions
 
-1. Why is pseudonymized data still personal data under the GDPR?
+1. For whom is pseudonymized data personal data under the GDPR, and for whom might it not be?
 2. Which quasi-identifiers in a basket history make it identifiable?
 3. When would you choose a clean room over aggregated reports?
 4. How would you check whether a synthetic data set reveals real customers?
@@ -731,6 +737,7 @@ considering record-level sharing. Set output controls in clean rooms and review 
 
 - Article 29 Working Party. *Opinion 05/2014 on Anonymisation Techniques*. WP216, 2014.
 - European Data Protection Board. *Guidelines 01/2025 on Pseudonymisation*. EDPB, 2025.
+- Court of Justice of the European Union. Judgment of 4 September 2025, *EDPS v SRB*, C-413/23 P.
 - ISO/IEC 20889:2018. *Privacy enhancing data de-identification terminology and classification of
   techniques*. ISO, 2018.
 - Sweeney, L. "k-Anonymity: A Model for Protecting Privacy". *International Journal of Uncertainty,

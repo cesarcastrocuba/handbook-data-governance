@@ -226,13 +226,13 @@ data will come back.
 **Market examples (as of December 2026).** Object storage tiers of the main cloud platforms and
 on-premises options:
 
-| Tier | Amazon Web Services | Microsoft Azure | Google Cloud | On premises |
+| Tier | Amazon Web Services | Google Cloud | Microsoft Azure | On premises |
 | :--- | :--- | :--- | :--- | :--- |
-| Frequent access | S3 Standard | Blob Storage Hot | Cloud Storage Standard | Ceph; storage arrays |
-| Infrequent access | S3 Standard-Infrequent Access | Blob Storage Cool | Cloud Storage Nearline | Lower-cost disk pools |
-| Cold | S3 Glacier Instant Retrieval | Blob Storage Cold | Cloud Storage Coldline | Object storage on dense disks |
-| Archive | S3 Glacier Deep Archive | Blob Storage Archive | Cloud Storage Archive | LTO tape libraries |
-| Automatic tiering | S3 Intelligent-Tiering | Blob lifecycle management | Cloud Storage Autoclass | Tiering in storage software |
+| Frequent access | S3 Standard | Cloud Storage Standard | Blob Storage Hot | Ceph; storage arrays |
+| Infrequent access | S3 Standard-Infrequent Access | Cloud Storage Nearline | Blob Storage Cool | Lower-cost disk pools |
+| Cold | S3 Glacier Instant Retrieval | Cloud Storage Coldline | Blob Storage Cold | Object storage on dense disks |
+| Archive | S3 Glacier Deep Archive | Cloud Storage Archive | Blob Storage Archive | LTO tape libraries |
+| Automatic tiering | S3 Intelligent-Tiering | Cloud Storage Autoclass | Blob lifecycle management | Tiering in storage software |
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -596,7 +596,7 @@ Choose the level of dependence on one storage provider.
 | Hybrid with on-premises | Data that must stay on premises | Control for that data; two operating models |
 :::
 
-## 18.6 Worked Example — Cutting the Storage Bill by a Third {#sec-worked-example-storage-bill}
+## 18.6 Worked Example — Aiming to Cut the Storage Bill by a Third {#sec-worked-example-storage-bill}
 
 The retailer's storage bill was about 1.9 million euros a year and growing by about 12 % a year. The
 chief financial officer asked for a plan to reduce it by a third over two years without risking

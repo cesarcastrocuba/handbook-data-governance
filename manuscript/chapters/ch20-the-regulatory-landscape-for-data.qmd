@@ -168,7 +168,8 @@ secrets. A ban on unfair contractual terms imposed on other companies. Access by
 exceptional need. For providers of data processing services: switching and portability, transparency
 on jurisdiction, and measures against unlawful foreign access. The regulation has applied since 12
 September 2025. Product design duties apply from 12 September 2026. Switching charges end on 12
-January 2027.
+January 2027. The ban on unfair terms reaches certain contracts concluded before September 2025 from
+12 September 2027.
 
 **Why it is needed.** Most enterprises meet the Data Act in several roles at once. They are data
 holders for some products, users of others and customers of cloud providers. Chapter 13 describes

@@ -698,9 +698,10 @@ roles.
 
 **Step 3 — Minimum viable governance.** The plan proposed owners for the 60 most critical data sets
 and a two-page data policy. It added a four-level classification scheme and a glossary of 40
-disputed terms. A default retention of seven years applied until a schedule existed. A forum brought
-together the four domain owners, the chief data officer, the privacy officer and the security chief.
-The forum would meet monthly for six months and then only when decisions were pending.
+disputed terms. Until a schedule existed, a dated interim rule kept the existing periods and barred
+new indefinite stores; Chapter 16 explains why a blanket period is a trap. A forum brought together
+the four domain owners, the chief data officer, the privacy officer and the security chief. The
+forum would meet monthly for six months and then only when decisions were pending.
 
 ![Figure 1.6 — The retailer's minimum viable governance around five decisions](../../assets/diagrams/rendered/ch01-retailer-scope.png){#fig-1-6 width="100%"}
 
