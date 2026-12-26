@@ -179,7 +179,7 @@ definitions, owners and relationships.
 definition in plain language. A calculation rule where the term is a measure. Synonyms and related
 terms. Owner and steward. Status: draft, approved, deprecated. Links to the data assets and reports
 that implement the term. The glossary of Chapter 10 of the *Enterprise Architecture Handbook*
-provides the enterprise information model behind it.
+({EA:10}) provides the enterprise information model behind it.
 
 **Why it is needed.** Without a glossary, disputes about numbers are disputes about definitions in
 disguise. With one, a disagreement can be traced to a term and resolved by its owner.

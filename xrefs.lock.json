@@ -64,6 +64,16 @@
       "title": "17.4 Rights, Consent and Copyright",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch17-data-and-knowledge-foundations.html#sec-rights-consent-copyright"
     },
+    "AIG:2": {
+      "number": "2",
+      "title": "2. AI Strategy and Ambition",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch02-ai-strategy-and-ambition.html#sec-ai-strategy-and-ambition"
+    },
+    "AIG:5": {
+      "number": "5",
+      "title": "5. Use-Case Discovery and Intake",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch05-use-case-discovery-and-intake.html#sec-use-case-discovery-intake"
+    },
     "AIS:13.5": {
       "number": "13.5",
       "title": "13.5 Disclosure and Accessibility",
@@ -104,6 +114,11 @@
       "title": "10.7 Analytics and Data Platform Portfolio",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch10-enterprise-information-and-data-architecture.html#sec-data-platform-portfolio"
     },
+    "EA:13": {
+      "number": "13",
+      "title": "13. Technology Architecture and Standards",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch13-technology-architecture-and-standards.html#sec-technology-architecture-standards"
+    },
     "EA:14.1": {
       "number": "14.1",
       "title": "14.1 Enterprise Cloud Strategy",
@@ -114,15 +129,35 @@
       "title": "15.3 Zero Trust as an Enterprise Strategy",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-zero-trust"
     },
+    "EA:17": {
+      "number": "17",
+      "title": "17. Investment, Portfolio and Value Management",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch17-investment-portfolio-and-value-management.html#sec-investment-value"
+    },
+    "EA:5": {
+      "number": "5",
+      "title": "5. Modelling and the Architecture Repository",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch05-modelling-and-architecture-repository.html#sec-modelling-repository"
+    },
     "SA:9.2": {
       "number": "9.2",
       "title": "9.2 Data Modeling, Storage and Flows",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch09-data-architecture.html#sec_9_2"
     },
+    "SA:9.3": {
+      "number": "9.3",
+      "title": "9.3 Trusted Data",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch09-data-architecture.html#sec_9_3"
+    },
     "SEC:10.1": {
       "number": "10.1",
       "title": "10.1 Logical Components and Policy Decisions",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch10-zero-trust-architecture.html#sec-zt-logical-components"
+    },
+    "SEC:14": {
+      "number": "14",
+      "title": "14. Data Security Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch14-data-security-architecture.html#sec-data-security-architecture"
     },
     "SEC:14.2": {
       "number": "14.2",
@@ -143,6 +178,11 @@
       "number": "15.2",
       "title": "15.2 Key Management Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch15-cryptography-and-key-management.html#sec-key-management-architecture"
+    },
+    "SEC:16": {
+      "number": "16",
+      "title": "16. Privacy Engineering Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch16-privacy-engineering-architecture.html#sec-privacy-engineering-architecture"
     },
     "SEC:16.4": {
       "number": "16.4",

@@ -324,7 +324,7 @@ interfaces and tools that make data consistent across systems.
 **What it includes.** Identifier standards, such as one customer key and one product key. Date,
 currency and unit formats. Allowed data stores and platforms. Interface and event formats. Naming
 conventions. These are usually owned by architecture, as described in Chapter 13 of the *Enterprise
-Architecture Handbook*, and referenced from the data standards.
+Architecture Handbook* ({EA:13}), and referenced from the data standards.
 
 **Why it is needed.** Governance rules assume that data can be found and joined. Without technical
 standards, the same customer appears under five keys, and deletion requests miss four of them.

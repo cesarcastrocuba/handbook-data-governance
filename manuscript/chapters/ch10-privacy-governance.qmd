@@ -8,12 +8,12 @@ profile: standard
 Personal data is the most regulated data an enterprise holds. Privacy laws give people rights over
 it and give authorities the power to fine organizations that ignore them. Privacy is also a matter
 of trust: customers who feel watched leave, and staff who feel monitored disengage. Chapter 16 of
-the *Security Architecture Handbook* covers privacy engineering and the protection of personal data.
-Section 10.6 of the *Enterprise Architecture Handbook* places privacy in the enterprise landscape.
-This chapter covers privacy governance: principles and lawful bases, records of processing, impact
-assessments, data subject rights at scale, and children's and special category data. It closes with
-the retailer, which had to answer about four thousand access requests a year across nine countries
-and about forty systems.
+the *Security Architecture Handbook* ({SEC:16}) covers privacy engineering and the protection of
+personal data. Section 10.6 of the *Enterprise Architecture Handbook* ({EA:10.6}) places privacy in
+the enterprise landscape. This chapter covers privacy governance: principles and lawful bases,
+records of processing, impact assessments, data subject rights at scale, and children's and special
+category data. It closes with the retailer, which had to answer about four thousand access requests
+a year across nine countries and about forty systems.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - The enterprise collects personal data from customers, staff or partners.

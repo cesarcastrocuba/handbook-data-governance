@@ -660,7 +660,7 @@ Choose how stewardship time is provided.
 **Context.** Chapter 1 left the retailer with 60 critical data sets and owners for 52 of them. This
 example shows how the list was built and how the last eight were resolved. The four data domains
 were Commerce, Merchandising, Supply Chain and Finance, as described in Chapter 10 of the
-*Enterprise Architecture Handbook*.
+*Enterprise Architecture Handbook* ({EA:10}).
 
 **Step 1 — Selecting the data sets.** The data office started from the strategic questions of
 Chapter 2. It added regulatory obligations and the six important business services. It listed 140

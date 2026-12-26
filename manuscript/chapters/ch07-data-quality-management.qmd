@@ -90,8 +90,8 @@ how recent the data is at the time of use.
 
 **What it includes.** Latency from event to availability. Age at the time of use. Schedules and
 their adherence. Requirements per use: seconds for stock promising, a day for reporting, a month for
-planning. The single view of stock in Chapter 10 of the *Enterprise Architecture Handbook* has a
-freshness objective of 60 seconds from a store sale.
+planning. The single view of stock in Chapter 10 of the *Enterprise Architecture Handbook* ({EA:10})
+has a freshness objective of 60 seconds from a store sale.
 
 **Why it is needed.** Correct data that arrives late is wrong for the decision that needed it.
 Freshness is often the first quality measure that users notice.

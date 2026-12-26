@@ -11,11 +11,11 @@ weights and the same supplier four bank accounts. Every process that crosses sys
 differences. Master data management gives these core entities one trusted version, or at least a
 reliable way to match the versions that exist. Reference data, the code lists and classifications
 that give values their meaning, needs the same care at a smaller scale. Chapter 10 of the
-*Enterprise Architecture Handbook* sets the enterprise strategy for master data. This chapter covers
-its governance: master data domains and golden records, survivorship rules, implementation styles
-and their governance, reference data and code lists, and identifiers across the enterprise. It
-closes with the retailer, which had to decide who a customer was after it bought a chain with 1.4
-million accounts of its own.
+*Enterprise Architecture Handbook* ({EA:10}) sets the enterprise strategy for master data. This
+chapter covers its governance: master data domains and golden records, survivorship rules,
+implementation styles and their governance, reference data and code lists, and identifiers across
+the enterprise. It closes with the retailer, which had to decide who a customer was after it bought
+a chain with 1.4 million accounts of its own.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - The same customer, product or supplier appears differently in different systems.
@@ -96,7 +96,7 @@ request.
 and marketing content. Physical attributes: dimensions, weights, packaging. Regulatory attributes:
 ingredients, allergens, hazard data, country of origin. Hierarchies and categories. Supplier data
 feeds much of it, so supplier interfaces matter (Chapter 7). Product passports, described in Chapter
-10 of the *Enterprise Architecture Handbook*, add new obligations.
+10 of the *Enterprise Architecture Handbook* ({EA:10}), add new obligations.
 
 **Why it is needed.** Product data errors cause wrong prices, failed deliveries, returns and, for
 food, safety risks. Retailers with large assortments live or die by product data quality.
@@ -315,7 +315,7 @@ data is authored, stored and distributed.
 their data. Consolidation: the hub builds golden records for reporting and analytics, without
 changing sources. Coexistence: golden records are built in the hub and synchronized back to sources.
 Centralized: master data is authored in the hub and distributed to all systems. Chapter 10 of the
-*Enterprise Architecture Handbook* describes the styles from an architecture view.
+*Enterprise Architecture Handbook* ({EA:10}) describes the styles from an architecture view.
 
 **Why it is needed.** Choosing the most ambitious style for every domain leads to long, failing
 projects. Choosing a style per domain fits effort to value.

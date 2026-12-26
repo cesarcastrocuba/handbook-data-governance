@@ -142,7 +142,7 @@ that executives read and remember.
 business outcomes. Six to ten principles. Red lines that the enterprise will not cross. A *Not now*
 list. The main capabilities and their order. Owners and measures. Detail goes into supporting
 documents. The same format is used for the AI strategy in Chapter 2 of the *Enterprise AI Governance
-Handbook*, so that both read alike.
+Handbook* ({AIG:2}), so that both read alike.
 
 **Why it is needed.** Long strategy documents are approved and forgotten. A short one can be put on
 the wall of every project room and quoted in every funding request.
@@ -188,7 +188,7 @@ were available, trusted and used.
 data needed and its current state. The expected benefit and how it will be measured. The risks, such
 as privacy or fairness. The dependencies on foundations, such as master data or a platform. Use
 cases for AI are recorded in the same way, with additional fields described in Chapter 5 of the
-*Enterprise AI Governance Handbook*.
+*Enterprise AI Governance Handbook* ({AIG:5}).
 
 **Why it is needed.** Data programmes without use cases deliver capabilities that nobody uses. Use
 cases give each investment a customer and a measure.
@@ -417,8 +417,8 @@ together to achieve the data strategy.
 **What it includes.** Use-case initiatives, foundation initiatives and compliance obligations.
 Running data products and platforms with their costs. For each item: owner, status, cost, expected
 and realized value, risk, dependencies. A link to the enterprise project portfolio, described in
-Chapter 17 of the *Enterprise Architecture Handbook*. Data and AI items are often managed in the
-same portfolio.
+Chapter 17 of the *Enterprise Architecture Handbook* ({EA:17}). Data and AI items are often managed
+in the same portfolio.
 
 **Why it is needed.** Without a portfolio, initiatives are approved one by one, and nobody sees that
 three departments are building customer data platforms.

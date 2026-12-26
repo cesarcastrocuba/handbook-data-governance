@@ -10,10 +10,10 @@ system changes, the next question is what it will break. When a regulator asks h
 filing was produced, the answer must be shown, not remembered. Lineage answers these questions. It
 records how data flows from its origins through transformations to its uses. Provenance records
 where data came from and on what terms, which matters most for external and purchased data and for
-data used to train models. Section 9.3 of the *Solutions Architecture Handbook* treats lineage as
-part of solution design. This chapter covers its governance: business and technical lineage, how to
-capture it, provenance of external data, impact analysis and lineage as evidence. It closes with the
-retailer tracing a margin figure that was wrong in the board pack for three months.
+data used to train models. Section 9.3 of the *Solutions Architecture Handbook* ({SA:9.3}) treats
+lineage as part of solution design. This chapter covers its governance: business and technical
+lineage, how to capture it, provenance of external data, impact analysis and lineage as evidence. It
+closes with the retailer tracing a margin figure that was wrong in the board pack for three months.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Nobody can say where a figure in a key report comes from.

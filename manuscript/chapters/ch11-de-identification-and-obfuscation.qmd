@@ -10,11 +10,11 @@ need names. Testers do not need real customers. A supplier studying how its prod
 need loyalty numbers. De-identification removes or hides identity so that data can be used with less
 risk. It is not one technique but a family: pseudonymization, masking, generalization, aggregation,
 noise, synthetic data and privacy-enhancing technologies. Each protects against some risks and not
-others. Chapter 14 of the *Security Architecture Handbook* covers the cryptography behind
-tokenization and encryption, and the *Data Engineering Handbook* covers how masking runs in
-pipelines. This chapter covers the governance: the techniques and their legal status, choosing a
-technique by purpose, re-identification risk, synthetic data and privacy-enhancing technologies. It
-closes with the retailer sharing basket data with a large supplier.
+others. Chapter 14 of the *Security Architecture Handbook* ({SEC:14}) covers the cryptography behind
+tokenization and encryption. The *Data Engineering Handbook* covers how masking runs in pipelines.
+This chapter covers the governance: the techniques and their legal status, choosing a technique by
+purpose, re-identification risk, synthetic data and privacy-enhancing technologies. It closes with
+the retailer sharing basket data with a large supplier.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Analysts, testers or partners ask for personal data they may not need in identified form.
@@ -109,7 +109,7 @@ protected mapping service.
 **What it includes.** A token vault or a cryptographic method without a vault. Format-preserving
 tokens for systems that expect a certain format. Detokenization restricted to specific services and
 roles. Common for payment card numbers under the PCI DSS standard. Chapter 14 of the *Security
-Architecture Handbook* covers the cryptography.
+Architecture Handbook* ({SEC:14}) covers the cryptography.
 
 **Why it is needed.** A system that holds only tokens cannot leak the real values. Tokenization
 shrinks the scope of protection to the vault and the few services that detokenize.
@@ -610,7 +610,8 @@ sharing restrictions. It adds complexity and does not remove all leakage.
 **What it includes.** Secure multi-party computation: parties compute a result together without
 revealing their inputs. Homomorphic encryption: computation on encrypted data. Trusted execution
 environments: hardware-isolated enclaves, the basis of confidential computing. Performance costs and
-complexity. Chapter 14 of the *Security Architecture Handbook* covers confidential computing.
+complexity. Chapter 14 of the *Security Architecture Handbook* ({SEC:14}) covers confidential
+computing.
 
 **Why it is needed.** These techniques suit specific, high-value cases, such as joint fraud
 detection between companies. They are not yet a general replacement for de-identification.
