@@ -622,7 +622,7 @@ earlier.
 | Card numbers | 2,100 | Old call centre exports | Deleted after legal approval |
 | National identifiers | 14,000 | HR onboarding scans | Moved to the HR system; originals deleted |
 | Open to all employees with personal data | 41,000 | 120 folders | Permissions removed |
-| Untouched for over seven years | About 3.8 million | Many | Archived or deleted under the retention schedule |
+| Untouched for over seven years | About 4.3 million | Many | Owner review under the lifecycle programme (Chapter 15) |
 
 : Main findings of the retailer's file scan
 
@@ -633,13 +633,15 @@ owners.
 ![Figure 6.6 — Most risk sat in few folders](../../assets/diagrams/rendered/ch06-file-hotspots.png){#fig-6-6 width="100%"}
 
 **Step 4 — Indexing rules.** The procedures library was scanned separately. It held 38,000
-documents, of which 140 contained personal data, mostly names and phone numbers of store managers in
-contact lists. Those lists were moved to the directory, and the library was approved for indexing as
-internal.
+documents. The pattern classifiers found 140 with obvious personal data, mostly store managers'
+names and phone numbers in contact lists. Those lists were moved to the directory, and the library
+was approved for indexing as internal. A broader scan before indexing later found about 1,240
+documents with personal data in all (Chapter 19).
 
 **Results.** After six months, every collection had an owner and a class. Files with personal data
-open to all employees fell from 41,000 to fewer than 200. About 3.8 million files older than seven
-years were archived or deleted, which removed about 90 terabytes.
+open to all employees fell from 41,000 to fewer than 200. About 4.3 million files untouched for
+seven years were handed to the lifecycle programme of Chapter 15. It later deleted 2.9 million and
+archived 0.6 million.
 
 **What went wrong.** The name-and-address classifier flagged thousands of store procedure documents
 because they contained street addresses of stores. Stewards spent two weeks rejecting false results.

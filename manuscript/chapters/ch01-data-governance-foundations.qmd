@@ -719,7 +719,8 @@ Chapter 6 describes.
 **What went wrong.** The forum spent its first two meetings on its charter. The chief operating
 officer stopped this and asked for one decision per meeting. Eight data sets still had no owner
 after six months, all of them shared between commerce and finance, such as payment reconciliation
-data. They were escalated to the executive committee, which assigned them to finance.
+data. They were escalated to the executive committee, which assigned six to Finance and two to
+Commerce (Section 3.6).
 
 **Lessons.** Start from decisions that hurt. A charter can wait, an owner cannot. Shared data sets
 need a tie-breaking rule from the top.
