@@ -217,3 +217,47 @@ For data used by AI, add Chapter 19. For the whole practice, go through every pa
 - [ ] Are AI data duties mapped to controls with data owners as co-owners?
 
 ## D.5 Part V — Regulation, Assurance and Evolution
+
+**Chapter 20 — The Regulatory Landscape for Data.**
+
+- [ ] Is there one register of data obligations across laws, countries and functions?
+- [ ] Is each obligation mapped to a duty type, a control, an owner and evidence?
+- [ ] Are controls designed per duty type, so that one control meets several laws?
+- [ ] Are pending changes listed separately, with a watch owner and expected dates?
+- [ ] Are sector rules mapped to the enterprise's activities, not to its industry label?
+- [ ] Does one incident process track every legal notification clock?
+- [ ] Is the scope of sector rules reduced where possible, for example by tokenization?
+- [ ] Are regulator contacts recorded and handled by known people?
+
+**Chapter 21 — Data Risk and Compliance Assurance.**
+
+- [ ] Is there one data risk register with business owners, linked to controls and obligations?
+- [ ] Has the board approved a data risk appetite with measurable tolerances?
+- [ ] Are controls tested for operation, not only for design, with continuous checks where possible?
+- [ ] Are the three lines clear, so that nobody audits their own controls?
+- [ ] Can evidence for any control be produced within a day?
+- [ ] Are certification scopes stated precisely wherever they are claimed?
+- [ ] Are breach roles, data maps, templates and clocks ready and rehearsed?
+- [ ] Does the board receive a one-page data risk report with decisions to make?
+
+**Chapter 22 — Measuring Governance and Value.**
+
+- [ ] Is there a short set of indicators, each with a formula, a source, an owner and a target?
+- [ ] Do outputs and outcomes carry more weight than activities in the report?
+- [ ] Are indicators collected from metadata and tools wherever possible?
+- [ ] Is each area metric owned by the person accountable for that area?
+- [ ] Does a value register record benefits with business owners, baselines and methods?
+- [ ] Is the full cost of governance known, including the time of owners and projects?
+- [ ] Is maturity re-assessed against the same model, with evidence and an independent sample?
+- [ ] Are next targets set per component, with some capabilities deliberately kept lower?
+
+**Chapter 23 — Evolving Data Governance.**
+
+- [ ] Are decision rights delegated to domains against criteria, with a path to more autonomy?
+- [ ] Are classification, retention and access built into the data platform as defaults?
+- [ ] Do AI suggestions for classes and descriptions require confirmation by owners?
+- [ ] Do agents that act on data have their own identities, limited rights and logs?
+- [ ] Does every merger, divestment and migration have a data plan with owners?
+- [ ] Are extracts for divestments checked against their rules before transfer?
+- [ ] Is each system retired with a readable archive, removed copies and a retirement record?
+- [ ] Is there a watch list of emerging directions with owners and rules for action?

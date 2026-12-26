@@ -240,3 +240,51 @@ its data change.
 | Choose who owns the data duties of an AI system. | The AI system owner alone; Data owners for their data, system owner for the system; The AI governance office; The data governance office | 19.5 |
 
 : Decisions from Chapter 19
+
+## F.20 Chapter 20: The Regulatory Landscape for Data
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to handle privacy laws in several jurisdictions. | One programme on the strictest common standard; One programme with local modules; Separate programmes per country; Follow each law only when enforced | 20.1 |
+| Choose how to organize controls for data laws. | One control per law; One control per duty type; Controls per data set; External compliance service | 20.2 |
+| Choose how to reduce the scope of sector rules. | Outsource the regulated activity; Tokenize or isolate the regulated data; Accept full scope with strong controls; Exit the activity | 20.3 |
+| Choose how to manage incident notification duties. | Separate processes per function; One process with a legal clock sheet; Outsourced incident response with legal support; Automated case management with deadlines | 20.4 |
+| Choose who tracks regulatory change for data. | Legal alone; Each function for its own area; One register with watch owners per area; External regulatory intelligence service | 20.5 |
+
+: Decisions from Chapter 20
+
+## F.21 Chapter 21: Data Risk and Compliance Assurance
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose where data risks are recorded. | In the enterprise risk register only; Separate data risk register linked to the enterprise register; In the security risk register; Per data set in the catalog | 21.1 |
+| Choose the main method for testing data controls. | Periodic manual samples; Continuous automated checks; Owner self-assessment with sampling; Mix by control type | 21.2 |
+| Choose whether to certify data practices. | No certification, internal assurance only; Certify a key scope; Certify broadly; Align with a standard without certifying | 21.3 |
+| Choose who decides on breach notification. | Privacy officer with legal; Crisis team; Data owner; Executive committee | 21.4 |
+| Choose how often data risk reaches the board. | Yearly to the full board; Quarterly to the audit or risk committee; Monthly to an executive data committee, quarterly to the board; Only on incidents | 21.5 |
+
+: Decisions from Chapter 21
+
+## F.22 Chapter 22: Measuring Governance and Value
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how many indicators the enterprise-level report carries. | Ten to twenty, mostly outputs and outcomes; Fewer than ten; More than thirty; None until the programme is mature | 22.1 |
+| Choose who owns each area metric. | The owner of the area: quality lead, DPO, records manager; The data office for all metrics; Each domain for its own data; The tool vendor's default dashboards | 22.2 |
+| Choose how governance value is reported. | Value register with business owners and named methods; Contribution only, without figures; Full benefit of enabled use cases; Avoided fines as the main value | 22.3 |
+| Choose how governance indicators are collected. | Automatically from metadata and tools; Mix of automatic and survey; Surveys of owners and stewards; Ad hoc for each report | 22.4 |
+| Choose how often maturity is re-assessed. | Every one to two years with the same model; Every year with external assessors; Only when a new sponsor arrives; Continuously from metadata only | 22.5 |
+
+: Decisions from Chapter 22
+
+## F.23 Chapter 23: Evolving Data Governance
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to move governance decisions to domains. | Step by step against criteria; All at once to all domains; Keep all decisions central; Each domain decides its own scope | 23.1 |
+| Choose how AI suggestions enter the catalog. | Suggested, then confirmed by owners; Applied automatically above a confidence level; Applied automatically for all; Not used | 23.2 |
+| Choose how shared data is handled in a divestment. | Inventory and decide per data set, with checked extracts; Clone everything, buyer deletes what it may not keep; Keep all shared data, give access through the TSA; Let the buyer take what it needs | 23.3 |
+| Choose how to keep data from a retired system. | Archive in open formats with search and retention; Migrate everything to the successor; Keep the old system read-only; Delete everything at switch-off | 23.4 |
+| Choose how to respond to an emerging direction. | Watch list with owners and action rules; Early adoption of promising technologies; Act only when a law applies; Follow every trend | 23.5 |
+
+: Decisions from Chapter 23

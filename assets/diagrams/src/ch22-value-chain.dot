@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ g [label="Governed data:\nowned, trusted,\navailable"]; u [label="Use cases and\ndecisions"]; e [class="focal", label="Measured effects:\nrevenue, cost,\nrisk"]; v [label="Value register\nwith owners"]; g -> u -> e -> v;
+}

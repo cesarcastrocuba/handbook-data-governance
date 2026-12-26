@@ -23,14 +23,20 @@ chapters:
   - chapters/ch17-backup-recovery-and-continuity-policy.qmd
   - chapters/ch18-storage-strategy-and-cost-governance.qmd
   - chapters/ch19-governing-data-for-ai.qmd
+  - chapters/ch20-the-regulatory-landscape-for-data.qmd
+  - chapters/ch21-data-risk-and-compliance-assurance.qmd
+  - chapters/ch22-measuring-governance-and-value.qmd
+  - chapters/ch23-evolving-data-governance.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:
+  - appendices/appendix-a-worked-data-governance-cases.qmd
   - appendices/appendix-b-artifact-schemas.qmd
   - appendices/appendix-c-reference-models-and-viewpoints.qmd
   - appendices/appendix-d-review-checklist.qmd
   - appendices/appendix-e-pattern-and-anti-pattern-catalog.qmd
   - appendices/appendix-f-decision-catalog.qmd
   - appendices/appendix-g-standards-frameworks-and-regulations.qmd
+  - appendices/appendix-h-glossary.qmd
 references:
   - back-matter/references.qmd

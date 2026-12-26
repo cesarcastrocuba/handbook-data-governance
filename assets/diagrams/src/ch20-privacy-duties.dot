@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [label="Principles:\nlawful, fair,\nminimal, limited"]; r [label="Rights of\npeople"]; a [class="focal", label="Accountability:\nrecords, assessments,\nevidence"]; s [label="Security and\nbreach notice"]; t [label="Transfers"]; p -> a; r -> a; s -> a; t -> a;
+}

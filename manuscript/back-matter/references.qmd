@@ -154,11 +154,16 @@ of market examples, which are examples and not recommendations.
 - European Data Protection Board. *Guidelines 9/2022 on personal data breach notification under GDPR*, version 2.0. 2023.
 - European Parliament and Council. *Directive (EU) 2022/2555 (NIS2 Directive)*. Official Journal of the EU, 2022.
 - European Parliament and Council. *Regulation (EU) 2022/2065 (Digital Services Act)*. Official Journal of the EU, 2022.
+- European Parliament and Council. *Regulation (EU) 2023/1542 concerning batteries and waste batteries*. Official Journal of the EU, 2023.
+- European Parliament and Council. *Regulation (EU) 2024/1689 establishing harmonised rules on artificial intelligence (Artificial Intelligence Act)*. Official Journal of the EU, 2024.
 - European Parliament and Council. *Regulation (EU) 2024/2847 (Cyber Resilience Act)*. Official Journal of the EU, 2024.
 - European Parliament and Council. *Regulation (EU) 2025/327 on the European Health Data Space*. Official Journal of the EU, 2025.
+- Hubbard, D. W. *How to Measure Anything: Finding the Value of Intangibles in Business*, 3rd ed. Wiley, 2014.
+- ISO 14721:2025. *Space data and information transfer systems — Open archival information system (OAIS) — Reference model*. ISO, 2025.
 - ISO 31000:2018. *Risk management — Guidelines*. ISO, 2018.
 - ISO/IEC 27005:2022. *Information security, cybersecurity and privacy protection — Guidance on managing information security risks*. ISO, 2022.
 - ISO/IEC 27701:2025. *Information security, cybersecurity and privacy protection — Privacy information management systems — Requirements and guidance*. ISO, 2025.
+- National Institute of Standards and Technology. *Transition to Post-Quantum Cryptography Standards*. NIST IR 8547, 2026.
 - The Institute of Internal Auditors. *Global Internal Audit Standards*. IIA, 2024.
 - The Institute of Internal Auditors. *The IIA's Three Lines Model: An Update of the Three Lines of Defense*. IIA, 2020.
 
@@ -169,7 +174,9 @@ of market examples, which are examples and not recommendations.
 - Amazon Kendra. *Product documentation*.
 - Amazon Macie. *Product documentation*.
 - Amazon S3 Glacier Deep Archive. *Product documentation*.
+- Amazon SageMaker Catalog. *Product documentation*.
 - Apache Software Foundation. *Apache Ranger Documentation*.
+- Apache Superset. *Product documentation*.
 - Apptio Cloudability (IBM). *Product documentation*.
 - Archer. *Product documentation*.
 - Archive360. *Product documentation*.
@@ -200,6 +207,7 @@ of market examples, which are examples and not recommendations.
 - Collibra. *Collibra Documentation*.
 - Commvault. *Product documentation*.
 - Cyera. *Product documentation*.
+- Databricks Unity Catalog. *Product documentation*.
 - DataGrail. *DataGrail Documentation*.
 - DataHub. *DataHub Documentation*.
 - Delos Cloud. *Product documentation*.
@@ -221,6 +229,7 @@ of market examples, which are examples and not recommendations.
 - Google Cloud Billing reports. *Product documentation*.
 - Google Cloud HSM. *Product documentation*.
 - Google Cloud Key Management Service. *Product documentation*.
+- Google Cloud Knowledge Catalog (formerly Dataplex Universal Catalog). *Product documentation*.
 - Google Cloud sovereign offerings. *Product documentation*.
 - Google Cloud Storage Archive class. *Product documentation*.
 - Google Cloud Storage Standard/Nearline/Coldline/Archive. *Product documentation*.
@@ -231,15 +240,19 @@ of market examples, which are examples and not recommendations.
 - HashiCorp Vault. *Product documentation*.
 - IBM. *IBM Manta Data Lineage Documentation*.
 - Immuta. *Immuta Documentation*.
+- Informatica (Salesforce). *Product documentation*.
 - Informatica. *Cloud Data Quality Documentation*.
 - Informatica. *Informatica MDM Documentation*.
 - IONOS. *Product documentation*.
 - Klaro. *Product documentation*.
+- Looker. *Product documentation*.
 - LTO tape. *Product documentation*.
 - Marquez. *Marquez Documentation*.
+- Metabase. *Product documentation*.
 - MetricStream. *Product documentation*.
 - Microsoft 365 Copilot. *Product documentation*.
 - Microsoft Cost Management. *Product documentation*.
+- Microsoft Power BI. *Product documentation*.
 - Microsoft Purview Data Lifecycle Management. *Product documentation*.
 - Microsoft Purview eDiscovery. *Product documentation*.
 - Microsoft Sovereign Cloud. *Product documentation*.
@@ -263,6 +276,7 @@ of market examples, which are examples and not recommendations.
 - Perforce. *Delphix Documentation*.
 - Profisee. *Profisee Documentation*.
 - Proofpoint Archive. *Product documentation*.
+- Qlik Sense. *Product documentation*.
 - RAG Engine in Gemini Enterprise Agent Platform. *Product documentation*.
 - Relativity. *Product documentation*.
 - Reltio. *Reltio Documentation*.
@@ -280,10 +294,12 @@ of market examples, which are examples and not recommendations.
 - Semarchy. *Semarchy Documentation*.
 - ServiceNow Integrated Risk Management. *Product documentation*.
 - Smarsh. *Product documentation*.
+- Snowflake Horizon Catalog. *Product documentation*.
 - Soda. *Soda Documentation*.
 - STACKIT. *Product documentation*.
 - Stibo Systems. *STEP Documentation*.
 - Symantec (Broadcom). *Product documentation*.
+- Tableau. *Product documentation*.
 - Thales CipherTrust Manager. *Product documentation*.
 - Tonic.ai. *Tonic Documentation*.
 - TrustArc. *TrustArc Documentation*.

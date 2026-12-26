@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ r [label="Risk register"]; c [label="Control tests"]; i [label="Incidents and\nbreaches"]; o [label="Obligations\nand changes"]; b [class="focal", label="One-page data\nrisk report"]; r -> b; c -> b; i -> b; o -> b;
+}

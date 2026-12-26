@@ -1,0 +1,217 @@
+# Appendix A — Worked Data Governance Cases on the Reference Scenario
+
+The chapters develop the data governance of the reference retailer one concern at a time. This
+appendix assembles those steps into cases that cross chapters. A.1 describes the organization and
+its
+data estate. A.2 follows customer data from seven systems to one identifier and complete privacy
+requests. A.3 follows files and records from keep-everything to a retention schedule. A.4 follows
+resilience and cost. A.5 follows the data that feeds an assistant. A.6 brings the failures together,
+since they carry most of the lessons. A.7 lists the canonical facts, and A.8 is an index of cases by
+chapter.
+
+All figures are illustrative. They describe a fictitious company and are not benchmarks.
+
+## A.1 The Reference Organization
+
+**Context.** The reference retailer is the fictitious, mid-size omnichannel retailer of the
+companion trilogies. It sells through about 180 own stores, a web shop, a mobile app and a
+marketplace. It acquired a regional chain with 40 stores and supplies 62 franchise stores. It has
+7,200 employees in nine countries: eight in the European Economic Area and Switzerland.
+
+**Data estate.** The retailer stores about 2.1 petabytes. The lakehouse holds 0.9, backups and the
+recovery vault 0.7, file shares and drives 0.3, and about 310 database instances on nine engines
+0.2.
+The storage bill was about 1.9 million euros a year before
+the review of Chapter 18.
+
+**Starting point.** Three events in one year raised the question of data governance. An audit found
+that nobody could list the owners of the data behind the board report. Access requests took 19 days
+at the median, and 7 percent missed the legal deadline. The storage bill grew by about 12 percent a
+year, and nobody could say which data could be deleted (Section 1.6).
+
+**Organization.** A chief data officer leads a data governance office of five people. A data
+platform
+team of 14 and about 30 engineers in the four business domains build on it. The domains are
+Commerce,
+Merchandising, Supply Chain and Finance. A data governance forum of domain owners, privacy,
+security,
+records and architecture meets monthly (Chapter 3). The data protection officer reports to the board
+and leads a privacy office of four (Section 10.1).
+
+| Year | Main steps | Chapters |
+| :--- | :--- | :--- |
+| First year | Scope and strategy, owners for 60 critical data sets, policy set, catalog, classification of files, product data quality, customer matching, privacy request programme | 1–11 |
+| Second year | Encryption standard, loyalty transfer review, footfall ethics review, lifecycle and retention, recovery tiers, storage savings, procedures library for the assistant, obligations map, inspection, second-year review | 12–22 |
+| Third year | Divestment of the wholesale unit, scaling governance with domains | 23 |
+
+: The retailer's data governance over three years
+
+## A.2 Customer Data: From Seven Systems to One Person
+
+Customer data appears in most chapters. Its history shows how the parts of this book depend on each
+other.
+
+**Ownership and meaning.** Commerce became the owner of customer data (Section 3.6). The glossary
+defined a customer and, separately, a household for marketing (Section 8.6). The catalog listed the
+seven systems that held customer data (Section 5.6).
+
+**Classification and quality.** Customer data was classified as Confidential, and bulk extracts as
+Restricted (Chapter 6). Quality rules for e-mail and address validity ran at entry (Chapter 7).
+
+**One identifier.** Matching reduced 7.2 million accounts to about 5.6 million distinct customers.
+The
+acquired chain's 1.4 million accounts brought 310,000 matches with existing customers. A default
+date
+of birth merged 2,300 strangers in the first run, which was rolled back (Section 8.6).
+
+**Privacy at scale.** The enterprise identifier became the key for access and erasure requests
+across
+43 systems. The median response fell from 19 days to 12 in the first year and 9 in the second. Late
+answers fell from 7 percent to 0.5 percent (Section 10.6). An inspection after complaints closed
+with
+two minor findings; the complaints had come from confusion about merged customer numbers (Section
+21.6).
+
+**Protection and sharing.** Restricted customer data moved to customer-managed keys (Section 12.6).
+The loyalty provider's plan to move analytics outside the European Economic Area was reshaped after
+a transfer impact assessment (Section 13.6). Basket data reached a supplier only as aggregates and
+clean room results with groups of at least 50 customers (Section 11.6).
+
+## A.3 Files and Records: From Keep-Everything to a Schedule
+
+**Finding what exists.** File shares and 14 shared drives held about 12 million files.
+Classification
+gave every one of 3,400 collections an owner and a class. Files with personal data open to all staff
+fell from 41,000 to fewer than 200 (Section 6.6).
+
+**Lifecycle.** About 4.3 million files had not been modified for more than seven years. After owner
+review, about 2.9 million were deleted, 0.6 million archived and 0.8 million kept, freeing about 95
+terabytes. The lakehouse raw zone got a default expiry of 13 months (Section 15.6).
+
+**Retention.** About 180 record series from old schedules were consolidated into 64 retention
+classes
+across nine countries. Legal holds override expiry, with about 12 active at a time. Monthly deletion
+reports prove disposal, and quarterly tests across copies found fewer surviving records each time
+(Section 16.6).
+
+**Evidence.** The obligations map linked about 150 data obligations from 24 laws and rules to 52
+controls (Section 20.6). Data held beyond retention fell by 71 percent by the second-year review
+(Section 22.6).
+
+## A.4 Resilience and Cost
+
+**Encryption and keys.** Before the standard, 9 database instances were not encrypted at rest. Of 64
+instances with Restricted data, 41 relied on provider-managed keys only. After nine months, 61 of
+the 64 used customer-managed keys, and all 23 internal connections without TLS were fixed (Section
+12.6).
+
+**Recovery objectives.** Forty data sets received recovery tiers: 6 in tier 1, 12 in tier 2, 14 in
+tier 3 and 8 in tier 4. The first round of restore tests passed 31 of 40. The failures came from
+keys,
+undocumented dependencies and snapshot expiry shorter than the promise. The second vault exercise
+recovered the minimum viable company in about 22 hours (Section 17.6).
+
+**Cost.** Lifecycle tiering, backup retention alignment and deletion cut the storage bill by about
+29
+percent in year two, about 550,000 euros a year. Copies of customer data fell from 11 to 3. Showback
+per domain started in month four (Section 18.6).
+
+## A.5 Data for an Assistant
+
+The procedures library of about 38,000 documents was opened to the store knowledge assistant. A scan
+before indexing found about 1,240 documents with personal data, which were excluded or redacted.
+Every indexed document received an owner and a review date. Index entries are deleted within 24
+hours
+of source deletion. A temporary group that granted all staff access to one drive exposed about 230
+draft HR procedures to the assistant. They were removed within a day, and a monthly permission
+review
+of the 14 drives followed (Section 19.6).
+
+## A.6 What the Failures Have in Common
+
+| Chapter | Failure | Common cause |
+| :--- | :--- | :--- |
+| 1 | Forum spent two meetings on its charter | Structure before decisions |
+| 2 | Delivery cost use case stalled for eight months | Nobody asked who held the data |
+| 3 | Product data owner pointed outside the enterprise | Rule did not cover external creators |
+| 4 | Encryption requirement flooded the forum with exceptions | No transition period for legacy systems |
+| 5 | 300 columns labelled public held phone numbers | Automation accepted without review |
+| 6 | Store addresses flagged as personal data | Classifier not tuned to the enterprise |
+| 7 | Rejected supplier records stopped price updates | Control applied too broadly at once |
+| 8 | Default date of birth merged 2,300 strangers | Placeholders not profiled before matching |
+| 9 | Two weeks searching the lakehouse for a spreadsheet error | Gaps in lineage not published |
+| 10 | Exports sent other people's notes | Free text not filtered or reviewed |
+| 11 | New template would have shown groups of 20 | Output controls needed review |
+| 12 | Clean-up job scheduled deletion of keys still in use | Keys not tied to data sets and owners |
+| 13 | Provider change found by chance in a newsletter | Notices outside the contract process |
+| 14 | Vendor update re-enabled stored snapshots | Vendor changes not a review trigger |
+| 15 | Deletion notices sent before the holidays | Notice period too short |
+| 16 | Disposal run emptied a finance table at year-end | Wrong class mapping, no owner sign-off |
+| 17 | Ransomware hit file servers outside the vault | Scope gap, file restores untested |
+| 18 | Saving target missed by four points | Legal hold and new uses, both legitimate |
+| 19 | Draft HR procedures cited by the assistant | Permissions changed after indexing |
+| 20 | Two weeks of argument on granularity | No rule for what counts as one obligation |
+| 21 | Complaints caused by merged customer numbers | Change not explained to customers |
+| 22 | Classification coverage reported as 100 percent | Defaults counted as decisions |
+| 23 | Extracts for the buyer held retail customers | Links through shared tables not checked |
+
+: Failures of the reference scenario
+
+Three patterns recur. Automation trusted without review produced wrong results at scale (Chapters 5,
+6, 8 and 22). Controls switched on at full strength without a transition stopped legitimate work
+(Chapters 4, 7 and 16). Gaps that nobody listed, in lineage, scope or permissions, hid the cause
+(Chapters 9, 17 and 19). Each failure ended in a rule, a control or a test.
+
+## A.7 Canonical Facts
+
+| Fact | Value | Section |
+| :--- | :--- | :--- |
+| Stores | About 180 own, 40 acquired, 62 franchise | 1.6 |
+| Employees and countries | 7,200; nine countries | 1.6 |
+| Stored volume | About 2.1 PB | 1.2 |
+| Storage bill | About 1.9 million euros a year before review | 18.6 |
+| Database instances | About 310 on nine engines | 12.6 |
+| Critical data sets | 60, all owned after eight months | 3.6 |
+| Customer accounts and customers | 7.2 million accounts, about 5.6 million people | 8.6 |
+| Loyalty members | About 4.6 million | 13.6 |
+| Files | About 12 million in shares and 14 drives | 6.6 |
+| Access and erasure requests | About 4,000 and 1,100 a year | 10.6 |
+| Median access request time | 19 days, then 12, then 9 | 10.6 |
+| Retention classes | 64, from about 180 record series | 16.6 |
+| Data sets with recovery tiers | 40 | 17.6 |
+| Storage saving in year two | About 29 percent, about 550,000 euros a year | 18.6 |
+| Procedures library | About 38,000 documents | 19.6 |
+| Data obligations and controls | About 150 obligations, 52 controls | 20.6 |
+| Data risks in the register | 38, top 10 reported quarterly | 21.1 |
+
+: Canonical facts of the reference scenario
+
+## A.8 Case Index
+
+| Chapter | Worked example | Main result |
+| :--- | :--- | :--- |
+| 1 | Scoping Governance for the Retailer | 60 critical data sets and a forum |
+| 2 | A Data Strategy on Two Pages | Waste in fresh food down 11 percent in pilot stores |
+| 3 | Naming Owners for Sixty Data Sets | All 60 owned after eight months |
+| 4 | The First Data Policy Set | 11 pages of requirements; audit findings closed |
+| 5 | A Catalog that People Use | 900 monthly users |
+| 6 | Classifying Twelve Million Files | Open personal files from 41,000 to under 200 |
+| 7 | Fixing Product Data at the Source | Returns "not as described" down 22 percent |
+| 8 | One Customer after the Acquisition | About 5.6 million distinct customers |
+| 9 | Tracing a Wrong Margin Figure | Margin and ledger agree; daily reconciliation |
+| 10 | Answering Four Thousand Access Requests a Year | Median 19 days to 9 |
+| 11 | Sharing Basket Data with a Supplier | No record-level data left the retailer |
+| 12 | An Encryption Standard for All Stores | 61 of 64 instances on customer-managed keys |
+| 13 | Moving Loyalty Data to a New Region | Identifiable data stayed in the EEA |
+| 14 | A Store Footfall Project under Review | Anonymous counting instead of phone tracking |
+| 15 | Ending Keep-Everything | About 95 TB freed |
+| 16 | The Retention Schedule in Practice | 54 of 60 critical data sets with automated disposal |
+| 17 | Recovery Objectives for Forty Data Sets | Minimum viable company in about 22 hours |
+| 18 | Cutting the Storage Bill by a Third | About 29 percent saved |
+| 19 | Opening the Procedures Library to an Assistant | Every indexed document owned and reviewed |
+| 20 | One Map of Data Obligations | 150 obligations to 52 controls |
+| 21 | Preparing for the Regulator's Visit | Two minor findings, no fine |
+| 22 | The Second-Year Review | Budget continued for two years |
+| 23 | Governance after a Divestment | Data separated in seven months |
+
+: Worked examples by chapter

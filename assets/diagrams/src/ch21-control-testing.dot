@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="Control in\nthe policy set"]; a [label="Automated\ncheck"]; o [label="Owner\nself-assessment"]; i [class="focal", label="Independent\ntest"]; e [label="Evidence\nand findings"]; c -> a; c -> o; c -> i; a -> e; o -> e; i -> e;
+}

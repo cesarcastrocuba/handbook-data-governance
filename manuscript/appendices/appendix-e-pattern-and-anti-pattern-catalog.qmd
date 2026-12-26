@@ -151,6 +151,26 @@ and the better course.
 
 | Anti-pattern | Better course | Section |
 | :--- | :--- | :--- |
+| Treating each country's privacy law as a separate programme | Build one programme on common principles, and add national rules only where they differ. | 20.1 |
+| Reading each new law as a new project | Map new duties to existing duty types and extend the existing control. | 20.2 |
+| Assuming sector rules do not apply to a retailer | Map sector rules to activities, not to the industry label. | 20.3 |
+| Running separate incident processes for privacy and security | Run one process that asks every legal question at triage. | 20.4 |
+| Tracking laws without linking them to data | Link every obligation to data sets, controls and owners in one register. | 20.5 |
+| Keeping a data risk register owned by IT | Give each risk a business owner, and include integrity, compliance and ethical risks. | 21.1 |
+| Testing that the control document exists | Test operation with evidence of what happened, not design alone. | 21.2 |
+| Claiming more than the certificate covers | State scope precisely whenever a certification is mentioned. | 21.3 |
+| Waiting for complete facts before notifying | Notify in phases: what is known within 72 hours, and updates as facts arrive. | 21.4 |
+| Reporting activity instead of risk | Report risks against appetite, trends in tolerance measures, incidents and decisions needed. | 21.5 |
+| Reporting activity as success | Report outcomes first, and keep activity counts as context. | 22.1 |
+| Measuring what the tool can count rather than what matters | Measure critical elements against their business effect, not totals. | 22.2 |
+| Claiming the whole benefit of a use case for governance | Agree the attribution method before the result is known. | 22.3 |
+| Building the dashboard before agreeing the definitions | Agree definitions, sources and owners first, and build the dashboard on them. | 22.4 |
+| Changing the model at each assessment | Keep the model and the evidence rules stable, and change them only with a bridge between old and new scores. | 22.5 |
+| Delegating before domains are ready | Delegate step by step, against criteria, and withdraw when criteria fail. | 23.1 |
+| Letting suggestions become decisions | Keep confirmation by owners, and measure the precision of suggestions. | 23.2 |
+| Moving everything in a migration to meet the date | Decide migrate, archive or delete per data set before the move. | 23.3 |
+| Keeping the old system running "just in case" | Archive the records in a readable format, test retrieval, and switch off. | 23.4 |
+| Building for a law that is still a proposal | Prepare options for pending changes, but implement the law in force. | 23.5 |
 
 : Anti-patterns in Part V
 

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ g [label="General data law:\nGDPR, Data Act"]; p [label="Payments:\nPSD2, PCI DSS"]; h [label="Health:\nEHDS, national law"]; f [label="Finance and AML:\nDORA, AMLR"]; m [label="Marketplaces:\nDSA"]; d [class="focal", label="Data controls\nper data set"]; g -> d; p -> d; h -> d; f -> d; m -> d;
+}

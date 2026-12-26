@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ l [label="24 laws and rules\nin 9 countries"]; o [label="About 150\nobligations"]; t [class="focal", label="11 duty types"]; c [label="52 controls\nwith owners\nand evidence"]; l -> o -> t -> c;
+}

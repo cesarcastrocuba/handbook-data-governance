@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ q [label="Authority's\nquestions"]; r [label="Register of\nobligations"]; e [class="focal", label="Evidence index:\nreports, logs,\ncontracts"]; o [label="Owners and\nDPO interviews"]; f [label="Two minor\nfindings"]; q -> r -> e; e -> f; o -> f;
+}

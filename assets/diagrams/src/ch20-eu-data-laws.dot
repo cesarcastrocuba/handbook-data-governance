@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ da [label="Data Act:\nconnected products,\nB2B terms, switching"]; dga [label="Data Governance Act:\npublic data, intermediaries,\naltruism"]; sp [label="Sector data spaces:\nhealth first"]; e [class="focal", label="Enterprise duties\nand rights"]; da -> e; dga -> e; sp -> e;
+}

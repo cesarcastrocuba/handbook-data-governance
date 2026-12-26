@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ g [class="focal", label="Data\ngovernance"]; l [label="Law: data sharing,\nAI, amended\nprivacy rules"]; a [label="Agents as\ndata consumers"]; p [label="Privacy-enhancing\ntechnologies"]; q [label="Post-quantum\ncryptography"]; s [label="Data spaces and\ndigital passports"]; l -> g; a -> g; p -> g; q -> g; s -> g;
+}

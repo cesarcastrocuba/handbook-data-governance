@@ -569,6 +569,126 @@
       "png_sha256": "63b5440fc61cbd47cc2f2c74fce2720a49c9f3249c390e0b66df8a251d8f62be",
       "source_sha256": "942558fd279bb3fb84433040292486128822eb814b7ddf9114a6e2bd97f534f6",
       "styled_source_sha256": "14cf1df3faba05000c701aaf4a7a1e9077799cbac4aecf12c3478e575a3519bf"
+    },
+    "ch20-eu-data-laws": {
+      "png_sha256": "e94da7d09916ce9929531e4e2f3a7d0a60a079afcb0a4ded1db0db684f06b326",
+      "source_sha256": "d376c998f41c9e7cbdcd708bd7faf18250d854ef46b65b8411e659ff0edd8382",
+      "styled_source_sha256": "028ef7e5b30aae813e049cced220bfc266f29d15898309f9d21fd68162c3d6f9"
+    },
+    "ch20-privacy-duties": {
+      "png_sha256": "0076d123bca2b0aba54d1bcb1b12f61ad11c0fd59b23e29313bc4e444706ff42",
+      "source_sha256": "ad5ba8c738027a0d3b9c8f09dfabc88df66cf6229c51782e51cc19c6dd191e4b",
+      "styled_source_sha256": "0f33c76109cc6e5d27a5657ed7a8d0ec888c5ad15a37e0d468d480ba7573806a"
+    },
+    "ch20-reg-change": {
+      "png_sha256": "89e59a1f7165f94f24fd933acd440abcca027d8f59d422b60ee67c1b00265df1",
+      "source_sha256": "89243a4bcf5a18d6f2a329e516310ab275d856c0a1cad57cfc997d5aaf0e4453",
+      "styled_source_sha256": "508b32e30802aa24d00eba93d8888145a09d3950ffb29982e999a46df97eaf16"
+    },
+    "ch20-resilience-laws": {
+      "png_sha256": "246fd6c08fc6ecbf71df2b2790c04f1e3fb0501575981df088b94394f19d5ae4",
+      "source_sha256": "7aef566fe94c221eb303e4d184d91944f197316ca1db3334d2b5578ef8da0886",
+      "styled_source_sha256": "9071b262d23f4df43124d1ae3ebd73adeecaa504c941b5ab452d80e29a485bb7"
+    },
+    "ch20-retailer-obligations": {
+      "png_sha256": "b9f04c3b058b3c5bcd52fd65b758b508c22c26c36d8066d1debff9e543b6f3de",
+      "source_sha256": "8dc92650dc2234635f0946d1d408391e48656256cbb71ecf6bd1ea63829b5ba2",
+      "styled_source_sha256": "e2293e1edbd8f1f8918f79dbca74b5a0bff2bf1d464c73a67df2a2a5450cb8b3"
+    },
+    "ch20-sector": {
+      "png_sha256": "a4b61520a26f1dd1d26f3d28645be07dbc4d59c4d59b5be36eae98a86ebd65fe",
+      "source_sha256": "dff701e075066feaf927277fd464d45335d0d4a0436cb7fb4a2feb4ca2ca13aa",
+      "styled_source_sha256": "f187b8d5d4874bd7497514b3ec63c0668a904a7a38d26ac4fb3b695fe6d69669"
+    },
+    "ch21-audits": {
+      "png_sha256": "305b2c2cdc0ea2f50b836d0dfa75ea702e4979a3f41aabe12741d0af34577bfc",
+      "source_sha256": "129be3b51507cd732882917283d013142117153dca558bb325f03e43a3f9c12e",
+      "styled_source_sha256": "a24c99cead089c689074198854dcf2806cb0ae406573c80a7ba74fccb1cda7b0"
+    },
+    "ch21-board-report": {
+      "png_sha256": "fea3d676ccdb54e11dac62e428d199f54796fc2864038acf9cc325a3181959bf",
+      "source_sha256": "0c21531c032acf08a45353f2383f916ba7faad9b4c665f842be0be087351e717",
+      "styled_source_sha256": "3d7358233ab823ece9f05b1af547d51ffa98442545450178c56d5037880defa0"
+    },
+    "ch21-breach-flow": {
+      "png_sha256": "95da227ea778fdfdab56d738e4d0ee77e512f70704db92565938ee1bca47604b",
+      "source_sha256": "b1cc94b31783a700c1965dd7ba7da668061e3816a6aeb99c4ee4911106b32830",
+      "styled_source_sha256": "02c9c645d79df33768e0db267b1d4251fc6a31efede656f2e144e92018a7fa50"
+    },
+    "ch21-control-testing": {
+      "png_sha256": "a083b397137948e9a051c2914b06511babe4edb6ffe59c88b3745dd1d79b6e0e",
+      "source_sha256": "f66cdb0df7d0ccdc922242cb61a2653521dec62a615405bc068f5ad2d7f1f3ba",
+      "styled_source_sha256": "7e0f271a60b369b44671e2dc5ad579134358c9bdf4a23ab924a339d1bc4fbb0a"
+    },
+    "ch21-retailer-inspection": {
+      "png_sha256": "5b8c705a588a6420b8d84a07d4bf575bdcd1d0df048fdc8059ec45d9eae2a18c",
+      "source_sha256": "86dfbbf0dd5a2a9a218233e7c0ae6ef4c39c13e1b983d8b33262daaf9d3a803d",
+      "styled_source_sha256": "f14645ddc3f69d0af11840a2f27b26ae25663d44fd54e82c1d2fbf8025d1c60d"
+    },
+    "ch21-risk-cycle": {
+      "png_sha256": "754930fa5682852b47fe47f69098eb6de081e64fcdb88ec294db6cc0ee291b75",
+      "source_sha256": "f40aaacf6c46711c6dc72db4949ea516ce9ce26eda893ac80f0fb6e29c6e123f",
+      "styled_source_sha256": "3d0d6fe03ec76ac5ee93f5f28536ad245ac57864d850b987bfbf30e4dad796fb"
+    },
+    "ch22-area-metrics": {
+      "png_sha256": "34d5d522b621d1616e237fcdf0b891f51110f8235257be36d3d7b6f1015bdaf5",
+      "source_sha256": "ed134ce99e5547a2d065fcf91ddb6b1b601854d0d2c63f2ebd44236334f6b6b4",
+      "styled_source_sha256": "88e169dac8186a22102a761dad8c4e345644a733ddddc11c4ef1db596efd1aae"
+    },
+    "ch22-indicator-chain": {
+      "png_sha256": "196fce7679b5355ec4ed3d4ead9933ab18a984a5ef806afeb97d657d51a833c7",
+      "source_sha256": "068a42263f3f0b41a343bce5881ec8974c75523ff303f1d606efaa6d724398a0",
+      "styled_source_sha256": "6b12147ffae67fb2c164271e32d506bbf181bd1c65d441c4847f9aca32157806"
+    },
+    "ch22-maturity-loop": {
+      "png_sha256": "b9aec36ccf31c30a7cec4d501a8a8229699655e6d6343e68a4bcb03c874312c2",
+      "source_sha256": "fe0cf1c13401e2e0d9741264271fbb9df7ff7831908dd3fd37246bda887ec934",
+      "styled_source_sha256": "93463e3e28b32c27aa0ef20edcbd9e5d9e6efb115e591f16b30a913c36abb77a"
+    },
+    "ch22-review-cycle": {
+      "png_sha256": "53141d1b64dffec677db3cb411c8a21842476e513c72094b42878632bda51d7e",
+      "source_sha256": "7eaaa02929ff40e7422a77395b0fda848102b4386b7cb73c61bc9bbdf359699c",
+      "styled_source_sha256": "4dc1218e6afe28ed56423e4c1a72f808214a4c346033b981f888bc42a840b9e7"
+    },
+    "ch22-second-year-review": {
+      "png_sha256": "3284454a73a5294ad513d4e593d3a60a56a4c880cb7e74a5c51e35201963317d",
+      "source_sha256": "c4985aaf9612d764bf1f115ed58575ac29941199c8b6f3259b72040fe3924014",
+      "styled_source_sha256": "6e4df949eb440519157ae2dc41829269279792c2e97097ea99a84980df233e8b"
+    },
+    "ch22-value-chain": {
+      "png_sha256": "91fdf554ddb1d76d8eff4b7463977487f4361d8105894439b9793bab0754e998",
+      "source_sha256": "02fccba05ac5673ce01087ea057aba84a8c129b3324fb3fe94cc871fed9f7bc0",
+      "styled_source_sha256": "a8ffc17ad1acad402424f2f8264f777e8aefa245c1207860a1206420083ddb31"
+    },
+    "ch23-boundary-events": {
+      "png_sha256": "53f5594aa93eb1879c095874411af0b4a6bc91c48a91cb7481d34cf99395cc56",
+      "source_sha256": "ca820d54789a90f323e4a4dc559eb04f8f586c195aef63bf6926ea6345743ced",
+      "styled_source_sha256": "cb2635257471e6e8e5ad851289b3b023b7406ece8bb2800f3ab85904eab632a5"
+    },
+    "ch23-divestment-flow": {
+      "png_sha256": "8a379c9af57494eadf4a65927934168b06a9ce794e0e1d150e9dce70d4d130c9",
+      "source_sha256": "86ff75e1a684bfae1eabc57e0506a3856e9b1f21f06d45372d538aa7b9c25be7",
+      "styled_source_sha256": "23573b0ff4b70bd53a64eed3ccd88afe4cd15bb01f2b62314647be61f2235828"
+    },
+    "ch23-emerging": {
+      "png_sha256": "aff1655747b48d1dce5c97a861eeb1b262b4bbf9061e6269686bbde6bc712265",
+      "source_sha256": "a7b1a79bff27404cb0cb2c837d7b6cdfa85aa8b6329ba0d5d13a53f0a0b189f3",
+      "styled_source_sha256": "f83b6e6b41a901fc30fdb000ea349986a5c59cd3c0bacc4e91342188bd53378b"
+    },
+    "ch23-federated-scale": {
+      "png_sha256": "3ac0d24d91beacc4af79a01f8abdca9386c21f6af5e0c3b1aad4593f6f2e4c1a",
+      "source_sha256": "495a6c0bb1449415edb9e6acb12aa382bd454c5bde9af4a66c3dc9851860b065",
+      "styled_source_sha256": "fd451fa1936aec3fe57dd75d69867c715e51807558ac18acecc0134af6811776"
+    },
+    "ch23-governance-automation": {
+      "png_sha256": "c18d0409e3f77f640bf45f98b4ac6a1743d1f9de376cd3005a0f065b2cb91270",
+      "source_sha256": "0568033bd250ae5a918ba9a89d5231184e0fb112d258173432377581c30cd027",
+      "styled_source_sha256": "0218a7c8c60aef7afb1058cd99383e75ad71f59c2cdcbab5cabe0ac2011793aa"
+    },
+    "ch23-retirement": {
+      "png_sha256": "54bc16d08274f054daa5e0cd2a00d0a967dcc015f1005db17688dcd73884c5c6",
+      "source_sha256": "68e4c9003e1f1b32cecd03af5057af9cc0f1c183bf62da0fc25325e088e9dca7",
+      "styled_source_sha256": "c544ee9ed4dec0d8d5923786e0cb717f1055220d118d688acd7a4a2ff7a208e5"
     }
   },
   "style": {

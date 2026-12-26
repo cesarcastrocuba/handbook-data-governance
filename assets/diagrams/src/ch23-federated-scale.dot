@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [class="focal", label="Central:\npolicies, standards,\nplatform, metrics"]; d1 [label="Domain:\ncommerce"]; d2 [label="Domain:\nsupply chain"]; d3 [label="Domain:\nfinance"]; d4 [label="Domain:\nstores"]; c -> d1; c -> d2; c -> d3; c -> d4;
+}
