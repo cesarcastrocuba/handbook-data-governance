@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ r [label="New data\nrequirement"]; g [class="focal", label="Collection gate:\npurpose, necessity,\nretention, owner"]; y [label="Collect with\nlifecycle metadata"]; n [label="Collect less,\naggregate or not at all"]; r -> g; g -> y [label="justified"]; g -> n [label="not justified"];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ l [label="Lawful:\nlegal basis,\nrights, security"]; e [class="focal", label="Ethical:\nfair, expected,\nproportionate"]; t [label="Trusted use\nof data"]; l -> e -> t; p [label="People affected:\ncustomers, employees,\ncommunities"]; p -> e;
+}

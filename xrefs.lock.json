@@ -1,6 +1,115 @@
 {
-  "books": {},
+  "books": {
+    "AIG": {
+      "edition": "1.7.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/",
+      "slug": "enterprise-ai-governance-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/releases/download/v1.7.0/book-source.zip",
+      "source_sha256": "db819763568ae39db20e014e322ba8d87e87fc37b89d13be5400cebd5075e157",
+      "tag": "v1.7.0"
+    },
+    "EA": {
+      "edition": "1.10.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/",
+      "slug": "enterprise-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/book-source.zip",
+      "source_sha256": "45cd7b347a39babf73cfa925398d966a563b788ed71fa3b02961f259862c9b3f",
+      "tag": "v1.10.0"
+    },
+    "SA": {
+      "edition": "6.13.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
+      "slug": "solutions-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.0/book-source.zip",
+      "source_sha256": "a38e56556c5c70a2d9d41bfaebb1d907d0ea614bc8455a7d232457cd08b5ea54",
+      "tag": "v6.13.0"
+    },
+    "SEC": {
+      "edition": "1.13.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
+      "slug": "security-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/book-source.zip",
+      "source_sha256": "ba7288c868c7c90590252790488b184f2a18535efcc005a4d4a8f0d4f0f392de",
+      "tag": "v1.13.0"
+    }
+  },
   "companions": [],
   "schema_version": "1.1",
-  "targets": {}
+  "targets": {
+    "AIG:13.1": {
+      "number": "13.1",
+      "title": "13.1 Sources of AI Risk",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch13-ai-risk-and-impact-assessment.html#sec-sources-ai-risk"
+    },
+    "EA:10.6": {
+      "number": "10.6",
+      "title": "10.6 Privacy and Data Ethics Governance",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch10-enterprise-information-and-data-architecture.html#sec-privacy-data-ethics"
+    },
+    "SA:9.2": {
+      "number": "9.2",
+      "title": "9.2 Data Modeling, Storage and Flows",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch09-data-architecture.html#sec_9_2"
+    },
+    "SEC:10.1": {
+      "number": "10.1",
+      "title": "10.1 Logical Components and Policy Decisions",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch10-zero-trust-architecture.html#sec-zt-logical-components"
+    },
+    "SEC:14.2": {
+      "number": "14.2",
+      "title": "14.2 Data-Centric Controls",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch14-data-security-architecture.html#sec-data-centric-controls"
+    },
+    "SEC:14.3": {
+      "number": "14.3",
+      "title": "14.3 Encryption Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch14-data-security-architecture.html#sec-encryption-architecture"
+    },
+    "SEC:15.1": {
+      "number": "15.1",
+      "title": "15.1 Cryptographic Inventory and Agility",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch15-cryptography-and-key-management.html#sec-crypto-inventory-agility"
+    },
+    "SEC:15.2": {
+      "number": "15.2",
+      "title": "15.2 Key Management Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch15-cryptography-and-key-management.html#sec-key-management-architecture"
+    },
+    "SEC:16.4": {
+      "number": "16.4",
+      "title": "16.4 Retention, Deletion and Sanitization",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch16-privacy-engineering-architecture.html#sec-retention-deletion"
+    },
+    "SEC:16.5": {
+      "number": "16.5",
+      "title": "16.5 Transfers and Residency",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch16-privacy-engineering-architecture.html#sec-transfers-residency"
+    },
+    "SEC:19.1": {
+      "number": "19.1",
+      "title": "19.1 Third-Party Risk Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch19-third-party-and-ecosystem-security.html#sec-third-party-risk-architecture"
+    },
+    "SEC:21.6": {
+      "number": "21.6",
+      "title": "21.6 Worked Example \u2014 A Cyber Recovery Vault for Important Business Services",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch21-cyber-resilience-architecture.html#sec-resilience-worked-example"
+    },
+    "SEC:7.2": {
+      "number": "7.2",
+      "title": "7.2 Externalized Authorization and Policy Engines",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch07-authorization-and-access-governance.html#sec-externalized-authorization"
+    },
+    "SEC:7.3": {
+      "number": "7.3",
+      "title": "7.3 Identity Governance and Administration",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch07-authorization-and-access-governance.html#sec-identity-governance"
+    },
+    "SEC:9.1": {
+      "number": "9.1",
+      "title": "9.1 Non-Human Identity Inventory",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch09-workload-and-machine-identity.html#sec-non-human-identity-inventory"
+    }
+  }
 }

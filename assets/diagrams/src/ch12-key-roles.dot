@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ o [label="Data owner:\ndecides class,\nkey type, revocation"]; k [class="focal", label="Keys in a\nkey management\nservice or HSM"]; c [label="Custodian:\nplatform team\noperates and rotates"]; e [label="Escrow:\nrecoverable copy\nin the vault"]; o -> k [label="approves"]; c -> k [label="operates"]; k -> e [label="escrowed"];
+}

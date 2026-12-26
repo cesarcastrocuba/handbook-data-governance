@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ m [label="Loyalty platform:\nEU region,\ncustomer-managed keys"]; a [label="Analytics:\nkept in\nEU region"]; v [class="focal", label="Pseudonymized\nsupport view"]; s [label="Support centre\noutside the EEA"]; e [label="EU staff for\nescalations"]; m -> a; m -> v -> s; m -> e;
+}

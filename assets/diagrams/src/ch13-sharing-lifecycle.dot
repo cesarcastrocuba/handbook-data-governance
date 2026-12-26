@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ q [label="Request:\npurpose and\nvalue"]; d [class="focal", label="Decision by\nthe data owner"]; a [label="Agreement:\nterms, controls,\nduration"]; s [label="Sharing with\nmonitoring"]; x [label="End: deletion\nor return,\nevidence"]; q -> d -> a -> s -> x;
+}

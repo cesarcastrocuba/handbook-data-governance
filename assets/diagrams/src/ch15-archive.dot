@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="Active system"]; x [class="focal", label="Archive:\ndata, context,\nretention, access"]; r [label="Retrieval for\nlegal, audit,\nhistory"]; d [label="Disposal at\nend of retention"]; a -> x [label="end of active use"]; x -> r; x -> d;
+}

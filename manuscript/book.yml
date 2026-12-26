@@ -12,6 +12,10 @@ chapters:
   - chapters/ch09-lineage-provenance-and-traceability.qmd
   - chapters/ch10-privacy-governance.qmd
   - chapters/ch11-de-identification-and-obfuscation.qmd
+  - chapters/ch12-protection-and-encryption-policy.qmd
+  - chapters/ch13-sovereignty-transfers-and-sharing.qmd
+  - chapters/ch14-data-ethics-and-responsible-use.qmd
+  - chapters/ch15-data-lifecycle-management.qmd
 back: []
 appendices: []
 references: []

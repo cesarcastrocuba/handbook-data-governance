@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ m [label="Map the\ntransfer"]; a [label="Adequacy\ndecision?"]; t [label="Transfer tool:\nSCCs, BCRs"]; i [class="focal", label="Transfer impact\nassessment"]; s [label="Supplementary\nmeasures"]; m -> a; a -> t [label="no"]; t -> i -> s;
+}

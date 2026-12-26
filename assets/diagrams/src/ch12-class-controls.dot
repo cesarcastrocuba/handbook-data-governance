@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="Classification:\nPublic, Internal,\nConfidential, Restricted"]; r [class="focal", label="Protection requirements\nper class"]; s1 [label="Databases"]; s2 [label="Object storage\nand lakehouse"]; s3 [label="Files and\ncollaboration"]; s4 [label="Backups, logs,\nindexes"]; c -> r; r -> s1; r -> s2; r -> s3; r -> s4;
+}

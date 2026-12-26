@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="Aggregate counts:\nno individuals"]; s [label="Sampled or\npseudonymized data"]; i [label="Individual data\nfor a clear need"]; c [class="focal", label="Continuous tracking\nof individuals"]; a -> s -> i -> c [label="rising intrusion"];
+}

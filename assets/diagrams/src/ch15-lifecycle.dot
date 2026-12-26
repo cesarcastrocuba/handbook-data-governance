@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="Collect\nor create"]; u [label="Use and\nshare"]; s [label="Store and\nprotect"]; a [label="Archive"]; d [class="focal", label="Dispose:\ndelete, anonymize\nor transfer"]; c -> u -> s -> a -> d; s -> d [label="end of retention"];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="Class of\nthe data set"]; s [class="focal", label="Encryption\nstandard"]; k [label="Key in KMS or\nHSM-backed ring;\nowner recorded"]; e [label="Escrow in\nrecovery vault"]; t [label="Quarterly\ntest restore"]; c -> s; s -> k; k -> e; e -> t; t -> s [style=dashed, label="evidence"];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ d [label="Policy defaults:\n7 years, raw 13 months,\nfiles 7 years"]; o [label="Owners for\n60 data sets and\n2,100 containers"]; x [class="focal", label="Disposal runs\nwith hold check"]; e [label="Deletion\nreports"]; d -> x; o -> x; x -> e;
+}
