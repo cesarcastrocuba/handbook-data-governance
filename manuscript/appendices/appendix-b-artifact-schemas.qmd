@@ -259,8 +259,8 @@ The report tells the executive committee and the audit committee how governance 
 
 ## B.14 Transfer Register Entry
 
-A transfer register entry records one movement of personal data, or remote access to it, outside the
-legal area where it was collected (Sections 10.2.5 and 13.2).
+A transfer register entry records one movement of personal data, or remote access to it, outside its
+legal area (Sections 10.2.5 and 13.2).
 
 | Section | What to write | Quality check |
 | :--- | :--- | :--- |
