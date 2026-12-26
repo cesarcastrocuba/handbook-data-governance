@@ -11,6 +11,7 @@ chapters:
   - chapters/ch08-master-and-reference-data.qmd
   - chapters/ch09-lineage-provenance-and-traceability.qmd
   - chapters/ch10-privacy-governance.qmd
+  - chapters/ch11-de-identification-and-obfuscation.qmd
 back: []
 appendices: []
 references: []

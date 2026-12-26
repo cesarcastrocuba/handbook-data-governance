@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ r [label="Retailer:\npseudonymized baskets"]; s [label="Supplier:\npromotion calendar"]; c [label="Clean room:\nthree templates,\ngroups of 50+"]; a [label="Monthly\naggregated reports"]; o [class="focal", label="Supplier sees\npatterns, not people"]; r -> c; s -> c; c -> o; r -> a -> o;
+}

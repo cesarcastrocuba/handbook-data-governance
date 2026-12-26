@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="Singling out:\nunique records"]; l [label="Linkage:\njoining other data"]; f [label="Inference:\ndeducing attributes"]; r [class="focal", label="Re-identification\nrisk"]; s -> r; l -> r; f -> r;
+}
