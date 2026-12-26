@@ -685,11 +685,12 @@ about procedures fell. Stewards fixed about 700 documents in the first six month
 through the assistant. The library had never had so much attention. No personal data was found in
 answers in the monthly sample.
 
-**What went wrong.** Three months after launch, someone created a "temporary" group granting all
-staff read access to one drive, to share a training video. The drive also held about 230 draft HR
-procedures, and the assistant began to cite them. The *Data Architecture Handbook*, Chapter 21,
-records the technical side. The drafts were removed within a day. The forum added a monthly
-permission review of the 14 drives and an alert on any new group that grants access to all staff.
+**What went wrong.** Six weeks after the pilot started, the assistant cited draft HR procedures. A
+"temporary" group, added months earlier to share one approved document during a migration, gave all
+staff read access to the drive. The drive held about 230 drafts. The *Data Architecture Handbook*,
+Chapter 21, records the technical side. The drafts were removed within a day. The forum added a
+monthly permission review of the 14 drives and an alert on any new group that grants access to all
+staff.
 
 **Lessons.** An assistant makes the state of a document collection visible to everyone. Readiness
 before indexing prevents most exposure, and monitoring catches the rest. Feedback from users can

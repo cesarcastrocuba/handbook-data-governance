@@ -179,11 +179,12 @@ third country.
 
 **What it includes.** Adequacy decisions, by which the European Commission recognizes a country's
 protection as essentially equivalent. The EU-U.S. Data Privacy Framework, adopted in July 2023, is
-one; it covers only certified U.S. companies. Standard contractual clauses adopted by the Commission
-in June 2021, in modules for controllers and processors. Binding corporate rules for transfers
-within a group. Derogations under Article 49, such as explicit consent or the performance of a
-contract, which apply only to occasional transfers. The United Kingdom uses its own international
-data transfer agreement and an addendum to the EU clauses.
+one; it covers only certified U.S. companies. The General Court upheld it in September 2025
+(*Latombe*, T-553/23), and an appeal is pending. Standard contractual clauses adopted by the
+Commission in June 2021, in modules for controllers and processors. Binding corporate rules for
+transfers within a group. Derogations under Article 49, such as explicit consent or the performance
+of a contract, which apply only to occasional transfers. The United Kingdom uses its own
+international data transfer agreement and an addendum to the EU clauses.
 
 **Why it is needed.** Transfers without a mechanism are among the most heavily fined violations of
 European privacy law. Choosing the mechanism is not paperwork. It determines what must be assessed

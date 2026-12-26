@@ -27,6 +27,10 @@ and a review date for every artifact. Store each fact once, and link to it from 
 | Recovery profile | Data owner with infrastructure | Data sets with recovery objectives | B.11 |
 | Exception | Requesting team | Each deviation | B.12 |
 | Quarterly governance report | Data governance lead | The enterprise | B.13 |
+| Transfer register entry | Privacy office with procurement | Every transfer outside the legal area | B.14 |
+| Legal hold notice | Legal counsel | Every legal hold | B.15 |
+| Data risk register entry | Risk owner with the governance office | Every data risk | B.16 |
+| Key inventory entry | Platform team with the data owner | Every key that protects classified data | B.17 |
 
 : Artifacts of the data governance practice
 
@@ -252,3 +256,66 @@ The report tells the executive committee and the audit committee how governance 
 | Decisions needed | What the committee must decide | Each with options |
 
 : Schema for a quarterly governance report
+
+## B.14 Transfer Register Entry
+
+A transfer register entry records one movement of personal data, or remote access to it, outside the
+legal area where it was collected (Sections 10.2.5 and 13.2).
+
+| Section | What to write | Quality check |
+| :--- | :--- | :--- |
+| Data and purpose | Data sets, categories and the processing activity | Links to the record of processing |
+| Exporter and importer | Parties and their roles | Sub-processors are listed |
+| Destination | Countries, including remote access | Support access is counted |
+| Transfer tool | Adequacy decision, standard contractual clauses or binding corporate rules | Module matches the roles |
+| Impact assessment | Laws of the destination and their effect | Dated and reviewed after legal change |
+| Supplementary measures | Encryption, pseudonymization, keys held in the legal area | Measures are verified, not promised |
+| Review | Date or trigger for reassessment | Provider change notices trigger review |
+
+: Schema for a transfer register entry
+
+## B.15 Legal Hold Notice
+
+A legal hold notice tells custodians and system owners to preserve data (Section 16.3).
+
+| Section | What to write | Quality check |
+| :--- | :--- | :--- |
+| Matter | Name and reference, without confidential detail | Understandable by custodians |
+| Scope | Subjects, date range, data types, systems | Precise enough to avoid over-preservation |
+| Custodians and systems | People and systems that must preserve | Includes AI logs and chat where relevant |
+| Instructions | What to do and not to do | Automatic deletion is suspended for the scope |
+| Acknowledgement | How and by when custodians confirm | Reminders are scheduled |
+| Release | Who releases the hold and how | Disposal resumes after release |
+
+: Schema for a legal hold notice
+
+## B.16 Data Risk Register Entry
+
+A data risk register entry describes one risk to data and how it is treated (Section 21.1).
+
+| Section | What to write | Quality check |
+| :--- | :--- | :--- |
+| Risk | Event, cause and consequence | One risk per entry |
+| Data sets affected | Catalog entries | Critical data sets named |
+| Rating | Likelihood and impact on the enterprise's scale | Uses the enterprise risk method |
+| Owner | Accountable person | A data owner or executive |
+| Controls | Existing controls and their test results | Links to evidence |
+| Treatment | Accept, reduce, transfer or avoid, with actions and dates | Residual risk within appetite |
+| Review | Date of the last and next review | Top risks reviewed quarterly |
+
+: Schema for a data risk register entry
+
+## B.17 Key Inventory Entry
+
+A key inventory entry records one key that protects classified data (Section 12.3).
+
+| Section | What to write | Quality check |
+| :--- | :--- | :--- |
+| Key and service | Identifier and key service | Unique and current |
+| Data protected | Data set or store, with its class | Every Restricted store has an entry |
+| Owner and custodian | Data owner and platform custodian | Owner approves deletion |
+| Type and management | Provider-managed or customer-managed; rotation period | Matches the protection standard |
+| Escrow | Where the key can be recovered for restores | Tested in the last restore exercise |
+| Lifecycle | Creation, rotation, retirement and deletion dates | Deletion waits for the retention of data it protects |
+
+: Schema for a key inventory entry
