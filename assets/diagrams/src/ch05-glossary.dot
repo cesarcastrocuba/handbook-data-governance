@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ t [class="focal", label="Business term:\nActive loyalty member"]; d [label="Definition and\ncalculation rule"]; o [label="Owner and steward"]; c [label="Columns and reports\nthat implement it"]; r [label="Quality rules\nand class"]; t -> d; t -> o; t -> c; t -> r;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ u [label="Users:\nsearch, request,\nask"]; c [class="focal", label="Data catalog:\ninventory, glossary,\nmetadata, lineage"]; s [label="Sources:\ndatabases, lakes,\nreports, files"]; g [label="Governance:\npolicies, access,\nquality"]; u -> c; s -> c; c -> g;
+}

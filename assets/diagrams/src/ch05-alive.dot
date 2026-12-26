@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ w [label="Workflows:\naccess requests,\npublication, change"]; h [label="Automatic harvest\nand checks"]; s [label="Stewards with time\nand targets"]; c [class="focal", label="Current, used\ncatalog"]; m [label="Adoption and\nfreshness measures"]; w -> c; h -> c; s -> c; c -> m; m -> s [style=dashed];
+}

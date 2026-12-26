@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [class="focal", label="Data asset"]; b [label="Business metadata:\nterms, owners,\nclass, purpose"]; t [label="Technical metadata:\nschemas, types,\nlocations"]; o [label="Operational metadata:\nruns, freshness,\nvolumes, quality"]; u [label="Usage metadata:\nqueries, users,\npopularity"]; b -> a; t -> a; o -> a; u -> a;
+}

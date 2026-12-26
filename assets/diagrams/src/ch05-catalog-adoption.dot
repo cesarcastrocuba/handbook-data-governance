@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="Month 4:\naccess requests\nin the catalog"]; b [label="Month 6:\npublication requires\ncatalog entries"]; c [label="Month 8:\nboard reports link\nto glossary"]; u [class="focal", label="900 monthly\nactive users"]; a -> u; b -> u; c -> u;
+}
