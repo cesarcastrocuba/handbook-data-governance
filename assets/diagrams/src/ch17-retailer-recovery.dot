@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ o [label="40 data sets\nwith owners"]; t [class="focal", label="Tiers 1 to 4:\nRPO, RTO,\ncyber recovery"]; p [label="Backup policy\n3-2-1-1-0"]; v [label="Vault scope:\ntiers 1 and 2"]; r [label="Restore tests\nby tier"]; o -> t; t -> p; t -> v; t -> r; r -> t [style=dashed, label="readiness report"];
+}

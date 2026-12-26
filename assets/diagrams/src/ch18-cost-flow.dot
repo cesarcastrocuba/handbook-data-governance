@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ d [label="Data sets\nand copies"]; t [label="Tags and\ncatalog links"]; s [class="focal", label="Showback or\nchargeback\nper domain"]; o [label="Owners decide:\nkeep, tier,\ndelete"]; d -> t -> s -> o; o -> d [style=dashed, label="changes"];
+}

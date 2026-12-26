@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [class="focal", label="Schedule:\n64 classes"]; m [label="Catalog:\nclass per\ndata set"]; h [label="Hold\nregister"]; j [label="Disposal\njobs"]; r [label="Monthly report;\nquarterly test"]; s -> m -> j; h -> j; j -> r;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ b [label="Block storage:\ndatabases, VMs"]; f [label="File storage:\nshares, drives"]; o [label="Object storage:\nlakehouse, archives"]; a [label="Archive and tape"]; p [class="focal", label="Storage portfolio:\nowners, tiers,\ncost, copies"]; b -> p; f -> p; o -> p; a -> p;
+}

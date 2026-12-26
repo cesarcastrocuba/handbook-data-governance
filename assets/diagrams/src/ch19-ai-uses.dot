@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ d [label="Enterprise and\nexternal data"]; t [label="Training and tuning:\ndata shapes\nthe model"]; g [class="focal", label="Grounding:\ndata retrieved\nat question time"]; m [label="Model"]; a [label="Answer with\ncitations"]; d -> t -> m; d -> g -> a; m -> a;
+}

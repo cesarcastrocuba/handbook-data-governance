@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [label="Production\nand backups"]; v [class="focal", label="Recovery vault:\nseparate organization,\nimmutable"]; k [label="Escrowed keys\nin separate HSM"]; c [label="Clean room\nfor recovery"]; p -> v [label="pulled copies"]; k -> c; v -> c;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ v [label="Tags and\nshowback"]; p [class="focal", label="Placement by\naccess and\nretention"]; c [label="Fewer copies;\nshorter backup\nretention"]; s [label="About 29 % less\nin year two"]; v -> p -> s; v -> c -> s;
+}

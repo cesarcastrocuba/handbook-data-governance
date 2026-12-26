@@ -1,5 +1,8 @@
 # Reading order for the book. Every manuscript/*.qmd file must appear exactly once.
-front: []
+front:
+  - front-matter/document-control.qmd
+  - front-matter/introduction.qmd
+  - front-matter/data-governance-lead-role.qmd
 chapters:
   - chapters/ch01-data-governance-foundations.qmd
   - chapters/ch02-data-strategy-and-value.qmd
@@ -16,6 +19,10 @@ chapters:
   - chapters/ch13-sovereignty-transfers-and-sharing.qmd
   - chapters/ch14-data-ethics-and-responsible-use.qmd
   - chapters/ch15-data-lifecycle-management.qmd
+  - chapters/ch16-retention-schedules-and-legal-hold.qmd
+  - chapters/ch17-backup-recovery-and-continuity-policy.qmd
+  - chapters/ch18-storage-strategy-and-cost-governance.qmd
+  - chapters/ch19-governing-data-for-ai.qmd
 back: []
 appendices: []
 references: []

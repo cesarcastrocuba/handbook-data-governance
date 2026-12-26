@@ -1,0 +1,237 @@
+# Introduction {.unnumbered}
+
+## Purpose
+
+This handbook is a practitioner reference for governing data across a whole enterprise. It covers
+the decisions that no single system can take. Who owns each body of data, what does it mean and how
+good must it be? Who may use it and for what? How long is it kept, how is it recovered and what does
+it cost? It
+is written to be consulted: while setting up a governance office, writing a policy, preparing for an
+inspection or deciding what to delete. It does not need to be read from cover to cover.
+
+Most enterprises do not lack data. They have more of it than they can name. Copies of customer data
+sit in a dozen systems, and backups keep what the business deleted years ago. Files nobody has
+opened since a reorganization fill shared drives. What is missing is a shared answer to simple
+questions. What data do we hold? Who answers for it? May we use it for this purpose? How long must
+we
+keep it, and when must we delete it? Could we restore it after an attack? This handbook gives the
+person who leads data governance the methods to answer those questions, and to change the answers
+when they are wrong.
+
+## Objectives
+
+The handbook aims to help a data governance lead, or whoever carries that responsibility:
+
+::: {.rc2-list-group}
+1. Tie data governance to the enterprise's strategy, risks and value, so that it decides something
+   and is funded for it.
+2. Set up an operating model with owners, stewards, bodies and policies that teams can follow and
+   that platforms can enforce.
+3. Know the data: inventory, catalog, classification, quality, master data and lineage.
+4. Use personal and sensitive data lawfully and protect it: privacy, de-identification, encryption
+   policy, sovereignty, sharing and ethics.
+5. Govern the whole lifecycle: retention, legal hold, deletion, backup and recovery, storage cost
+   and the data that feeds AI systems.
+6. Prove that all of this works, report it honestly and evolve it as the enterprise, its laws and
+   its
+   technology change.
+:::
+
+## Scope
+
+**In scope.** Data strategy and value. The governance operating model, roles and stewardship.
+Policies, standards and policy as code. Inventory, catalog, metadata and the business glossary.
+Classification and handling rules. Data quality management. Master and reference data. Lineage and
+provenance. Privacy governance and data subject rights. De-identification, masking, synthetic data
+and privacy-enhancing technologies. Protection and encryption policy and key ownership. Residency,
+transfers, sharing agreements and data spaces. Data ethics. Lifecycle management, retention
+schedules, legal hold and defensible deletion. Backup, recovery and continuity policy. Storage
+strategy and cost. Governance of data used to train and ground AI. The regulatory landscape for
+data, risk and compliance assurance, measures and the evolution of governance.
+
+**Out of scope.** The design of databases, storage, lakes and recovery architectures, which the
+*Data Architecture Handbook* covers. Pipelines, transformation code and data products in code, which
+the *Data Engineering Handbook* covers. Security controls in depth, which the *Security Architecture
+Handbook* covers in Chapters 14 to 16 and 21. The governance of AI systems as a whole, which the
+*Enterprise AI Governance Handbook* covers. Legal advice: regulation is explained for practitioners,
+not interpreted for a case.
+
+## Data Governance and the Data Trilogy
+
+This handbook opens a fourth trilogy. The architecture trilogy decides what an organization builds.
+The security trilogy protects it. The AI trilogy covers systems whose behaviour is learned. The data
+trilogy follows the same descent from the enterprise to the code, for the data that all of them
+depend on.
+
+The starting point of this book is one chapter of the *Enterprise Architecture Handbook*. {EA:10}
+explains in one chapter what an enterprise architect must know about data. This book needs
+twenty-three, because data touches strategy, law, people, platforms, money and recovery at the same
+time.
+
+|  | Data governance (this book) | Data architecture | Data engineering |
+| :--- | :--- | :--- | :--- |
+| Question | Who decides about data, under which rules, and how is it proved? | Where is data stored, moved and recovered, and in which shape? | How are pipelines, data products and their tests built and run? |
+| Time horizon | Quarters to years | Months to years | Days to iterations |
+| Typical artifacts | Policies, catalog, classification, retention schedule, recovery tiers, board report | Platform design, store choices, recovery architecture, index design | Pipelines, contracts, tests, masking jobs, restore drills |
+| Primary readers | Chief data officers, governance and privacy teams, risk and audit | Solutions and data architects, platform owners | Data engineers, platform teams, analytics engineers |
+
+: The three books of the data trilogy
+
+The books meet at seams. The classification set here decides the encryption and masking that the
+other two books implement. The retention schedule written here decides the expiry rules that
+platforms enforce and pipelines apply. The recovery tiers set here decide the backup architecture
+and
+the restore drills. The *Data Architecture Handbook* designs the stores, platforms and flows that
+carry out these rules. The *Data Engineering Handbook* builds the pipelines and code. This book sets
+the policies, roles, schedules and evidence that both of them use.
+
+Where a topic belongs to another book, this handbook describes what the enterprise must decide or
+provide and then names the book that continues. A cross-reference never replaces an explanation.
+
+## Audience and Prerequisites
+
+The primary readers are those who lead data governance, whatever their title: chief data officers,
+heads of data governance, data governance leads and enterprise architects with a data focus.
+Privacy,
+security, legal, records management and audit professionals use the book to govern data together
+with the business. Data owners and stewards use single chapters for their daily work.
+
+| Profile | What they use the handbook for | Start with |
+| :--- | :--- | :--- |
+| Data governance lead or chief data officer | The whole field and its connections | The Data Governance Lead Role; Chapters 1–4 |
+| Enterprise architect | Data in the target, the roadmap and reviews | Chapters 1, 2, 18 and 23 |
+| Data owner | Decisions, quality and access for one domain | Chapters 3, 7 and 8 |
+| Data steward | Glossary, catalog, quality and lineage | Chapters 5–9 |
+| Privacy officer | Lawful use, rights, de-identification and transfers | Chapters 10, 11 and 13 |
+| Security architect | Classification, encryption policy and recovery | Chapters 6, 12 and 17 |
+| Records manager or legal counsel | Retention, legal hold and deletion | Chapters 15 and 16; Appendix G |
+| Platform or infrastructure owner | Storage, backup and cost rules | Chapters 17 and 18 |
+| AI or analytics lead | Data rights and documents for AI | Chapters 11, 14 and 19 |
+| Internal auditor | Evidence, testing and certification | Chapters 21 and 22; Appendix D |
+
+: The handbook as a reference for each role and reader
+
+Readers should know the basics of enterprise architecture and of how organizations use data. The
+*Enterprise Architecture Handbook* explains the first. Knowledge of databases helps but is not
+required. No industry, cloud provider or product is assumed. Special terms are explained where they
+first appear and listed in the glossary (Appendix H).
+
+## Structure of the Handbook
+
+The chapters are grouped in five parts, each answering one question.
+
+| Part | Chapters | Question |
+| :--- | :--- | :--- |
+| I — Strategy and Operating Model | 1–4 | Why govern data, who decides and by which rules? |
+| II — Knowing the Data | 5–9 | What data exists, what it means, how good it is and where it came from? |
+| III — Privacy and Protection | 10–14 | How is personal and sensitive data used lawfully and protected? |
+| IV — Lifecycle, Retention and Resilience | 15–19 | How long is data kept, how is it recovered and what does it cost? |
+| V — Regulation, Assurance and Evolution | 20–23 | How does the enterprise prove compliance, measure value and adapt? |
+
+: Parts of the handbook
+
+- **The Data Governance Lead Role** describes how the role works and with whom.
+- **Part I (Chapters 1–4)** covers foundations and terms, data strategy and value, the operating
+  model with its roles, and policies, standards and controls.
+- **Part II (Chapters 5–9)** covers inventory and catalog, classification, data quality, master and
+  reference data, and lineage and provenance.
+- **Part III (Chapters 10–14)** covers privacy governance, de-identification, protection and
+  encryption policy, sovereignty and sharing, and data ethics.
+- **Part IV (Chapters 15–19)** covers lifecycle management, retention and legal hold, backup and
+  recovery policy, storage strategy and cost, and data for AI.
+- **Part V (Chapters 20–23)** covers the regulatory landscape, risk and compliance assurance,
+  measures and value, and the evolution of governance.
+- **Conclusions** draw the principles together. **Appendices A–D** provide the worked cases with the
+  canonical facts, artifact schemas, reference models and a review checklist. **Appendices E–H**
+  provide patterns and anti-patterns, a decision catalog, the standards and regulations cited, and
+  the glossary. **References** list the sources.
+
+Every chapter follows the same anatomy. It opens with when to use it and a key takeaway. Its
+sections are made of units that say what a concept is, what it is for, what it includes and why it
+is needed. Each section adds an example, a common pitfall and a decision table. Where products
+matter, a dated table of market examples follows the neutral criteria. A worked example with a
+failure, a review checklist, a chapter review and further reading close the chapter.
+
+## How to Use This Handbook
+
+Rows follow the reading sequence of the handbook.
+
+| If you need to… | Start with |
+| :--- | :--- |
+| Explain why data governance deserves a budget | Chapters 1 and 2 |
+| Decide who owns which data and who decides disputes | Chapter 3 |
+| Write a data policy that teams follow | Chapter 4 |
+| Find out what data the enterprise holds | Chapter 5 |
+| Label data by sensitivity and set handling rules | Chapter 6 |
+| Stop bad data from reaching reports and customers | Chapter 7 |
+| Decide who a customer is across systems | Chapter 8 |
+| Explain where a figure in a report comes from | Chapter 9 |
+| Answer access and erasure requests on time | Chapter 10 |
+| Share data without sharing identities | Chapter 11 |
+| Set the encryption and key rules for each class | Chapter 12 |
+| Handle a provider that moves data abroad | Chapter 13 |
+| Decide whether a lawful use is also a fair one | Chapter 14 |
+| Clean up file shares and data that nobody uses | Chapter 15 |
+| Write a retention schedule and handle a legal hold | Chapter 16 |
+| Set recovery objectives and prove restores work | Chapter 17 |
+| Cut the storage bill without losing what matters | Chapter 18 |
+| Let an assistant search documents safely | Chapter 19 |
+| Find out which data laws apply | Chapter 20 |
+| Prepare for an inspection or audit | Chapter 21 |
+| Report data governance to the board | Chapter 22 |
+| Govern data through a merger, divestment or migration | Chapter 23 |
+| Review a data set or the whole practice against a checklist | Appendix D |
+
+: Reading routes by need
+
+## Conventions
+
+**Normative language.** *Must* marks a condition without which the stated claim does not hold.
+*Should* marks a recommended default that may be overridden with a recorded reason. *May* marks an
+option.
+
+**The data set.** This book governs data sets, documents and data products, not systems. When the
+text counts data, it counts governed assets with an owner (Section 1.2).
+
+**Numbers.** All targets and figures of the reference scenario are illustrative. They show how to
+reason and must be calibrated to each organization. Figures from research are cited with their
+source and, where it matters, with their limits.
+
+**Law and standards.** Laws are cited to show their consequences for governance, in the version in
+force or published in December 2026. Readers should confirm current duties with their legal
+function, because national rules add detail.
+
+**Products.** Teaching text stays neutral. Products appear only in tables of market examples dated
+December 2026, in alphabetical order, after the neutral criteria. They are examples, not
+recommendations, and carry no scores, prices or rankings.
+
+**Cross-references.** References such as "Section 6.2" point within this handbook. References to the
+books of the other trilogies name the book and link to the exact section in its published edition.
+References to the sibling data books name the book and the topic it continues.
+
+**Sources.** Each chapter lists its further reading. The References bring all sources together.
+
+## Reference Scenario
+
+All handbooks of the four trilogies use the same organization. This one uses the fictitious,
+mid-size omnichannel retailer of the *Enterprise Architecture Handbook*. Its assumptions are fixed:
+
+- The retailer sells through about 180 own stores, a web shop, a mobile app and a marketplace. It
+  acquired a regional chain with 40 stores and supplies 62 franchise stores. It has 7,200 employees
+  and operates in nine countries: eight in the European Economic Area and Switzerland.
+- It holds about 7.2 million customer accounts, which turn out to describe about 5.6 million people.
+  Its loyalty programme has about 4.6 million members.
+- It stores about 2.1 petabytes. The lakehouse holds 0.9, backups and the recovery vault 0.7, file
+  shares and drives 0.3, and about 310 database instances on nine engines 0.2. The
+  storage bill is about 1.9 million euros a year.
+- It has a chief data officer and a data governance office of five people. A data platform team of
+  14 and about 30 engineers in the business domains build on it. Its data platform budget is about
+  4.2 million
+  euros a year.
+- At the beginning of this book, 60 data sets are called critical, but few have a named owner. File
+  shares hold about 12 million files, and nobody can say which of them hold personal data.
+
+The facts that {EA:10} and {SEC:21} published are inherited. Each chapter adds facts of its own, and
+also at least one failure. Appendix A assembles the examples into cases and lists the canonical
+facts
+of the scenario.

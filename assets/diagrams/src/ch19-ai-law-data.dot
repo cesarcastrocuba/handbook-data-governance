@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ l [label="AI Act, privacy law,\ncopyright rules"]; d [class="focal", label="Data duties:\nquality, bias, logs,\nsummaries, rights"]; c [label="Data governance\ncontrols and owners"]; e [label="Evidence"]; l -> d -> c -> e;
+}

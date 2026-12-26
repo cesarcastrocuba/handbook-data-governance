@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ f [label="File and\nrecord restores"]; d [label="Full data set\nrestore"]; s [label="Service restore\nwith dependencies"]; c [class="focal", label="Cyber recovery\nexercise from vault"]; f -> d -> s -> c;
+}

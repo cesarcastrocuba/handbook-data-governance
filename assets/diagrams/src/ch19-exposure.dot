@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="Files in storage:\nshares, drives,\nobject stores"]; i [label="Indexer:\npassages, embeddings,\npermissions"]; x [class="focal", label="Index"]; a [label="Assistant answers\nwith citations"]; u [label="User with\nher permissions"]; s -> i -> x -> a -> u;
+}

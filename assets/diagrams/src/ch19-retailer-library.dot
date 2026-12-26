@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ l [label="Procedures library:\n38,000 documents"]; g [class="focal", label="Readiness gate:\nrights, personal data,\ncurrency, permissions"]; i [label="Indexer:\n410,000 passages,\nfreshness 15 min"]; a [label="Store assistant\nwith citations"]; l -> g -> i -> a; a -> l [style=dashed, label="feedback on\noutdated content"];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ h [label="Hot:\nfrequent access"]; w [label="Warm:\noccasional access"]; c [label="Cold:\nrare access"]; a [class="focal", label="Archive:\nretention only"]; x [label="Disposal"]; h -> w -> c -> a -> x;
+}

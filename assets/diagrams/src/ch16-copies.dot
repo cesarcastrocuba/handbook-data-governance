@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="Source deletes\nrecord"]; b [label="Backups:\nexpire by\nretention"]; l [label="Logs:\nshort retention,\nno values"]; i [class="focal", label="Search and AI\nindexes: delete\nwithin hours"]; s -> b; s -> l; s -> i;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ t [label="Trigger:\nlitigation reasonably\nanticipated"]; s [class="focal", label="Hold notice:\nscope, custodians,\nsystems"]; p [label="Preservation in\nsystems; deletion\nsuspended"]; e [label="Collection and\nreview (eDiscovery)"]; r [label="Release and\nresume schedule"]; t -> s -> p -> e -> r;
+}
