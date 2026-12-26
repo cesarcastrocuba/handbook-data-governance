@@ -4,6 +4,7 @@ chapters:
   - chapters/ch01-data-governance-foundations.qmd
   - chapters/ch02-data-strategy-and-value.qmd
   - chapters/ch03-operating-model-roles-and-stewardship.qmd
+  - chapters/ch04-policies-standards-and-controls.qmd
 back: []
 appendices: []
 references: []

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="Standard:\nDS-CLS-02"]; r [class="focal", label="Rule as code:\nversioned, tested"]; e [label="Policy engine\nor pipeline check"]; d [label="Decision:\nallow, deny,\nwarn"]; l [label="Evidence log"]; s -> r -> e -> d; e -> l;
+}

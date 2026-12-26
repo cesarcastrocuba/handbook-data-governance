@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ r [label="Request:\nrule, reason,\nrisk, measures"]; a [label="Assessment:\nsteward, security,\nprivacy"]; d [class="focal", label="Decision by level\nof risk"]; g [label="Register with\nexpiry date"]; v [label="Review or close"]; r -> a -> d -> g -> v;
+}

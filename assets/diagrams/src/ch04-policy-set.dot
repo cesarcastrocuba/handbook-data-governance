@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ o [label="5 documents,\n46 pages,\n214 statements"]; n [class="focal", label="1 policy (3 pages)\n8 standards\n76 requirements"]; c [label="41 automated\ncontrols"]; o -> n -> c;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ r [class="focal", label="Requirement"]; s [label="Scope:\nwhich data"]; c [label="Condition:\nwhat must hold"]; m [label="Measure:\nhow checked"]; e [label="Evidence:\nwhat proves it"]; s -> r; c -> r; r -> m -> e;
+}
