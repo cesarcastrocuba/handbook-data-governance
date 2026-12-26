@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ l [label="Lawfulness,\nfairness,\ntransparency"]; p [label="Purpose\nlimitation"]; m [label="Data\nminimization"]; a [label="Accuracy"]; s [label="Storage\nlimitation"]; i [label="Integrity and\nconfidentiality"]; c [class="focal", label="Accountability:\nshow compliance"]; l -> c; p -> c; m -> c; a -> c; s -> c; i -> c;
+}

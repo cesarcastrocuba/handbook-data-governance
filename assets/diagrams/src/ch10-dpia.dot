@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="Screening:\nis risk high?"]; a [label="Assessment:\nnecessity, risks,\nmeasures"]; c [label="Consultation:\nDPO, owners,\nworks council"]; d [class="focal", label="Decision and\nmeasures in design"]; s -> a -> c -> d;
+}

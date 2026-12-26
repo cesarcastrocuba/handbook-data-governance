@@ -10,6 +10,7 @@ chapters:
   - chapters/ch07-data-quality-management.qmd
   - chapters/ch08-master-and-reference-data.qmd
   - chapters/ch09-lineage-provenance-and-traceability.qmd
+  - chapters/ch10-privacy-governance.qmd
 back: []
 appendices: []
 references: []

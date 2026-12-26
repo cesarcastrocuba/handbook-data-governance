@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ m [label="Records linked\nto catalog"]; e [label="Enterprise\ncustomer identifier"]; w [label="Workflow to\n43 systems"]; s [label="Self-service\nin the app"]; r [class="focal", label="Median 9 days,\n0.5 % late"]; m -> w; e -> w; w -> r; s -> r;
+}

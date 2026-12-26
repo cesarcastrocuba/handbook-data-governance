@@ -701,11 +701,11 @@ consent with the retailer, and others were asked again.
 ![Figure 8.6 — Matching the acquired chain's customers](../../assets/diagrams/rendered/ch08-acquisition-match.png){#fig-8-6 width="100%"}
 
 **Step 4 — Privacy requests.** The enterprise identifier went live for privacy requests in month
-two, before any customer-facing change. Access requests now covered nine systems.
+two, before any customer-facing change. Access requests now reached the systems of both chains.
 
 **Results.** Within a year, the loyalty programmes merged, and customers of both chains saw one
-balance. The median access request took 9 days instead of 19. Marketing mail to customers who had
-opted out in the other chain stopped.
+balance. The median access request took 12 days instead of 19 (Chapter 10). Marketing mail to
+customers who had opted out in the other chain stopped.
 
 **What went wrong.** The acquired chain stored dates of birth with a default of 1 January 1900 for
 unknown values. Probabilistic matching treated the default as a real value, and 2,300 unrelated

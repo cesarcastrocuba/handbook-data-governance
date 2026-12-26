@@ -269,6 +269,36 @@
       "png_sha256": "21e6b33370cae591ccd705834844f321a0180318731db3ebcded4e3a7beba40d",
       "source_sha256": "5d7c04f416a321f72e92ea148b7512f4b6e698603c56cd5c2cda842d88c8d130",
       "styled_source_sha256": "8aeea04c3c2d5e841c50fead7c4ddfde732265052fae571f88cc9a60c8f25754"
+    },
+    "ch10-dpia": {
+      "png_sha256": "47101142c46f1d4f11626df83a8f134cdfc2d11f571e83d1afebe3b03e91fad3",
+      "source_sha256": "835c78e4c71df56a126e2210da8cfa4c8d14956158b71b469f17e7a94fd8841e",
+      "styled_source_sha256": "72e5808e5cee8ebdb8274cf226d71f16d22ddb2fcb2fb132c3339c020ac86de6"
+    },
+    "ch10-dsr": {
+      "png_sha256": "254a5117107aae5c028d6487bcbe8e49786f040fb2158be83e9a5b4bd8e5ecee",
+      "source_sha256": "f2d2a4a3687cb4f4c9c575d3f47f9173abb05a6f2f93aa0232859f1036f0b587",
+      "styled_source_sha256": "df7c90ea0eb38b59db3af8142e313e09518e7dd49e6b975471385f8be3c9757b"
+    },
+    "ch10-dsr-programme": {
+      "png_sha256": "adc87a27f7ac2e55b922aa4fb65f479a9040eb908bbe14bc774b0dafc9a8ae54",
+      "source_sha256": "4bd0f72f6706b388870ae23d7f23cc1014481cebdf54df058e786dce7f21f2f7",
+      "styled_source_sha256": "4728cb7a99b3c7e4ae9bcb92d35acdd4efbb951660f15c70afe591f9f3bfaffc"
+    },
+    "ch10-principles": {
+      "png_sha256": "72de550b9b111108917453e00a4f1f61b73dcadd4f9e79171e00fe36851ba609",
+      "source_sha256": "d15e167399cae471df29ec3d15f13f570ba59829d78b5ae05f39807025d9c0b3",
+      "styled_source_sha256": "a50bc9ee89aee49a67b07a72f3d9034bfb2b63415495e15311d290c58a62ae2d"
+    },
+    "ch10-ropa": {
+      "png_sha256": "0345adf01dda3a43e65ba2764ea166733aa714558191ff7bbfb8aa568c1cbe89",
+      "source_sha256": "b39a6a175a2d1299d4e85db40ba3e739c86f82cea76d6867ee18184fdb5cf881",
+      "styled_source_sha256": "34ea8c5902c88b211dfc1b4d4ef4cf96c2f1b3818279445354d9365655a59ab0"
+    },
+    "ch10-special": {
+      "png_sha256": "ce2adac13789442f0bd24d69c0b732283a8dc00328fbaab80b6d418c614b9fc6",
+      "source_sha256": "95cba13cc4c444d80ff066f7bcdacd4bc81ed37218d62b1e557013328039eb77",
+      "styled_source_sha256": "42409b38a216e3af35ceb733e5c9d8f252f808f976d6b2b54c09c45ab758fb77"
     }
   },
   "style": {
