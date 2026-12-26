@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ l [label="Business lineage\nof the measure"]; c [label="Controls at\neach step"]; r [label="Reconciliations\nand results"]; e [class="focal", label="Evidence for\nauditors and regulators"]; l -> e; c -> e; r -> e;
+}

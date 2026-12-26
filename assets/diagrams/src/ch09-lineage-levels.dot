@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ b [label="Business lineage:\nterms and reports"]; l [label="Logical lineage:\ndata sets and products"]; t [label="Technical lineage:\ntables, columns, jobs"]; r [class="focal", label="One connected view\nfor different readers"]; b -> l -> t; b -> r; l -> r; t -> r;
+}
