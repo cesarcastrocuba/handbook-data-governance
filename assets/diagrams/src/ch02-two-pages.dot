@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p1 [class="focal", label="Page 1: purpose, ambition,\n7 questions, 5 focus areas,\nprinciples, 3 red lines,\nNot now"]; p2 [label="Page 2: roadmap,\nfunding, owners,\n6 measures"]; p1 -> p2;
+}

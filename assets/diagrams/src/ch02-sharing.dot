@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ e [class="focal", label="Enterprise data"]; i [label="Internal use:\nbetter decisions"]; s [label="Sharing with partners:\nbetter terms"]; p [label="Data products\nfor customers"]; m [label="Retail media and\ninsight services"]; e -> i; e -> s; e -> p; e -> m;
+}
