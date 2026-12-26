@@ -26,8 +26,8 @@ that everybody expected.
 
 ::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
 Derive the data strategy from business outcomes, not from technology. Name the few data domains and
-use cases that matter most, balance defence and offence, fund foundations through the use cases that
-need them, and say clearly what the enterprise will not do yet.
+use cases that matter most, and balance defence and offence. Fund foundations through the use cases
+that need them, and say clearly what the enterprise will not do yet.
 :::
 
 ## 2.1 From Business Strategy to Data Strategy {#sec-business-to-data-strategy}
@@ -329,8 +329,8 @@ value that competitors capture. A standard approach makes each sharing decision 
 
 ### 2.3.3 Retail Media and Insight Services
 
-**Definition.** Retail media and insight services are offerings in which a retailer uses its
-customer and sales data to sell advertising or analytical insight to suppliers.
+**Definition.** Retail media and insight services use a retailer's customer and sales data to sell
+advertising or analytical insight to suppliers.
 
 **Purpose.** They are a growing source of revenue for retailers and a clear case where data
 strategy, privacy and ethics meet.
@@ -675,9 +675,9 @@ outside the strategy were stopped. The two pages were quoted in 23 funding decis
 executive hours. The first year of the roadmap cost about 3.1 million euros, within the data
 platform budget of 4.2 million euros. The rest paid for running platforms and the compliance share.
 
-**What went wrong.** The delivery cost use case stalled for eight months because carrier invoices
-were held by a logistics provider who refused to share them. The contract was due for renewal only
-in year two. Feasibility had been rated low, but nobody had asked who held the data.
+**What went wrong.** The delivery cost use case stalled for eight months. A logistics provider held
+the carrier invoices and refused to share them. The contract was due for renewal only in year two.
+Feasibility had been rated low, but nobody had asked who held the data.
 
 **Lessons.** Ask early who holds the data a use case needs, inside and outside the enterprise. A
 *Not now* list is as important as the focus areas, because it ends discussions that would otherwise

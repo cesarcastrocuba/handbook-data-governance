@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ o [class="focal", label="Data owner:\naccountable, decides"]; s [label="Data steward:\ndefines, monitors,\nresolves issues"]; t [label="Technical steward:\nmodels, pipelines,\nmetadata"]; c [label="Data custodian:\nruns systems,\nimplements controls"]; o -> s; o -> c; s -> t;
+}

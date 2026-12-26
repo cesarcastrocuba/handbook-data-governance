@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="140 candidates"]; b [label="60 critical\ndata sets"]; c [label="47 uncontested"]; d [label="13 contested"]; e [label="5 resolved\nby the forum"]; f [class="focal", label="8 decided by\nexecutive committee"]; a -> b; b -> c; b -> d; d -> e; d -> f;
+}
