@@ -23,6 +23,14 @@ chapters:
   - chapters/ch17-backup-recovery-and-continuity-policy.qmd
   - chapters/ch18-storage-strategy-and-cost-governance.qmd
   - chapters/ch19-governing-data-for-ai.qmd
-back: []
-appendices: []
-references: []
+back:
+  - back-matter/conclusions.qmd
+appendices:
+  - appendices/appendix-b-artifact-schemas.qmd
+  - appendices/appendix-c-reference-models-and-viewpoints.qmd
+  - appendices/appendix-d-review-checklist.qmd
+  - appendices/appendix-e-pattern-and-anti-pattern-catalog.qmd
+  - appendices/appendix-f-decision-catalog.qmd
+  - appendices/appendix-g-standards-frameworks-and-regulations.qmd
+references:
+  - back-matter/references.qmd

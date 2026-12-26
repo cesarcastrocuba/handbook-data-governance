@@ -1,0 +1,242 @@
+# Appendix F — Decision Catalog
+
+This catalogue lists the recurring decisions from the Decision & Trade-off callouts of each chapter,
+with the options that the chapter compares. It is a starting point for a decision record. Find the
+decision and read the options and their consequences in the cited section. Then record the choice
+with its reasons and the event that would reopen it.
+
+**Which decisions are hard to reverse.** Most choices here can be changed within months. A few
+cannot: deleting data, releasing data outside the enterprise, merging customer records, and
+promises made to customers in notices. Spend the time on these.
+
+**Which decisions expire.** Choices of tools and platforms are valid for a few years. Decisions on
+ownership, classes and retention are valid longer but must be reviewed when laws, the enterprise or
+its data change.
+
+## F.1 Chapter 1: Data Governance Foundations
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the first focus of data governance. | Regulatory compliance; Analytics and reporting trust; Data for AI and automation; Cost and footprint | 1.1 |
+| Choose how to express the value of data. | Use-case value; Cost of poor quality; Information economics measures; No explicit value | 1.2 |
+| Choose where data governance sits in the organization. | Under the chief data officer; Under the chief information officer; Under risk or compliance; Federated with a small central office | 1.3 |
+| Choose how principles are enforced. | In design and funding reviews; In platform defaults and checks; In audits after the fact; A mix by risk tier | 1.4 |
+| Choose the starting scope of governance. | One domain first; Critical data elements across domains; Enterprise-wide baseline; Platform-led | 1.5 |
+
+: Decisions from Chapter 1
+
+## F.2 Chapter 2: Data Strategy and Value
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the balance between defence and offence. | Defence first; Offence first; Balanced by domain; Defence through offence | 2.1 |
+| Choose how to fund foundations. | Through use cases; Central foundation budget; Platform charges; Mixed: seed centrally, then charge | 2.2 |
+| Choose the ambition for external data value. | Internal use only; Sharing for better terms; Insight and media services; Data products for sale | 2.3 |
+| Choose how often to review the data portfolio. | Annually with the budget; Quarterly; Continuously by product teams; At stage gates only | 2.4 |
+| Choose the planning horizon of the roadmap. | One year in detail; Three years with a detailed first year; Five years; Rolling quarterly | 2.5 |
+
+: Decisions from Chapter 2
+
+## F.3 Chapter 3: Operating Model, Roles and Stewardship
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how the data governance forum is composed. | Domain owners and risk functions; Data office and IT leaders; Extension of an existing executive meeting; Separate forum with rotating chair | 3.1 |
+| Choose the unit of ownership. | Data set; Domain; Data product; System | 3.2 |
+| Choose the operating model for the next two years. | Central; Federated; Federated with computational checks; Central for some data, federated for others | 3.3 |
+| Choose the default owner for shared data. | The creating domain; The main consuming domain; The data office; Decided case by case by the forum | 3.4 |
+| Choose how stewardship time is provided. | Part-time from business roles; Dedicated stewards in domains; Central stewards assigned to domains; Stewardship in data product teams | 3.5 |
+
+: Decisions from Chapter 3
+
+## F.4 Chapter 4: Policies, Standards and Controls
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose who approves data standards. | Data governance forum; Chief data officer; Owning function, with forum review; Executive committee | 4.1 |
+| Choose how strict new standards are for existing systems. | Immediate compliance; Transition period; New systems only; Risk-based by data class | 4.2 |
+| Choose how to handle overlapping external frameworks. | Adopt one framework fully; Common control framework mapping several; Separate compliance per framework; Minimum by regulation, best practice elsewhere | 4.3 |
+| Choose where data policies are enforced in code. | In the data platform's native features; In a central policy engine; In pipelines and publication workflows; In periodic scans | 4.4 |
+| Choose how fast exceptions are decided. | Within days at low levels; At monthly forum meetings; Automatically for predefined cases; Only by the executive committee | 4.5 |
+
+: Decisions from Chapter 4
+
+## F.5 Chapter 5: Inventory, Catalog and Metadata
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to build the first inventory. | Automated scan first; Interviews and surveys first; From existing privacy or security inventories; Critical data sets only | 5.1 |
+| Choose how to handle a term that differs between domains. | One enterprise definition; Qualified terms with reconciliation; Domain definitions only; Defer until needed | 5.2 |
+| Choose the source of truth for business metadata. | The catalog; Code and configuration; The source systems; Mixed, with synchronization | 5.3 |
+| Choose the catalog approach. | Platform catalog only; Independent catalog only; Both, synchronized; Open-source catalog run in-house | 5.4 |
+| Choose how to drive catalog adoption. | Mandatory workflows; Champions and training; Integration into tools people use; Executive mandate | 5.5 |
+
+: Decisions from Chapter 5
+
+## F.6 Chapter 6: Classification and Sensitivity
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the default class for unlabelled data. | Internal; Confidential; No default, block until labelled; By location | 6.1 |
+| Choose how to handle inferred sensitive data. | Treat inferences as the category inferred; Prohibit inference of special categories; Allow with assessment; No specific rule | 6.2 |
+| Choose when labels are applied automatically. | All results; High-confidence results only; Suggestions only, people decide; Automatic for restrictive labels, manual for relaxing | 6.3 |
+| Choose how handling rules are enforced for documents. | User labelling with training; Default labels by location; Automatic labelling by classifiers; Data loss prevention without labels | 6.4 |
+| Choose how to start with unstructured data. | Classify collections by default; Scan everything for hot spots; Start with collections to be indexed for AI; Delete by age first | 6.5 |
+
+: Decisions from Chapter 6
+
+## F.7 Chapter 7: Data Quality Management
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the reference for accuracy. | Physical verification; Trusted external source; Comparison between internal systems; User feedback | 7.1 |
+| Choose what happens when a quality rule fails. | Block the data; Quarantine failing records; Pass with a warning flag; Report only | 7.2 |
+| Choose who sees quality scores. | Owners and stewards only; Everyone who uses the data; Executives in summary; Regulators and auditors on request | 7.3 |
+| Choose where to fix a quality issue. | At the source system; At the interface or pipeline; In the consuming system; Accept with documented risk | 7.4 |
+| Choose how quality commitments are formalized. | Informal agreement; Published service levels in the catalog; Data contracts enforced in pipelines; Contractual service levels with penalties | 7.5 |
+
+: Decisions from Chapter 7
+
+## F.8 Chapter 8: Master and Reference Data
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the first master data domain. | Customer; Product; Supplier; Location | 8.1 |
+| Choose the matching approach. | Deterministic only; Probabilistic with review; Machine learning matching; Matching at entry only | 8.2 |
+| Choose the style for customer master data. | Registry; Consolidation; Coexistence; Centralized | 8.3 |
+| Choose how reference data is distributed. | Shared reference data service; Published tables or files; Embedded in the MDM hub; Each system maintains a copy with checks | 8.4 |
+| Choose the scope of enterprise identifiers. | All master domains; Customer and product first; Only where external identifiers are missing; None, system identifiers with mappings | 8.5 |
+
+: Decisions from Chapter 8
+
+## F.9 Chapter 9: Lineage, Provenance and Traceability
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the first scope of lineage. | Critical measures end to end; Whole lakehouse automatically; Systems level for the landscape; Per incident, built when needed | 9.1 |
+| Choose the main capture method. | Runtime events in an open format; Parsing code and logs; Vendor tool connectors; Manual curation | 9.2 |
+| Choose how to record provenance. | Catalog fields per data set; Provenance events with lineage; Contract repository only; Standard model such as W3C PROV | 9.3 |
+| Choose how impact analysis is triggered. | Automatically on every change; On request for major changes; Through data contracts; After incidents only | 9.4 |
+| Choose the depth of evidence for critical measures. | Business lineage with controls; Row-level lineage; Recalculation packages; Documentation only | 9.5 |
+
+: Decisions from Chapter 9
+
+## F.10 Chapter 10: Privacy Governance
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose where the privacy office sits. | Under the legal function; Within the data governance office; Under the risk function; Independent, reporting to the board | 10.1 |
+| Choose how to build the first records of processing. | Interviews with owners; Discovery tools first; Catalog-led; Privacy tool data map | 10.2 |
+| Choose who performs impact assessments. | Project team with privacy office review; Privacy office; External specialists; Joint workshop | 10.3 |
+| Choose the approach to fulfilling requests. | Self-service for logged-in customers; Automated workflow across systems; Manual handling with templates; Outsourced request handling | 10.4 |
+| Choose the rule for inferred sensitive traits. | Prohibit inference; Allow only with explicit consent; Allow in aggregate only; Case-by-case assessment | 10.5 |
+
+: Decisions from Chapter 10
+
+## F.11 Chapter 11: De-identification and Obfuscation
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the default for analytics data. | Pseudonymized with separate keys; Aggregated only; Identified with access controls; Synthetic | 11.1 |
+| Choose the default for test data. | Masked copies of production; Synthetic data; Curated small data sets; Production data with controls | 11.2 |
+| Choose the release threshold for external sharing. | Minimum group size, such as k of 10; Differential privacy budget; Motivated intruder test; Clean room, no release | 11.3 |
+| Choose when to use synthetic data. | Testing new systems; Sharing with partners; Training models; Not at all | 11.4 |
+| Choose a technique for joint analysis with a partner. | Aggregated reports; Data clean room; Federated learning; Secure multi-party computation | 11.5 |
+
+: Decisions from Chapter 11
+
+## F.12 Chapter 12: Protection and Encryption Policy
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to express protection requirements. | One baseline table per class; Requirements per platform type; Requirements as policy code; A control framework mapping only | 12.1 |
+| Choose the default level of encryption for sensitive data. | Platform default encryption at rest; Customer-managed keys; Field-level or application encryption; Confidential computing | 12.2 |
+| Choose who holds the keys for Restricted data in a public cloud. | Provider-managed keys; Customer-managed keys in the provider's service; External keys outside the provider; Mix by data set | 12.3 |
+| Choose the main model for access to sensitive data. | Role-based groups; Attribute-based rules; Purpose-based access with justification; Request-based access with expiry | 12.4 |
+| Choose the source of truth for where sensitive data lives. | The data catalog; A posture management tool; The privacy records of processing; Catalog fed by posture scans | 12.5 |
+
+: Decisions from Chapter 12
+
+## F.13 Chapter 13: Sovereignty, Transfers and Sharing
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to meet sovereignty demands for sensitive data. | Standard regions with contracts and keys; Sovereign offering of a global provider; Cloud operated by a European partner; European or own infrastructure | 13.1 |
+| Choose how to handle a transfer that the assessment finds risky. | Accept with supplementary measures; Redesign the processing; Keep processing in the EU or EEA; Stop the processing | 13.2 |
+| Choose the default form of data for sharing with partners. | Aggregates; Pseudonymized records; Anonymized or synthetic data; Raw records under contract | 13.3 |
+| Choose how to take part in sector data sharing. | Bilateral agreements; Industry data platform run by one party; Federated data space; Data intermediary under the Data Governance Act | 13.4 |
+| Choose how to govern sub-processor changes. | Accept the provider's notice process; Review each change against the transfer register; Require approval before any change; Limit to named sub-processors only | 13.5 |
+
+: Decisions from Chapter 13
+
+## F.14 Chapter 14: Data Ethics and Responsible Use
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose where ethical questions are decided. | In the existing privacy review; A dedicated ethics forum; Delegated to data owners with principles; External advisory panel | 14.1 |
+| Choose how to handle a data set with known representativeness gaps. | Collect more data; Weight or adjust; Limit the scope of use; Do not use for decisions about people | 14.2 |
+| Choose the lawful basis for a new marketing use of customer data. | Consent; Legitimate interests with opt-out; Contract; Do not proceed | 14.3 |
+| Choose the form of data for monitoring staff or locations. | Aggregate counts only; Pseudonymized individual data; Individual data with limits; Continuous individual tracking | 14.4 |
+| Choose the authority of the ethics forum. | Advisory only; Decides on high-risk uses; Decides with escalation to executives; External panel advises the board | 14.5 |
+
+: Decisions from Chapter 14
+
+## F.15 Chapter 15: Data Lifecycle Management
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how lifecycle rules are executed. | Rules built into each application; Central lifecycle service for platforms; Periodic clean-up projects; Storage-level expiry rules | 15.1 |
+| Choose where collection is reviewed. | In privacy impact assessments; In design and schema reviews; In procurement; Combined gate in all three | 15.2 |
+| Choose how to keep data from a retired application. | Keep the application running read-only; Archive platform with search; Export to open formats in object storage; Migrate into the successor system | 15.3 |
+| Choose the default disposal method at the end of retention. | Hard deletion; Anonymization; Archive for history; Crypto-shredding | 15.4 |
+| Choose the default rule for old files. | Delete after notice; Archive after notice; Owner review only; Keep until classified | 15.5 |
+
+: Decisions from Chapter 15
+
+## F.16 Chapter 16: Retention Schedules and Legal Hold
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to handle different national retention periods. | Longest period for all; Country rules per record; Longest period with minimization; Separate stores per country | 16.1 |
+| Choose the granularity of the retention schedule. | Detailed classes per record type; Big buckets; Big buckets with exceptions; Per-system rules | 16.2 |
+| Choose how legal holds are applied in systems. | Notices to custodians only; Preservation in each system by IT; Central register queried by disposal jobs; Broad freeze of whole platforms | 16.3 |
+| Choose how to handle deleted data in backups. | Expiry of whole copies; Re-deletion after restore; Crypto-shredding per backup generation; Editing backups | 16.4 |
+| Choose the main evidence of retention compliance. | Job reports; Sample tests across copies; Owner attestation; All three by risk tier | 16.5 |
+
+: Decisions from Chapter 16
+
+## F.17 Chapter 17: Backup, Recovery and Continuity Policy
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how recovery objectives are set. | By data owners per data set, in tiers; By service owners, inherited by data; By operations from technical capability; By regulation for regulated data | 17.1 |
+| Choose how long operational backups are kept. | Days; About a month; Months with periodic copies; Years | 17.2 |
+| Choose the level of isolation for recovery copies. | Immutable storage in the same organization; Separate account with immutable storage; Separate organization or provider with pulled copies; Offline media | 17.3 |
+| Choose the depth of restore testing for tier 1 data. | Automated restore checks of backups; Full data set restores on schedule; Service-level restores with dependencies; Cyber recovery exercises from the vault | 17.4 |
+| Choose who decides the recovery point in a cyber incident. | Operations, by the latest clean copy; Security, by forensic findings; Data owner with security advice; Crisis lead alone | 17.5 |
+
+: Decisions from Chapter 17
+
+## F.18 Chapter 18: Storage Strategy and Cost Governance
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to build the storage portfolio view. | Bills and invoices by platform; Inventory per data set from the catalog; Storage management tools across platforms; Tags on cloud resources linked to data sets | 18.1 |
+| Choose how data moves between tiers. | Rules by age; Rules by last access; Automatic tiering service; Owner decisions per data set | 18.2 |
+| Choose how storage cost reaches owners. | Central budget, no reports; Showback reports; Chargeback to domain budgets; Targets in owner objectives | 18.3 |
+| Choose the first target for reducing storage footprint. | Test environment copies; Old backups and snapshots; Stale files and shares; Duplicate analytical stores | 18.4 |
+| Choose the level of dependence on one storage provider. | One provider, deep integration; One provider, open formats; Two providers by workload; Hybrid with on-premises | 18.5 |
+
+: Decisions from Chapter 18
+
+## F.19 Chapter 19: Governing Data for AI
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the default way to bring enterprise knowledge to an assistant. | Grounding on curated content; Fine-tuning on curated examples; Training on raw records; No enterprise data, general model only | 19.1 |
+| Choose the scope of the first collection for an assistant. | One curated collection; Several reviewed collections; All drives with permission trimming; All content including mail and chat | 19.2 |
+| Choose the deletion target for content removed from sources. | Next full re-index; Within hours via change feed; Within minutes, verified; Immediate synchronous deletion | 19.3 |
+| Choose the level of data documentation for AI uses. | Collection record only; Datasheet per data set; Full provenance with versions; None beyond the catalog | 19.4 |
+| Choose who owns the data duties of an AI system. | The AI system owner alone; Data owners for their data, system owner for the system; The AI governance office; The data governance office | 19.5 |
+
+: Decisions from Chapter 19
