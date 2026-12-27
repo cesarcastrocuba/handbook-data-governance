@@ -31,8 +31,10 @@ year, and nobody could say which data could be deleted.
 
 **Organization.** A chief data officer leads a data governance office of five people. A data
 platform team of 14 and about 30 engineers in the four business domains build on it. The domains are
-Commerce, Merchandising, Supply Chain and Finance. A data governance forum of the four domain owners, the chief data officer, privacy and security meets monthly; records and architecture joined in the first year (Chapter 3). The data protection officer
-reports to the board and leads a privacy office of four (Section 10.1).
+Commerce, Merchandising, Supply Chain and Finance. A data governance forum of the four domain
+owners, the chief data officer, privacy and security met monthly for six months, then when decisions
+were pending; records and architecture joined in the first year (Chapter 3). The data protection
+officer reports to the board and leads a privacy office of four (Section 10.1).
 
 | Year | Main steps | Chapters |
 | :--- | :--- | :--- |
@@ -47,9 +49,9 @@ reports to the board and leads a privacy office of four (Section 10.1).
 Customer data appears in most chapters. Its history shows how the parts of this book depend on each
 other.
 
-**Ownership and meaning.** Commerce became the owner of customer data (Section 3.6). The glossary
+**Ownership and meaning.** Commerce became the owner of customer data (Section 17.6). The glossary
 defined a customer and, separately, a household for marketing (Section 8.6). The catalog listed the
-seven systems that held customer data (Section 5.6).
+seven systems of record for customer accounts (Section 8.1).
 
 **Classification and quality.** Customer data was classified as Confidential, and bulk extracts as
 Restricted (Chapter 6). Quality rules for e-mail and address validity ran at entry (Chapter 7).
@@ -59,7 +61,7 @@ The acquired chain's 1.4 million accounts brought 310,000 matches with existing 
 date of birth merged 2,300 strangers in the first run, which was rolled back (Section 8.6).
 
 **Privacy at scale.** The enterprise identifier became the key for access and erasure requests
-across the 43 systems that held customer data (Section 8.1). The median response fell from 19 days
+across the 43 systems that held customer data (Section 10.6). The median response fell from 19 days
 to 12 in the first year and 9 in the second. Late answers fell from 7 percent to 0.5 percent
 (Section 10.6). An inspection after complaints closed with two minor findings; the complaints had
 come from confusion about merged customer numbers (Section
@@ -136,7 +138,7 @@ review of the 14 drives followed (Section 19.6).
 | 16 | Disposal run emptied a finance table at year-end | Wrong class mapping, no owner sign-off |
 | 17 | Ransomware hit file servers outside the vault | Scope gap, file restores untested |
 | 18 | Saving target missed by four points | Legal hold and new uses, both legitimate |
-| 19 | Draft HR procedures cited by the assistant | Permissions changed after indexing |
+| 19 | Draft HR procedures cited by the assistant | Broad grant missed by the readiness review |
 | 20 | Two weeks of argument on granularity | No rule for what counts as one obligation |
 | 21 | Complaints caused by merged customer numbers | Change not explained to customers |
 | 22 | Classification coverage reported as 100 percent | Defaults counted as decisions |

@@ -697,11 +697,12 @@ roles.
 : The five first decisions of the retailer
 
 **Step 3 — Minimum viable governance.** The plan proposed owners for the 60 most critical data sets
-and a two-page data policy. It added a four-level classification scheme and a glossary of 40
-disputed terms. Until a schedule existed, a dated interim rule kept the existing periods and barred
-new indefinite stores; Chapter 16 explains why a blanket period is a trap. A forum brought together
-the four domain owners, the chief data officer, the privacy officer and the security chief. The
-forum would meet monthly for six months and then only when decisions were pending.
+and a short data policy. Once written, the policy grew to three pages (Chapter 4). It added a
+four-level classification scheme and a glossary of 40 disputed terms. Until a schedule existed, a
+dated interim rule kept the existing periods and barred new indefinite stores; Chapter 16 explains
+why a blanket period is a trap. A forum brought together the four domain owners, the chief data
+officer, the privacy officer and the security chief. The forum would meet monthly for six months and
+then only when decisions were pending.
 
 ![Figure 1.6 — The retailer's minimum viable governance around five decisions](../../assets/diagrams/rendered/ch01-retailer-scope.png){#fig-1-6 width="100%"}
 
@@ -765,7 +766,7 @@ need a tie-breaking rule from the top.
   Publications, 2024.
 - ISO/IEC 38505-1:2026. *Information technology — Governance of data — Part 1: Application of
   ISO/IEC 38500 to the governance of data*. ISO, 2026.
-- EDM Council. *Data Management Capability Assessment Model (DCAM)*, version 2.2. EDM Council.
+- EDM Council. *Data Management Capability Assessment Model (DCAM)*, version 3. EDM Council.
 - Ladley, J. *Data Governance: How to Design, Deploy, and Sustain an Effective Data Governance
   Program*, 2nd ed. Academic Press, 2019.
 - Seiner, R. S. *Non-Invasive Data Governance: The Path of Least Resistance and Greatest Success*.

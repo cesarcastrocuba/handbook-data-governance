@@ -751,7 +751,7 @@ looks perfect deserves a sample.
 
 ## 22.8 Further Reading
 
-- EDM Council. *Data Management Capability Assessment Model (DCAM)*, version 2.2. EDM Council.
+- EDM Council. *Data Management Capability Assessment Model (DCAM)*, version 3. EDM Council.
 - DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*, 2nd ed., revised. Technics
   Publications, 2024.
 - ISO/IEC 38505-1:2026. *Information technology — Governance of data — Part 1: Application of

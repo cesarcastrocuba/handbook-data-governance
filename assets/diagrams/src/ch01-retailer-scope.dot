@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- f [class="focal", label="Data governance forum:\n4 domain owners, CDO,\nprivacy, security"]; o [label="60 critical data sets\nwith owners"]; p [label="Two-page\ndata policy"]; c [label="Four-level\nclassification"]; g [label="Glossary of\n40 terms"]; f -> o; f -> p; f -> c; f -> g;
+ f [class="focal", label="Data governance forum:\n4 domain owners, CDO,\nprivacy, security"]; o [label="60 critical data sets\nwith owners"]; p [label="Short\ndata policy"]; c [label="Four-level\nclassification"]; g [label="Glossary of\n40 terms"]; f -> o; f -> p; f -> c; f -> g;
 }

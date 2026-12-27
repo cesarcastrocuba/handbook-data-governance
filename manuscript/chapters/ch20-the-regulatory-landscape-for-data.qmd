@@ -475,10 +475,11 @@ some of them.
 
 : Incident notification clocks for data incidents
 
-**Example.** The retailer's marketplace fell under NIS2 in two of its countries. The security and
-privacy teams merged their incident processes into one, with a clock sheet listing each law and
-deadline. In the next exercise, the team issued the NIS2 early warning in 19 hours. The GDPR
-notification followed at 60 hours, with one set of facts for both.
+**Example.** The retailer's marketplace fell under NIS2 in the country of its main establishment,
+which covers all nine countries. The security and privacy teams merged their incident processes into
+one, with a clock sheet listing each law and deadline. In the next exercise, the team issued the
+NIS2 early warning in 19 hours. The GDPR notification followed at 60 hours, with one set of facts
+for both.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Running separate incident processes for privacy and security. The security team handles an incident

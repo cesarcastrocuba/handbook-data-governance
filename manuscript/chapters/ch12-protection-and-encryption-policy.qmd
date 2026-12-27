@@ -687,9 +687,9 @@ regulator's questionnaire on encryption and key control was due in six months.
 **Step 1 — Inventory.** The platform teams exported encryption settings and key details from every
 data store. The posture tool filled the gaps for object storage and shares. The result was sobering.
 Nine database instances were not encrypted at rest. Sixty-four instances held Restricted data, and
-41 of those relied only on provider-managed keys. Most of them ran on the legacy systems behind the
-exceptions of Chapter 4. Twenty-three internal connections ran without TLS. Nobody could say who
-owned 30 % of the keys.
+41 of those relied only on provider-managed keys. Most of them belonged to the 42 legacy systems
+behind the exceptions of Chapter 4; the other legacy instances held no Restricted data. Twenty-three
+internal connections ran without TLS. Nobody could say who owned 30 % of the keys.
 
 **Step 2 — The standard.** The team wrote a standard of one page of rules and one table per class.
 The baseline of Section 12.1 became its core. Data owners own keys, and the platform team holds

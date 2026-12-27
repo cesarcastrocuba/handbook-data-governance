@@ -222,9 +222,8 @@ Its loyalty programme has about 4.6 million members.
 shares and drives 0.3, and about 310 database instances on nine engines 0.2. The storage bill is
 about 1.9 million euros a year.
 - It has a chief data officer and a data governance office of five people. A data platform team of
-14 and about 30 engineers in the business domains build on it. Its data platform budget is about
-  4.2 million
-euros a year.
+14 and about 30 engineers in the business domains build on it.
+Its data platform budget is about 4.2 million euros a year.
 - At the beginning of this book, 60 data sets are called critical, but few have a named owner. File
 shares hold about 12 million files, and nobody can say which of them hold personal data.
 

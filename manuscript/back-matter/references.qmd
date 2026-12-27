@@ -12,7 +12,7 @@ of market examples, which are examples and not recommendations.
 - DalleMule, L. and Davenport, T. H. "What's Your Data Strategy?". *Harvard Business Review*, May–June 2017.
 - DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*, 2nd ed., revised. Technics Publications, 2024.
 - Dehghani, Z. *Data Mesh: Delivering Data-Driven Value at Scale*. O'Reilly Media, 2022.
-- EDM Council. *Data Management Capability Assessment Model (DCAM)*, version 2.2. EDM Council.
+- EDM Council. *Data Management Capability Assessment Model (DCAM)*, version 3. EDM Council.
 - ISO 15489-1:2016. *Information and documentation — Records management — Part 1: Concepts and principles*. ISO, 2016.
 - ISO/IEC 27001:2022. *Information security, cybersecurity and privacy protection — Information security management systems — Requirements*. ISO, 2022.
 - ISO/IEC 27002:2022. *Information security, cybersecurity and privacy protection — Information security controls*. ISO, 2022.

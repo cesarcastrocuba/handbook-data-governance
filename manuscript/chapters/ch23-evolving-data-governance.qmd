@@ -790,7 +790,7 @@ which the wrong data can enter an extract, not only the obvious identifiers.
 
 ## 23.8 Further Reading
 
-- EDM Council. *Data Management Capability Assessment Model (DCAM)*, version 2.2. EDM Council.
+- EDM Council. *Data Management Capability Assessment Model (DCAM)*, version 3. EDM Council.
 - DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*, 2nd ed., revised. Technics
   Publications, 2024.
 - ISO 14721:2025. *Space data and information transfer systems — Open archival information system
