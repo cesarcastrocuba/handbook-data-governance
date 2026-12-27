@@ -17,6 +17,9 @@ skelton = "skelton"
 weill = "weill"
 aks = "aks"
 packt = "packt"
+technics = "technics"
+# Case name in CJEU C-184/20 OT.
+ot = "ot"
 
 [files]
 extend-exclude = ["*.lock", "*.svg", "*.json", "*.bundle", "*.dot"]

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ r [label="Residency:\nwhere data\nis stored"]; l [label="Localization:\ndata must stay\nin a country"]; s [class="focal", label="Sovereignty:\nwhose law and\ncontrol apply"]; o [label="Operational control:\nwho operates,\nsupports, holds keys"]; r -> l -> s; o -> s;
+}

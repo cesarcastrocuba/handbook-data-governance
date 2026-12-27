@@ -1,0 +1,183 @@
+# Appendix E — Pattern and Anti-Pattern Catalog
+
+This catalogue gathers the patterns that recur across the book and the anti-patterns of every
+section. A pattern is a solution that works in many settings. An anti-pattern is a common response
+that looks reasonable and makes things worse. Each anti-pattern names the section that explains it
+and the better course.
+
+## E.1 Patterns
+
+| Pattern | What it does | Sections |
+| :--- | :--- | :--- |
+| Owner in the business | Gives each critical data set an owner who controls the process that creates it | 3.2, 3.6 |
+| Decide once, reuse | Records definitions, classes and retention classes once and links to them | 4.3, 5.2, 16.2 |
+| Compliant path is the easy path | Turns rules into platform defaults: tags drive masking, expiry follows retention | 4.4, 12.1, 15.4 |
+| Catalog in the workflow | Starts access requests, publication and changes from the catalog | 5.5 |
+| Fix at the source | Corrects quality where data is created, not in reports | 7.4, 7.6 |
+| One identifier per entity | Links records across systems for service, analytics and privacy | 8.5, 10.4 |
+| Lineage as the deletion map | Follows lineage to every copy that deletion and retention must reach | 9.4, 16.5 |
+| Purpose before technique | Chooses de-identification by what the recipient needs | 11.2, 11.6 |
+| Big buckets | Groups record series into few retention classes that systems can apply | 16.2 |
+| Prove the restore | Treats a backup as real only when a restore test has passed | 17.4, 17.6 |
+| Cost shown to owners | Shows storage cost per domain so owners decide what to keep | 18.3 |
+| Index follows the source | Deletes index entries and embeddings when the source document goes | 19.3 |
+
+: Patterns of data governance
+
+## E.2 Anti-Patterns in Part I — Strategy and Operating Model
+
+| Anti-pattern | Better course | Section |
+| :--- | :--- | :--- |
+| Starting with a governance structure instead of a governance problem | Build only the structure needed to decide them. | 1.1 |
+| Collecting data because it might be valuable one day | Collect for a stated purpose, and delete when the purpose ends. | 1.2 |
+| Letting the governance office do the data work | Keep governance small: it decides, coordinates and checks, and domain teams do the work. | 1.3 |
+| Writing principles nobody can test | Write each principle so that a reviewer can say whether a design follows it, and record its implications. | 1.4 |
+| Assessing for months before acting | Assess for a few weeks, fix the most painful decisions and reassess after a year. | 1.5 |
+| Writing a technology plan and calling it a data strategy | Start from business outcomes and questions, and derive the technology from them. | 2.1 |
+| Counting value twice | Assign shared benefits once, and record which use case owns each measure. | 2.2 |
+| Selling data before governing it | Decide the ambition and red lines for monetization in the strategy, and route every deal through the same review. | 2.3 |
+| Approving data platforms without products | Fund platforms in increments, each tied to products that will use the next increment. | 2.4 |
+| Making a roadmap of platforms | Put use cases and outcomes on the roadmap, and show the platforms underneath them. | 2.5 |
+| Creating a body for every topic | Keep one forum for enterprise decisions, councils in domains and short-lived working groups. | 3.1 |
+| Making IT the owner of data | Business owners decide; IT runs the systems as custodian. | 3.2 |
+| Declaring a data mesh before domains can own data | Federate when domains have the people and the platform to carry the work. | 3.3 |
+| Escalating everything to the top | Push decisions down with clear rules, and escalate only disputes and high-risk exceptions. | 3.4 |
+| Appointing stewards without time | Agree the time with the manager and put it in objectives before appointing. | 3.5 |
+| Putting everything in the policy | Keep the policy short and stable, and move detail into standards and guidelines. | 4.1 |
+| Copying a policy template from another enterprise | Use templates for structure, but write requirements for your own roles, data and controls. | 4.2 |
+| Writing standards for tools instead of outcomes | State the outcome, such as "every published table has an owner and description in the enterprise catalog", and name the tool in a guideline. | 4.3 |
+| Automating a rule nobody understands | Explain the rule and its values before enforcing it, and check the quality of what the rule accepts. | 4.4 |
+| Approving exceptions without end dates | Give every exception a date, and review it. | 4.5 |
+
+: Anti-patterns in Part I
+
+## E.3 Anti-Patterns in Part II — Knowing the Data
+
+| Anti-pattern | Better course | Section |
+| :--- | :--- | :--- |
+| Inventorying everything at full depth before using the inventory | Inventory critical assets in depth, the rest at system level, and use the inventory from the first month. | 5.1 |
+| Building a dictionary instead of a glossary | Start from the business terms people argue about, and link them to columns afterwards. | 5.2 |
+| Expecting people to type metadata that machines can collect | Harvest technical and operational metadata automatically, and spend human time on meaning and rules. | 5.3 |
+| Buying a catalog to start governance | Name owners and agree on key terms first, then use the catalog to scale them. | 5.4 |
+| Measuring the catalog by the number of assets loaded | Measure findability and use, and prune assets that nobody needs. | 5.5 |
+| Designing a scheme with too many classes | Keep four levels, and use tags for legal and regulatory attributes. | 6.1 |
+| Assuming pseudonymized data is not personal data | Pseudonymized data is personal data for anyone who can re-identify it; only properly anonymized data is not (Chapter 11). | 6.2 |
+| Trusting a vendor's accuracy figures | Test every classifier on a sample of your own data before relying on it. | 6.3 |
+| Writing handling rules that the platform cannot enforce | Check what platforms can enforce before writing rules, and plan changes where they cannot. | 6.4 |
+| Pointing an assistant at shared drives before cleaning them | Classify, fix permissions and exclude restricted collections before indexing. | 6.5 |
+| Measuring every dimension for every data set | Choose the two to four dimensions that matter for each important use. | 7.1 |
+| Setting thresholds of 100 percent for everything | Set thresholds that reflect what each use needs, and tighten them as quality improves. | 7.2 |
+| Reporting averages that hide failures | Report critical elements individually and let any failing one turn the summary red. | 7.3 |
+| Building a cleaning team instead of fixing causes | Fix data where it enters, and use downstream correction only as a bridge. | 7.4 |
+| Promising service levels without monitoring them | Promise only what is measured, and publish the measurements. | 7.5 |
+| Starting master data management with technology | Agree definitions, owners and rules first, then choose the platform. | 8.1 |
+| Merging on a single shared identifier | Combine identifiers and review uncertain matches. | 8.2 |
+| Making the MDM hub a single point of failure | Design the hub for availability, with fallbacks, if operations depend on it. | 8.3 |
+| Letting every system define its own codes | Define enterprise code lists with owners, and require new systems to use or map to them. | 8.4 |
+| Using a natural identifier as the key | Use a meaningless enterprise identifier and keep e-mail as an attribute. | 8.5 |
+| Showing everyone the full technical graph | Offer business lineage for business readers and technical lineage for engineers, linked to each other. | 9.1 |
+| Assuming automated lineage is complete | Publish known gaps and curate the flows that tools cannot see. | 9.2 |
+| Losing the terms when data is copied | Record terms in the catalog and propagate them with lineage. | 9.3 |
+| Analysing only direct consumers | Follow lineage to the end and notify the owners of every affected asset. | 9.4 |
+| Keeping only the current lineage | Keep lineage history and versions of business rules for the audit period. | 9.5 |
+
+: Anti-patterns in Part II
+
+## E.4 Anti-Patterns in Part III — Privacy and Protection
+
+| Anti-pattern | Better course | Section |
+| :--- | :--- | :--- |
+| Treating consent as the default lawful basis | Choose the basis that fits the purpose, and keep consent for choices that are truly optional. | 10.1 |
+| Writing records for the regulator only | Link records to the catalog and use them in daily privacy work. | 10.2 |
+| Assessing after the contract is signed | Screen at project start, before suppliers are chosen. | 10.3 |
+| Sending everything found | Review exports before sending and remove data about others. | 10.4 |
+| Calling inferred data something else | Assess what data reveals, not what it is called. | 10.5 |
+| Calling hashed identifiers anonymous | Use keyed methods, treat the result as pseudonymized, and assess before calling anything anonymous. | 11.1 |
+| Masking the database and forgetting the files | Inventory every data type in the copy and de-identify all of them. | 11.2 |
+| Assessing data in isolation | Assess risk in the release context, including other data the recipient can access. | 11.3 |
+| Assuming synthetic means safe | Check privacy before release, especially for small source data sets. | 11.4 |
+| Trusting the label | Set and enforce output controls; do not rely on the product name. | 11.5 |
+| Writing protection rules per system | Write rules per class and require that every copy inherits them. | 12.1 |
+| Treating encryption at rest as the answer to every question | Access control, masking and monitoring protect the data in use. | 12.2 |
+| Letting the platform team own the keys | Record an owner for every key group, and require the owner's approval before any key is disabled or destroyed. | 12.3 |
+| Reviewing access with lists that nobody can read | Show the reviewer the data set, the class, the person, the path and the last use, and remove rights that are not confirmed. | 12.4 |
+| Turning on every monitoring rule on the first day | Start with a few rules for Restricted data, measure the share of true positives and add rules only when the team can respond to them. | 12.5 |
+| Equating a European region with sovereignty | Ask about operation, keys and legal reach as well as location. | 13.1 |
+| Signing standard clauses and filing them | Treat the clauses as the start of the work, not the end, and keep the assessment with the register entry. | 13.2 |
+| Sharing raw data because filtering is hard | Chapter 11 shows the retailer's basket data shared with a supplier in an anonymized form. | 13.3 |
+| Treating the Data Act as a law only for manufacturers | Map where the enterprise is a data holder, a user and a customer of data processing services. | 13.4 |
+| Accepting provider terms as final | Read the list, map the locations and negotiate before signing, when leverage is highest. | 13.5 |
+| Treating ethics as a soft topic for later | Ask the ethical questions at the idea stage, when saying no costs nothing. | 14.1 |
+| Assuming that data without protected attributes is neutral | Test outcomes across groups where possible, and look for proxies before the data is used to decide about people. | 14.2 |
+| Optimizing consent rates as a marketing metric | Watch consent rates as a signal of design quality, and investigate sudden rises as well as falls. | 14.3 |
+| Switching on monitoring features because the software has them | Treat every monitoring feature as a decision that needs a stated purpose and an assessment. | 14.4 |
+| Reviewing once and never again | Give each condition an owner and a check, and set a review date for uses that may drift. | 14.5 |
+
+: Anti-patterns in Part III
+
+## E.5 Anti-Patterns in Part IV — Lifecycle, Retention and Resilience
+
+| Anti-pattern | Better course | Section |
+| :--- | :--- | :--- |
+| Defining lifecycle stages without trigger events | Name the event that ends each stage, and make sure systems record it. | 15.1 |
+| Collecting data for future AI | Collect for stated purposes, and decide about training data when a real use appears (Chapter 19). | 15.2 |
+| Using backups as the archive | Archive the records that law requires, and let backups expire. | 15.3 |
+| Deleting from the system of record and calling it done | Use lineage to find every copy, and report deletion per target. | 15.4 |
+| Starting with file classification instead of ownership | Name an owner for each share or site first, so that every finding has somebody who can act. | 15.5 |
+| Applying the longest period everywhere "to be safe" | Keep the long period only for the records that need it, and minimize what is kept with them. | 16.1 |
+| Writing a schedule that no system can apply | Test the schedule by mapping real data sets before approval, and merge classes until mapping is quick. | 16.2 |
+| Holds that are never released | Give every hold an owner and a review date, and release it formally when the matter ends. | 16.3 |
+| Keeping backups for years as a substitute for archives | Keep the records that law requires in an archive, and keep backups short. | 16.4 |
+| Proving deletion with a policy document | Keep reports per run, test across copies and let owners attest with the evidence in hand. | 16.5 |
+| Setting recovery objectives per server instead of per data set | Set objectives for data sets, derived from the services that need them, and let the infrastructure follow. | 17.1 |
+| Trusting the provider to back up software-as-a-service data | Read the provider's responsibilities, and back up what the provider does not cover. | 17.2 |
+| Making backups immutable but leaving their keys mutable | Escrow keys for recovery copies separately, and test restores with escrowed keys only. | 17.3 |
+| Testing restores with the expert who built the system | Test with written procedures, escrowed keys and a different person. | 17.4 |
+| Planning to recover applications without their data | Name the data in every plan, with a degraded procedure for each data set. | 17.5 |
+| Counting only primary data | Report storage per data set with all its copies. | 18.1 |
+| Writing policy for the relational estate only | Ask the same five questions of every engine, and record each "no" as an exception. | 18.2 |
+| Moving everything old to the archive tier | Model transition and retrieval costs, and keep data that may be needed quickly on a cold tier, not in the archive. | 18.3 |
+| Charging storage back before attribution works | Start with showback, fix tagging and move to chargeback when attribution is trusted. | 18.4 |
+| Treating sustainability as a reporting task only | Use the footprint as one more reason in retention, tiering and duplication decisions, and show its trend next to cost. | 18.5 |
+| Consolidating platforms without cleaning the data | Apply lifecycle rules during migration: move what is needed, archive what must be kept and delete the rest. | 18.6 |
+| Assuming that internal data is free to use for AI | Check purpose, basis and contracts first, and prefer grounding on curated content to training on raw records. | 19.1 |
+| Indexing a drive because the assistant respects permissions | Fix permissions before indexing. | 19.2 |
+| Keeping old indexes after a model change | Give each index version a retention, and delete old versions once rollback is no longer needed. | 19.3 |
+| Documenting the model and not the data | Document collections, sources and evaluation sets with the same care as the model. | 19.4 |
+| Leaving AI data duties to the AI team | Make data owners co-owners of the data duties of each AI system that uses their data. | 19.5 |
+
+: Anti-patterns in Part IV
+
+## E.6 Anti-Patterns in Part V — Regulation, Assurance and Evolution
+
+| Anti-pattern | Better course | Section |
+| :--- | :--- | :--- |
+| Treating each country's privacy law as a separate programme | Build one programme on common principles, and add national rules only where they differ. | 20.1 |
+| Reading each new law as a new project | Map new duties to existing duty types and extend the existing control. | 20.2 |
+| Assuming sector rules do not apply to a retailer | Map sector rules to activities, not to the industry label. | 20.3 |
+| Running separate incident processes for privacy and security | Run one process that asks every legal question at triage. | 20.4 |
+| Tracking laws without linking them to data | Link every obligation to data sets, controls and owners in one register. | 20.5 |
+| Keeping a data risk register owned by IT | Give each risk a business owner, and include integrity, compliance and ethical risks. | 21.1 |
+| Testing that the control document exists | Test operation with evidence of what happened, not design alone. | 21.2 |
+| Claiming more than the certificate covers | State scope precisely whenever a certification is mentioned. | 21.3 |
+| Waiting for complete facts before notifying | Notify in phases: what is known within 72 hours, and updates as facts arrive. | 21.4 |
+| Reporting activity instead of risk | Report risks against appetite, trends in tolerance measures, incidents and decisions needed. | 21.5 |
+| Reporting activity as success | Report outcomes first, and keep activity counts as context. | 22.1 |
+| Measuring what the tool can count rather than what matters | Measure critical elements against their business effect, not totals. | 22.2 |
+| Claiming the whole benefit of a use case for governance | Agree the attribution method before the result is known. | 22.3 |
+| Building the dashboard before agreeing the definitions | Agree definitions, sources and owners first, and build the dashboard on them. | 22.4 |
+| Changing the model at each assessment | Keep the model and the evidence rules stable, and change them only with a bridge between old and new scores. | 22.5 |
+| Delegating before domains are ready | Delegate step by step, against criteria, and withdraw when criteria fail. | 23.1 |
+| Letting suggestions become decisions | Keep confirmation by owners, and measure the precision of suggestions. | 23.2 |
+| Moving everything in a migration to meet the date | Decide migrate, archive or delete per data set before the move. | 23.3 |
+| Keeping the old system running "just in case" | Archive the records in a readable format, test retrieval, and switch off. | 23.4 |
+| Building for a law that is still a proposal | Prepare options for pending changes, but implement the law in force. | 23.5 |
+
+: Anti-patterns in Part V
+
+## E.7 Using the Catalogue in Practice
+
+Read one part per governance forum meeting and ask which anti-patterns the enterprise shows today.
+Most organizations recognize several at once, and they reinforce each other: a policy library with
+no controls, owners by org chart and keep-everything usually appear together. Pick one, name an owner
+for the better course, and review it after a quarter.

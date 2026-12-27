@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [label="Request with\npurpose"]; a [class="focal", label="Owner approves\nby policy"]; g [label="Granted through\nroles or attributes"]; v [label="Periodic review\nand recertification"]; x [label="Removed on\nmove or exit"]; r -> a -> g -> v -> x; v -> g [style=dashed, label="kept"];
+}

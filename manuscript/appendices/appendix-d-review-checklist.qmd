@@ -1,0 +1,263 @@
+# Appendix D — Data Governance Review Checklist
+
+This checklist gathers the review questions of every chapter. Use it to review one data set, one
+project or the whole practice. A "no" is not a failure: it is a question for the owner, with a
+decision to record. The section numbers point to the chapter that explains what a good answer looks
+like.
+
+**Depth of review.** For a team's working table, the questions of Chapters 5, 6 and 16 are enough:
+is it in the catalog, is it classified, and does it have a retention class? For a critical data set,
+add Chapters 3, 7, 9, 12 and 17. For a project that uses personal data, add Chapters 10, 11, 13 and 14.
+For data used by AI, add Chapter 19. For the whole practice, go through every part once a year.
+
+## D.1 Part I — Strategy and Operating Model
+
+**Chapter 1 — Data Governance Foundations.**
+
+- [ ] Is there a list of decisions about data that cause pain today, with costs?
+- [ ] Does every critical data set have exactly one named owner from the business?
+- [ ] Are governance, data management and architecture roles kept apart?
+- [ ] Are the principles short, testable and used in reviews?
+- [ ] Has the current state been assessed in weeks, not months?
+- [ ] Does the minimum viable governance cover owners, policy, classification, glossary, retention and issues?
+- [ ] Are progress measures about outcomes rather than activities?
+
+**Chapter 2 — Data Strategy and Value.**
+
+- [ ] Is the data strategy derived from business outcomes and strategic data questions?
+- [ ] Is the balance between defence and offence chosen explicitly?
+- [ ] Does every funded use case have a value hypothesis with a measure and a baseline?
+- [ ] Are foundations funded through or alongside the use cases that need them?
+- [ ] Are the ambition and red lines for sharing and monetization decided?
+- [ ] Is there a *Not now* list, and is it respected?
+- [ ] Is the portfolio reviewed regularly, and are failed initiatives stopped and their data deleted?
+
+**Chapter 3 — Operating Model, Roles and Stewardship.**
+
+- [ ] Is there one enterprise forum, with domain councils and time-limited working groups?
+- [ ] Does every critical data set have a business owner, a steward and a custodian?
+- [ ] Do owners have authority over the processes that create their data?
+- [ ] Is the operating model chosen for the enterprise's maturity, with a plan to evolve it?
+- [ ] Is there a decision rights matrix and an escalation path with time limits?
+- [ ] Is there a tie-breaking rule for shared data?
+- [ ] Do stewards have agreed time, training and objectives?
+
+**Chapter 4 — Policies, Standards and Controls.**
+
+- [ ] Is there one short data policy approved at executive level?
+- [ ] Are standards written as numbered, testable requirements with named roles?
+- [ ] Do standards reference external frameworks instead of restating them?
+- [ ] Is every requirement linked to a control and to evidence?
+- [ ] Are rules that can be coded enforced in the platform, after a warning period?
+- [ ] Is there a fast exception process with risk-based levels and expiry dates?
+- [ ] Are exception patterns used to improve rules?
+
+## D.2 Part II — Knowing the Data
+
+**Chapter 5 — Inventory, Catalog and Metadata.**
+
+- [ ] Is there an inventory of data assets, deep for critical assets and broad for the rest?
+- [ ] Are shadow and orphaned data found by scans and given owners or deleted?
+- [ ] Does the glossary define the disputed terms with owners and a workflow?
+- [ ] Are critical data elements listed and linked to columns?
+- [ ] Is technical and operational metadata harvested automatically?
+- [ ] Is the catalog the path for access requests and publication?
+- [ ] Are catalog adoption and metadata freshness measured?
+
+**Chapter 6 — Classification and Sensitivity.**
+
+- [ ] Does the enterprise use one scheme with four or so classes and separate legal tags?
+- [ ] Are minimum classes set for personal, special category, card and confidential business data?
+- [ ] Are classifiers tested on the enterprise's own data, with thresholds for automatic labels?
+- [ ] Does every class have handling rules for access, storage, sharing, test use and AI?
+- [ ] Are controls driven by labels in data platforms and document tools?
+- [ ] Are unstructured collections classified by default and scanned for hot spots?
+- [ ] Is every collection classified and cleaned before it is indexed for search or AI?
+
+**Chapter 7 — Data Quality Management.**
+
+- [ ] Is quality defined per use, with two to four relevant dimensions?
+- [ ] Are rules and thresholds written for critical data elements and agreed with consumers?
+- [ ] Are business rules part of the quality rules, not only technical checks?
+- [ ] Is quality measured continuously and shown with the data in the catalog?
+- [ ] Are issues registered, costed and traced to root causes?
+- [ ] Are fixes made at the source, with downstream correction only as a bridge?
+- [ ] Do important data sets have quality service levels that are monitored?
+
+**Chapter 8 — Master and Reference Data.**
+
+- [ ] Does each master data domain have an owner, definitions and quality rules?
+- [ ] Are matching rules measured for false and missed matches, with stewardship of uncertain pairs?
+- [ ] Are survivorship rules defined per attribute and approved by the owner?
+- [ ] Is the implementation style chosen per domain?
+- [ ] Is field-level ownership defined for authored master data?
+- [ ] Are external code lists adopted and internal lists owned and kept short?
+- [ ] Are enterprise identifiers meaningless, persistent and never reused?
+
+**Chapter 9 — Lineage, Provenance and Traceability.**
+
+- [ ] Do critical data elements have end-to-end business lineage, verified by stewards?
+- [ ] Do pipelines emit runtime lineage, preferably in an open format?
+- [ ] Are known gaps in automated lineage listed and owned?
+- [ ] Are provenance and terms of external data recorded and visible to users?
+- [ ] Is impact analysis done before changes to critical data?
+- [ ] Does lineage reach every copy that deletion and retention must cover?
+- [ ] Is lineage history kept for the audit period?
+
+## D.3 Part III — Privacy and Protection
+
+**Chapter 10 — Privacy Governance.**
+
+- [ ] Does each processing activity have a purpose, a lawful basis and an owner?
+- [ ] Are records of processing linked to the catalog and reviewed on triggers?
+- [ ] Are processors and transfers documented, with contracts in place?
+- [ ] Are projects screened for privacy risk at the start?
+- [ ] Can requests be received through any channel and verified proportionately?
+- [ ] Can the enterprise find a person's data in every system and copy?
+- [ ] Are inferences of sensitive traits governed by an explicit rule?
+
+**Chapter 11 — De-identification and Obfuscation.**
+
+- [ ] Is pseudonymized data treated as personal data inside the enterprise, with keys held separately?
+- [ ] Are claims of anonymity backed by a documented risk assessment?
+- [ ] Is the technique chosen by purpose and recipient?
+- [ ] Is production personal data kept out of development and test?
+- [ ] Are external releases approved through a release review?
+- [ ] Are synthetic data sets checked for utility and privacy, and labelled?
+- [ ] Are clean room parameters set, enforced and reviewed?
+
+**Chapter 12 — Protection and Encryption Policy.**
+
+- [ ] Does each class have a baseline of protection controls, applied to every copy?
+- [ ] Do derived data sets inherit the highest class of their inputs until an owner reclassifies them?
+- [ ] Does the encryption policy cover data at rest, in transit and, where justified, in use?
+- [ ] Have data sets with confidentiality needs beyond 2035 been named for post-quantum migration?
+- [ ] Does every key group have a data owner and a custodian?
+- [ ] Are keys for backups escrowed, and has a restore used only escrowed keys?
+- [ ] Are access rights reviewed by owners, with removal by default, for people and for service accounts?
+- [ ] Is monitoring sized to what the organization can respond to?
+
+**Chapter 13 — Sovereignty, Transfers and Sharing.**
+
+- [ ] Is residency recorded for each critical data set, including backups, logs and support access?
+- [ ] Are sovereignty levels defined and mapped to data sets and approved offerings?
+- [ ] Does every international transfer have a mechanism, an assessment and a register entry?
+- [ ] Are supplementary measures chosen by what the importer actually needs to see?
+- [ ] Does every external data exchange have an agreement with purpose, duration and deletion terms?
+- [ ] Has the enterprise mapped its roles under the Data Act: data holder, user and cloud customer?
+- [ ] Are processor and sub-processor changes reviewed against the transfer register?
+- [ ] Is there a tested exit plan for the data of each critical cloud service?
+
+**Chapter 14 — Data Ethics and Responsible Use.**
+
+- [ ] Are there written data ethics principles that name practices the enterprise will not use?
+- [ ] Is the "no surprises" test applied to new uses of personal data?
+- [ ] Are data sets used for decisions about people checked for representativeness and proxies?
+- [ ] Are fairness requirements stated and tested where outcomes affect groups?
+- [ ] Do consent designs offer equal choices without dark patterns, and do withdrawals reach every system?
+- [ ] Are monitoring features and location tracking treated as decisions with a proportionality assessment?
+- [ ] Does the ethics review triage proposals and decide hard cases within a target time?
+- [ ] Are conditions of approvals recorded, owned and checked, including after vendor updates?
+
+## D.4 Part IV — Lifecycle, Retention and Resilience
+
+**Chapter 15 — Data Lifecycle Management.**
+
+- [ ] Does every critical data set have lifecycle metadata: purpose, retention class, trigger event and stage?
+- [ ] Do systems record the events that end each lifecycle stage?
+- [ ] Is new collection reviewed for purpose, necessity and retention before it is built?
+- [ ] Are archives kept in readable formats, with context, access rules and disposal rules?
+- [ ] Are backups kept separate from archives, with short expiry?
+- [ ] Is deletion defensible: scheduled, consistent, checked against legal holds and reported?
+- [ ] Does deletion reach every copy, including indexes, exports and derived data?
+- [ ] Does every file share and site have an owner and a default retention?
+
+**Chapter 16 — Retention Schedules and Legal Hold.**
+
+- [ ] Is every retention period backed by a cited requirement, with minimums and maximums?
+- [ ] Does the schedule have few enough classes that a steward can map a data set in minutes?
+- [ ] Do systems record the trigger events that start each retention clock?
+- [ ] Is there a rule per class for erasure requests: delete, restrict or keep minimized?
+- [ ] Is there a legal hold register that every disposal job queries?
+- [ ] Are holds reviewed and formally released?
+- [ ] Do backups, logs, indexes and derived data follow the schedule?
+- [ ] Is deletion proved by reports, tests across copies and owner attestation?
+
+**Chapter 17 — Backup, Recovery and Continuity Policy.**
+
+- [ ] Does every critical data set have recovery objectives set by its owner and recorded in the catalog?
+- [ ] Do recovery objectives fit inside the tolerances of the services that depend on the data?
+- [ ] Does the backup policy follow 3-2-1-1-0, including software-as-a-service data?
+- [ ] Is at least one copy immutable and isolated, with keys escrowed separately?
+- [ ] Is the scope of the recovery vault decided by owners, with gaps visible and accepted?
+- [ ] Are restores tested by tier, with written procedures, escrowed keys and someone other than the builder?
+- [ ] Do continuity plans name the data each service needs and the degraded procedure without it?
+- [ ] Are recovery priorities and recovery point decisions agreed before a crisis?
+
+**Chapter 18 — Storage Strategy and Cost Governance.**
+
+- [ ] Is there a storage portfolio view with capacity, cost, location and owners per platform?
+- [ ] Are storage multipliers known for critical data sets, including copies in test?
+- [ ] Does a placement policy assign tiers by access, recovery tier, retention and classification?
+- [ ] Are transition and retrieval costs modelled before data moves to cold or archive tiers?
+- [ ] Does every domain see the storage cost of its data through tags and showback?
+- [ ] Are test environments supplied with masked or synthetic data instead of full copies?
+- [ ] Is the environmental footprint of storage measured and used in decisions?
+- [ ] Does every major storage platform have a tested exit plan?
+
+**Chapter 19 — Governing Data for AI.**
+
+- [ ] Is the right to use data decided per AI purpose, separately for training and grounding?
+- [ ] Are there AI use rules per class, including for sending data to external AI services?
+- [ ] Does every collection pass a readiness gate before an indexer reads it?
+- [ ] Does retrieval apply the source's permissions for each user, with permissions fixed first?
+- [ ] Are indexes and embeddings treated as copies with the class and retention of their sources?
+- [ ] Are deletions in sources reflected in indexes within a set and tested time?
+- [ ] Are prompts, answers and logs classified and given retention?
+- [ ] Are AI data duties mapped to controls with data owners as co-owners?
+
+## D.5 Part V — Regulation, Assurance and Evolution
+
+**Chapter 20 — The Regulatory Landscape for Data.**
+
+- [ ] Is there one register of data obligations across laws, countries and functions?
+- [ ] Is each obligation mapped to a duty type, a control, an owner and evidence?
+- [ ] Are controls designed per duty type, so that one control meets several laws?
+- [ ] Are pending changes listed separately, with a watch owner and expected dates?
+- [ ] Are sector rules mapped to the enterprise's activities, not to its industry label?
+- [ ] Does one incident process track every legal notification clock?
+- [ ] Is the scope of sector rules reduced where possible, for example by tokenization?
+- [ ] Are regulator contacts recorded and handled by known people?
+
+**Chapter 21 — Data Risk and Compliance Assurance.**
+
+- [ ] Is there one data risk register with business owners, linked to controls and obligations?
+- [ ] Has the board approved a data risk appetite with measurable tolerances?
+- [ ] Are controls tested for operation, not only for design, with continuous checks where possible?
+- [ ] Are the three lines clear, so that nobody audits their own controls?
+- [ ] Can evidence for any control be produced within a day?
+- [ ] Are certification scopes stated precisely wherever they are claimed?
+- [ ] Are breach roles, data maps, templates and clocks ready and rehearsed?
+- [ ] Does the board receive a one-page data risk report with decisions to make?
+
+**Chapter 22 — Measuring Governance and Value.**
+
+- [ ] Is there a short set of indicators, each with a formula, a source, an owner and a target?
+- [ ] Do outputs and outcomes carry more weight than activities in the report?
+- [ ] Are indicators collected from metadata and tools wherever possible?
+- [ ] Is each area metric owned by the person accountable for that area?
+- [ ] Does a value register record benefits with business owners, baselines and methods?
+- [ ] Is the full cost of governance known, including the time of owners and projects?
+- [ ] Is maturity re-assessed against the same model, with evidence and an independent sample?
+- [ ] Are next targets set per component, with some capabilities deliberately kept lower?
+
+**Chapter 23 — Evolving Data Governance.**
+
+- [ ] Are decision rights delegated to domains against criteria, with a path to more autonomy?
+- [ ] Are classification, retention and access built into the data platform as defaults?
+- [ ] Do AI suggestions for classes and descriptions require confirmation by owners?
+- [ ] Do agents that act on data have their own identities, limited rights and logs?
+- [ ] Does every merger, divestment and migration have a data plan with owners?
+- [ ] Are extracts for divestments checked against their rules before transfer?
+- [ ] Is each system retired with a readable archive, removed copies and a retirement record?
+- [ ] Is there a watch list of emerging directions with owners and rules for action?

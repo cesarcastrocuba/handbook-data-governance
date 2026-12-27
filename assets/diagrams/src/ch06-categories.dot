@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ d [class="focal", label="Data element"]; p [label="Personal data"]; s [label="Special category\npersonal data"]; c [label="Payment card data"]; t [label="Trade secrets and\ncontract data"]; d -> p; p -> s; d -> c; d -> t;
+}

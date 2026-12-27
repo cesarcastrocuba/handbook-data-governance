@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="Checks in pipelines\nand platforms"]; s [class="focal", label="Scores per rule,\nelement, data set"]; d [label="Dashboards for\nowners and stewards"]; g [label="Scores shown\nin the catalog"]; t [label="Trends and\nincidents"]; c -> s; s -> d; s -> g; s -> t;
+}

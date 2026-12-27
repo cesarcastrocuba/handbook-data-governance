@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="Central:\none data office\ndecides and does"]; f [class="focal", label="Federated:\ncentral rules,\ndomain decisions"]; p [label="Computational:\nrules as code\nin the platform"]; c -> f [label="as domains mature"]; f -> p [label="as platform matures"];
+}

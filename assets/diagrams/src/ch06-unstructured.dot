@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="Collections:\nshares, sites,\nmailboxes"]; o [label="Owner and\ndefault class"]; s [class="focal", label="Content scan:\nhot spots"]; a [label="Act: move,\nrestrict, delete"]; m [label="Monitor\nnew content"]; c -> o -> s -> a -> m;
+}

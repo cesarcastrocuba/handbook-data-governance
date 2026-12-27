@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ g [class="focal", label="Data governance:\ndecides and oversees"]; m [label="Data management:\nplans and runs"]; a [label="Data architecture:\ndesigns structures"]; s [label="Security, privacy,\nrecords management"]; g -> m; g -> a; g -> s; a -> m;
+}

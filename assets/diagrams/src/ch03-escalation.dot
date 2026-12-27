@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s [label="Steward:\nwithin rules"]; o [label="Data owner:\ndomain decisions"]; f [class="focal", label="Data governance forum:\ncross-domain"]; x [label="Executive committee:\nfinal tie-break"]; s -> o [label="exceeds rule"]; o -> f [label="crosses domains"]; f -> x [label="no agreement\nin 30 days"];
+}

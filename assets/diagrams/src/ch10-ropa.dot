@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [label="Processing activity:\npurpose, basis"]; d [label="Data categories\nand subjects"]; s [label="Systems and\nprocessors"]; r [label="Retention and\ntransfers"]; c [class="focal", label="Record of\nprocessing"]; p -> c; d -> c; s -> c; r -> c;
+}

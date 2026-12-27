@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ q [label="Quality:\nscores of critical\ndata elements"]; p [label="Privacy:\nrequest times,\nrecords current"]; r [label="Retention:\ndata beyond\nretention"]; s [label="Protection and\nrecovery: keys,\nrestore tests"]; e [class="focal", label="Enterprise\nindicators"]; q -> e; p -> e; r -> e; s -> e;
+}

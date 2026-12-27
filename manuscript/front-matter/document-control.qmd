@@ -1,0 +1,70 @@
+# Document Control {.unnumbered .unlisted}
+
+| Field | Value |
+| :--- | :--- |
+| Title | Data Governance Handbook |
+| Subtitle | Policy, Privacy and Lifecycle |
+| Author | Franz César Castro Cuba |
+| Approver and maintainer | Franz César Castro Cuba |
+| Version | 1.0.0 |
+| Status | Released |
+| Date | December 2026 |
+| Language | English |
+| License | Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) |
+| Scope | The Data Governance Lead Role, Chapters 1–23, Conclusions, Appendices A–H and References |
+| Companion works | The architecture, security and AI trilogies, and the sibling data books, *Data Architecture Handbook* and *Data Engineering Handbook*; all are cross-referenced rather than repeated |
+| Review cycle | At least every six months, and whenever a referenced law, standard or framework publishes a new version |
+
+: Document control
+
+#### Version History
+
+| Version | Date | Summary of changes |
+| :--- | :--- | :--- |
+| 1.0.0 | December 2026 | First edition: front matter, Chapters 1–23 in five parts, Conclusions, Appendices A–H and References, written to the standard handbook profile with the omnichannel retailer reference scenario |
+
+: Version history
+
+#### Maintenance and Contributions
+
+The handbook follows a single-maintainer model: the maintainer is the author and final approver of
+all changes. Substantive changes, including the maintainer's own, also require an independent review
+record before approval. The reviewer must not be the author.
+
+- **Minor corrections**, such as typographical errors, broken references and formatting, are
+  integrated directly.
+- **Substantive changes** are published as proposals open for comments and are reviewed
+  independently before approval.
+- **Contributions** from architects and practitioners are welcome as proposals with a short
+  rationale and supporting sources. They are accepted under the same CC BY-SA 4.0 license.
+
+Each release is recorded in the version history. A minor version adds or corrects content without
+changing the structure. A major version changes the structure or the reference scenario.
+
+Statements that depend on a law, standard or framework name it, so that they can be rechecked when
+it changes. Data protection law, data sharing law and retention rules change often, and national
+rules add detail. The text reflects the state of December 2026, which includes:
+
+- Regulation (EU) 2016/679, the General Data Protection Regulation, and the Swiss Federal Act on
+  Data Protection in force since September 2023.
+- Regulation (EU) 2023/2854, the Data Act, applicable since September 2025, and Regulation (EU)
+  2022/868, the Data Governance Act.
+- Regulation (EU) 2024/1689, the AI Act, in the version in force in December 2026.
+- ISO 8000, ISO/IEC 27001:2022, ISO/IEC 27701 and ISO/IEC 20889:2018.
+- The DAMA-DMBOK body of knowledge, second edition, revised in 2024.
+
+Appendix G lists every standard, framework and regulation with the chapters that use it.
+
+#### License and Usage Notice
+
+© 2026 Franz César Castro Cuba. This work is licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0). It may be shared and adapted,
+including commercially, provided that appropriate credit is given and adaptations are distributed
+under the same license. License text: creativecommons.org/licenses/by-sa/4.0. Code samples and build
+scripts in the repository are licensed under the MIT License.
+
+This handbook is a professional reference. It is not legal, regulatory, audit or contractual advice.
+Numeric targets and examples are illustrative and describe a fictitious company. Standards,
+frameworks, bodies of knowledge and product names cited are the property of their respective owners
+and appear only as labelled examples. ISO and IEC standards are the property of their publishers.
+DAMA and DMBOK are trademarks of DAMA International.

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [shape=diamond, label="Still within its\nretention class?"]; x [label="Disposal with hold\ncheck"]; d [shape=diamond, label="Recovery tier 1?"]; hot [label="Hot: stays on fast\nstorage whatever\nthe access"]; ac [shape=diamond, label="Last read? (for\nexample 30, 90 or\n365 days)"]; h [label="Hot"]; w [label="Warm"]; c [label="Cold"]; a [class="focal", label="Archive: retention\nonly, retrieval in\nhours"]; d -> hot [label="yes"]; d -> ac [label="no"]; ac -> h [label="within 30"]; ac -> w [label="within 90"]; ac -> c [label="within 365"]; ac -> a [label="older"]; r -> d [label="yes"]; r -> x [label="no"];
+}

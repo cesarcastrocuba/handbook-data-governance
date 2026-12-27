@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="Horizon\nscanning"]; a [label="Applicability\nassessment"]; i [class="focal", label="Impact on\ndata sets and\ncontrols"]; c [label="Control\nchanges with\nowners"]; e [label="Evidence\nupdated"]; s -> a -> i -> c -> e;
+}

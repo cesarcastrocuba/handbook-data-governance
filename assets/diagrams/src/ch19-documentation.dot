@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="Source and\nprovenance"]; d [class="focal", label="Data documentation:\npurpose, composition,\nrights, limits"]; m [label="Model or\nindex"]; e [label="Evidence for\nreview and audit"]; s -> d -> m; d -> e;
+}

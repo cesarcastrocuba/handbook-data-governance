@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [class="focal", label="Data policy:\nintent, scope,\naccountability"]; s [label="Standards:\nmeasurable\nrequirements"]; g [label="Guidelines:\nhow to comply"]; c [label="Controls:\nchecks and\nenforcement"]; e [label="Evidence"]; p -> s -> g; s -> c -> e;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [class="focal", label="Data policy"]; s1 [label="Classification\nand handling"]; s2 [label="Quality"]; s3 [label="Metadata\nand catalog"]; s4 [label="Retention\nand deletion"]; s5 [label="Access\nand sharing"]; s6 [label="Protection\nand encryption"]; s7 [label="Backup and\nrecovery"]; s8 [label="Data for AI"]; p -> s1; p -> s2; p -> s3; p -> s4; p -> s5; p -> s6; p -> s7; p -> s8;
+}

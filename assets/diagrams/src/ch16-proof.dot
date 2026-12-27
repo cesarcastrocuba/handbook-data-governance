@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ j [label="Disposal job\nreports"]; t [label="Tests across\ncopies"]; a [label="Owner\nattestation"]; p [class="focal", label="Evidence for\nauditors and\nregulators"]; j -> p; t -> p; a -> p;
+}

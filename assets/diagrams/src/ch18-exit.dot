@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ m [label="Many storage\nplatforms"]; c [class="focal", label="Consolidated\nportfolio"]; e [label="Exit plan per\nplatform: formats,\ntime, cost"]; m -> c [label="migrate, retire"]; c -> e;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="Acquisition:\ndata comes in"]; d [label="Divestment:\ndata goes out"]; m [label="Migration:\ndata moves\nbetween systems"]; g [class="focal", label="Data plan:\ninventory, legal basis,\nseparation, evidence"]; a -> g; d -> g; m -> g;
+}

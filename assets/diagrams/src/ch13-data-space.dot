@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p1 [label="Participant A:\ndata holder"]; p2 [label="Participant B:\ndata user"]; g [class="focal", label="Governance\nauthority:\nrules, identities"]; c1 [label="Connector A"]; c2 [label="Connector B"]; p1 -> c1; c1 -> c2 [label="usage policies"]; c2 -> p2; g -> c1 [style=dashed]; g -> c2 [style=dashed];
+}

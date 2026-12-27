@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="Signals:\nschemas, samples,\nlogs, lineage"]; m [label="Machines:\ndraft descriptions,\nsuggest classes,\ncheck rules"]; h [class="focal", label="People:\nconfirm, decide,\nown"]; r [label="Catalog and\npolicy engines"]; s -> m -> h -> r;
+}

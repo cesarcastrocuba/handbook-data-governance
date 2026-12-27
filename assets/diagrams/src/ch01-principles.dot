@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p1 [label="One accountable\nowner"]; p2 [label="Fit for purpose"]; p3 [label="Minimize and\nend with purpose"]; p4 [label="Protect by\nclassification"]; p5 [label="Automate checks"]; p6 [label="Transparent\nand traceable"]; c [class="focal", label="Decisions\nabout data"]; p1 -> c; p2 -> c; p3 -> c; p4 -> c; p5 -> c; p6 -> c;
+}

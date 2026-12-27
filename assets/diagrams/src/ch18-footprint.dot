@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ d [class="focal", label="Duplicate and\nunused copies"]; c [label="Cost"]; r [label="Breach and\ncompliance risk"]; e [label="Energy and\ncarbon"]; d -> c; d -> r; d -> e;
+}

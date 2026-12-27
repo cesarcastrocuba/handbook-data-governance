@@ -1,7 +1,42 @@
 # Reading order for the book. Every manuscript/*.qmd file must appear exactly once.
-front: []
+front:
+  - front-matter/document-control.qmd
+  - front-matter/introduction.qmd
+  - front-matter/data-governance-lead-role.qmd
 chapters:
-  - chapters/01-example.qmd
-back: []
-appendices: []
-references: []
+  - chapters/ch01-data-governance-foundations.qmd
+  - chapters/ch02-data-strategy-and-value.qmd
+  - chapters/ch03-operating-model-roles-and-stewardship.qmd
+  - chapters/ch04-policies-standards-and-controls.qmd
+  - chapters/ch05-inventory-catalog-and-metadata.qmd
+  - chapters/ch06-classification-and-sensitivity.qmd
+  - chapters/ch07-data-quality-management.qmd
+  - chapters/ch08-master-and-reference-data.qmd
+  - chapters/ch09-lineage-provenance-and-traceability.qmd
+  - chapters/ch10-privacy-governance.qmd
+  - chapters/ch11-de-identification-and-obfuscation.qmd
+  - chapters/ch12-protection-and-encryption-policy.qmd
+  - chapters/ch13-sovereignty-transfers-and-sharing.qmd
+  - chapters/ch14-data-ethics-and-responsible-use.qmd
+  - chapters/ch15-data-lifecycle-management.qmd
+  - chapters/ch16-retention-schedules-and-legal-hold.qmd
+  - chapters/ch17-backup-recovery-and-continuity-policy.qmd
+  - chapters/ch18-storage-strategy-and-cost-governance.qmd
+  - chapters/ch19-governing-data-for-ai.qmd
+  - chapters/ch20-the-regulatory-landscape-for-data.qmd
+  - chapters/ch21-data-risk-and-compliance-assurance.qmd
+  - chapters/ch22-measuring-governance-and-value.qmd
+  - chapters/ch23-evolving-data-governance.qmd
+back:
+  - back-matter/conclusions.qmd
+appendices:
+  - appendices/appendix-a-worked-data-governance-cases.qmd
+  - appendices/appendix-b-artifact-schemas.qmd
+  - appendices/appendix-c-reference-models-and-viewpoints.qmd
+  - appendices/appendix-d-review-checklist.qmd
+  - appendices/appendix-e-pattern-and-anti-pattern-catalog.qmd
+  - appendices/appendix-f-decision-catalog.qmd
+  - appendices/appendix-g-standards-frameworks-and-regulations.qmd
+  - appendices/appendix-h-glossary.qmd
+references:
+  - back-matter/references.qmd

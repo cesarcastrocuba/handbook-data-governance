@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="Data clean rooms"]; d [label="Differential\nprivacy"]; f [label="Federated\nlearning"]; h [label="Secure computation\nand homomorphic\nencryption"]; t [label="Trusted execution\nenvironments"]; p [class="focal", label="Analysis without\nexposing raw data"]; c -> p; d -> p; f -> p; h -> p; t -> p;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [label="Producer:\ndata owner"]; s [class="focal", label="Quality service level:\nthresholds, freshness,\nsupport"]; c [label="Consumers:\nreports, products,\nAI"]; m [label="Monitoring and\nbreach handling"]; p -> s -> c; s -> m;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="Proposed change\nto a source"]; d1 [label="Downstream\ntables"]; d2 [label="Reports and\ndata products"]; d3 [label="Models and\nassistants"]; o [class="focal", label="Owners notified\nbefore the change"]; c -> d1 -> d2; d1 -> d3; d2 -> o; d3 -> o;
+}

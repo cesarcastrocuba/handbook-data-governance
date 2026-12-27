@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="All employees:\ndata literacy,\nhandling rules"]; b [label="Data users:\nanalysis, quality,\nprivacy"]; c [class="focal", label="Stewards and owners:\ndefinitions, quality,\ndecisions"]; d [label="Specialists:\nengineering, privacy,\narchitecture"]; a -> b -> c -> d;
+}

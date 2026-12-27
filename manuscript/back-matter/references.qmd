@@ -1,0 +1,349 @@
+# References {.unnumbered}
+
+Sources are grouped by topic, in the order of the parts of the handbook. They are the works
+recommended in the Further Reading sections of the chapters. A source that serves several chapters
+is listed once, under the part in which it is first used. Laws, standards and frameworks are cited in
+the version that was current in December 2026. Online documentation is cited without a date when it
+is updated continuously. The last group lists the documentation of the products named in the tables
+of market examples, which are examples and not recommendations.
+
+## Strategy, Operating Model and Policy
+
+- DalleMule, L. and Davenport, T. H. "What's Your Data Strategy?". *Harvard Business Review*, May–June 2017.
+- DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*, 2nd ed., revised. Technics Publications, 2024.
+- Dehghani, Z. *Data Mesh: Delivering Data-Driven Value at Scale*. O'Reilly Media, 2022.
+- EDM Council. *Data Management Capability Assessment Model (DCAM)*, version 3. EDM Council.
+- ISO 15489-1:2016. *Information and documentation — Records management — Part 1: Concepts and principles*. ISO, 2016.
+- ISO/IEC 27001:2022. *Information security, cybersecurity and privacy protection — Information security management systems — Requirements*. ISO, 2022.
+- ISO/IEC 27002:2022. *Information security, cybersecurity and privacy protection — Information security controls*. ISO, 2022.
+- ISO/IEC 38505-1:2026. *Information technology — Governance of data — Part 1: Application of ISO/IEC 38500 to the governance of data*. ISO, 2026.
+- Ladley, J. *Data Governance: How to Design, Deploy, and Sustain an Effective Data Governance Program*, 2nd ed. Academic Press, 2019.
+- Laney, D. B. *Infonomics: How to Monetize, Manage, and Measure Information as an Asset for Competitive Advantage*. Routledge, 2018.
+- Marr, B. *Data Strategy: How to Profit from a World of Big Data, Analytics and Artificial Intelligence*, 2nd ed. Kogan Page, 2021.
+- Microsoft. *Microsoft Purview Documentation*. Microsoft Learn.
+- Morrow, J. *Be Data Literate: The Data Literacy Skills Everyone Needs to Succeed*. Kogan Page, 2021.
+- NIST SP 800-162. *Guide to Attribute Based Access Control (ABAC) Definition and Considerations*. National Institute of Standards and Technology, 2014, updated 2019.
+- Open Policy Agent. *Open Policy Agent Documentation*. Cloud Native Computing Foundation.
+- Plotkin, D. *Data Stewardship: An Actionable Guide to Effective Data Management and Data Governance*, 2nd ed. Academic Press, 2020.
+- Ray, J. *Policy as Code: Improving Cloud Native Security*. O'Reilly Media, 2024.
+- Regulation (EU) 2023/2854 of the European Parliament and of the Council on harmonised rules on fair access to and use of data (Data Act). *Official Journal of the European Union*, 2023.
+- Seiner, R. S. *Non-Invasive Data Governance: The Path of Least Resistance and Greatest Success*. Technics Publications, 2014.
+- Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast Flow*. IT Revolution, 2019.
+- Strengholt, P. *Data Management at Scale*, 2nd ed. O'Reilly Media, 2023.
+- Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning Platforms*. O'Reilly Media, 2024.
+- Unity Catalog. *Unity Catalog Documentation*. LF AI & Data Foundation.
+- Wixom, B. H., Beath, C. M. and Owens, L. *Data Is Everybody's Business: The Fundamentals of Data Monetization*. MIT Press, 2023.
+
+## Knowing the Data
+
+- Allen, M. and Cervo, D. *Multi-Domain Master Data Management: Advanced MDM and Data Governance in Practice*. Morgan Kaufmann, 2015.
+- Amazon Web Services. *Amazon Macie User Guide*.
+- Basel Committee on Banking Supervision. *Principles for Effective Risk Data Aggregation and Risk Reporting* (BCBS 239). Bank for International Settlements, 2013.
+- DataHub Project. *DataHub Documentation*. LF AI & Data Foundation.
+- Directive (EU) 2016/943 on the protection of undisclosed know-how and business information (trade secrets). *Official Journal of the European Union*, 2016.
+- European Union. Directive (EU) 2019/790 on copyright and related rights in the Digital Single Market. 2019.
+- European Union. Directive (EU) 2022/2464, Corporate Sustainability Reporting Directive. 2022.
+- Fellegi, I. P. and Sunter, A. B. "A Theory for Record Linkage". *Journal of the American Statistical Association*, 64(328), 1969.
+- Gebru, T. et al. "Datasheets for Datasets". *Communications of the ACM*, 64(12), 2021.
+- Google Cloud. *Knowledge Catalog Documentation* (formerly Dataplex Universal Catalog).
+- GS1. *GS1 General Specifications*. GS1.
+- ISO 17442-1:2020. *Financial services — Legal entity identifier (LEI) — Part 1: Assignment*. ISO, 2020.
+- ISO 3166-1:2020. *Codes for the representation of names of countries and their subdivisions — Part 1: Country code*. ISO, 2020.
+- ISO 4217:2015. *Codes for the representation of currencies*. ISO, 2015.
+- ISO 8000-8:2015. *Data quality — Part 8: Information and data quality: Concepts and measuring*. ISO, 2015.
+- ISO/IEC 11179-1:2023. *Information technology — Metadata registries (MDR) — Part 1: Framework*. ISO, 2023.
+- ISO/IEC 25012:2008. *Software engineering — Software product Quality Requirements and Evaluation (SQuaRE) — Data quality model*. ISO, 2008.
+- Loshin, D. *Master Data Management*. Morgan Kaufmann, 2009.
+- Loshin, D. *The Practitioner's Guide to Data Quality Improvement*. Morgan Kaufmann, 2010.
+- Microsoft. *Microsoft Purview Data Map Documentation*. Microsoft Learn.
+- Moses, B., Gavish, L. and Vorwerck, M. *Data Quality Fundamentals*. O'Reilly Media, 2022.
+- NIST SP 800-122. *Guide to Protecting the Confidentiality of Personally Identifiable Information (PII)*. National Institute of Standards and Technology, 2010.
+- NIST SP 800-60 Vol. 1 Rev. 1. *Guide for Mapping Types of Information and Information Systems to Security Categories*. National Institute of Standards and Technology, 2008.
+- Olesen-Bagneux, O. *The Enterprise Data Catalog: Improve Data Discovery, Ensure Data Governance, and Enable Innovation*. O'Reilly Media, 2023.
+- OpenLineage. *OpenLineage Specification*. LF AI and Data Foundation.
+- PCI Security Standards Council. *Payment Card Industry Data Security Standard*, version 4.0.1. PCI SSC, 2024.
+- Redman, T. C. *Getting in Front on Data: Who Does What*. Technics Publications, 2016.
+- Regulation (EU) 2016/679 (General Data Protection Regulation). *Official Journal of the European Union*, 2016.
+- W3C. *Data Catalog Vocabulary (DCAT) — Version 3*. W3C Recommendation, 2024.
+- W3C. *PROV-DM: The PROV Data Model*. W3C Recommendation, 2013.
+- Wang, R. Y. and Strong, D. M. "Beyond Accuracy: What Data Quality Means to Data Consumers". *Journal of Management Information Systems*, 12(4), 1996.
+
+## Privacy and Protection
+
+- Article 29 Data Protection Working Party. *Opinion 2/2017 on data processing at work* (WP 249). 2017.
+- Article 29 Working Party. *Guidelines on Data Protection Impact Assessment*. WP248 rev.01, 2017, endorsed by the EDPB.
+- Article 29 Working Party. *Opinion 05/2014 on Anonymisation Techniques*. WP216, 2014.
+- Cavoukian, A. *Privacy by Design: The 7 Foundational Principles*. Information and Privacy Commissioner of Ontario, 2009.
+- Central Digital and Data Office. *Data Ethics Framework*. UK Government, updated 2020.
+- Confidential Computing Consortium. *A Technical Analysis of Confidential Computing*. Linux Foundation, 2022.
+- Court of Justice of the European Union. Judgment of 1 August 2022, *OT v Vyriausioji tarnybinės etikos komisija*, C-184/20.
+- Court of Justice of the European Union. Judgment of 27 February 2025, *CK v Dun & Bradstreet Austria*, C-203/22.
+- Court of Justice of the European Union. Judgment of 4 September 2025, *EDPS v SRB*, C-413/23 P.
+- Dwork, C. and Roth, A. *The Algorithmic Foundations of Differential Privacy*. Now Publishers, 2014.
+- Eclipse Foundation. *Dataspace Protocol*. Eclipse Dataspace Working Group.
+- European Commission. *Implementing Decision (EU) 2021/914 on standard contractual clauses for the transfer of personal data to third countries*. 2021.
+- European Data Protection Board. *Guidelines 01/2022 on data subject rights — Right of access*. EDPB, 2023.
+- European Data Protection Board. *Guidelines 01/2025 on Pseudonymisation*. EDPB, 2025.
+- European Data Protection Board. *Guidelines 03/2022 on deceptive design patterns in social media platform interfaces*, version 2.0. 2023.
+- European Data Protection Board. *Guidelines 05/2020 on consent under Regulation 2016/679*, version 1.1. 2020.
+- European Data Protection Board. *Guidelines 05/2021 on the interplay between Article 3 and Chapter V of the GDPR*, version 2.0. 2023.
+- European Data Protection Board. *Guidelines 1/2024 on processing of personal data based on Article 6(1)(f) GDPR*. EDPB, 2024.
+- European Data Protection Board. *Recommendations 01/2020 on measures that supplement transfer tools*, version 2.0. 2021.
+- European Parliament and Council. *Directive (EU) 2024/2831 on improving working conditions in platform work*. Official Journal of the EU, 2024.
+- European Parliament and Council. *Regulation (EU) 2022/868 (Data Governance Act)*. Official Journal of the EU, 2022.
+- Information Commissioner's Office. *Age Appropriate Design Code*. ICO, 2020.
+- Information Commissioner's Office. *Anonymisation, pseudonymisation and privacy enhancing technologies guidance*. ICO.
+- International Data Spaces Association. *IDS Reference Architecture Model*, version 4. IDSA.
+- ISO/IEC 20889:2018. *Privacy enhancing data de-identification terminology and classification of techniques*. ISO, 2018.
+- ISO/IEC 5259-2:2024. *Artificial intelligence — Data quality for analytics and machine learning — Part 2: Data quality measures*. ISO, 2024.
+- Mehrabi, N. et al. "A Survey on Bias and Fairness in Machine Learning". *ACM Computing Surveys* 54(6), 2021.
+- Narayanan, A. and Shmatikov, V. "Robust De-anonymization of Large Sparse Datasets". *IEEE Symposium on Security and Privacy*, 2008.
+- National Institute of Standards and Technology. *Transition to Post-Quantum Cryptography Standards*. NIST IR 8547 (final), 2026.
+- NIST. *Guide to Attribute Based Access Control (ABAC) Definition and Considerations*. SP 800-162, 2014.
+- NIST. *Guide to Storage Encryption Technologies for End User Devices*. SP 800-111, 2007.
+- NIST. *Guideline for Using Cryptographic Standards in the Federal Government: Cryptographic Mechanisms*. SP 800-175B Rev. 1, 2020.
+- NIST. *Recommendation for Key Management: Part 1 — General*. SP 800-57 Part 1 Rev. 5, 2020.
+- NIST. *Recommendation for Key Management: Part 2 — Best Practices for Key Management Organizations*. SP 800-57 Part 2 Rev. 1, 2019.
+- OECD. *Recommendation of the Council concerning Guidelines Governing the Protection of Privacy and Transborder Flows of Personal Data*. OECD, 2013.
+- Open Data Institute. *Data Ethics Canvas*. ODI, 2021.
+- Sweeney, L. "k-Anonymity: A Model for Protecting Privacy". *International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems*, 10(5), 2002.
+- Swiss Confederation. Federal Act on Data Protection (FADP). 2020, in force 2023.
+
+## Lifecycle, Retention and Resilience
+
+- ARMA International. *Generally Accepted Recordkeeping Principles*. ARMA.
+- CISA and partners. *#StopRansomware Guide*. Cybersecurity and Infrastructure Security Agency, 2023.
+- DLM Forum. *MoReq2010: Modular Requirements for Records Systems*. DLM Forum Foundation, 2011.
+- EDRM. *Electronic Discovery Reference Model*. EDRM, Duke Law.
+- European Commission. *Delegated Regulation (EU) 2024/1364 on the first phase of the establishment of a common Union rating scheme for data centres*. 2024.
+- European Data Protection Board. *Opinion 28/2024 on certain data protection aspects related to the processing of personal data in the context of AI models*. 2024.
+- European Parliament and Council. *Directive (EU) 2019/790 on copyright and related rights in the Digital Single Market*, Article 4. Official Journal of the EU, 2019.
+- European Parliament and Council. *Directive (EU) 2023/1791 on energy efficiency*, Article 12. Official Journal of the EU, 2023.
+- European Parliament and Council. *Regulation (EU) 2022/2554 (Digital Operational Resilience Act)*, Article 12. Official Journal of the EU, 2022.
+- European Parliament and Council. *Regulation (EU) 2024/1689 (Artificial Intelligence Act)*, as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI). Official Journal of the EU, 2024 and 2026.
+- FinOps Foundation. *FinOps Framework*. Linux Foundation.
+- FinOps Foundation. *FinOps Open Cost and Usage Specification (FOCUS)*, version 1.3. Linux Foundation, 2025.
+- Franks, P. C. *Records and Information Management*, 3rd ed. ALA Neal-Schuman, 2025.
+- IEEE. *IEEE Standard for Sanitizing Storage*. IEEE 2883-2022, 2022.
+- ISO 14721:2025. *Space data and information transfer systems — Open archival information system (OAIS) — Reference model*. ISO, 2025.
+- ISO 19005-4:2020. *Document management — Electronic document file format for long-term preservation — Part 4: Use of ISO 32000-2 (PDF/A-4)*. ISO, 2020.
+- ISO 22301:2019. *Security and resilience — Business continuity management systems — Requirements*. ISO, 2019.
+- ISO/IEC 21031:2024. *Information technology — Software Carbon Intensity (SCI) specification*. ISO, 2024.
+- ISO/IEC 27031:2025. *Cybersecurity — Information and communication technology readiness for business continuity*. ISO, 2025.
+- ISO/IEC 27040:2024. *Information technology — Security techniques — Storage security*. ISO, 2024.
+- ISO/IEC 8183:2023. *Information technology — Artificial intelligence — Data life cycle framework*. ISO, 2023.
+- Longpre, S. et al. "Consent in Crisis: The Rapid Decline of the AI Data Commons". *NeurIPS Datasets and Benchmarks Track*, 2024.
+- MLCommons. *Croissant Format Specification*, version 1.0. 2024.
+- NIST. *Contingency Planning Guide for Federal Information Systems*. SP 800-34 Rev. 1, 2010.
+- NIST. *Data Integrity: Recovering from Ransomware and Other Destructive Events*. SP 1800-11, 2020.
+- NIST. *Guidelines for Media Sanitization*. SP 800-88 Rev. 2, 2025.
+- NIST. *Security Guidelines for Storage Infrastructure*. SP 800-209, 2020.
+- OWASP. *Top 10 for Large Language Model Applications*, 2025 edition. OWASP Foundation, 2024.
+- Pushkarna, M., Zaldivar, A. and Kjartansson, O. "Data Cards: Purposeful and Transparent Dataset Documentation for Responsible AI". *ACM FAccT*, 2022.
+- SNIA. *SNIA Dictionary*. Storage Networking Industry Association.
+- Storment, J. R. and Fuller, M. *Cloud FinOps*, 2nd ed. O'Reilly Media, 2023.
+- The Sedona Conference. "Commentary on Defensible Disposition". *The Sedona Conference Journal* 20, 2019.
+- The Sedona Conference. "Commentary on Legal Holds, Second Edition: The Trigger & The Process". *The Sedona Conference Journal* 20, 2019.
+- The Sedona Conference. "The Sedona Principles, Third Edition: Best Practices, Recommendations & Principles for Addressing Electronic Document Production". *The Sedona Conference Journal* 19, 2018.
+- United States Courts. *Federal Rules of Civil Procedure*, Rule 37(e). 2015 amendment.
+
+## Regulation, Assurance and Evolution
+
+- AICPA. *2017 Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality, and Privacy* (revised points of focus, 2022). AICPA.
+- COSO. *Internal Control — Integrated Framework*. Committee of Sponsoring Organizations of the Treadway Commission, 2013.
+- Council of the European Union. *Digital Omnibus: Council negotiating mandate*. Brussels, 21 October 2026.
+- European Commission. *Digital Omnibus: proposal for a regulation amending the GDPR, the Data Act and other acts*. COM(2025) 837, November 2025.
+- European Data Protection Board. *Guidelines 9/2022 on personal data breach notification under GDPR*, version 2.0. 2023.
+- European Parliament and Council. *Directive (EU) 2022/2555 (NIS2 Directive)*. Official Journal of the EU, 2022.
+- European Parliament and Council. *Directive (EU) 2026/470 (Omnibus I) amending the sustainability reporting and due diligence directives*. Official Journal of the EU, February 2026.
+- European Parliament and Council. *Regulation (EU) 2022/2065 (Digital Services Act)*. Official Journal of the EU, 2022.
+- European Parliament and Council. *Regulation (EU) 2023/1542 concerning batteries and waste batteries*. Official Journal of the EU, 2023.
+- European Parliament and Council. *Regulation (EU) 2024/2847 (Cyber Resilience Act)*. Official Journal of the EU, 2024.
+- European Parliament and Council. *Regulation (EU) 2025/327 on the European Health Data Space*. Official Journal of the EU, 2025.
+- Hubbard, D. W. *How to Measure Anything: Finding the Value of Intangibles in Business*, 3rd ed. Wiley, 2014.
+- ISO 31000:2018. *Risk management — Guidelines*. ISO, 2018.
+- ISO/IEC 27005:2022. *Information security, cybersecurity and privacy protection — Guidance on managing information security risks*. ISO, 2022.
+- ISO/IEC 27701:2025. *Information security, cybersecurity and privacy protection — Privacy information management systems — Requirements and guidance*. ISO, 2025.
+- The Institute of Internal Auditors. *Global Internal Audit Standards*. IIA, 2024.
+- The Institute of Internal Auditors. *The IIA's Three Lines Model: An Update of the Three Lines of Defense*. IIA, 2020.
+
+## Documentation for the Market Examples
+
+- Actian NoSQL. *Product documentation*.
+- Alation. *Alation Documentation*.
+- Amazon Aurora DSQL. *Product documentation*.
+- Amazon Bedrock Knowledge Bases. *Product documentation*.
+- Amazon DynamoDB. *Product documentation*.
+- Amazon EMR. *Product documentation*.
+- Amazon Kendra. *Product documentation*.
+- Amazon Macie. *Product documentation*.
+- Amazon Neptune. *Product documentation*.
+- Amazon S3 Glacier Deep Archive. *Product documentation*.
+- Amazon Web Services. *Amazon SageMaker Catalog Documentation*.
+- Apache Cassandra. *Product documentation*.
+- Apache Hudi. *Product documentation*.
+- Apache Iceberg. *Product documentation*.
+- Apache Software Foundation. *Apache Ranger Documentation*.
+- Apache Superset. *Product documentation*.
+- Apptio Cloudability (IBM). *Product documentation*.
+- Archer. *Product documentation*.
+- Archive360. *Product documentation*.
+- ARX. *ARX Data Anonymization Tool Documentation*.
+- Ataccama. *Ataccama ONE Documentation*.
+- Atlan. *Atlan Documentation*.
+- Autoclass. *Product documentation*.
+- AWS Backup. *Product documentation*.
+- AWS CloudHSM. *Product documentation*.
+- AWS Cost Explorer. *Product documentation*.
+- AWS European Sovereign Cloud. *Product documentation*.
+- AWS Key Management Service. *Product documentation*.
+- Azure AI Search. *Product documentation*.
+- Azure Backup. *Product documentation*.
+- Azure Blob Storage archive tier. *Product documentation*.
+- Azure Blob Storage Hot/Cool/Cold/Archive. *Product documentation*.
+- Azure Cosmos DB. *Product documentation*.
+- Azure Key Vault. *Product documentation*.
+- Azure Managed HSM. *Product documentation*.
+- Bacula. *Product documentation*.
+- BigID. *BigID Documentation*.
+- Blancco Drive Eraser. *Product documentation*.
+- Bleu. *Product documentation*.
+- Blob lifecycle management. *Product documentation*.
+- Ceph. *Product documentation*.
+- CISO Assistant. *Product documentation*.
+- Cloudera Data Platform. *Product documentation*.
+- CloudZero. *Product documentation*.
+- CockroachDB. *Product documentation*.
+- Cohesity (including NetBackup). *Product documentation*.
+- Collibra. *Collibra Documentation*.
+- Commvault. *Product documentation*.
+- Couchbase. *Product documentation*.
+- Cyera. *Product documentation*.
+- Databricks. *Unity Catalog Documentation*.
+- DataGrail. *DataGrail Documentation*.
+- DataHub. *DataHub Documentation*.
+- Delos Cloud. *Product documentation*.
+- Delta Lake. *Product documentation*.
+- Didomi. *Product documentation*.
+- Drata. *Product documentation*.
+- Eclipse Dataspace Components. *Product documentation*.
+- Elasticsearch. *Product documentation*.
+- Entrust KeyControl. *Product documentation*.
+- Eramba Community. *Product documentation*.
+- Ethyca. *Fides Documentation*.
+- Everlaw. *Product documentation*.
+- Exterro. *Product documentation*.
+- FAISS. *Product documentation*.
+- Flexera One. *Product documentation*.
+- Forcepoint. *Product documentation*.
+- Fortanix Data Security Manager. *Product documentation*.
+- Gimmal. *Product documentation*.
+- Glean. *Product documentation*.
+- Google Cloud Backup and DR Service. *Product documentation*.
+- Google Cloud Bigtable. *Product documentation*.
+- Google Cloud Billing reports. *Product documentation*.
+- Google Cloud Dataproc. *Product documentation*.
+- Google Cloud HSM. *Product documentation*.
+- Google Cloud Key Management Service. *Product documentation*.
+- Google Cloud Knowledge Catalog (formerly Dataplex Universal Catalog). *Product documentation*.
+- Google Cloud sovereign offerings. *Product documentation*.
+- Google Cloud Spanner. *Product documentation*.
+- Google Cloud Storage Archive class. *Product documentation*.
+- Google Cloud Storage Standard/Nearline/Coldline/Archive. *Product documentation*.
+- Google Cloud. *Sensitive Data Protection Documentation*.
+- Google Sensitive Data Protection. *Product documentation*.
+- Google Vault. *Product documentation*.
+- Great Expectations. *GX Documentation*.
+- HashiCorp Vault. *Product documentation*.
+- IBM. *IBM Manta Data Lineage Documentation*.
+- Immuta. *Immuta Documentation*.
+- Informatica (Salesforce). *Product documentation*.
+- Informatica. *Cloud Data Quality Documentation*.
+- Informatica. *Informatica MDM Documentation*.
+- InterSystems IRIS. *Product documentation*.
+- IONOS. *Product documentation*.
+- JanusGraph. *Product documentation*.
+- Klaro. *Product documentation*.
+- Looker. *Product documentation*.
+- LTO tape. *Product documentation*.
+- Marquez. *Marquez Documentation*.
+- Metabase. *Product documentation*.
+- MetricStream. *Product documentation*.
+- Microsoft 365 Copilot. *Product documentation*.
+- Microsoft Cost Management. *Product documentation*.
+- Microsoft Fabric. *Product documentation*.
+- Microsoft Power BI. *Product documentation*.
+- Microsoft Purview Data Lifecycle Management. *Product documentation*.
+- Microsoft Purview eDiscovery. *Product documentation*.
+- Microsoft Sovereign Cloud. *Product documentation*.
+- Microsoft. *Microsoft Purview Documentation*.
+- Microsoft. *Presidio Documentation*.
+- Milvus. *Product documentation*.
+- Mimecast. *Product documentation*.
+- MongoDB Atlas Vector Search. *Product documentation*.
+- MongoDB. *Product documentation*.
+- Monte Carlo. *Monte Carlo Documentation*.
+- MOSTLY AI. *MOSTLY AI Documentation*.
+- Neo4j. *Product documentation*.
+- Netskope. *Product documentation*.
+- Netwrix. *Product documentation*.
+- NotebookLM Enterprise. *Product documentation*.
+- nwipe. *Product documentation*.
+- ObjectDB. *Product documentation*.
+- OneTrust. *OneTrust Documentation*.
+- OpenBao. *Product documentation*.
+- OpenCost. *Product documentation*.
+- OpenMetadata. *OpenMetadata Documentation*.
+- OpenSearch. *Product documentation*.
+- OpenText Content Management. *Product documentation*.
+- OpenText InfoArchive. *Product documentation*.
+- Oracle AI Vector Search. *Product documentation*.
+- OVHcloud. *Product documentation*.
+- Perforce. *Delphix Documentation*.
+- pgvector. *Product documentation*.
+- Pinecone. *Product documentation*.
+- Profisee. *Profisee Documentation*.
+- Proofpoint Archive. *Product documentation*.
+- Qdrant. *Product documentation*.
+- Qlik Sense. *Product documentation*.
+- RAG Engine in Gemini Enterprise Agent Platform. *Product documentation*.
+- Redis. *Product documentation*.
+- Relativity. *Product documentation*.
+- Reltio. *Reltio Documentation*.
+- restic. *Product documentation*.
+- Reveal. *Product documentation*.
+- Rubrik. *Product documentation*.
+- S3 Glacier Instant Retrieval. *Product documentation*.
+- S3 Intelligent-Tiering. *Product documentation*.
+- S3 Standard-Infrequent Access. *Product documentation*.
+- S3 Standard. *Product documentation*.
+- S3NS. *Product documentation*.
+- Scaleway. *Product documentation*.
+- ScyllaDB. *Product documentation*.
+- Search in Gemini Enterprise Agent Platform (formerly Vertex AI Search). *Product documentation*.
+- Securiti. *Securiti Documentation*.
+- Semarchy. *Semarchy Documentation*.
+- ServiceNow Integrated Risk Management. *Product documentation*.
+- Smarsh. *Product documentation*.
+- Snowflake Horizon Catalog. *Product documentation*.
+- Soda. *Soda Documentation*.
+- STACKIT. *Product documentation*.
+- Stibo Systems. *STEP Documentation*.
+- Symantec (Broadcom). *Product documentation*.
+- Tableau. *Product documentation*.
+- Thales CipherTrust Manager. *Product documentation*.
+- TiDB. *Product documentation*.
+- TigerGraph. *Product documentation*.
+- Tonic.ai. *Tonic Documentation*.
+- TrustArc. *TrustArc Documentation*.
+- Usercentrics. *Product documentation*.
+- Valkey. *Product documentation*.
+- Vanta. *Product documentation*.
+- Varonis. *Varonis Documentation*.
+- Veeam. *Product documentation*.
+- Velero. *Product documentation*.
+- Vespa. *Product documentation*.
+- Weaviate. *Product documentation*.
+- WhiteCanyon WipeDrive. *Product documentation*.
+- YugabyteDB. *Product documentation*.
+- Zapproved. *Product documentation*.

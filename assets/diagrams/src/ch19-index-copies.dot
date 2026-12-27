@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ d [label="Source document:\nclass, owner,\nretention"]; p [label="Passages"]; e [label="Embeddings"]; c [label="Caches of\nanswers"]; r [class="focal", label="Same class,\nsame retention,\ndeleted with source"]; d -> p -> e; d -> c; p -> r; e -> r; c -> r;
+}

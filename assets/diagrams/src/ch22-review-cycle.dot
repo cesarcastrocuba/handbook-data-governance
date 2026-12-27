@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="Collect from\ncatalog, logs,\ntools"]; d [label="Dashboard\nper audience"]; r [class="focal", label="Review:\nforum, executives,\nboard"]; a [label="Actions with\nowners and dates"]; c -> d -> r -> a; a -> c [style=dashed, label="next cycle"];
+}

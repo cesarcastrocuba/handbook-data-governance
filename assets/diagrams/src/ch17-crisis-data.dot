@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [label="Pre-agreed\nrecovery priorities"]; c [class="focal", label="Crisis team:\nwhich data first,\nwhich recovery point"]; o [label="Data owners\nconfirm usability"]; n [label="Notification\nif data lost"]; p -> c; c -> o; c -> n;
+}

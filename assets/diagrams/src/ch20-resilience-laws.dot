@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ n [label="NIS2:\nrisk measures,\n24 h warning"]; d [label="DORA:\nbackups, restores,\nICT incidents"]; c [label="CRA:\nproduct security,\nvulnerability reports"]; o [class="focal", label="Data duties:\nbackup, recovery,\nnotification, evidence"]; n -> o; d -> o; c -> o;
+}

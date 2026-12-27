@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [label="Detection and\nawareness"]; t [label="Triage:\nwhat data,\nwhose, how much"]; a [class="focal", label="Risk assessment\nand notification\ndecision"]; n [label="Notify authority\nand people"]; l [label="Lessons and\ncontrol changes"]; d -> t -> a -> n -> l;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ f [label="File shares,\ndrives, sites"]; o [class="focal", label="Owner per\nshare or site"]; l [label="Labels and\nretention class"]; x [label="Default expiry\nwith owner review"]; f -> o -> l -> x;
+}

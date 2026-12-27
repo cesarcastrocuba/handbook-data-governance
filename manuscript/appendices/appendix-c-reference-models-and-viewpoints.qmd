@@ -1,0 +1,150 @@
+# Appendix C — Reference Models and Viewpoints
+
+This appendix collects the models that the chapters use, in compact form. They are starting points
+to be adapted, not standards to be adopted whole. Each model names the chapters that explain it.
+
+## C.1 A Minimal Metamodel for Data Governance
+
+The metamodel names the objects that governance records and the links between them. A catalog that
+stores these objects and links can answer most governance questions.
+
+| Object | Key attributes | Linked to |
+| :--- | :--- | :--- |
+| Data domain | Name, owner, business area | Data sets, glossary terms |
+| Data set | Name, description, class, retention class, recovery tier | Domain, systems, lineage, processing activities |
+| Critical data element | Name, quality rules, thresholds | Data set, glossary term |
+| Glossary term | Definition, calculation, status | Domain, critical data elements, reports |
+| System | Name, owner, location, provider | Data sets, processors |
+| Processing activity | Purpose, lawful basis, data subjects | Data sets, systems, retention class |
+| Retention class | Period, trigger, disposal action | Data sets, processing activities |
+| Recovery profile | Tier, objectives, last test | Data sets, business services |
+| Policy and standard | Rules, controls, owner | Controls, exceptions |
+| Control | Test, evidence, frequency | Policies, data sets, risks |
+| Exception | Rule, expiry, approver | Policy, data set |
+| Risk | Description, rating, owner | Controls, data sets |
+| Sharing agreement | Parties, purpose, terms | Data sets, processing activities |
+
+: Objects of a minimal data governance metamodel
+
+The rule of the metamodel is simple: every governed data set links to a domain, an owner, a class, a
+retention class and, if it matters for operations, a recovery profile. Everything else hangs from
+these links (Chapters 3, 5, 6, 16 and 17).
+
+## C.2 The Data Governance Capability Map
+
+The map groups the capabilities that the book covers. It helps to assess maturity (Section 1.5) and
+to plan the roadmap (Section 2.5).
+
+| Area | Capabilities | Chapters |
+| :--- | :--- | :--- |
+| Direction | Data strategy, value management, investment portfolio | 1, 2, 22 |
+| Organization | Operating model, ownership and stewardship, decision rights, literacy | 3 |
+| Rules | Policies, standards, policy as code, exceptions | 4 |
+| Knowledge of data | Inventory, catalog, glossary, metadata, classification | 5, 6 |
+| Trust in data | Quality, master and reference data, lineage, provenance | 7, 8, 9 |
+| Lawful use | Privacy, rights, de-identification, sovereignty, sharing, ethics | 10, 11, 13, 14 |
+| Protection | Protection requirements, encryption and key policy, access governance | 12 |
+| Lifecycle | Lifecycle management, retention, legal hold, deletion | 15, 16 |
+| Resilience and cost | Backup and recovery policy, storage strategy and cost | 17, 18 |
+| Data for AI | Rights, documents, indexes, provenance for models | 19 |
+| Assurance | Regulatory mapping, risk, control testing, audits, breach readiness | 20, 21 |
+| Evolution | Measures, scaling, automation, mergers and divestments | 22, 23 |
+
+: The data governance capability map
+
+## C.3 The Data Lifecycle and Its Decision Points
+
+The lifecycle has six stages. At four points, governance takes a decision that the platform then
+enforces (Chapters 15 and 16).
+
+| Stage | Decision point | Decided by | Enforced by |
+| :--- | :--- | :--- | :--- |
+| Plan and collect | May we collect this, for this purpose? | Owner with privacy | Screening at project start |
+| Store and use | Which class, retention class and recovery tier? | Owner | Catalog entry and platform tags |
+| Share | May this leave the domain or the enterprise? | Owner with privacy and legal | Release review and agreements |
+| Archive | Is the data still needed for operations? | Owner | Tiering rules |
+| Dispose | Has retention ended, and is there no hold? | Records and legal rules | Expiry jobs and deletion reports |
+| Recover | Can it be brought back as promised? | Owner with infrastructure | Restore tests |
+
+: Lifecycle stages and decision points
+
+## C.4 Classes, Handling and Recovery
+
+The four classes of the book drive handling rules (Chapters 6 and 12). Recovery tiers are set
+separately by business impact (Chapter 17), because sensitivity and criticality are different
+properties.
+
+| Class | Examples | Minimum handling | Typical owners of keys |
+| :--- | :--- | :--- | :--- |
+| Public | Published prices, store addresses | Integrity protection | Not applicable |
+| Internal | Procedures, internal reports | Access by staff role, encryption at rest | Platform defaults |
+| Confidential | Customer data, contracts, sales detail | Need-to-know access, logging, masking in non-production | Data owner, platform custody |
+| Restricted | Special category data, payroll, secrets, bulk customer extracts | Named access, customer-managed keys, monitoring, no copies without approval | Data owner, escrowed keys |
+
+: Classes and minimum handling
+
+| Tier | Share of the 40 data sets | Examples | Recovery point and time for operational recovery |
+| :--- | :--- | :--- | :--- |
+| 1 | 6 | Orders, available stock, payments reconciliation, customer data product, product and price, payroll export | 5 minutes, 1 hour |
+| 2 | 12 | Supplier data, loyalty transactions | Set per data set in Chapter 17 |
+| 3 | 14 | Analytical marts | Set per data set in Chapter 17 |
+| 4 | 8 | Archives | Set per data set in Chapter 17 |
+
+: Recovery tiers at the retailer
+
+## C.5 Operating Model Options
+
+| Model | Decides centrally | Decides in domains | Fits when |
+| :--- | :--- | :--- | :--- |
+| Central | Definitions, quality, access, retention | Little | Small enterprise, one platform |
+| Federated | Policies, classes, retention schedule, shared tools | Definitions, quality thresholds, access | Several domains with capable owners |
+| Computational | Policies as code, platform defaults | Everything within the coded rules | Mature platform and domains |
+
+: Operating model options (Section 3.3)
+
+## C.6 The Bodies and Their Decisions
+
+| Body | Members | Decides | Meets |
+| :--- | :--- | :--- | :--- |
+| Executive committee | Executives | Strategy, budget, operating model, top risks | Quarterly on data |
+| Data governance forum | Domain owners, CDO, privacy, security, records, architecture | Policies, standards, disputes, exceptions above owner level | Monthly |
+| Domain data council | Domain owner, stewards, engineers | Definitions, quality thresholds, access within policy | Every two weeks |
+| Privacy review | Privacy office, owner, security | Impact assessments, releases, transfers | Weekly |
+| Audit committee | Board members | Assurance plan, inspection results, top data risks | Quarterly |
+
+: Bodies of data governance (Sections 3.1 and 3.4)
+
+## C.7 Viewpoints
+
+A viewpoint is a way of looking at the data estate for one kind of reader.
+
+| Viewpoint | Shows | Reader | Source |
+| :--- | :--- | :--- | :--- |
+| Ownership | Domains, data sets, owners and stewards | Executives, forum | Catalog |
+| Sensitivity | Data sets and files by class and personal data | Privacy, security | Classification and discovery |
+| Flow | Lineage from sources to reports and models | Owners, auditors | Lineage graph |
+| Lifecycle | Data by age, retention class and expiry | Records, legal | Catalog and storage reports |
+| Resilience | Data sets by tier, copies and last test | Infrastructure, continuity | Recovery profiles |
+| Cost | Storage by domain, tier and duplicate copies | Finance, domain heads | Showback |
+| Obligation | Laws, obligations and controls per data set | Compliance, audit | Obligations map |
+
+: Viewpoints on the data estate
+
+## C.8 Crosswalk to Published Frameworks
+
+| Book area | DAMA-DMBOK knowledge areas | Other references |
+| :--- | :--- | :--- |
+| Strategy and operating model | Data Governance | ISO/IEC 38505-1 governance of data |
+| Policies and controls | Data Governance; Data Security | ISO/IEC 27001 and 27002 |
+| Catalog and metadata | Metadata Management | W3C DCAT for catalog vocabularies |
+| Classification | Data Security | ISO/IEC 27002 control on classification |
+| Quality | Data Quality | ISO 8000; ISO/IEC 25012 |
+| Master and reference data | Reference and Master Data | GS1 standards; ISO 3166, ISO 4217 |
+| Lineage | Metadata Management | OpenLineage; W3C PROV |
+| Privacy and de-identification | Data Security | GDPR; ISO/IEC 27701; ISO/IEC 20889 |
+| Lifecycle and retention | Document and Content Management; Data Storage and Operations | ISO 15489 records management |
+| Backup and recovery | Data Storage and Operations | ISO 22301 business continuity |
+| Data for AI | Data Governance | AI Act; ISO/IEC 42001 |
+| Assurance and measures | Data Governance | Three Lines Model; COSO Internal Control |
+
+: Crosswalk to published frameworks

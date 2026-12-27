@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [class="focal", label="Data investment\nportfolio"]; u [label="Use cases\n(value)"]; f [label="Foundations\n(enablers)"]; c [label="Obligations\n(compliance)"]; r [label="Quarterly review:\nscale, adjust, stop"]; u -> p; f -> p; c -> p; p -> r;
+}

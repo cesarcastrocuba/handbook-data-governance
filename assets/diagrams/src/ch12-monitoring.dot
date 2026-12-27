@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ d [label="Discovery:\nwhere sensitive\ndata lives"]; a [label="Activity:\nwho reads\nand exports"]; l [label="Movement:\ncopies and\nexfiltration"]; m [class="focal", label="Alerts, owner\nreview, response"]; d -> m; a -> m; l -> m;
+}

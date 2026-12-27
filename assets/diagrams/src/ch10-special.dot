@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="Special category:\nhealth, beliefs,\nbiometrics..."]; c [label="Children's data"]; k [label="Criminal\noffence data"]; e [class="focal", label="Stronger basis,\nassessment and\ncontrols"]; s -> e; c -> e; k -> e;
+}

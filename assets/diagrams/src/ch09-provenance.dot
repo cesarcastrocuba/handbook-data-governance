@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="External source:\nsupplier, broker,\npublic, web"]; t [label="Terms: licence,\npurpose, retention"]; r [label="Provenance record"]; u [class="focal", label="Permitted uses\nchecked before use"]; s -> r; t -> r; r -> u;
+}

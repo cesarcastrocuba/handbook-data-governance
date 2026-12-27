@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [label="Parsing code\nand queries"]; r [label="Runtime events\nfrom pipelines"]; t [label="Tool metadata\nand connectors"]; m [label="Manual curation"]; g [class="focal", label="Lineage graph"]; p -> g; r -> g; t -> g; m -> g;
+}

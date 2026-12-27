@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; q [label="Decisions about data:\nmeaning, quality, access,\nretention, sharing"]; g [class="focal", label="Data governance:\nowners, rules,\nevidence"]; t [label="Trusted, lawful,\naffordable data"]; m [label="Data management:\ndaily work on data"]; q -> g; g -> m; m -> t; t -> q [style=dashed, label="new needs"];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [label="Public"]; i [label="Internal"]; c [label="Confidential"]; r [class="focal", label="Restricted"]; h [label="Handling rules:\naccess, encryption,\nsharing, retention"]; p -> i -> c -> r; r -> h; c -> h;
+}

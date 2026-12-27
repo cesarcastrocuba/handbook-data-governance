@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="System and\napplication inventory"]; b [label="Automated scans of\ndatabases and storage"]; c [label="Records of processing\n(privacy)"]; d [label="Interviews with\nowners and engineers"]; i [class="focal", label="Data inventory"]; a -> i; b -> i; c -> i; d -> i;
+}
