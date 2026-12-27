@@ -591,7 +591,7 @@ officer and the chief information security officer were asked to answer within s
 **Step 1 — Selecting data sets.** The governance office started from the six important business
 services and the 60 critical data sets. With the owners, it identified the 40 data sets that the
 important services, payroll and finance depended on. The other 20 were analytical or historical and
-were left at the default tier.
+stayed in tier 4, without a scheduled restore test.
 
 **Step 2 — Tiers and objectives.** Owners placed their data sets in four tiers after seeing cost
 estimates per tier. Six data sets went to tier 1: the order database, available stock, payments
@@ -601,7 +601,7 @@ policy. Every objective was recorded in the catalog.
 
 | Data set | Owner | Tier | Notes |
 | :--- | :--- | :--- | :--- |
-| Order database | Commerce director | 1 | Point-in-time recovery within 1 hour; full restore from backup within 4 hours as fallback |
+| Order database | Commerce director | 1 | Failover to a replica within 1 hour, losing at most 5 minutes; point-in-time restore from backup within 4 hours; cyber recovery within 24 hours |
 | Available stock | Supply chain director | 1 | Rebuilt from events and store systems; 60-second freshness after recovery |
 | Payments reconciliation | Finance director | 1 | Assigned to Finance by the executive committee (Section 3.6) |
 | Customer data product | Commerce director | 1 | Keys escrowed after the first vault exercise |

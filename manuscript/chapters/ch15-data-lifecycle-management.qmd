@@ -406,7 +406,9 @@ places.
 **What it includes.** Lineage that shows where data has flowed (Chapter 9). Deletion requests
 propagated to downstream systems, through events or scheduled jobs. Copies in search indexes and AI
 indexes removed (Chapter 19). Backups handled by expiry or crypto-shredding rather than editing
-(Chapter 12). Reports that confirm deletion in each target. Chapter 16 of the *Security Architecture
+(Chapter 12). Older snapshots of open table formats keep deleted rows until they expire and orphan
+files are removed. The erasure deadline must cover that expiry, such as 35 days, as a recorded
+decision. Reports that confirm deletion in each target. Chapter 16 of the *Security Architecture
 Handbook* ({SEC:16.4}) describes the retailer's deletion across 150 applications.
 
 **Why it is needed.** Copies of a deleted customer may remain in the lakehouse, the call centre tool

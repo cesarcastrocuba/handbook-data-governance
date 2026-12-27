@@ -124,9 +124,9 @@ assessed. Levels make the cost and the protection visible together.
 : Sovereignty levels at the retailer
 
 **Example.** The retailer assigned levels to its 60 critical data sets. Forty-one needed level 2,
-sixteen needed level 3 and none needed level 4 at the time. The remaining three, from the payroll
-package, needed level 3 and were the hardest case. Their provider offered no customer-managed keys,
-so they received a dated exception until the package was replaced.
+nineteen needed level 3 and none needed level 4 at the time. Three level 3 data sets from the
+payroll package were the hardest case. Their provider offered no customer-managed keys, so they
+received a dated exception until the package was replaced.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Equating a European region with sovereignty. A team proves that all data sits in a European data
@@ -617,7 +617,7 @@ Choose how to govern sub-processor changes.
 
 The retailer's loyalty programme had about 4.6 million members. It ran on a software-as-a-service
 platform from a specialist provider, hosted in a European region. Member profiles, points, purchase
-summaries and marketing preferences sat on the platform. It was one of the sixteen data sets at
+summaries and marketing preferences sat on the platform. It was one of the nineteen data sets at
 sovereignty level 3: European residency, support from EU staff only and customer-managed keys.
 
 **Context.** The provider announced a new operating model with three months' notice. Analytics would

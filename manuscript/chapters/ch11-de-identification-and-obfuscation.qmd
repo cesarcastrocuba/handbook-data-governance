@@ -62,9 +62,10 @@ attributed to a person without additional information kept separately.
 Keeping the key or mapping table separately, under strict access. Consistent pseudonyms across data
 sets when linking is needed, or different pseudonyms per use to prevent linking. Under the GDPR,
 pseudonymized data remains personal data for the controller and anyone else with reasonable means to
-re-identify it. In *EDPS v SRB* (C-413/23 P, 4 September 2025), the Court of Justice found it may
-not be personal for recipients lacking them. The EDPB's Guidelines 01/2025 set out how
-pseudonymization reduces risk and supports compliance.
+re-identify it. The Court of Justice ruled on this in *EDPS v SRB* (C-413/23 P, 4 September 2025).
+Such data may not be personal for a recipient who cannot reasonably re-identify it. The transmitting
+controller's duty to inform people is still judged from its own side, at collection. The EDPB's
+Guidelines 01/2025 set out how pseudonymization reduces risk and supports compliance.
 
 **Why it is needed.** Pseudonymization is the workhorse of analytics: it keeps histories linked
 without names. Inside the enterprise, which holds the key, it is always personal data. Teams that

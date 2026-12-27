@@ -265,7 +265,7 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Standards | A data standard is a mandatory, measurable requirement that implements the data policy in a specific area. | 4.1.2 |
 | Stopping Initiatives | Stopping an initiative is the deliberate decision to end data work whose value hypothesis has failed or whose priority has fallen. | 2.4.4 |
 | Storage Consolidation | Storage consolidation is the reduction of the number of storage platforms, products and locations that hold enterprise data. | 18.5.1 |
-| Storage Growth | Storage growth is the rate at which consumed storage increases, broken down by drivers such as new data, new copies and retained old data. | 18.1.5 |
+| Storage Growth | Storage growth is the rate at which consumed storage increases, broken down by drivers such as new data, new copies and retained old data. | 18.1.6 |
 | Storage Portfolio | A storage portfolio is the full set of storage services and systems that hold enterprise data, with their capacity, cost, location and owners. | 18.1.1 |
 | Storage Tiers | A storage tier is a class of storage with a defined level of performance, availability, retrieval time and cost. | 18.2.1 |
 | Strategic Data Questions | Strategic data questions are the few questions about data whose answers would most change the enterprise's ability to achieve its business strategy. | 2.1.3 |

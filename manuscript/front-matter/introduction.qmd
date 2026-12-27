@@ -5,16 +5,15 @@
 This handbook is a practitioner reference for governing data across a whole enterprise. It covers
 the decisions that no single system can take. Who owns each body of data, what does it mean and how
 good must it be? Who may use it and for what? How long is it kept, how is it recovered and what does
-it cost? It
-is written to be consulted: while setting up a governance office, writing a policy, preparing for an
-inspection or deciding what to delete. It does not need to be read from cover to cover.
+it cost? It is written to be consulted: while setting up a governance office, writing a policy,
+preparing for an inspection or deciding what to delete. It does not need to be read from cover to
+cover.
 
 Most enterprises do not lack data. They have more of it than they can name. Copies of customer data
 sit in a dozen systems, and backups keep what the business deleted years ago. Files nobody has
 opened since a reorganization fill shared drives. What is missing is a shared answer to simple
 questions. What data do we hold? Who answers for it? May we use it for this purpose? How long must
-we
-keep it, and when must we delete it? Could we restore it after an attack? This handbook gives the
+we keep it, and when must we delete it? Could we restore it after an attack? This handbook gives the
 person who leads data governance the methods to answer those questions, and to change the answers
 when they are wrong.
 
@@ -24,17 +23,16 @@ The handbook aims to help a data governance lead, or whoever carries that respon
 
 ::: {.rc2-list-group}
 1. Tie data governance to the enterprise's strategy, risks and value, so that it decides something
-   and is funded for it.
+and is funded for it.
 2. Set up an operating model with owners, stewards, bodies and policies that teams can follow and
-   that platforms can enforce.
+that platforms can enforce.
 3. Know the data: inventory, catalog, classification, quality, master data and lineage.
 4. Use personal and sensitive data lawfully and protect it: privacy, de-identification, encryption
-   policy, sovereignty, sharing and ethics.
+policy, sovereignty, sharing and ethics.
 5. Govern the whole lifecycle: retention, legal hold, deletion, backup and recovery, storage cost
-   and the data that feeds AI systems.
+and the data that feeds AI systems.
 6. Prove that all of this works, report it honestly and evolve it as the enterprise, its laws and
-   its
-   technology change.
+its technology change.
 :::
 
 ## Scope
@@ -81,10 +79,9 @@ time.
 The books meet at seams. The classification set here decides the encryption and masking that the
 other two books implement. The retention schedule written here decides the expiry rules that
 platforms enforce and pipelines apply. The recovery tiers set here decide the backup architecture
-and
-the restore drills. The *Data Architecture Handbook* designs the stores, platforms and flows that
-carry out these rules. The *Data Engineering Handbook* builds the pipelines and code. This book sets
-the policies, roles, schedules and evidence that both of them use.
+and the restore drills. The *Data Architecture Handbook* designs the stores, platforms and flows
+that carry out these rules. The *Data Engineering Handbook* builds the pipelines and code. This book
+sets the policies, roles, schedules and evidence that both of them use.
 
 Where a topic belongs to another book, this handbook describes what the enterprise must decide or
 provide and then names the book that continues. A cross-reference never replaces an explanation.
@@ -93,9 +90,8 @@ provide and then names the book that continues. A cross-reference never replaces
 
 The primary readers are those who lead data governance, whatever their title: chief data officers,
 heads of data governance, data governance leads and enterprise architects with a data focus.
-Privacy,
-security, legal, records management and audit professionals use the book to govern data together
-with the business. Data owners and stewards use single chapters for their daily work.
+Privacy, security, legal, records management and audit professionals use the book to govern data
+together with the business. Data owners and stewards use single chapters for their daily work.
 
 | Profile | What they use the handbook for | Start with |
 | :--- | :--- | :--- |
@@ -133,19 +129,19 @@ The chapters are grouped in five parts, each answering one question.
 
 - **The Data Governance Lead Role** describes how the role works and with whom.
 - **Part I (Chapters 1–4)** covers foundations and terms, data strategy and value, the operating
-  model with its roles, and policies, standards and controls.
+model with its roles, and policies, standards and controls.
 - **Part II (Chapters 5–9)** covers inventory and catalog, classification, data quality, master and
-  reference data, and lineage and provenance.
+reference data, and lineage and provenance.
 - **Part III (Chapters 10–14)** covers privacy governance, de-identification, protection and
-  encryption policy, sovereignty and sharing, and data ethics.
+encryption policy, sovereignty and sharing, and data ethics.
 - **Part IV (Chapters 15–19)** covers lifecycle management, retention and legal hold, backup and
-  recovery policy, storage strategy and cost, and data for AI.
+recovery policy, storage strategy and cost, and data for AI.
 - **Part V (Chapters 20–23)** covers the regulatory landscape, risk and compliance assurance,
-  measures and value, and the evolution of governance.
+measures and value, and the evolution of governance.
 - **Conclusions** draw the principles together. **Appendices A–D** provide the worked cases with the
-  canonical facts, artifact schemas, reference models and a review checklist. **Appendices E–H**
-  provide patterns and anti-patterns, a decision catalog, the standards and regulations cited, and
-  the glossary. **References** list the sources.
+canonical facts, artifact schemas, reference models and a review checklist. **Appendices E–H**
+provide patterns and anti-patterns, a decision catalog, the standards and regulations cited, and the
+glossary. **References** list the sources.
 
 Every chapter follows the same anatomy. It opens with when to use it and a key takeaway. Its
 sections are made of units that say what a concept is, what it is for, what it includes and why it
@@ -218,21 +214,20 @@ All handbooks of the four trilogies use the same organization. This one uses the
 mid-size omnichannel retailer of the *Enterprise Architecture Handbook*. Its assumptions are fixed:
 
 - The retailer sells through about 180 own stores, a web shop, a mobile app and a marketplace. It
-  acquired a regional chain with 40 stores and supplies 62 franchise stores. It has 7,200 employees
-  and operates in nine countries: eight in the European Economic Area and Switzerland.
+acquired a regional chain with 40 stores and supplies 62 franchise stores. It has 7,200 employees
+and operates in nine countries: eight in the European Economic Area and Switzerland.
 - It holds about 7.2 million customer accounts, which turn out to describe about 5.6 million people.
-  Its loyalty programme has about 4.6 million members.
+Its loyalty programme has about 4.6 million members.
 - It stores about 2.1 petabytes. The lakehouse holds 0.9, backups and the recovery vault 0.7, file
-  shares and drives 0.3, and about 310 database instances on nine engines 0.2. The
-  storage bill is about 1.9 million euros a year.
+shares and drives 0.3, and about 310 database instances on nine engines 0.2. The storage bill is
+about 1.9 million euros a year.
 - It has a chief data officer and a data governance office of five people. A data platform team of
-  14 and about 30 engineers in the business domains build on it. Its data platform budget is about
+14 and about 30 engineers in the business domains build on it. Its data platform budget is about
   4.2 million
-  euros a year.
+euros a year.
 - At the beginning of this book, 60 data sets are called critical, but few have a named owner. File
-  shares hold about 12 million files, and nobody can say which of them hold personal data.
+shares hold about 12 million files, and nobody can say which of them hold personal data.
 
 The facts that {EA:10} and {SEC:21} published are inherited. Each chapter adds facts of its own, and
 also at least one failure. Appendix A assembles the examples into cases and lists the canonical
-facts
-of the scenario.
+facts of the scenario.

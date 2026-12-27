@@ -668,7 +668,7 @@ Choose the source of truth for where sensitive data lives.
 | Catalog fed by posture scans | Both tools exist and can be integrated | Complete and owned; needs integration and triage effort |
 :::
 
-## 12.6 Worked Example — An Encryption Standard for All Stores {#sec-worked-example-encryption-standard}
+## 12.6 Worked Example — An Encryption Standard for All Data Stores {#sec-worked-example-encryption-standard}
 
 The policy set of Chapter 4 had a short protection standard with an 18-month transition for legacy
 systems. Halfway through the transition, nobody could show where it was met. Each platform team had
@@ -679,27 +679,28 @@ this meant. Nobody had a complete list of keys, and one missing key stopped a re
 hours.
 
 **Context.** The chief data officer and the chief information security officer agreed on one goal.
-Every store holding classified data would follow one revised standard, with keys owned by data
+Every data store holding classified data would follow one revised standard, with keys owned by data
 owners and proved recoverable. The estate covered about 310 database instances on nine engines and
 object storage in two cloud regions. It also covered the lakehouse and about 12 million files. A
 regulator's questionnaire on encryption and key control was due in six months.
 
 **Step 1 — Inventory.** The platform teams exported encryption settings and key details from every
-store. The posture tool filled the gaps for object storage and shares. The result was sobering. Nine
-database instances were not encrypted at rest. Sixty-four instances held Restricted data, and 41 of
-those relied only on provider-managed keys. Twenty-three internal connections ran without TLS.
-Nobody could say who owned 30 % of the keys.
+data store. The posture tool filled the gaps for object storage and shares. The result was sobering.
+Nine database instances were not encrypted at rest. Sixty-four instances held Restricted data, and
+41 of those relied only on provider-managed keys. Most of them ran on the legacy systems behind the
+exceptions of Chapter 4. Twenty-three internal connections ran without TLS. Nobody could say who
+owned 30 % of the keys.
 
 **Step 2 — The standard.** The team wrote a standard of one page of rules and one table per class.
 The baseline of Section 12.1 became its core. Data owners own keys, and the platform team holds
 them. Restricted data uses customer-managed keys in the cloud key service, with keys for the most
-sensitive data in a hardware-backed key ring. No store goes live without keys in the escrow
+sensitive data in a hardware-backed key ring. No data store goes live without keys in the escrow
 inventory and one test restore that used them. Every connection carrying Internal data or above uses
 TLS 1.2 or later. Exceptions are dated, owned and reviewed quarterly.
 
 | Finding | Rule in the standard | State after nine months |
 | :--- | :--- | :--- |
-| 9 instances without encryption at rest | All stores encrypted at rest | 9 of 9 encrypted |
+| 9 instances without encryption at rest | All data stores encrypted at rest | 9 of 9 encrypted |
 | 41 Restricted instances on provider keys only | Customer-managed keys for Restricted | 38 of 41 moved; 3 on dated exceptions |
 | 23 internal connections without TLS | TLS 1.2 or later for Internal and above | 23 of 23 on TLS |
 | 30 % of keys without an owner | Every key group has a data owner | All key groups owned |
@@ -724,10 +725,10 @@ one was the object database of the warehouse management system. Each received a 
 compensating controls: network isolation, restricted administrators and extra monitoring.
 
 **Results after nine months.** Sixty-one of 64 Restricted instances used customer-managed keys.
-Every store was encrypted at rest, and every internal connection used TLS. The escrow inventory was
-complete, and quarterly test restores used escrowed keys. The regulator's questionnaire was answered
-with the standard, the inventory and the test reports. The answer took two days instead of the six
-weeks that the previous questionnaire had taken.
+Every data store was encrypted at rest, and every internal connection used TLS. The escrow inventory
+was complete, and quarterly test restores used escrowed keys. The regulator's questionnaire was
+answered with the standard, the inventory and the test reports. The answer took two days instead of
+the six weeks that the previous questionnaire had taken.
 
 **What went wrong.** A clean-up job of one platform team scheduled the deletion of eleven keys
 tagged with the name of a closed project. Two of them protected backups still under retention. The

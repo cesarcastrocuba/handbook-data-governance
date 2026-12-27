@@ -713,7 +713,7 @@ internal audit found that 30 percent of data sets carried the default class "Int
 catalog on creation. Their owners had never checked them. The indicator was changed to count only
 classes confirmed by an owner. Coverage fell to 74 percent and then rose again over six months.
 
-**Lessons.** Outcome indicators convinced the finance director where activity lists had not.
+**Lessons.** Outcome indicators convinced the chief financial officer where activity lists had not.
 Measured savings and contributions were accepted; inflated claims were not. Every indicator that
 looks perfect deserves a sample.
 

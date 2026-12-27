@@ -75,7 +75,34 @@ tiers of performance and price. The *Data Architecture Handbook*, Chapter 4, exp
 **Why it is needed.** Data placed on the wrong kind of storage costs more and performs worse.
 Documents on block storage, or rarely read logs on premium file storage, are common examples.
 
-### 18.1.3 Copies and Multipliers
+### 18.1.3 Governance across Database Kinds
+
+**Definition.** Governance across database kinds applies one policy set to every kind of database
+engine, adapted to how each engine stores data.
+
+**Purpose.** It keeps one policy set while respecting that deletion, backup, keys and lineage work
+differently in each engine.
+
+**What it includes.** One classification per data set, whatever the engine. Deletion mechanisms per
+engine, such as row deletes, time-to-live settings or index rebuilds. Backup consistency across
+shards and replicas. Encryption and key options per engine. Catalog harvest and lineage, which many
+non-relational engines expose poorly. The *Data Architecture Handbook* explains the engines in
+Chapter 3, Chapter 7 and Chapter 9.
+
+| Database kind | Deletion | Backup and restore | Keys and lineage |
+| :--- | :--- | :--- | :--- |
+| Relational | Row deletes; history tables and logs keep copies | Point-in-time restore is mature | Customer-managed keys common; lineage harvested well |
+| Document and key-value | Deletes or time-to-live; replicas lag | Consistency across shards must be designed | Key options vary; schemas inferred, lineage partial |
+| Wide-column and distributed file systems | Deletes leave markers until compaction | Snapshots per node or cluster | Lineage often manual |
+| Search and vector indexes | Delete or rebuild; old segments persist until merge | Often rebuilt from source, not restored | Indexes are copies: same class as source |
+| Graph and object databases | Links to deleted nodes must also go | Engine-specific tools; restore tests rare | Few catalog connectors; record lineage by hand |
+| Time series | Retention by time window | Restore of recent windows first | Often holds personal data from devices |
+
+**Why it is needed.** A policy written for relational databases is silently ignored elsewhere.
+Time-to-live replaces retention, compaction delays deletion and nobody harvests the document store
+into the catalog.
+
+### 18.1.4 Copies and Multipliers
 
 **Definition.** A storage multiplier is the ratio between the storage consumed by a data set,
 including all copies, and the size of its primary data.
@@ -91,7 +118,7 @@ per critical data set shows where reduction pays.
 **Why it is needed.** Owners think of their data as one copy. The bill pays for all of them. A
 database of one terabyte with replicas, snapshots, backups and three test copies may consume eight.
 
-### 18.1.4 Storage in Software-as-a-Service
+### 18.1.5 Storage in Software-as-a-Service
 
 **Definition.** Storage in software-as-a-service is the data that applications run by providers hold
 for the enterprise, priced inside licences or as extra capacity.
@@ -110,7 +137,7 @@ are bundled with licences. When an allowance runs out, the enterprise buys more 
 asking what can be deleted. Bringing these applications into the portfolio puts the same rules on
 them as on any other store.
 
-### 18.1.5 Storage Growth
+### 18.1.6 Storage Growth
 
 **Definition.** Storage growth is the rate at which consumed storage increases, broken down by
 drivers such as new data, new copies and retained old data.
@@ -127,9 +154,10 @@ nobody deletes is a governance failure. Only the breakdown tells them apart.
 
 **Example.** The retailer's portfolio review found about 2.1 petabytes in total. The lakehouse held
 about 0.9 petabytes, and backups and the vault about 0.7. File shares and collaboration held about
-0.3 petabytes, and databases about 0.2. The storage bill was about 1.9 million euros a year. The
-order database had a multiplier of seven: replicas, snapshots, backups, the vault copy and three
-full copies in test environments.
+0.3 petabytes, and databases about 0.2. The storage bill was about 1.9 million euros a year. The 370
+terabytes of the retired Hadoop cluster sit in the lakehouse figure. The order database had a
+multiplier of seven: replicas, snapshots, backups, the vault copy and three full copies in test
+environments.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Counting only primary data. The storage team reports the size of the order database as 2.3 terabytes

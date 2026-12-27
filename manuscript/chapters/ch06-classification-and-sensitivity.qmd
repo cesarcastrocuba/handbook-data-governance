@@ -619,7 +619,7 @@ earlier.
 
 | Finding | Files | Main locations | Action |
 | :--- | :--- | :--- | :--- |
-| Personal data | About 960,000 | HR, customer service, store operations | Default restricted or confidential; permissions reviewed |
+| Personal data | About 960,000 | HR, customer service, store operations | Default Restricted or Confidential; permissions reviewed |
 | Card numbers | 2,100 | Old call centre exports | Deleted after legal approval |
 | National identifiers | 14,000 | HR onboarding scans | Moved to the HR system; originals deleted |
 | Open to all employees with personal data | 41,000 | 120 folders | Permissions removed |

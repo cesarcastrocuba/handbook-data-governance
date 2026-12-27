@@ -347,10 +347,11 @@ index, including deletions and permission changes.
 **Purpose.** It decides how long deleted or restricted content can still appear in answers.
 
 **What it includes.** A target for freshness of content, such as minutes. A target for deletions,
-which may be stricter. A target for permission changes, which affect exposure immediately.
-Monitoring of the delay. Full re-indexing runs that remove entries whose sources no longer exist.
-Tests that delete a sample document and confirm that it disappears from answers. The *Data
-Architecture Handbook*, Chapter 21, sets the retailer's freshness target at 15 minutes.
+set as a guaranteed upper bound that a reconciliation run enforces, even when most deletions arrive
+faster. A target for permission changes, which affect exposure immediately. Monitoring of the delay.
+Full re-indexing runs that remove entries whose sources no longer exist. Tests that delete a sample
+document and confirm that it disappears from answers. The *Data Architecture Handbook*, Chapter 21,
+sets the retailer's freshness target at 15 minutes.
 
 **Why it is needed.** A person who exercises the right to erasure, or a manager who withdraws a
 document, expects it gone. If the index keeps serving it for weeks, the enterprise has not deleted
@@ -670,11 +671,13 @@ folders.
 
 ![Figure 19.6 — The library passed a readiness gate before the indexer read it](../../assets/diagrams/rendered/ch19-retailer-library.png){#fig-19-6 width="100%"}
 
-**Step 3 — Index rules.** The index inherited the Internal class and stayed in the European region
-of the lakehouse. Freshness was set at 15 minutes for changes. Deletions had to reach the index
-within 24 hours, verified by a monthly test. Prompts and answers were kept 30 days for operations.
-De-identified samples were kept for a year for evaluation. The *Data Architecture Handbook*, Chapter
-21, and the *Data Engineering Handbook*, Chapter 21, describe the index of about 410,000 passages.
+**Step 3 — Index rules.** The index inherited the Internal class and stayed in a European region of
+the search service. Freshness was set at 15 minutes for changes. Deletions usually reached the index
+with the 15-minute change feed. The guaranteed limit was 24 hours, enforced by a nightly
+reconciliation that caught deletions the feed missed, and verified by a monthly test. Prompts and
+answers were kept 30 days for operations. De-identified samples were kept for a year for evaluation.
+The *Data Architecture Handbook*, Chapter 21, and the *Data Engineering Handbook*, Chapter 21,
+describe the index of about 410,000 passages.
 
 **Step 4 — Feedback to owners.** Employees could flag an answer as outdated. Each flag went to the
 steward of the cited document. The flags became a quality signal for the library, and stewards fixed
