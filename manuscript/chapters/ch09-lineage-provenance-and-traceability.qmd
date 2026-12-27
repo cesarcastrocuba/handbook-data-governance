@@ -159,7 +159,7 @@ Choose the first scope of lineage.
 
 Lineage is only useful if it is complete and current. This section describes how to capture it.
 
-![Figure 9.2 — Ways of capturing lineage](../../assets/diagrams/rendered/ch09-capture.png){#fig-9-2 width="100%"}
+![Figure 9.2 — Ways of capturing lineage](../../assets/diagrams/rendered/ch09-capture.png){#fig-9-2 width="50%"}
 
 ### 9.2.1 Lineage Capture Methods
 
@@ -293,7 +293,7 @@ Choose the main capture method.
 Much data comes from outside: from suppliers, partners, data brokers, public sources and the web.
 This section describes how to govern its provenance.
 
-![Figure 9.3 — Provenance records origin, terms and handling](../../assets/diagrams/rendered/ch09-provenance.png){#fig-9-3 width="100%"}
+![Figure 9.3 — Provenance records origin, terms and handling](../../assets/diagrams/rendered/ch09-provenance.png){#fig-9-3 width="90%"}
 
 ### 9.3.1 Data Provenance
 
@@ -524,7 +524,7 @@ Choose how impact analysis is triggered.
 Auditors and regulators increasingly ask how numbers are produced. This section describes lineage as
 evidence.
 
-![Figure 9.5 — Lineage, controls and reconciliations provide evidence](../../assets/diagrams/rendered/ch09-evidence.png){#fig-9-5 width="100%"}
+![Figure 9.5 — Lineage, controls and reconciliations provide evidence](../../assets/diagrams/rendered/ch09-evidence.png){#fig-9-5 width="65%"}
 
 ### 9.5.1 Lineage for Audit and Regulation
 

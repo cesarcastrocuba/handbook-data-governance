@@ -167,7 +167,7 @@ Choose how many indicators the enterprise-level report carries.
 Each governance area has its own metrics. This section describes those for quality, privacy,
 retention, protection, recovery and AI data, and how they roll up.
 
-![Figure 22.2 — Area metrics roll up into a few enterprise indicators](../../assets/diagrams/rendered/ch22-area-metrics.png){#fig-22-2 width="100%"}
+![Figure 22.2 — Area metrics roll up into a few enterprise indicators](../../assets/diagrams/rendered/ch22-area-metrics.png){#fig-22-2 width="50%"}
 
 ### 22.2.1 Data Quality Metrics
 

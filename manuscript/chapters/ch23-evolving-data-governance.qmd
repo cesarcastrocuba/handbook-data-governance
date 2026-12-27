@@ -39,7 +39,7 @@ Scan the horizon yearly, and change policies before the change arrives.
 As data use grows, central governance cannot review every decision. This section explains how to
 move decisions to domains while keeping common rules.
 
-![Figure 23.1 — Common rules stay central while domains decide within them](../../assets/diagrams/rendered/ch23-federated-scale.png){#fig-23-1 width="100%"}
+![Figure 23.1 — Common rules stay central while domains decide within them](../../assets/diagrams/rendered/ch23-federated-scale.png){#fig-23-1 width="55%"}
 
 ### 23.1.1 Federated Governance
 
@@ -306,7 +306,7 @@ Choose how AI suggestions enter the catalog.
 When businesses are bought or sold and systems are moved, data crosses boundaries in bulk. This
 section explains the governance of data in these events.
 
-![Figure 23.3 — Acquisitions, divestments and migrations move data across boundaries](../../assets/diagrams/rendered/ch23-boundary-events.png){#fig-23-3 width="100%"}
+![Figure 23.3 — Acquisitions, divestments and migrations move data across boundaries](../../assets/diagrams/rendered/ch23-boundary-events.png){#fig-23-3 width="60%"}
 
 ### 23.3.1 Data in Due Diligence
 
@@ -437,7 +437,7 @@ Choose how shared data is handled in a divestment.
 Every system and data set reaches its end. This section explains how to retire them so that records
 survive, copies disappear and costs stop.
 
-![Figure 23.4 — Retirement keeps what is required, deletes the rest and proves both](../../assets/diagrams/rendered/ch23-retirement.png){#fig-23-4 width="100%"}
+![Figure 23.4 — Retirement keeps what is required, deletes the rest and proves both](../../assets/diagrams/rendered/ch23-retirement.png){#fig-23-4 width="70%"}
 
 ### 23.4.1 Retirement of Data Sets
 
@@ -567,7 +567,7 @@ Choose how to keep data from a retired system.
 Data governance changes with law, technology and use. This section describes directions that are
 likely to matter in the coming years, and how to prepare without chasing every trend.
 
-![Figure 23.5 — Several directions will shape data governance in the coming years](../../assets/diagrams/rendered/ch23-emerging.png){#fig-23-5 width="100%"}
+![Figure 23.5 — Several directions will shape data governance in the coming years](../../assets/diagrams/rendered/ch23-emerging.png){#fig-23-5 width="50%"}
 
 ### 23.5.1 Horizon Scanning
 

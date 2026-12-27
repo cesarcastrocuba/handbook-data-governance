@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- a [label="Assess:\nmaturity and pain"]; b [class="focal", label="Minimum viable\ngovernance"]; c [label="Prove value on\nthree to five decisions"]; d [label="Grow by domain\nand by automation"]; a -> b -> c -> d; d -> a [style=dashed, label="reassess yearly"];
+ rankdir=TB; a [label="Assess:\nmaturity and pain"]; b [class="focal", label="Minimum viable\ngovernance"]; c [label="Prove value on\nthree to five decisions"]; d [label="Grow by domain\nand by automation"]; a -> b -> c -> d; d -> a [style=dashed, label="reassess yearly"];
 }

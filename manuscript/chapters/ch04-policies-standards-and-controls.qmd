@@ -35,7 +35,7 @@ the tests where possible, and handle exceptions quickly, visibly and with an end
 Rules about data come at several levels of detail and stability. This section describes the levels
 and how they relate.
 
-![Figure 4.1 — From stable policy to automated controls](../../assets/diagrams/rendered/ch04-hierarchy.png){#fig-4-1 width="100%"}
+![Figure 4.1 — From stable policy to automated controls](../../assets/diagrams/rendered/ch04-hierarchy.png){#fig-4-1 width="95%"}
 
 ### 4.1.1 Data Policy
 
@@ -280,7 +280,7 @@ Choose how strict new standards are for existing systems.
 A data policy is implemented through a set of standards. This section proposes a core set and shows
 how external standards feed them.
 
-![Figure 4.3 — A core set of data standards under one policy](../../assets/diagrams/rendered/ch04-standards-set.png){#fig-4-3 width="100%"}
+![Figure 4.3 — A core set of data standards under one policy](../../assets/diagrams/rendered/ch04-standards-set.png){#fig-4-3 width="50%"}
 
 ### 4.3.1 The Core Set of Data Standards
 
@@ -533,7 +533,7 @@ Choose where data policies are enforced in code.
 No set of rules fits every case. This section describes a process for exceptions that keeps rules
 credible and risks visible.
 
-![Figure 4.5 — An exception is requested, assessed, approved with an end date and reviewed](../../assets/diagrams/rendered/ch04-exceptions.png){#fig-4-5 width="100%"}
+![Figure 4.5 — An exception is requested, assessed, approved with an end date and reviewed](../../assets/diagrams/rendered/ch04-exceptions.png){#fig-4-5 width="40%"}
 
 ### 4.5.1 The Exception Process
 

@@ -39,7 +39,7 @@ Retention periods are not chosen freely. They come from laws, regulators, contra
 needs, which sometimes point in opposite directions. This section maps the sources and the rule for
 resolving conflicts.
 
-![Figure 16.1 — Retention periods come from several sources, with minimums and maximums](../../assets/diagrams/rendered/ch16-retention-sources.png){#fig-16-1 width="100%"}
+![Figure 16.1 — Retention periods come from several sources, with minimums and maximums](../../assets/diagrams/rendered/ch16-retention-sources.png){#fig-16-1 width="55%"}
 
 ### 16.1.1 Retention Requirement
 
@@ -283,7 +283,7 @@ When litigation or an investigation is reasonably expected, the duty to preserve
 the retention schedule. This section describes how to suspend deletion precisely and how to find the
 preserved data.
 
-![Figure 16.3 — A legal hold suspends deletion for the data in scope until it is released](../../assets/diagrams/rendered/ch16-legal-hold.png){#fig-16-3 width="100%"}
+![Figure 16.3 — A legal hold suspends deletion for the data in scope until it is released](../../assets/diagrams/rendered/ch16-legal-hold.png){#fig-16-3 width="40%"}
 
 ### 16.3.1 Legal Hold
 
@@ -411,7 +411,7 @@ Choose how legal holds are applied in systems.
 Retention rules are usually written for the system of record. Copies in backups, logs and indexes
 follow their own technical defaults. This section brings them under the schedule.
 
-![Figure 16.4 — Data deleted at the source survives in backups, logs and indexes unless rules reach them](../../assets/diagrams/rendered/ch16-copies.png){#fig-16-4 width="100%"}
+![Figure 16.4 — Data deleted at the source survives in backups, logs and indexes unless rules reach them](../../assets/diagrams/rendered/ch16-copies.png){#fig-16-4 width="50%"}
 
 ### 16.4.1 Retention in Backups
 
@@ -528,7 +528,7 @@ Choose how to handle deleted data in backups.
 A deletion that cannot be shown did not happen, as far as a regulator is concerned. This section
 sets out the evidence that proves retention rules are applied.
 
-![Figure 16.5 — Proof of deletion combines job reports, tests across copies and periodic attestation](../../assets/diagrams/rendered/ch16-proof.png){#fig-16-5 width="100%"}
+![Figure 16.5 — Proof of deletion combines job reports, tests across copies and periodic attestation](../../assets/diagrams/rendered/ch16-proof.png){#fig-16-5 width="45%"}
 
 ### 16.5.1 Deletion Reports
 

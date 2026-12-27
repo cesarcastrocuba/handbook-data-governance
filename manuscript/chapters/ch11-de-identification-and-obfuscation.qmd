@@ -172,7 +172,7 @@ Choose the default for analytics data.
 The right technique depends on what the data is for and who receives it. This section describes how
 to choose.
 
-![Figure 11.2 — Choosing a technique by purpose and recipient](../../assets/diagrams/rendered/ch11-choose.png){#fig-11-2 width="100%"}
+![Figure 11.2 — Choosing a technique by purpose and recipient](../../assets/diagrams/rendered/ch11-choose.png){#fig-11-2 width="55%"}
 
 ### 11.2.1 Purpose-Based Selection
 
@@ -299,7 +299,7 @@ Choose the default for test data.
 De-identified data can sometimes be re-identified. This section describes the risk and how to assess
 it.
 
-![Figure 11.3 — Ways de-identified data is re-identified](../../assets/diagrams/rendered/ch11-reid.png){#fig-11-3 width="100%"}
+![Figure 11.3 — Ways de-identified data is re-identified](../../assets/diagrams/rendered/ch11-reid.png){#fig-11-3 width="55%"}
 
 ### 11.3.1 Re-identification
 
@@ -546,7 +546,7 @@ Choose when to use synthetic data.
 
 Some technologies allow analysis without exposing the underlying data. This section describes them.
 
-![Figure 11.5 — Privacy-enhancing technologies](../../assets/diagrams/rendered/ch11-pets.png){#fig-11-5 width="100%"}
+![Figure 11.5 — Privacy-enhancing technologies](../../assets/diagrams/rendered/ch11-pets.png){#fig-11-5 width="60%"}
 
 ### 11.5.1 Privacy-Enhancing Technologies
 

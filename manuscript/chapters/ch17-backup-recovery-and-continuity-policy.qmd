@@ -482,7 +482,7 @@ Choose the depth of restore testing for tier 1 data.
 Business continuity plans often list applications and people, but not the data that both depend on.
 This section places data in continuity planning and in the decisions taken during a crisis.
 
-![Figure 17.5 — In a crisis, data decisions follow priorities agreed beforehand](../../assets/diagrams/rendered/ch17-crisis-data.png){#fig-17-5 width="100%"}
+![Figure 17.5 — In a crisis, data decisions follow priorities agreed beforehand](../../assets/diagrams/rendered/ch17-crisis-data.png){#fig-17-5 width="90%"}
 
 ### 17.5.1 Data in Business Continuity Plans
 

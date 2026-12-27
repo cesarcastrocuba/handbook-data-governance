@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- r [label="Registry:\ncross-references only"]; c [label="Consolidation:\ngolden record\nfor analytics"]; co [label="Coexistence:\ngolden record\nsynchronized back"]; ce [class="focal", label="Centralized:\nauthored in\nthe hub"]; r -> c -> co -> ce [label="more control,\nmore effort"];
+ rankdir=TB; r [label="Registry:\ncross-references only"]; c [label="Consolidation:\ngolden record\nfor analytics"]; co [label="Coexistence:\ngolden record\nsynchronized back"]; ce [class="focal", label="Centralized:\nauthored in\nthe hub"]; r -> c -> co -> ce [label="more control,\nmore effort"];
 }

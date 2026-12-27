@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- b [label="Board or risk committee:\nrisk appetite, strategy"]; x [label="Executive committee:\nescalations, funding"]; f [class="focal", label="Data governance forum:\nenterprise policies,\ncross-domain decisions"]; d [label="Domain data councils:\ndomain decisions"]; w [label="Working groups:\ntime-limited tasks"]; b -> x -> f; f -> d; f -> w;
+ rankdir=TB; b [label="Board or risk committee:\nrisk appetite, strategy"]; x [label="Executive committee:\nescalations, funding"]; f [class="focal", label="Data governance forum:\nenterprise policies,\ncross-domain decisions"]; d [label="Domain data councils:\ndomain decisions"]; w [label="Working groups:\ntime-limited tasks"]; b -> x -> f; f -> d; f -> w;
 }

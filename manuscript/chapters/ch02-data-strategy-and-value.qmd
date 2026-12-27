@@ -175,7 +175,7 @@ Choose the balance between defence and offence.
 Data creates value only when it is used. This section shows how to describe data use cases, estimate
 their value and rank them.
 
-![Figure 2.2 — A value tree links business outcomes to use cases and to the data they need](../../assets/diagrams/rendered/ch02-value-tree.png){#fig-2-2 width="100%"}
+![Figure 2.2 — A value tree links business outcomes to use cases and to the data they need](../../assets/diagrams/rendered/ch02-value-tree.png){#fig-2-2 width="90%"}
 
 ### 2.2.1 Data Use Case
 
@@ -291,7 +291,7 @@ Choose how to fund foundations.
 Data can create value outside the enterprise, with suppliers, partners and customers. This section
 treats sharing and monetization as strategic choices with their own risks.
 
-![Figure 2.3 — Ways to create value from data with others](../../assets/diagrams/rendered/ch02-sharing.png){#fig-2-3 width="100%"}
+![Figure 2.3 — Ways to create value from data with others](../../assets/diagrams/rendered/ch02-sharing.png){#fig-2-3 width="60%"}
 
 ### 2.3.1 Data Monetization
 
@@ -405,7 +405,7 @@ Choose the ambition for external data value.
 Data work competes with other investments. This section treats data initiatives as a portfolio that
 is balanced, reviewed and pruned.
 
-![Figure 2.4 — The data investment portfolio balances use cases, foundations and obligations](../../assets/diagrams/rendered/ch02-portfolio.png){#fig-2-4 width="100%"}
+![Figure 2.4 — The data investment portfolio balances use cases, foundations and obligations](../../assets/diagrams/rendered/ch02-portfolio.png){#fig-2-4 width="80%"}
 
 ### 2.4.1 The Data Portfolio
 

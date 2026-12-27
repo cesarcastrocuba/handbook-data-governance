@@ -37,7 +37,7 @@ committees.
 Data governance is often explained by its bodies and roles. This section starts from its purpose:
 the decisions that have to be made about data, and the trust that follows when they are made well.
 
-![Figure 1.1 — Data governance turns decisions about data into accountable, checked rules](../../assets/diagrams/rendered/ch01-purpose.png){#fig-1-1 width="100%"}
+![Figure 1.1 — Data governance turns decisions about data into accountable, checked rules](../../assets/diagrams/rendered/ch01-purpose.png){#fig-1-1 width="45%"}
 
 ### 1.1.1 Data Governance
 
@@ -176,7 +176,7 @@ Choose the first focus of data governance.
 Data creates value and risk at the same time. This section shows why governance must weigh both, and
 why keeping data is never free.
 
-![Figure 1.2 — Every data set has a value side and a liability side](../../assets/diagrams/rendered/ch01-asset-liability.png){#fig-1-2 width="100%"}
+![Figure 1.2 — Every data set has a value side and a liability side](../../assets/diagrams/rendered/ch01-asset-liability.png){#fig-1-2 width="90%"}
 
 ### 1.2.1 Data as an Asset
 
@@ -304,7 +304,7 @@ Choose how to express the value of data.
 Governance is often confused with data management or with data architecture. This section separates
 them and shows how they work together.
 
-![Figure 1.3 — Governance directs, management executes, architecture designs](../../assets/diagrams/rendered/ch01-disciplines.png){#fig-1-3 width="100%"}
+![Figure 1.3 — Governance directs, management executes, architecture designs](../../assets/diagrams/rendered/ch01-disciplines.png){#fig-1-3 width="95%"}
 
 ### 1.3.1 Data Management
 
@@ -431,7 +431,7 @@ Choose where data governance sits in the organization.
 Principles are short, durable statements that guide decisions when no specific rule exists. This
 section proposes principles that have held across many programmes and explains each one.
 
-![Figure 1.4 — Six principles guide decisions where no rule exists](../../assets/diagrams/rendered/ch01-principles.png){#fig-1-4 width="100%"}
+![Figure 1.4 — Six principles guide decisions where no rule exists](../../assets/diagrams/rendered/ch01-principles.png){#fig-1-4 width="50%"}
 
 ### 1.4.1 Data Governance Principles
 
@@ -549,7 +549,7 @@ Choose how principles are enforced.
 No enterprise starts from zero, and none can do everything at once. This section shows how to assess
 where governance stands and how to start with a minimum that grows.
 
-![Figure 1.5 — Start from pain, build minimum viable governance, then grow](../../assets/diagrams/rendered/ch01-starting.png){#fig-1-5 width="100%"}
+![Figure 1.5 — Start from pain, build minimum viable governance, then grow](../../assets/diagrams/rendered/ch01-starting.png){#fig-1-5 width="55%"}
 
 ### 1.5.1 Maturity Models
 
