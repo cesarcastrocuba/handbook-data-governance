@@ -748,10 +748,10 @@ catalog and retention schedule were updated on the day of exit.
 customers in them, because a shared address table linked some business contacts to their private
 orders. The check had searched for loyalty numbers but not for retail orders linked through
 addresses. The retailer informed its data protection officer and recorded the event in its breach
-log under GDPR Article 33(5). On the officer's advice, the retailer judged the risk unlikely to harm
-the people concerned, because the buyer had not processed the records. The authority was therefore
-not notified. The buyer deleted the records and confirmed it in writing. The check was extended to
-all links between business and retail records.
+log under GDPR Article 33(5). On the officer's advice, the retailer judged the breach unlikely to
+result in a risk to the rights and freedoms of the people concerned. The buyer had not processed the
+records. The authority was therefore not notified. The buyer deleted the records and confirmed it in
+writing. The check was extended to all links between business and retail records.
 
 **Lessons.** A divestment is a governance event, and its data plan should start before signature.
 Rules for shared data must be written per data set by the owners. Checks must look for every path by

@@ -617,7 +617,7 @@ national laws, for example, could share one request process.
 
 | Duty type | Obligations | Controls |
 | :--- | :--- | :--- |
-| Retention and deletion | 34 | Retention schedule, disposal runs, deletion reports |
+| Retention and deletion | 34, grouping the 214 requirements of Chapter 16 | Retention schedule, disposal runs, deletion reports |
 | Protection and security | 27 | Protection baseline, encryption standard, access reviews |
 | Records and accountability | 21 | Records of processing, catalog, policy set |
 | Access, rectification and portability | 18 | One request process with data maps |

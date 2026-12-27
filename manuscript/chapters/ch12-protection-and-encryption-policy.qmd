@@ -700,7 +700,7 @@ TLS 1.2 or later. Exceptions are dated, owned and reviewed quarterly.
 
 | Finding | Rule in the standard | State after nine months |
 | :--- | :--- | :--- |
-| 9 instances without encryption at rest | All data stores encrypted at rest | 9 of 9 encrypted |
+| 9 instances without encryption at rest | All data stores encrypted at rest | 9 of 9 encrypted; the object database at volume level with provider keys, under its exception |
 | 41 Restricted instances on provider keys only | Customer-managed keys for Restricted | 38 of 41 moved; 3 on dated exceptions |
 | 23 internal connections without TLS | TLS 1.2 or later for Internal and above | 23 of 23 on TLS |
 | 30 % of keys without an owner | Every key group has a data owner | All key groups owned |

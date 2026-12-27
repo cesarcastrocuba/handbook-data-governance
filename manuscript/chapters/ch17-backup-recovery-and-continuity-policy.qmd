@@ -591,13 +591,14 @@ officer and the chief information security officer were asked to answer within s
 **Step 1 — Selecting data sets.** The governance office started from the six important business
 services and the 60 critical data sets. With the owners, it identified the 40 data sets that the
 important services, payroll and finance depended on. The other 20 were analytical or historical and
-stayed in tier 4, without a scheduled restore test.
+received no tier: ordinary backup only, outside the recovery objectives.
 
 **Step 2 — Tiers and objectives.** Owners placed their data sets in four tiers after seeing cost
 estimates per tier. Six data sets went to tier 1: the order database, available stock, payments
 reconciliation, the customer data product, product and price, and the payroll export. Twelve went to
-tier 2, 14 to tier 3 and eight to tier 4. The tier table of Section 17.1 became part of the backup
-policy. Every objective was recorded in the catalog.
+tier 2, 14 to tier 3 and eight to tier 4, mostly historical data that finance needs for audits. The
+tier table of Section 17.1 became part of the backup policy. Every objective was recorded in the
+catalog.
 
 | Data set | Owner | Tier | Notes |
 | :--- | :--- | :--- | :--- |

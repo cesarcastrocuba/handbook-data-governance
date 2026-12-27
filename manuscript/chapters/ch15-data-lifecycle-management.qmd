@@ -640,12 +640,12 @@ databases. Each job checks the legal hold register before deleting. The collabor
 retention labels and default policies. Each run produced a report by owner and by rule. The first
 runs were small and supervised. Later runs became routine monthly jobs.
 
-**Results after two years.** All 60 critical data sets had a retention class, and 54 had automated
-disposal. About 2.9 million old files were deleted and about 0.6 million archived, which freed about
-95 terabytes. The raw zone of the lakehouse shrank by more than half once the 13-month expiry
-applied. The Hadoop retirement removed about 150 terabytes of data that nobody had read. Storage
-savings fed the target of Chapter 18. Data held beyond its retention period fell steadily, measured
-as Chapter 22 describes.
+**Results after two years.** All 60 critical data sets had a retention class. The 54 with automated
+disposal since the first year still ran without manual steps. About 2.9 million old files were
+deleted and about 0.6 million archived, which freed about 95 terabytes. The raw zone of the
+lakehouse shrank by more than half once the 13-month expiry applied. The Hadoop retirement removed
+about 150 terabytes of data that nobody had read. Storage savings fed the target of Chapter 18. Data
+held beyond its retention period fell steadily, measured as Chapter 22 describes.
 
 **What went wrong.** The first notice to file owners went out in the week before the summer
 holidays. Many owners did not reply, and the default of deletion would have applied to their files.
@@ -694,8 +694,8 @@ Deletion is trusted when it is consistent, reported and reversible for a short t
 
 - ISO 15489-1:2016. *Information and documentation — Records management — Part 1: Concepts and
   principles*. ISO, 2016.
-- ISO 14721:2012. *Space data and information transfer systems — Open archival information system
-  (OAIS) — Reference model*. ISO, 2012.
+- ISO 14721:2025. *Space data and information transfer systems — Open archival information system
+  (OAIS) — Reference model*. ISO, 2025.
 - ISO/IEC 8183:2023. *Information technology — Artificial intelligence — Data life cycle framework*.
   ISO, 2023.
 - NIST. *Guidelines for Media Sanitization*. SP 800-88 Rev. 2, 2025.

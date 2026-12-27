@@ -645,7 +645,7 @@ documents. Nobody followed them consistently. Auditors had raised two findings a
 one about access reviews. The data office was asked to produce one policy set within four months.
 
 **Step 1 — Inventory and conflicts.** The team listed every data-related rule in the existing
-documents: 214 statements. It found 37 duplicates and 12 conflicts. The worst conflict was
+documents: 208 statements. It found 37 duplicates and 12 conflicts. The worst conflict was
 classification: security used three levels, privacy used two and records management used a list of
 record types.
 

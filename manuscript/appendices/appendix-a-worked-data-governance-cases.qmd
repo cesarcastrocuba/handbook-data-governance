@@ -31,8 +31,7 @@ year, and nobody could say which data could be deleted.
 
 **Organization.** A chief data officer leads a data governance office of five people. A data
 platform team of 14 and about 30 engineers in the four business domains build on it. The domains are
-Commerce, Merchandising, Supply Chain and Finance. A data governance forum of domain owners,
-privacy, security, records and architecture meets monthly (Chapter 3). The data protection officer
+Commerce, Merchandising, Supply Chain and Finance. A data governance forum of the four domain owners, the chief data officer, privacy and security meets monthly; records and architecture joined in the first year (Chapter 3). The data protection officer
 reports to the board and leads a privacy office of four (Section 10.1).
 
 | Year | Main steps | Chapters |
@@ -154,8 +153,8 @@ Three patterns recur. Automation trusted without review produced wrong results a
 
 | Fact | Value | Section |
 | :--- | :--- | :--- |
-| Stores | About 180 own, 40 acquired, 62 franchise | 1.6 |
-| Employees and countries | 7,200; nine countries | 1.6 |
+| Stores | About 180 own, 40 acquired, 62 franchise | Introduction |
+| Employees and countries | 7,200; nine countries | Introduction |
 | Stored volume | About 2.1 PB | 1.2 |
 | Storage bill | About 1.9 million euros a year before review | 18.6 |
 | Database instances | About 310 on nine engines | 12.6 |

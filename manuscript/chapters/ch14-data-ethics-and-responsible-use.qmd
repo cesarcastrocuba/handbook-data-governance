@@ -201,10 +201,11 @@ protected attributes are removed.
 
 **What it includes.** Typical proxies: postcode for ethnicity or income, first name for sex, career
 gaps for parental leave, shopping patterns for health. Tests that compare outcomes across groups,
-where the law permits processing the protected attribute for this purpose. The AI Act, as amended in
-2026, allows special category data to be processed to detect and correct bias, under strict
-conditions. Decisions to remove, constrain or keep a proxy with justification. The *Enterprise AI
-Governance Handbook* ({AIG:13.1}) treats bias in AI systems.
+where the law permits processing the protected attribute for this purpose. Article 10(5) of the AI
+Act allows special category data to be processed to detect and correct bias in high-risk systems.
+The 2026 amendment extended this to other AI systems and models, under strict conditions. Decisions
+to remove, constrain or keep a proxy with justification. The *Enterprise AI Governance Handbook*
+({AIG:13.1}) treats bias in AI systems.
 
 **Why it is needed.** Removing protected attributes from a data set is not enough. Models find the
 same information in proxies, and the discrimination becomes harder to see.
