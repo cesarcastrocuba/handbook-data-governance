@@ -5,17 +5,7 @@ profile: standard
 
 # 6. Classification and Sensitivity {#sec-classification-sensitivity}
 
-Classification decides how carefully data is handled. A price list may be shown to anyone, a
-customer address must be protected, and a medical note about an employee needs the strictest care.
-Without classification, every protection decision is made again for every system, and the results
-differ. With a good scheme, one decision about a class applies to all data of that class, wherever
-it is. Classification is also the bridge between governance and security. It turns the question "is
-this data sensitive?" into a label that a platform can read and act on. This chapter describes
-classification schemes and the categories of personal, confidential and regulated data. It shows how
-to discover and label data automatically, and how to attach handling rules to each class. It gives
-special attention to files, mailboxes and shared drives, where most sensitive data hides. It closes
-with the retailer, which classified twelve million files and found that a few folders held most of
-the risk.
+Classification decides how carefully data is handled. A price list may be shown to anyone, a customer address must be protected, and a medical note about an employee needs the strictest care. Without classification, every protection decision is made again for every system, and the results differ. With a good scheme, one decision about a class applies to all data of that class, wherever it is. Classification is also the bridge between governance and security. It turns the question "is this data sensitive?" into a label that a platform can read and act on. This chapter describes classification schemes and the categories of personal, confidential and regulated data. It shows how to discover and label data automatically, and how to attach handling rules to each class. It gives special attention to files, mailboxes and shared drives, where most sensitive data hides. It closes with the retailer, which classified twelve million files and found that a few folders held most of the risk.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Protection of data differs between systems for no clear reason.
@@ -26,32 +16,24 @@ the risk.
 :::
 
 ::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
-Use one scheme with few classes, define handling rules per class, and label data automatically where
-possible. Classify unstructured data by collection first, and let classifiers find the files that
-need attention. The label must travel with the data and drive controls in every platform.
+Use one scheme with few classes, define handling rules per class, and label data automatically where possible. Classify unstructured data by collection first, and let classifiers find the files that need attention. The label must travel with the data and drive controls in every platform.
 :::
 
 ## 6.1 Classification Schemes {#sec-classification-schemes}
 
-A classification scheme is the set of classes and their meaning. This section describes how to
-design one that people can apply.
+A classification scheme is the set of classes and their meaning. This section describes how to design one that people can apply.
 
 ![Figure 6.1 — A four-level scheme with handling rules per class](../../assets/diagrams/rendered/ch06-scheme.png){#fig-6-1 width="100%"}
 
 ### 6.1.1 Data Classification
 
-**Definition.** Data classification is the assignment of data to classes according to the harm its
-disclosure, change or loss could cause.
+**Definition.** Data classification is the assignment of data to classes according to the harm its disclosure, change or loss could cause.
 
 **Purpose.** It lets the enterprise protect data in proportion to its sensitivity.
 
-**What it includes.** A scheme of classes. Criteria for assigning each class. Labels that record the
-class on data, documents and assets. Handling rules for each class. Roles that assign and review
-classes. ISO/IEC 27001:2022 requires information to be classified according to the organization's
-needs in Annex A control 5.12, and labelled in control 5.13.
+**What it includes.** A scheme of classes. Criteria for assigning each class. Labels that record the class on data, documents and assets. Handling rules for each class. Roles that assign and review classes. ISO/IEC 27001:2022 requires information to be classified according to the organization's needs in Annex A control 5.12, and labelled in control 5.13.
 
-**Why it is needed.** Without classification, protection follows the system instead of the data.
-Customer data copied from a protected database to a spreadsheet loses its protection.
+**Why it is needed.** Without classification, protection follows the system instead of the data. Customer data copied from a protected database to a spreadsheet loses its protection.
 
 ### 6.1.2 Number of Classes
 
@@ -59,13 +41,9 @@ Customer data copied from a protected database to a spreadsheet loses its protec
 
 **Purpose.** It balances precision against ease of use.
 
-**What it includes.** Three to five levels are common. A typical four-level scheme is public,
-internal, confidential and restricted. Government schemes often use their own levels defined by law.
-More levels give finer control but are applied less consistently. Fewer levels are easier but group
-very different data together.
+**What it includes.** Three to five levels are common. A typical four-level scheme is public, internal, confidential and restricted. Government schemes often use their own levels defined by law. More levels give finer control but are applied less consistently. Fewer levels are easier but group very different data together.
 
-**Why it is needed.** Staff apply schemes with many levels inconsistently, and most data ends up in
-the middle class. Four levels are usually the best compromise.
+**Why it is needed.** Staff apply schemes with many levels inconsistently, and most data ends up in the middle class. Four levels are usually the best compromise.
 
 | Class | Meaning | Examples at a retailer | Harm if disclosed |
 | :--- | :--- | :--- | :--- |
@@ -78,60 +56,38 @@ the middle class. Four levels are usually the best compromise.
 
 ### 6.1.3 Classification Criteria
 
-**Definition.** Classification criteria are the rules that decide which class a data set or document
-belongs to.
+**Definition.** Classification criteria are the rules that decide which class a data set or document belongs to.
 
 **Purpose.** They make classification consistent across people and tools.
 
-**What it includes.** Impact on confidentiality, integrity and availability. Legal categories:
-personal data, special categories, payment card data. Contractual obligations, such as
-non-disclosure agreements. Business sensitivity: plans, prices, trade secrets. The highest
-applicable class wins. NIST SP 800-60 maps types of information to impact levels for United States
-federal systems and offers a useful structure for others.
+**What it includes.** Impact on confidentiality, integrity and availability. Legal categories: personal data, special categories, payment card data. Contractual obligations, such as non-disclosure agreements. Business sensitivity: plans, prices, trade secrets. The highest applicable class wins. NIST SP 800-60 maps types of information to impact levels for United States federal systems and offers a useful structure for others.
 
-**Why it is needed.** Criteria written as examples only leave staff guessing for new cases. Criteria
-based on impact and legal category let them reason.
+**Why it is needed.** Criteria written as examples only leave staff guessing for new cases. Criteria based on impact and legal category let them reason.
 
 ### 6.1.4 Dimensions beyond Sensitivity
 
-**Definition.** Dimensions beyond sensitivity are additional attributes that, together with the
-class, determine how data is handled.
+**Definition.** Dimensions beyond sensitivity are additional attributes that, together with the class, determine how data is handled.
 
 **Purpose.** They capture rules that one sensitivity level cannot express.
 
-**What it includes.** Personal data category: none, personal, special category, children. Regulatory
-scope: card data, health data, financial records. Residency: data that must stay in a region.
-Criticality for availability and recovery (Chapter 17). Retention category (Chapter 16). These
-attributes are often tags in the catalog beside the class.
+**What it includes.** Personal data category: none, personal, special category, children. Regulatory scope: card data, health data, financial records. Residency: data that must stay in a region. Criticality for availability and recovery (Chapter 17). Retention category (Chapter 16). These attributes are often tags in the catalog beside the class.
 
-**Why it is needed.** A single class cannot say both "confidential" and "must stay in the European
-Union". Separate dimensions keep the scheme simple while handling these cases.
+**Why it is needed.** A single class cannot say both "confidential" and "must stay in the European Union". Separate dimensions keep the scheme simple while handling these cases.
 
 ### 6.1.5 Aggregation and Derived Data
 
-**Definition.** Aggregation and derived data are cases where combining or transforming data changes
-its class.
+**Definition.** Aggregation and derived data are cases where combining or transforming data changes its class.
 
 **Purpose.** They prevent both under-protection of combinations and over-protection of summaries.
 
-**What it includes.** Aggregation can raise a class: individual purchases are confidential, but a
-full purchase history of one person reveals health or religion. Aggregation can lower it: total
-sales per region may be internal. Derived data, such as models and embeddings, inherits the class of
-its source unless an assessment shows otherwise (Chapter 19). Rules state who may lower a class and
-how.
+**What it includes.** Aggregation can raise a class: individual purchases are confidential, but a full purchase history of one person reveals health or religion. Aggregation can lower it: total sales per region may be internal. Derived data, such as models and embeddings, inherits the class of its source unless an assessment shows otherwise (Chapter 19). Rules state who may lower a class and how.
 
-**Why it is needed.** Teams often treat derived data as new and unclassified. An embedding index
-built from confidential contracts is still confidential.
+**Why it is needed.** Teams often treat derived data as new and unclassified. An embedding index built from confidential contracts is still confidential.
 
-**Example.** The retailer's old schemes had three, two and zero levels. The new standard adopted
-four levels and three extra tags: personal data category, regulatory scope and residency. The
-privacy team's "special category" became a value of the personal data tag, so that health data could
-be restricted without a fifth level.
+**Example.** The retailer's old schemes had three, two and zero levels. The new standard adopted four levels and three extra tags: personal data category, regulatory scope and residency. The privacy team's "special category" became a value of the personal data tag, so that health data could be restricted without a fifth level.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Designing a scheme with too many classes. A scheme of seven levels distinguishes "confidential",
-"highly confidential" and "strictly confidential". Staff cannot tell the difference, so they choose
-the middle one for everything. Keep four levels, and use tags for legal and regulatory attributes.
+Designing a scheme with too many classes. A scheme of seven levels distinguishes "confidential", "highly confidential" and "strictly confidential". Staff cannot tell the difference, so they choose the middle one for everything. Keep four levels, and use tags for legal and regulatory attributes.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
@@ -147,89 +103,59 @@ Choose the default class for unlabelled data.
 
 ## 6.2 Personal, Confidential and Regulated Data {#sec-personal-confidential-regulated}
 
-Some kinds of data carry legal obligations. This section describes the main categories and how they
-map to classes.
+Some kinds of data carry legal obligations. This section describes the main categories and how they map to classes.
 
 ![Figure 6.2 — Legal categories add obligations on top of the sensitivity class](../../assets/diagrams/rendered/ch06-categories.png){#fig-6-2 width="100%"}
 
 ### 6.2.1 Personal Data in the Classification Scheme
 
-**Definition.** In the classification scheme, personal data is a category recorded beside the class,
-because it triggers data protection law whatever its class.
+**Definition.** In the classification scheme, personal data is a category recorded beside the class, because it triggers data protection law whatever its class.
 
-**Purpose.** It lets handling rules combine sensitivity with privacy obligations. Section 10.1.1
-gives the legal definition.
+**Purpose.** It lets handling rules combine sensitivity with privacy obligations. Section 10.1.1 gives the legal definition.
 
-**What it includes.** Direct identifiers: names, e-mail addresses, account numbers. Indirect
-identifiers: device identifiers, location, purchase patterns that single out a person. Pseudonymized
-data, which remains personal data under the General Data Protection Regulation for anyone able to
-re-identify it (Chapter 11). Data about employees, customers, suppliers' contacts and visitors. The
-definition is in Article 4 of the regulation and is wider than "personally identifiable information"
-in some other laws. NIST SP 800-122 gives guidance on protecting such information.
+**What it includes.** Direct identifiers: names, e-mail addresses, account numbers. Indirect identifiers: device identifiers, location, purchase patterns that single out a person. Pseudonymized data, which remains personal data under the General Data Protection Regulation for anyone able to re-identify it (Chapter 11). Data about employees, customers, suppliers' contacts and visitors. The definition is in Article 4 of the regulation and is wider than "personally identifiable information" in some other laws. NIST SP 800-122 gives guidance on protecting such information.
 
-**Why it is needed.** Teams often think only of names and addresses. A loyalty card number with a
-purchase history is personal data, and so is a camera image of a shopper.
+**Why it is needed.** Teams often think only of names and addresses. A loyalty card number with a purchase history is personal data, and so is a camera image of a shopper.
 
 ### 6.2.2 Special Categories and Sensitive Personal Data
 
-**Definition.** Special categories of personal data are kinds of personal data that law protects
-more strongly because their misuse can cause serious harm.
+**Definition.** Special categories of personal data are kinds of personal data that law protects more strongly because their misuse can cause serious harm.
 
 **Purpose.** They require stronger justification and protection.
 
-**What it includes.** Article 9 of the General Data Protection Regulation lists them. They are
-racial or ethnic origin, political opinions, religious or philosophical beliefs and trade union
-membership. They also include genetic data, biometric data for identification, health data, and data
-on sex life or sexual orientation. Data on criminal convictions under Article 10. Other laws add
-categories such as financial account data or precise location. In retail, health data appears in
-pharmacy sales, dietary preferences and employee sickness records.
+**What it includes.** Article 9 of the General Data Protection Regulation lists them. They are racial or ethnic origin, political opinions, religious or philosophical beliefs and trade union membership. They also include genetic data, biometric data for identification, health data, and data on sex life or sexual orientation. Data on criminal convictions under Article 10. Other laws add categories such as financial account data or precise location. In retail, health data appears in pharmacy sales, dietary preferences and employee sickness records.
 
-**Why it is needed.** A purchase of medication or gluten-free food can reveal health information.
-Inferring special categories from purchase data needs the same care as collecting them directly.
+**Why it is needed.** A purchase of medication or gluten-free food can reveal health information. Inferring special categories from purchase data needs the same care as collecting them directly.
 
 ### 6.2.3 Payment Card Data
 
-**Definition.** Payment card data is the cardholder data and sensitive authentication data protected
-by the Payment Card Industry Data Security Standard.
+**Definition.** Payment card data is the cardholder data and sensitive authentication data protected by the Payment Card Industry Data Security Standard.
 
 **Purpose.** It carries contractual obligations from card schemes and severe consequences if stolen.
 
-**What it includes.** The primary account number, cardholder name, expiry date and service code.
-Sensitive authentication data, which must not be stored after authorization. PCI DSS version 4.0.1,
-whose future-dated requirements became mandatory on 31 March 2025, sets the controls. Tokenization
-and outsourcing to payment providers reduce the scope, as at the retailer.
+**What it includes.** The primary account number, cardholder name, expiry date and service code. Sensitive authentication data, which must not be stored after authorization. PCI DSS version 4.0.1, whose future-dated requirements became mandatory on 31 March 2025, sets the controls. Tokenization and outsourcing to payment providers reduce the scope, as at the retailer.
 
-**Why it is needed.** Card data that leaks into logs, data lakes or call recordings brings those
-systems into scope of PCI DSS. Classification and scanning keep it out.
+**Why it is needed.** Card data that leaks into logs, data lakes or call recordings brings those systems into scope of PCI DSS. Classification and scanning keep it out.
 
 ### 6.2.4 Confidential Business Data
 
-**Definition.** Confidential business data is non-personal information whose disclosure would harm
-the enterprise or its partners.
+**Definition.** Confidential business data is non-personal information whose disclosure would harm the enterprise or its partners.
 
 **Purpose.** It protects competitive position and contractual promises.
 
-**What it includes.** Prices and margins before publication. Supplier terms. Strategic plans and
-acquisition targets. Trade secrets, protected in the European Union by Directive (EU) 2016/943 only
-if reasonable steps keep them secret. Data received from partners under non-disclosure agreements.
-Board papers.
+**What it includes.** Prices and margins before publication. Supplier terms. Strategic plans and acquisition targets. Trade secrets, protected in the European Union by Directive (EU) 2016/943 only if reasonable steps keep them secret. Data received from partners under non-disclosure agreements. Board papers.
 
-**Why it is needed.** Trade secret law protects information only if the owner took reasonable steps
-to keep it secret. Classification and handling rules are part of those steps.
+**Why it is needed.** Trade secret law protects information only if the owner took reasonable steps to keep it secret. Classification and handling rules are part of those steps.
 
 ### 6.2.5 Mapping Categories to Classes
 
-**Definition.** Mapping categories to classes sets the minimum class for each legal or business
-category.
+**Definition.** Mapping categories to classes sets the minimum class for each legal or business category.
 
 **Purpose.** It ensures that legal obligations always lead to sufficient protection.
 
-**What it includes.** A table from category to minimum class. Personal data at least confidential.
-Special categories and card data restricted. Public data only after approval for publication.
-Exceptions recorded. The mapping is part of the classification standard (Chapter 4).
+**What it includes.** A table from category to minimum class. Personal data at least confidential. Special categories and card data restricted. Public data only after approval for publication. Exceptions recorded. The mapping is part of the classification standard (Chapter 4).
 
-**Why it is needed.** Without a mapping, a steward may label special category data "internal". The
-mapping makes the minimum explicit.
+**Why it is needed.** Without a mapping, a steward may label special category data "internal". The mapping makes the minimum explicit.
 
 | Category | Minimum class | Extra tags | Typical extra obligations |
 | :--- | :--- | :--- | :--- |
@@ -242,16 +168,10 @@ mapping makes the minimum explicit.
 
 : Minimum classes for legal and business categories
 
-**Example.** The retailer's pharmacy counters in 24 stores sold over-the-counter medicines. Sales
-lines with pharmacy product codes, linked to loyalty accounts, were classified as special category
-personal data and restricted. The marketing team lost access to them, and a rule removed pharmacy
-lines from personalization features.
+**Example.** The retailer's pharmacy counters in 24 stores sold over-the-counter medicines. Sales lines with pharmacy product codes, linked to loyalty accounts, were classified as special category personal data and restricted. The marketing team lost access to them, and a rule removed pharmacy lines from personalization features.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Assuming pseudonymized data is not personal data. A team replaces names with customer numbers and
-shares the data with a supplier as "anonymous". The supplier can link it with other data and
-identify people. Pseudonymized data is personal data for anyone who can re-identify it; only
-properly anonymized data is not (Chapter 11).
+Assuming pseudonymized data is not personal data. A team replaces names with customer numbers and shares the data with a supplier as "anonymous". The supplier can link it with other data and identify people. Pseudonymized data is personal data for anyone who can re-identify it; only properly anonymized data is not (Chapter 11).
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
@@ -267,86 +187,59 @@ Choose how to handle inferred sensitive data.
 
 ## 6.3 Automated Discovery and Labelling {#sec-automated-discovery}
 
-Classification by hand does not scale. This section describes how tools find sensitive data and
-apply labels, and how to keep their errors under control.
+Classification by hand does not scale. This section describes how tools find sensitive data and apply labels, and how to keep their errors under control.
 
 ![Figure 6.3 — Classifiers suggest labels, stewards confirm, platforms enforce](../../assets/diagrams/rendered/ch06-autolabel.png){#fig-6-3 width="100%"}
 
 ### 6.3.1 Content Classifiers
 
-**Definition.** A content classifier is a rule or model that detects a type of sensitive information
-in data.
+**Definition.** A content classifier is a rule or model that detects a type of sensitive information in data.
 
 **Purpose.** It finds sensitive data without a person reading every record or file.
 
-**What it includes.** Pattern classifiers: regular expressions with checksums for card numbers, bank
-account numbers and national identifiers. Dictionary classifiers: lists of names, product codes or
-medical terms. Proximity rules: a number near the word "passport". Machine learning classifiers for
-documents such as contracts, CVs or medical letters. Named entity recognition for names and
-addresses in free text. Open-source libraries and commercial services offer such classifiers.
+**What it includes.** Pattern classifiers: regular expressions with checksums for card numbers, bank account numbers and national identifiers. Dictionary classifiers: lists of names, product codes or medical terms. Proximity rules: a number near the word "passport". Machine learning classifiers for documents such as contracts, CVs or medical letters. Named entity recognition for names and addresses in free text. Open-source libraries and commercial services offer such classifiers.
 
-**Why it is needed.** Personal data hides in free text: comments, notes, chat logs, attachments.
-Classifiers are the only practical way to find it at scale.
+**Why it is needed.** Personal data hides in free text: comments, notes, chat logs, attachments. Classifiers are the only practical way to find it at scale.
 
 ### 6.3.2 Accuracy and Confidence
 
-**Definition.** Accuracy and confidence describe how often a classifier is right and how sure it is
-about each result.
+**Definition.** Accuracy and confidence describe how often a classifier is right and how sure it is about each result.
 
 **Purpose.** They decide which results can be applied automatically and which need review.
 
-**What it includes.** Precision: the share of detections that are correct. Recall: the share of real
-cases found. Confidence scores per result. Thresholds: high confidence applied automatically, medium
-reviewed, low ignored. Testing on samples of the enterprise's own data. Tuning by adding rules for
-local formats, such as loyalty card numbers.
+**What it includes.** Precision: the share of detections that are correct. Recall: the share of real cases found. Confidence scores per result. Thresholds: high confidence applied automatically, medium reviewed, low ignored. Testing on samples of the enterprise's own data. Tuning by adding rules for local formats, such as loyalty card numbers.
 
-**Why it is needed.** A classifier with low precision floods stewards with false alarms. One with
-low recall leaves sensitive data unlabelled. Both must be measured on real data.
+**Why it is needed.** A classifier with low precision floods stewards with false alarms. One with low recall leaves sensitive data unlabelled. Both must be measured on real data.
 
 ### 6.3.3 Labelling Structured Data
 
-**Definition.** Labelling structured data means attaching classes and tags to databases, tables and
-columns.
+**Definition.** Labelling structured data means attaching classes and tags to databases, tables and columns.
 
 **Purpose.** It lets data platforms enforce controls by label.
 
-**What it includes.** Tags in the catalog and in the platform's own metadata. Column-level tags for
-personal fields. Inheritance: a table takes the highest class of its columns. Propagation through
-lineage: a table derived from a restricted column inherits the tag unless a transformation removes
-it (Chapter 9). Checks at publication that every table carries a class (Chapter 4).
+**What it includes.** Tags in the catalog and in the platform's own metadata. Column-level tags for personal fields. Inheritance: a table takes the highest class of its columns. Propagation through lineage: a table derived from a restricted column inherits the tag unless a transformation removes it (Chapter 9). Checks at publication that every table carries a class (Chapter 4).
 
-**Why it is needed.** Platforms can mask or block columns by tag. Without tags, every policy names
-tables one by one, and new tables are unprotected.
+**Why it is needed.** Platforms can mask or block columns by tag. Without tags, every policy names tables one by one, and new tables are unprotected.
 
 ### 6.3.4 Labelling Documents and Mail
 
-**Definition.** Labelling documents and mail means attaching sensitivity labels to files and
-messages, often stored in the file itself.
+**Definition.** Labelling documents and mail means attaching sensitivity labels to files and messages, often stored in the file itself.
 
 **Purpose.** It lets protection travel with the document wherever it goes.
 
-**What it includes.** Labels set by users, by default per location, or by classifiers. Labels stored
-in document metadata. Protection tied to labels: encryption, restrictions on forwarding or printing,
-watermarks. Rules that block labelled content from leaving the enterprise. Office suites and
-collaboration platforms offer such labelling, and so do separate data loss prevention products.
+**What it includes.** Labels set by users, by default per location, or by classifiers. Labels stored in document metadata. Protection tied to labels: encryption, restrictions on forwarding or printing, watermarks. Rules that block labelled content from leaving the enterprise. Office suites and collaboration platforms offer such labelling, and so do separate data loss prevention products.
 
-**Why it is needed.** Documents move by e-mail, download and upload. A label inside the file keeps
-the rule attached after it leaves its original folder.
+**Why it is needed.** Documents move by e-mail, download and upload. A label inside the file keeps the rule attached after it leaves its original folder.
 
 ### 6.3.5 Human Review and Correction
 
-**Definition.** Human review and correction is the process by which stewards and owners confirm,
-change or reject classification results.
+**Definition.** Human review and correction is the process by which stewards and owners confirm, change or reject classification results.
 
 **Purpose.** It catches classifier errors and keeps accountability with people.
 
-**What it includes.** Queues of results below the confidence threshold. Sampling of automatic
-results for quality checks. Easy correction by users who know the data. Feedback to tune
-classifiers. Audit trails of who changed which label and why.
+**What it includes.** Queues of results below the confidence threshold. Sampling of automatic results for quality checks. Easy correction by users who know the data. Feedback to tune classifiers. Audit trails of who changed which label and why.
 
-**Why it is needed.** Fully automatic classification is wrong at some rate, and the errors are
-invisible without review. A small review effort, focused on low confidence and high impact, keeps
-quality acceptable.
+**Why it is needed.** Fully automatic classification is wrong at some rate, and the errors are invisible without review. A small review effort, focused on low confidence and high impact, keeps quality acceptable.
 
 **Market examples (as of December 2026).** Sensitive data discovery and classification products:
 
@@ -361,17 +254,10 @@ quality acceptable.
 
 Examples, not recommendations; check the provider's current documentation.
 
-**Example.** The retailer tested its classifiers on a sample of 5,000 files reviewed by hand. The
-card number pattern had a precision of 99 percent. The name-and-address classifier had 81 percent
-precision and 88 percent recall. The team applied card and national identifier labels automatically.
-Name-and-address results above 0.9 confidence were applied automatically, and the rest went to
-steward queues.
+**Example.** The retailer tested its classifiers on a sample of 5,000 files reviewed by hand. The card number pattern had a precision of 99 percent. The name-and-address classifier had 81 percent precision and 88 percent recall. The team applied card and national identifier labels automatically. Name-and-address results above 0.9 confidence were applied automatically, and the rest went to steward queues.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Trusting a vendor's accuracy figures. A product claims 95 percent accuracy, measured on English
-documents and American formats. The enterprise's data is in four languages, with local identifiers.
-Real recall is half the claim. Test every classifier on a sample of your own data before relying on
-it.
+Trusting a vendor's accuracy figures. A product claims 95 percent accuracy, measured on English documents and American formats. The enterprise's data is in four languages, with local identifiers. Real recall is half the claim. Test every classifier on a sample of your own data before relying on it.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
@@ -387,25 +273,19 @@ Choose when labels are applied automatically.
 
 ## 6.4 Handling Rules per Class {#sec-handling-rules}
 
-A class means nothing until it determines what people and systems do. This section describes
-handling rules and how they are applied.
+A class means nothing until it determines what people and systems do. This section describes handling rules and how they are applied.
 
 ![Figure 6.4 — Each class has rules for the full lifecycle of data](../../assets/diagrams/rendered/ch06-handling.png){#fig-6-4 width="100%"}
 
 ### 6.4.1 Handling Rules
 
-**Definition.** Handling rules are the requirements that apply to data of a given class during its
-creation, storage, use, transfer and disposal.
+**Definition.** Handling rules are the requirements that apply to data of a given class during its creation, storage, use, transfer and disposal.
 
 **Purpose.** They turn a label into concrete protection.
 
-**What it includes.** Who may access and how access is approved. Where data may be stored and
-whether it must be encrypted. How it may be sent and to whom. Whether it may be used in test
-environments, analytics or AI. How it is printed, displayed and disposed of. Rules are written once
-per class in the classification standard and apply in every system.
+**What it includes.** Who may access and how access is approved. Where data may be stored and whether it must be encrypted. How it may be sent and to whom. Whether it may be used in test environments, analytics or AI. How it is printed, displayed and disposed of. Rules are written once per class in the classification standard and apply in every system.
 
-**Why it is needed.** A label without rules is decoration. Rules per class let a platform team
-implement protection once and apply it everywhere.
+**Why it is needed.** A label without rules is decoration. Rules per class let a platform team implement protection once and apply it everywhere.
 
 | Rule | Internal | Confidential | Restricted |
 | :--- | :--- | :--- | :--- |
@@ -419,73 +299,48 @@ implement protection once and apply it everywhere.
 
 ### 6.4.2 Controls Driven by Labels
 
-**Definition.** Controls driven by labels are technical measures that read a label and act on it
-automatically.
+**Definition.** Controls driven by labels are technical measures that read a label and act on it automatically.
 
 **Purpose.** They enforce handling rules without relying on each person to remember them.
 
-**What it includes.** Column masking and row filters by tag in data platforms. Data loss prevention
-rules that block sending restricted documents outside. Encryption applied by label. Exclusion of
-restricted documents from search indexes. Alerts on unusual access to restricted data. Each control
-maps to a handling rule.
+**What it includes.** Column masking and row filters by tag in data platforms. Data loss prevention rules that block sending restricted documents outside. Encryption applied by label. Exclusion of restricted documents from search indexes. Alerts on unusual access to restricted data. Each control maps to a handling rule.
 
 **Why it is needed.** People forget rules. Controls that read labels apply them every time.
 
 ### 6.4.3 Handling Rules for Test and Development
 
-**Definition.** Handling rules for test and development govern the use of production data outside
-production.
+**Definition.** Handling rules for test and development govern the use of production data outside production.
 
 **Purpose.** They close one of the most common paths for data leaks.
 
-**What it includes.** Confidential data in test only after masking or with synthetic data (Chapter
-11). Restricted data never in test. Exceptions with compensating controls and expiry. Automated
-checks that scan test environments for personal data. Masking tools in the delivery pipeline, as
-described in Chapter 16 of the *Data Engineering Handbook*.
+**What it includes.** Confidential data in test only after masking or with synthetic data (Chapter 11). Restricted data never in test. Exceptions with compensating controls and expiry. Automated checks that scan test environments for personal data. Masking tools in the delivery pipeline, as described in Chapter 16 of the *Data Engineering Handbook*.
 
-**Why it is needed.** Test environments are less protected and more widely accessed than production.
-Real customer data there multiplies exposure without adding value.
+**Why it is needed.** Test environments are less protected and more widely accessed than production. Real customer data there multiplies exposure without adding value.
 
 ### 6.4.4 Handling Rules for AI
 
-**Definition.** Handling rules for AI govern whether and how data of each class may be used with AI
-systems.
+**Definition.** Handling rules for AI govern whether and how data of each class may be used with AI systems.
 
 **Purpose.** They answer the questions staff ask every day about assistants and models.
 
-**What it includes.** Which classes may be entered into which assistants. Which classes may be
-indexed for retrieval and with which permission model. Which classes may be used for training or
-tuning. Rules for outputs that may contain classified data. Chapter 19 develops these rules, and the
-*Enterprise AI Governance Handbook* covers the AI side.
+**What it includes.** Which classes may be entered into which assistants. Which classes may be indexed for retrieval and with which permission model. Which classes may be used for training or tuning. Rules for outputs that may contain classified data. Chapter 19 develops these rules, and the *Enterprise AI Governance Handbook* covers the AI side.
 
-**Why it is needed.** Without rules, staff either avoid AI tools or paste anything into them. Clear
-rules per class let them use AI safely.
+**Why it is needed.** Without rules, staff either avoid AI tools or paste anything into them. Clear rules per class let them use AI safely.
 
 ### 6.4.5 Reclassification
 
-**Definition.** Reclassification is the change of a data set's class when its content, context or
-sensitivity changes.
+**Definition.** Reclassification is the change of a data set's class when its content, context or sensitivity changes.
 
 **Purpose.** It keeps classes accurate over time.
 
-**What it includes.** Triggers: publication of a plan, end of a confidentiality period, merger of
-data sets, new regulation. Authority: the owner, with the data office for downgrades of restricted
-data. Re-labelling and adjustment of controls. Records of the change.
+**What it includes.** Triggers: publication of a plan, end of a confidentiality period, merger of data sets, new regulation. Authority: the owner, with the data office for downgrades of restricted data. Re-labelling and adjustment of controls. Records of the change.
 
-**Why it is needed.** Data that was restricted before a product launch is public after it. Data that
-was internal may become personal when joined with an identifier. Classes that never change become
-wrong.
+**Why it is needed.** Data that was restricted before a product launch is public after it. Data that was internal may become personal when joined with an identifier. Classes that never change become wrong.
 
-**Example.** The retailer's handling rules for AI kept restricted documents out of every index by
-default. The first assistant over the procedures library could index internal documents only. A
-request to add confidential supplier contracts for the buying team led to a separate index with
-access by role. Chapter 19 tells that story.
+**Example.** The retailer's handling rules for AI kept restricted documents out of every index by default. The first assistant over the procedures library could index internal documents only. A request to add confidential supplier contracts for the buying team led to a separate index with access by role. Chapter 19 tells that story.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Writing handling rules that the platform cannot enforce. A rule requires restricted data to be
-encrypted with keys held by the owner. The storage service supports only provider-managed keys. The
-rule is broken from the first day, and exceptions pile up. Check what platforms can enforce before
-writing rules, and plan changes where they cannot.
+Writing handling rules that the platform cannot enforce. A rule requires restricted data to be encrypted with keys held by the owner. The storage service supports only provider-managed keys. The rule is broken from the first day, and exceptions pile up. Check what platforms can enforce before writing rules, and plan changes where they cannot.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
@@ -501,54 +356,39 @@ Choose how handling rules are enforced for documents.
 
 ## 6.5 Files, Mailboxes and Shared Drives {#sec-unstructured-classification}
 
-Unstructured data is where most sensitive data hides and where classification is hardest. This
-section describes a practical approach.
+Unstructured data is where most sensitive data hides and where classification is hardest. This section describes a practical approach.
 
 ![Figure 6.5 — Classify collections first, then find the files that need attention](../../assets/diagrams/rendered/ch06-unstructured.png){#fig-6-5 width="100%"}
 
 ### 6.5.1 Unstructured Data
 
-**Definition.** Unstructured data is data without a predefined model, such as documents, e-mails,
-presentations, images, audio and video.
+**Definition.** Unstructured data is data without a predefined model, such as documents, e-mails, presentations, images, audio and video.
 
 **Purpose.** Treating it as a governance object brings most of the enterprise's content under rules.
 
-**What it includes.** Shared drives and file shares. Collaboration sites. Mailboxes and chat.
-Scanned paper. Recordings of calls and meetings. Images from cameras. Industry estimates commonly
-put unstructured data at around 80 percent of enterprise data, although such figures are rough.
+**What it includes.** Shared drives and file shares. Collaboration sites. Mailboxes and chat. Scanned paper. Recordings of calls and meetings. Images from cameras. Industry estimates commonly put unstructured data at around 80 percent of enterprise data, although such figures are rough.
 
-**Why it is needed.** Programmes that focus on databases miss the CVs in human resources folders.
-They also miss complaints in e-mail and contract scans in shared drives.
+**Why it is needed.** Programmes that focus on databases miss the CVs in human resources folders. They also miss complaints in e-mail and contract scans in shared drives.
 
 ### 6.5.2 Classifying by Collection
 
-**Definition.** Classifying by collection assigns an owner and a default class to a whole share,
-site or mailbox group instead of to each file.
+**Definition.** Classifying by collection assigns an owner and a default class to a whole share, site or mailbox group instead of to each file.
 
 **Purpose.** It gives every file a starting class and an owner quickly.
 
-**What it includes.** A list of collections from the inventory (Chapter 5). An owner for each,
-usually the department that created it. A default class based on purpose: a human resources share is
-confidential, a marketing assets share internal. Inherited labels for files without their own.
-Review by owners of collections with unclear purpose.
+**What it includes.** A list of collections from the inventory (Chapter 5). An owner for each, usually the department that created it. A default class based on purpose: a human resources share is confidential, a marketing assets share internal. Inherited labels for files without their own. Review by owners of collections with unclear purpose.
 
-**Why it is needed.** Labelling twelve million files one by one is impossible. Labelling a few
-thousand collections is a project of weeks.
+**Why it is needed.** Labelling twelve million files one by one is impossible. Labelling a few thousand collections is a project of weeks.
 
 ### 6.5.3 Finding Hot Spots
 
-**Definition.** Hot spots are folders or collections with a high concentration of sensitive data or
-with excessive access.
+**Definition.** Hot spots are folders or collections with a high concentration of sensitive data or with excessive access.
 
 **Purpose.** Finding them focuses effort where the risk is.
 
-**What it includes.** Content scans that count sensitive items per folder. Permission analysis:
-folders open to "everyone" or to large groups. Age analysis: content untouched for years. Combined
-scores that rank folders by sensitivity, exposure and age. Owners receive their top folders with
-recommended actions.
+**What it includes.** Content scans that count sensitive items per folder. Permission analysis: folders open to "everyone" or to large groups. Age analysis: content untouched for years. Combined scores that rank folders by sensitivity, exposure and age. Owners receive their top folders with recommended actions.
 
-**Why it is needed.** Risk in unstructured data is usually concentrated. A few hundred folders often
-hold most sensitive items, and fixing them first gives most of the benefit.
+**Why it is needed.** Risk in unstructured data is usually concentrated. A few hundred folders often hold most sensitive items, and fixing them first gives most of the benefit.
 
 ### 6.5.4 Remediation
 
@@ -556,38 +396,24 @@ hold most sensitive items, and fixing them first gives most of the benefit.
 
 **Purpose.** It turns scan results into lower exposure.
 
-**What it includes.** Removing broad permissions. Moving sensitive files to restricted locations.
-Deleting content past its retention period (Chapter 16). Applying labels and encryption. Archiving
-to cheaper, more controlled storage. Owners decide, and tools carry out the actions in bulk.
+**What it includes.** Removing broad permissions. Moving sensitive files to restricted locations. Deleting content past its retention period (Chapter 16). Applying labels and encryption. Archiving to cheaper, more controlled storage. Owners decide, and tools carry out the actions in bulk.
 
-**Why it is needed.** Scan reports without remediation create knowledge of risk without reducing it,
-which can make the legal position worse.
+**Why it is needed.** Scan reports without remediation create knowledge of risk without reducing it, which can make the legal position worse.
 
 ### 6.5.5 Classification Before Search and AI
 
-**Definition.** Classification before search and AI means that collections are classified and
-cleaned before enterprise search or assistants index them.
+**Definition.** Classification before search and AI means that collections are classified and cleaned before enterprise search or assistants index them.
 
 **Purpose.** It prevents indexing from exposing sensitive content that was hidden only by obscurity.
 
-**What it includes.** A rule that no collection is indexed without an owner and a class. Exclusion
-of restricted collections. Permission checks so that the index respects access rights. Removal of
-broad permissions before indexing. Monitoring of what assistants retrieve. Chapter 21 of the *Data
-Architecture Handbook* describes permission-aware retrieval in depth.
+**What it includes.** A rule that no collection is indexed without an owner and a class. Exclusion of restricted collections. Permission checks so that the index respects access rights. Removal of broad permissions before indexing. Monitoring of what assistants retrieve. Chapter 21 of the *Data Architecture Handbook* describes permission-aware retrieval in depth.
 
-**Why it is needed.** Files that were safe because nobody could find them become exposed once an
-assistant can search them in seconds. Many enterprises discovered their permission problems through
-their first assistant.
+**Why it is needed.** Files that were safe because nobody could find them become exposed once an assistant can search them in seconds. Many enterprises discovered their permission problems through their first assistant.
 
-**Example.** The retailer's collections were classified by default in four weeks. The procedures
-library was internal, human resources shares confidential and the legal share restricted. Content
-scans of the rest found the hot spots described in the worked example.
+**Example.** The retailer's collections were classified by default in four weeks. The procedures library was internal, human resources shares confidential and the legal share restricted. Content scans of the rest found the hot spots described in the worked example.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Pointing an assistant at shared drives before cleaning them. An assistant is connected to all
-collaboration sites to "help employees find information". In the first week, a store employee asks
-about salaries and receives an excerpt from a spreadsheet in an open folder. Classify, fix
-permissions and exclude restricted collections before indexing.
+Pointing an assistant at shared drives before cleaning them. An assistant is connected to all collaboration sites to "help employees find information". In the first week, a store employee asks about salaries and receives an excerpt from a spreadsheet in an open folder. Classify, fix permissions and exclude restricted collections before indexing.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
@@ -603,20 +429,11 @@ Choose how to start with unstructured data.
 
 ## 6.6 Worked Example — Classifying Twelve Million Files {#sec-worked-example-files}
 
-**Context.** The retailer held about 12 million files in file shares and 14 shared drives of its
-collaboration suite, about 0.3 petabytes. The assistant over the procedures library was planned for
-the next quarter. Nobody knew what else the shared drives held, and several were open to all
-employees.
+**Context.** The retailer held about 12 million files in file shares and 14 shared drives of its collaboration suite, about 0.3 petabytes. The assistant over the procedures library was planned for the next quarter. Nobody knew what else the shared drives held, and several were open to all employees.
 
-**Step 1 — Collections.** The inventory listed 3,400 collections: shares, sites and drives. Each got
-an owner and a default class from its purpose. 410 had no clear owner. They were assigned to the
-department of the person who created them, or marked for archiving when that person had left.
+**Step 1 — Collections.** The inventory listed 3,400 collections: shares, sites and drives. Each got an owner and a default class from its purpose. 410 had no clear owner. They were assigned to the department of the person who created them, or marked for archiving when that person had left.
 
-**Step 2 — Scan.** A content scan ran over eight weeks. It used pattern classifiers for card
-numbers, bank accounts and national identifiers, dictionaries for product and medical terms, and a
-name-and-address classifier. It found personal data in about 8 percent of files. Card numbers
-appeared in 2,100 files, almost all old spreadsheets from a call centre process retired years
-earlier.
+**Step 2 — Scan.** A content scan ran over eight weeks. It used pattern classifiers for card numbers, bank accounts and national identifiers, dictionaries for product and medical terms, and a name-and-address classifier. It found personal data in about 8 percent of files. Card numbers appeared in 2,100 files, almost all old spreadsheets from a call centre process retired years earlier.
 
 | Finding | Files | Main locations | Action |
 | :--- | :--- | :--- | :--- |
@@ -628,30 +445,17 @@ earlier.
 
 : Main findings of the retailer's file scan
 
-**Step 3 — Hot spots.** 120 folders open to all employees held 41,000 files with personal data,
-including salary lists and sickness notes. They were locked within a week and reviewed by their
-owners.
+**Step 3 — Hot spots.** 120 folders open to all employees held 41,000 files with personal data, including salary lists and sickness notes. They were locked within a week and reviewed by their owners.
 
-![Figure 6.6 — Most risk sat in few folders](../../assets/diagrams/rendered/ch06-file-hotspots.png){#fig-6-6 width="100%"}
+![Figure 6.6 — Owners by rule, then a scan: most risk sat in 120 open folders](../../assets/diagrams/rendered/ch06-file-hotspots.png){#fig-6-6 width="100%"}
 
-**Step 4 — Indexing rules.** The procedures library was scanned separately. It held 38,000
-documents. The pattern classifiers found 140 with obvious personal data, mostly store managers'
-names and phone numbers in contact lists. Those lists were moved to the directory, and the library
-was approved for indexing as internal. A broader scan before indexing later found about 1,240
-documents with personal data in all (Chapter 19).
+**Step 4 — Indexing rules.** The procedures library was scanned separately. It held 38,000 documents. The pattern classifiers found 140 with obvious personal data, mostly store managers' names and phone numbers in contact lists. Those lists were moved to the directory, and the library was approved for indexing as internal. A broader scan before indexing later found about 1,240 documents with personal data in all (Chapter 19).
 
-**Results.** After six months, every collection had an owner and a class. Files with personal data
-open to all employees fell from 41,000 to fewer than 200. About 4.3 million files untouched for
-seven years were handed to the lifecycle programme of Chapter 15. It later deleted 2.9 million and
-archived 0.6 million.
+**Results.** After six months, every collection had an owner and a class. Files with personal data open to all employees fell from 41,000 to fewer than 200. About 4.3 million files untouched for seven years were handed to the lifecycle programme of Chapter 15. It later deleted 2.9 million and archived 0.6 million.
 
-**What went wrong.** The name-and-address classifier flagged thousands of store procedure documents
-because they contained street addresses of stores. Stewards spent two weeks rejecting false results.
-A dictionary of the retailer's own store addresses was added as an exclusion list, which cut false
-results by two thirds.
+**What went wrong.** The name-and-address classifier flagged thousands of store procedure documents because they contained street addresses of stores. Stewards spent two weeks rejecting false results. A dictionary of the retailer's own store addresses was added as an exclusion list, which cut false results by two thirds.
 
-**Lessons.** Classify by collection first. Most risk sits in a few folders. Tune classifiers to
-local data before running them at scale. Clean before indexing for AI.
+**Lessons.** Classify by collection first. Most risk sits in a few folders. Tune classifiers to local data before running them at scale. Clean before indexing for AI.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Classification and Sensitivity"}
 - [ ] Does the enterprise use one scheme with four or so classes and separate legal tags?
@@ -678,8 +482,7 @@ local data before running them at scale. Clean before indexing for AI.
 
 ### 6.7.2 Review Questions
 
-1. Design a four-level classification scheme for an organization you know, with an example per
-   level.
+1. Design a four-level classification scheme for an organization you know, with an example per level.
 2. Why is pseudonymized data still personal data, and what does that mean for its class?
 3. What precision and recall would you require before applying a label automatically?
 4. Write handling rules for confidential data in test environments and in AI assistants.
@@ -687,18 +490,12 @@ local data before running them at scale. Clean before indexing for AI.
 
 ## 6.8 Further Reading
 
-- ISO/IEC 27001:2022. *Information security, cybersecurity and privacy protection — Information
-  security management systems — Requirements*. ISO, 2022.
-- NIST SP 800-60 Vol. 1 Rev. 1. *Guide for Mapping Types of Information and Information Systems to
-  Security Categories*. National Institute of Standards and Technology, 2008.
-- NIST SP 800-122. *Guide to Protecting the Confidentiality of Personally Identifiable Information
-  (PII)*. National Institute of Standards and Technology, 2010.
-- Regulation (EU) 2016/679 (General Data Protection Regulation). *Official Journal of the European
-  Union*, 2016.
-- PCI Security Standards Council. *Payment Card Industry Data Security Standard*, version 4.0.1. PCI
-  SSC, 2024.
-- Directive (EU) 2016/943 on the protection of undisclosed know-how and business information (trade
-  secrets). *Official Journal of the European Union*, 2016.
+- ISO/IEC 27001:2022. *Information security, cybersecurity and privacy protection — Information security management systems — Requirements*. ISO, 2022.
+- NIST SP 800-60 Vol. 1 Rev. 1. *Guide for Mapping Types of Information and Information Systems to Security Categories*. National Institute of Standards and Technology, 2008.
+- NIST SP 800-122. *Guide to Protecting the Confidentiality of Personally Identifiable Information (PII)*. National Institute of Standards and Technology, 2010.
+- Regulation (EU) 2016/679 (General Data Protection Regulation). *Official Journal of the European Union*, 2016.
+- PCI Security Standards Council. *Payment Card Industry Data Security Standard*, version 4.0.1. PCI SSC, 2024.
+- Directive (EU) 2016/943 on the protection of undisclosed know-how and business information (trade secrets). *Official Journal of the European Union*, 2016.
 - Microsoft. *Presidio Documentation*.
 - Amazon Web Services. *Amazon Macie User Guide*.
 - BigID. *BigID Documentation*.

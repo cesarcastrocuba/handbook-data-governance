@@ -685,7 +685,7 @@ first year, when the schedule was applied.
 
 : Selected indicators of the second-year review
 
-![Figure 22.6 — The review combined indicators, value, maturity and costs into one decision](../../assets/diagrams/rendered/ch22-second-year-review.png){#fig-22-6 width="100%"}
+![Figure 22.6 — The second-year review: few indicators, accepted value, audited maturity and full cost behind one decision](../../assets/diagrams/rendered/ch22-second-year-review.png){#fig-22-6 width="100%"}
 
 **Step 3 — Value.** The value register held 19 rows. The finance controller accepted measured
 savings, such as the storage saving of about 550,000 euros a year from Chapter 18. The controller

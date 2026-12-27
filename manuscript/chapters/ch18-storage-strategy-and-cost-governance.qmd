@@ -183,7 +183,7 @@ Choose how to build the storage portfolio view.
 Placement policy decides on which tier each data set lives, and when it moves. This section sets the
 rules that make placement follow access and retention.
 
-![Figure 18.2 — Data moves to cheaper tiers as access falls, within retention and recovery rules](../../assets/diagrams/rendered/ch18-tiers.png){#fig-18-2 width="100%"}
+![Figure 18.2 — Placement decides the tier from access, recovery tier and retention class; disposal ends the path](../../assets/diagrams/rendered/ch18-tiers.png){#fig-18-2 width="100%"}
 
 ### 18.2.1 Storage Tiers
 
@@ -662,7 +662,7 @@ runs under the retention schedule removed data beyond its period.
 
 : Savings by lever at the retailer
 
-![Figure 18.6 — Visibility, placement and copy reduction produced most of the saving](../../assets/diagrams/rendered/ch18-retailer-storage.png){#fig-18-6 width="100%"}
+![Figure 18.6 — The storage saving: visibility first, then placement, copies and retention](../../assets/diagrams/rendered/ch18-retailer-storage.png){#fig-18-6 width="100%"}
 
 **Step 4 — Governance.** The storage measures entered the governance dashboard: cost per domain,
 cost per terabyte per tier, share of data on each tier, multipliers of critical data sets and tag

@@ -705,7 +705,7 @@ why a blanket period is a trap. A forum brought together the four domain owners,
 officer, the privacy officer and the security chief. The forum would meet monthly for six months and
 then only when decisions were pending.
 
-![Figure 1.6 — The retailer's minimum viable governance around five decisions](../../assets/diagrams/rendered/ch01-retailer-scope.png){#fig-1-6 width="100%"}
+![Figure 1.6 — From pain points to decisions: the retailer's minimum viable governance and the owners it could not assign](../../assets/diagrams/rendered/ch01-retailer-scope.png){#fig-1-6 width="100%"}
 
 **Step 4 — Value and risk.** The team estimated value and risk in bands for the 60 data sets.
 Customer, order and product data were high value and high risk. Old order histories of closed

@@ -624,7 +624,7 @@ packaging and product dimensions. Records without them were rejected with a mess
 Warehouse overrides now flowed back to the product system. Suppliers received a monthly scorecard.
 The 50 suppliers with the worst scores were asked to correct their catalogues within three months.
 
-![Figure 7.6 — From nightly cleaning to fixes at the supplier interface](../../assets/diagrams/rendered/ch07-product-fix.png){#fig-7-6 width="100%"}
+![Figure 7.6 — Product data errors were fixed where they entered: at the supplier interface](../../assets/diagrams/rendered/ch07-product-fix.png){#fig-7-6 width="100%"}
 
 **Step 4 — Service level.** The product data owner published a quality service level for online
 products: 100 percent of mandatory attributes before launch, weight accuracy of 98 percent by

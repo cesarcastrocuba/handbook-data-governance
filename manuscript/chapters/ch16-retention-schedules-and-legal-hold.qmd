@@ -653,7 +653,7 @@ franchisee hold were skipped and reported as held.
 
 : Phases of the retailer's retention programme
 
-![Figure 16.6 — One schedule drives disposal across systems, with holds and reports](../../assets/diagrams/rendered/ch16-retailer-retention.png){#fig-16-6 width="100%"}
+![Figure 16.6 — One retention schedule: 214 requirements, 64 classes, holds checked before every disposal](../../assets/diagrams/rendered/ch16-retailer-retention.png){#fig-16-6 width="100%"}
 
 **Step 4 — Erasure rules.** The schedule gave each class a rule for erasure requests: delete,
 restrict or keep minimized. The privacy team's handling of about 1,100 erasure requests a year

@@ -646,7 +646,7 @@ flags, without name, address or e-mail.
 
 : Decisions on the loyalty transfer routes
 
-![Figure 13.6 — The loyalty data stayed in the EU; support from abroad saw only pseudonymized views](../../assets/diagrams/rendered/ch13-retailer-loyalty.png){#fig-13-6 width="100%"}
+![Figure 13.6 — The loyalty provider's change: two transfer routes, two different answers](../../assets/diagrams/rendered/ch13-retailer-loyalty.png){#fig-13-6 width="100%"}
 
 **Step 3 — Negotiation.** The retailer presented the result to the provider. The provider agreed to
 keep the retailer's analytics in its European region, at a modest surcharge, for the rest of the

@@ -287,7 +287,7 @@ Choose the default level of encryption for sensitive data.
 Whoever controls the keys controls the data. This section separates the owner who decides about keys
 from the custodian who runs them, and sets rules for escrow, recovery and deliberate destruction.
 
-![Figure 12.3 — The data owner decides about keys; the platform team holds them; escrow keeps them recoverable](../../assets/diagrams/rendered/ch12-key-roles.png){#fig-12-3 width="100%"}
+![Figure 12.3 — Key roles in a hierarchy: the owner decides, the custodian operates, escrow and the vault keep keys recoverable](../../assets/diagrams/rendered/ch12-key-roles.png){#fig-12-3 width="100%"}
 
 ### 12.3.1 Key Ownership
 
@@ -709,7 +709,7 @@ TLS 1.2 or later. Exceptions are dated, owned and reviewed quarterly.
 
 : Findings, rules and results of the encryption standard
 
-![Figure 12.6 — The retailer's standard links classes, key ownership, escrow and evidence](../../assets/diagrams/rendered/ch12-retailer-encryption.png){#fig-12-6 width="100%"}
+![Figure 12.6 — The encryption standard: the class decides the key, the owner approves it and escrow makes it recoverable](../../assets/diagrams/rendered/ch12-retailer-encryption.png){#fig-12-6 width="100%"}
 
 **Step 3 — Ownership of keys.** The governance office mapped each key group to data sets through the
 catalog. Owners were asked to confirm their keys. Several were surprised to learn that they owned

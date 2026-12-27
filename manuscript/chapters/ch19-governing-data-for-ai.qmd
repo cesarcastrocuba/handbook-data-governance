@@ -191,7 +191,7 @@ Choose the default way to bring enterprise knowledge to an assistant.
 An assistant that searches documents turns old permission mistakes into instant exposure. This
 section sets the conditions a document collection must meet before an indexer may read it.
 
-![Figure 19.2 — An indexer reads storage; the assistant shows what permissions allow](../../assets/diagrams/rendered/ch19-exposure.png){#fig-19-2 width="100%"}
+![Figure 19.2 — Retrieval over files: the indexer copies content and permissions; answers are only as safe as both](../../assets/diagrams/rendered/ch19-exposure.png){#fig-19-2 width="100%"}
 
 ### 19.2.1 Document Exposure
 
@@ -669,7 +669,7 @@ folders.
 
 : Gates for the procedures library
 
-![Figure 19.6 — The library passed a readiness gate before the indexer read it](../../assets/diagrams/rendered/ch19-retailer-library.png){#fig-19-6 width="100%"}
+![Figure 19.6 — The procedures library passed a readiness gate before indexing, and deletion reaches the index within a guaranteed limit](../../assets/diagrams/rendered/ch19-retailer-library.png){#fig-19-6 width="100%"}
 
 **Step 3 — Index rules.** The index inherited the Internal class and stayed in a European region of
 the search service. Freshness was set at 15 minutes for changes. Deletions usually reached the index

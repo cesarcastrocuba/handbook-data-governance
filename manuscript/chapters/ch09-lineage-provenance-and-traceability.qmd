@@ -668,7 +668,7 @@ were subtracted, so franchise margin came out too high.
 pipeline with runtime lineage. A data contract with the billing provider defined the file format and
 a notice period for changes. A daily reconciliation compared franchise margin with the ledger.
 
-![Figure 9.6 — Tracing the franchise margin figure](../../assets/diagrams/rendered/ch09-margin-trace.png){#fig-9-6 width="100%"}
+![Figure 9.6 — The wrong franchise margin came through a spreadsheet that automated lineage did not show](../../assets/diagrams/rendered/ch09-margin-trace.png){#fig-9-6 width="100%"}
 
 **Step 4 — Restatement.** Finance restated the three months in the next board pack, with a note
 explaining the cause and the fix.

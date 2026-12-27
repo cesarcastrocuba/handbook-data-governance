@@ -630,7 +630,7 @@ phone.
 
 : Outputs proposed and decisions of the review
 
-![Figure 14.6 — The approved design counts people per zone without identifying anyone](../../assets/diagrams/rendered/ch14-retailer-footfall.png){#fig-14-6 width="100%"}
+![Figure 14.6 — The footfall review: each output tied to a decision, and the design changed until it identified nobody](../../assets/diagrams/rendered/ch14-retailer-footfall.png){#fig-14-6 width="100%"}
 
 **Step 3 — Redesign.** The vendor offered an alternative: overhead counting sensors that process
 images on the device and output only counts per zone. No images and no identifiers leave the sensor.

@@ -279,7 +279,7 @@ Choose how long operational backups are kept.
 Backups are now a primary target of attackers. This section sets the governance requirements for
 copies that an attacker cannot change, delete or reach.
 
-![Figure 17.3 — A recovery copy must be immutable, isolated in identity and network, and readable with escrowed keys](../../assets/diagrams/rendered/ch17-isolation.png){#fig-17-3 width="100%"}
+![Figure 17.3 — The recovery vault: pulled, immutable copies in a separate organization, with escrowed keys and a clean room](../../assets/diagrams/rendered/ch17-isolation.png){#fig-17-3 width="100%"}
 
 ### 17.3.1 Immutable Backup
 
@@ -613,7 +613,7 @@ catalog.
 
 : Tier 1 data sets of the retailer
 
-![Figure 17.6 — Owners set tiers; backup policy, vault scope and tests follow from them](../../assets/diagrams/rendered/ch17-retailer-recovery.png){#fig-17-6 width="100%"}
+![Figure 17.6 — Owners set tiers from the services that depend on their data; policy, vault scope and tests follow](../../assets/diagrams/rendered/ch17-retailer-recovery.png){#fig-17-6 width="100%"}
 
 **Step 3 — Policy and vault scope.** The backup policy applied the 3-2-1-1-0 rule to tiers 1 to 3.
 Tier 4 received a simpler rule. The vault scope was set to tiers 1 and 2, with configuration,

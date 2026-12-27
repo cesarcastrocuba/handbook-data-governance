@@ -658,7 +658,7 @@ or rank employees by location data. It would make no new copy of customer data o
 lakehouse. Page two held the roadmap of the previous section, the funding model, the owners and six
 measures.
 
-![Figure 2.6 — Structure of the retailer's data strategy on two pages](../../assets/diagrams/rendered/ch02-two-pages.png){#fig-2-6 width="100%"}
+![Figure 2.6 — The retailer's strategy: seven questions ranked into use cases, bounded by red lines and a Not now list](../../assets/diagrams/rendered/ch02-two-pages.png){#fig-2-6 width="100%"}
 
 **Step 5 — Not now.** The *Not now* list named a customer data platform, a data marketplace for
 suppliers and real-time personalization. The customer data platform was the most contested item. The

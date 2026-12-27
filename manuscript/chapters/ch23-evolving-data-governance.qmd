@@ -728,7 +728,7 @@ contact data of business customers under the sale contract. Contacts were inform
 both companies. Legal holds affecting the unit were listed, and the related records stayed with the
 retailer.
 
-![Figure 23.6 — The divestment separated about 80 data sets in seven months](../../assets/diagrams/rendered/ch23-divestment-flow.png){#fig-23-6 width="100%"}
+![Figure 23.6 — Separating the wholesale unit: a rule for each shared data set, checked extracts and deletion with evidence](../../assets/diagrams/rendered/ch23-divestment-flow.png){#fig-23-6 width="100%"}
 
 **Step 4 — Extracts and checks.** Each extract was tested against its rule before transfer. Checks
 counted records, compared totals and searched the extract's own columns for loyalty numbers and

@@ -700,7 +700,7 @@ About a third of the acquired consents covered only the old brand's newsletters.
 ruled that those did not transfer. Matched customers kept their existing consent with the retailer,
 and the others were asked again (Section 23.3).
 
-![Figure 8.6 — Matching the acquired chain's customers](../../assets/diagrams/rendered/ch08-acquisition-match.png){#fig-8-6 width="100%"}
+![Figure 8.6 — Matching the acquired chain's customers: definitions first, stewards for doubtful pairs, consent decided per brand](../../assets/diagrams/rendered/ch08-acquisition-match.png){#fig-8-6 width="100%"}
 
 **Step 4 — Privacy requests.** The enterprise identifier went live for privacy requests in month
 two, before any customer-facing change. Access requests now reached the systems of both chains.

@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- p [label="Production\nand backups"]; v [class="focal", label="Recovery vault:\nseparate organization,\nimmutable"]; k [label="Escrowed keys\nin separate HSM"]; c [label="Clean room\nfor recovery"]; p -> v [label="pulled copies"]; k -> c; v -> c;
+ subgraph cluster_p {label="Production organization"; p [label="Databases, lakehouse,\nfiles, configuration"]; b [label="Ordinary backups\n(35 days)"]; a [label="Production admins\n(may be compromised)"];} subgraph cluster_v {label="Vault organization: own identities, no trust to production"; v [class="focal", label="Immutable copies, retention\nlocked in compliance mode"]; k [label="Escrowed keys in a\nseparate HSM partition"]; c [label="Clean room: restore,\nscan, then release"];} t [label="Small vault team,\nstrong authentication"]; p -> b; p -> v [label="pulled by the vault,\nnever pushed"]; a -> v [style=dashed, label="no access"]; t -> v; v -> c; k -> c; c -> p [label="recovered data"];
 }

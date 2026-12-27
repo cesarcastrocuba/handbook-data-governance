@@ -693,7 +693,7 @@ to the executive committee with a two-page paper. The committee assigned six to 
 commerce in 20 minutes. It used one question: who is held to account by an external party for this
 data?
 
-![Figure 3.6 — How the retailer assigned owners to 60 data sets](../../assets/diagrams/rendered/ch03-owner-flow.png){#fig-3-6 width="100%"}
+![Figure 3.6 — Two rules and two escalation levels gave all 60 critical data sets an owner](../../assets/diagrams/rendered/ch03-owner-flow.png){#fig-3-6 width="100%"}
 
 **Step 5 — Stewards and custodians.** Each owner named a steward. Custodians were taken from the
 system inventory. The catalog recorded all three roles for each data set. Data sets without an

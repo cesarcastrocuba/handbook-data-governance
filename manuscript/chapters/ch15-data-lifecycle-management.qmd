@@ -635,7 +635,7 @@ and the classification findings from Chapter 6.
 
 : Decisions on the retailer's twelve million files
 
-![Figure 15.6 — The retailer's programme combined defaults, owners and evidence](../../assets/diagrams/rendered/ch15-retailer-lifecycle.png){#fig-15-6 width="100%"}
+![Figure 15.6 — Ending keep-everything: defaults, owners by rule and supervised disposal runs that check holds](../../assets/diagrams/rendered/ch15-retailer-lifecycle.png){#fig-15-6 width="100%"}
 
 **Step 3 — Disposal runs.** The platform team built disposal jobs for the lakehouse and the main
 databases. Each job checks the legal hold register before deleting. The collaboration suite applied
