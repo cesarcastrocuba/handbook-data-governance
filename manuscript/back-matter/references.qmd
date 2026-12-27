@@ -90,10 +90,7 @@ of market examples, which are examples and not recommendations.
 - European Data Protection Board. *Guidelines 1/2024 on processing of personal data based on Article 6(1)(f) GDPR*. EDPB, 2024.
 - European Data Protection Board. *Recommendations 01/2020 on measures that supplement transfer tools*, version 2.0. 2021.
 - European Parliament and Council. *Directive (EU) 2024/2831 on improving working conditions in platform work*. Official Journal of the EU, 2024.
-- European Parliament and Council. *Regulation (EU) 2016/679 (General Data Protection Regulation)*, Chapter V. Official Journal of the EU, 2016.
 - European Parliament and Council. *Regulation (EU) 2022/868 (Data Governance Act)*. Official Journal of the EU, 2022.
-- European Parliament and Council. *Regulation (EU) 2023/2854 (Data Act)*. Official Journal of the EU, 2023.
-- European Union. Regulation (EU) 2016/679, General Data Protection Regulation. 2016.
 - Information Commissioner's Office. *Age Appropriate Design Code*. ICO, 2020.
 - Information Commissioner's Office. *Anonymisation, pseudonymisation and privacy enhancing technologies guidance*. ICO.
 - International Data Spaces Association. *IDS Reference Architecture Model*, version 4. IDSA.
@@ -101,12 +98,12 @@ of market examples, which are examples and not recommendations.
 - ISO/IEC 5259-2:2024. *Artificial intelligence — Data quality for analytics and machine learning — Part 2: Data quality measures*. ISO, 2024.
 - Mehrabi, N. et al. "A Survey on Bias and Fairness in Machine Learning". *ACM Computing Surveys* 54(6), 2021.
 - Narayanan, A. and Shmatikov, V. "Robust De-anonymization of Large Sparse Datasets". *IEEE Symposium on Security and Privacy*, 2008.
+- National Institute of Standards and Technology. *Transition to Post-Quantum Cryptography Standards*. NIST IR 8547 (final), 2026.
 - NIST. *Guide to Attribute Based Access Control (ABAC) Definition and Considerations*. SP 800-162, 2014.
 - NIST. *Guide to Storage Encryption Technologies for End User Devices*. SP 800-111, 2007.
 - NIST. *Guideline for Using Cryptographic Standards in the Federal Government: Cryptographic Mechanisms*. SP 800-175B Rev. 1, 2020.
 - NIST. *Recommendation for Key Management: Part 1 — General*. SP 800-57 Part 1 Rev. 5, 2020.
 - NIST. *Recommendation for Key Management: Part 2 — Best Practices for Key Management Organizations*. SP 800-57 Part 2 Rev. 1, 2019.
-- NIST. *Transition to Post-Quantum Cryptography Standards*. IR 8547, 2026.
 - OECD. *Recommendation of the Council concerning Guidelines Governing the Protection of Privacy and Transborder Flows of Personal Data*. OECD, 2013.
 - Open Data Institute. *Data Ethics Canvas*. ODI, 2021.
 - Sweeney, L. "k-Anonymity: A Model for Protecting Privacy". *International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems*, 10(5), 2002.
@@ -123,8 +120,7 @@ of market examples, which are examples and not recommendations.
 - European Parliament and Council. *Directive (EU) 2019/790 on copyright and related rights in the Digital Single Market*, Article 4. Official Journal of the EU, 2019.
 - European Parliament and Council. *Directive (EU) 2023/1791 on energy efficiency*, Article 12. Official Journal of the EU, 2023.
 - European Parliament and Council. *Regulation (EU) 2022/2554 (Digital Operational Resilience Act)*, Article 12. Official Journal of the EU, 2022.
-- European Parliament and Council. *Regulation (EU) 2023/2854 (Data Act)*, Chapter VI. Official Journal of the EU, 2023.
-- European Parliament and Council. *Regulation (EU) 2024/1689 (Artificial Intelligence Act)*, as amended by Regulation (EU) 2026/1744. Official Journal of the EU.
+- European Parliament and Council. *Regulation (EU) 2024/1689 (Artificial Intelligence Act)*, as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI). Official Journal of the EU, 2024 and 2026.
 - FinOps Foundation. *FinOps Framework*. Linux Foundation.
 - FinOps Foundation. *FinOps Open Cost and Usage Specification (FOCUS)*, version 1.3. Linux Foundation, 2025.
 - Franks, P. C. *Records and Information Management*, 3rd ed. ALA Neal-Schuman, 2025.
@@ -155,19 +151,19 @@ of market examples, which are examples and not recommendations.
 
 - AICPA. *2017 Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality, and Privacy* (revised points of focus, 2022). AICPA.
 - COSO. *Internal Control — Integrated Framework*. Committee of Sponsoring Organizations of the Treadway Commission, 2013.
+- Council of the European Union. *Digital Omnibus: Council negotiating mandate*. Brussels, 21 October 2026.
 - European Commission. *Digital Omnibus: proposal for a regulation amending the GDPR, the Data Act and other acts*. COM(2025) 837, November 2025.
 - European Data Protection Board. *Guidelines 9/2022 on personal data breach notification under GDPR*, version 2.0. 2023.
 - European Parliament and Council. *Directive (EU) 2022/2555 (NIS2 Directive)*. Official Journal of the EU, 2022.
+- European Parliament and Council. *Directive (EU) 2026/470 (Omnibus I) amending the sustainability reporting and due diligence directives*. Official Journal of the EU, February 2026.
 - European Parliament and Council. *Regulation (EU) 2022/2065 (Digital Services Act)*. Official Journal of the EU, 2022.
 - European Parliament and Council. *Regulation (EU) 2023/1542 concerning batteries and waste batteries*. Official Journal of the EU, 2023.
-- European Parliament and Council. *Regulation (EU) 2024/1689 establishing harmonised rules on artificial intelligence (Artificial Intelligence Act)*. Official Journal of the EU, 2024.
 - European Parliament and Council. *Regulation (EU) 2024/2847 (Cyber Resilience Act)*. Official Journal of the EU, 2024.
 - European Parliament and Council. *Regulation (EU) 2025/327 on the European Health Data Space*. Official Journal of the EU, 2025.
 - Hubbard, D. W. *How to Measure Anything: Finding the Value of Intangibles in Business*, 3rd ed. Wiley, 2014.
 - ISO 31000:2018. *Risk management — Guidelines*. ISO, 2018.
 - ISO/IEC 27005:2022. *Information security, cybersecurity and privacy protection — Guidance on managing information security risks*. ISO, 2022.
 - ISO/IEC 27701:2025. *Information security, cybersecurity and privacy protection — Privacy information management systems — Requirements and guidance*. ISO, 2025.
-- National Institute of Standards and Technology. *Transition to Post-Quantum Cryptography Standards*. NIST IR 8547, 2026.
 - The Institute of Internal Auditors. *Global Internal Audit Standards*. IIA, 2024.
 - The Institute of Internal Auditors. *The IIA's Three Lines Model: An Update of the Three Lines of Defense*. IIA, 2020.
 

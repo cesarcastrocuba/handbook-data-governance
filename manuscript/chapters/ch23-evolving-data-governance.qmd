@@ -797,8 +797,9 @@ which the wrong data can enter an extract, not only the obvious identifiers.
 - ISO 14721:2025. *Space data and information transfer systems — Open archival information system
   (OAIS) — Reference model*. ISO, 2025.
 - National Institute of Standards and Technology. *Transition to Post-Quantum Cryptography
-  Standards*. NIST IR 8547, 2026.
+  Standards*. NIST IR 8547 (final), 2026.
 - European Parliament and Council. *Regulation (EU) 2023/1542 concerning batteries and waste
   batteries*. Official Journal of the EU, 2023.
-- European Parliament and Council. *Regulation (EU) 2024/1689 establishing harmonised rules on
-  artificial intelligence (Artificial Intelligence Act)*. Official Journal of the EU, 2024.
+- European Parliament and Council. *Regulation (EU) 2024/1689 (Artificial Intelligence Act)*, as
+  amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI). Official Journal of the EU, 2024 and
+  2026.

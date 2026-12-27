@@ -902,7 +902,7 @@ to override them.
   Official Journal of the EU, 2023.
 - European Commission. *Delegated Regulation (EU) 2024/1364 on the first phase of the establishment
   of a common Union rating scheme for data centres*. 2024.
-- European Parliament and Council. *Regulation (EU) 2023/2854 (Data Act)*, Chapter VI. Official
-  Journal of the EU, 2023.
+- Regulation (EU) 2023/2854 of the European Parliament and of the Council on harmonised rules on
+  fair access to and use of data (Data Act). *Official Journal of the European Union*, 2023.
 - Storment, J. R. and Fuller, M. *Cloud FinOps*, 2nd ed. O'Reilly Media, 2023.
 - SNIA. *SNIA Dictionary*. Storage Networking Industry Association.

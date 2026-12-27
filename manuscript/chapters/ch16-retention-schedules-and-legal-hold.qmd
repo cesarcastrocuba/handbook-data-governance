@@ -721,7 +721,7 @@ before deletion starts. Fewer classes delete more data than precise ones that no
   2018.
 - EDRM. *Electronic Discovery Reference Model*. EDRM, Duke Law.
 - United States Courts. *Federal Rules of Civil Procedure*, Rule 37(e). 2015 amendment.
-- European Parliament and Council. *Regulation (EU) 2016/679 (General Data Protection Regulation)*,
-  Articles 5 and 17. Official Journal of the EU, 2016.
+- Regulation (EU) 2016/679 (General Data Protection Regulation). *Official Journal of the European
+  Union*, 2016.
 - DLM Forum. *MoReq2010: Modular Requirements for Records Systems*. DLM Forum Foundation, 2011.
 - Franks, P. C. *Records and Information Management*, 3rd ed. ALA Neal-Schuman, 2025.

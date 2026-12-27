@@ -711,16 +711,16 @@ effect, so notice processes must actually reach the owner.
 
 ## 13.8 Further Reading
 
-- European Parliament and Council. *Regulation (EU) 2016/679 (General Data Protection Regulation)*,
-  Chapter V. Official Journal of the EU, 2016.
+- Regulation (EU) 2016/679 (General Data Protection Regulation). *Official Journal of the European
+  Union*, 2016.
 - European Commission. *Implementing Decision (EU) 2021/914 on standard contractual clauses for the
   transfer of personal data to third countries*. 2021.
 - European Data Protection Board. *Recommendations 01/2020 on measures that supplement transfer
   tools*, version 2.0. 2021.
 - European Data Protection Board. *Guidelines 05/2021 on the interplay between Article 3 and Chapter
   V of the GDPR*, version 2.0. 2023.
-- European Parliament and Council. *Regulation (EU) 2023/2854 (Data Act)*. Official Journal of the
-  EU, 2023.
+- Regulation (EU) 2023/2854 of the European Parliament and of the Council on harmonised rules on
+  fair access to and use of data (Data Act). *Official Journal of the European Union*, 2023.
 - European Parliament and Council. *Regulation (EU) 2022/868 (Data Governance Act)*. Official
   Journal of the EU, 2022.
 - International Data Spaces Association. *IDS Reference Architecture Model*, version 4. IDSA.

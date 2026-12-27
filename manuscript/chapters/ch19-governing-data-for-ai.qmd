@@ -736,7 +736,8 @@ can raise the quality of the sources, not only of the answers.
 ## 19.8 Further Reading
 
 - European Parliament and Council. *Regulation (EU) 2024/1689 (Artificial Intelligence Act)*, as
-  amended by Regulation (EU) 2026/1744. Official Journal of the EU.
+  amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI). Official Journal of the EU, 2024 and
+  2026.
 - European Data Protection Board. *Opinion 28/2024 on certain data protection aspects related to the
   processing of personal data in the context of AI models*. 2024.
 - European Parliament and Council. *Directive (EU) 2019/790 on copyright and related rights in the

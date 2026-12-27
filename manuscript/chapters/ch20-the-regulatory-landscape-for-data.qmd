@@ -687,10 +687,10 @@ debate.
 
 ## 20.8 Further Reading
 
-- European Parliament and Council. *Regulation (EU) 2016/679 (General Data Protection Regulation)*.
-  Official Journal of the EU, 2016.
-- European Parliament and Council. *Regulation (EU) 2023/2854 (Data Act)*. Official Journal of the
-  EU, 2023.
+- Regulation (EU) 2016/679 (General Data Protection Regulation). *Official Journal of the European
+  Union*, 2016.
+- Regulation (EU) 2023/2854 of the European Parliament and of the Council on harmonised rules on
+  fair access to and use of data (Data Act). *Official Journal of the European Union*, 2023.
 - European Parliament and Council. *Directive (EU) 2022/2555 (NIS2 Directive)*. Official Journal of
   the EU, 2022.
 - European Parliament and Council. *Regulation (EU) 2022/2065 (Digital Services Act)*. Official
@@ -703,3 +703,7 @@ debate.
   2024.
 - European Commission. *Digital Omnibus: proposal for a regulation amending the GDPR, the Data Act
   and other acts*. COM(2025) 837, November 2025.
+- Council of the European Union. *Digital Omnibus: Council negotiating mandate*. Brussels, 21
+  October 2026.
+- European Parliament and Council. *Directive (EU) 2026/470 (Omnibus I) amending the sustainability
+  reporting and due diligence directives*. Official Journal of the EU, February 2026.

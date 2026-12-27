@@ -787,6 +787,7 @@ dangerous when they are permanent.
 - NIST. *Guide to Storage Encryption Technologies for End User Devices*. SP 800-111, 2007.
 - NIST. *Guide to Attribute Based Access Control (ABAC) Definition and Considerations*. SP 800-162,
   2014.
-- NIST. *Transition to Post-Quantum Cryptography Standards*. IR 8547, 2026.
+- National Institute of Standards and Technology. *Transition to Post-Quantum Cryptography
+  Standards*. NIST IR 8547 (final), 2026.
 - Confidential Computing Consortium. *A Technical Analysis of Confidential Computing*. Linux
   Foundation, 2022.
