@@ -72,7 +72,7 @@ the middle class. Four levels are usually the best compromise.
 | Public | Approved for anyone | Prices on the web shop, store addresses, press releases | None |
 | Internal | For employees and contracted partners | Procedures, organization charts, store sales targets | Low |
 | Confidential | For named groups with a need | Customer accounts, supplier contracts, margins | Moderate to high |
-| Restricted | For few named people, strongest controls | Health data of employees, payment secrets, merger plans | Severe |
+| Restricted | For few named people, strongest controls | Special category data, payroll, authentication secrets, payment secrets, unreleased results, bulk extracts of customer data | Severe |
 
 : A four-level classification scheme
 
@@ -234,6 +234,7 @@ mapping makes the minimum explicit.
 | Category | Minimum class | Extra tags | Typical extra obligations |
 | :--- | :--- | :--- | :--- |
 | Personal data | Confidential | Personal | Lawful basis, rights, retention limits |
+| Bulk extracts of customer data | Restricted | Personal | Named recipients, purpose and expiry date |
 | Special category personal data | Restricted | Special category | Explicit condition, impact assessment |
 | Payment card data | Restricted | PCI | PCI DSS controls, scope limits |
 | Employee health data | Restricted | Special category, HR | Need-to-know, separate storage |
@@ -282,8 +283,7 @@ in data.
 account numbers and national identifiers. Dictionary classifiers: lists of names, product codes or
 medical terms. Proximity rules: a number near the word "passport". Machine learning classifiers for
 documents such as contracts, CVs or medical letters. Named entity recognition for names and
-addresses in free text. Open-source libraries such as Microsoft Presidio and commercial services
-offer such classifiers.
+addresses in free text. Open-source libraries and commercial services offer such classifiers.
 
 **Why it is needed.** Personal data hides in free text: comments, notes, chat logs, attachments.
 Classifiers are the only practical way to find it at scale.
@@ -348,6 +348,8 @@ classifiers. Audit trails of who changed which label and why.
 invisible without review. A small review effort, focused on low confidence and high impact, keeps
 quality acceptable.
 
+**Market examples (as of December 2026).** Sensitive data discovery and classification products:
+
 | Product | Type | Typical scope | Licence |
 | :--- | :--- | :--- | :--- |
 | Amazon Macie | Cloud discovery service | Object storage in one cloud | Commercial |
@@ -357,7 +359,6 @@ quality acceptable.
 | Microsoft Purview | Classification and labelling suite | Files, mail, databases, Microsoft ecosystem | Commercial |
 | Varonis | Data security platform | File shares, collaboration suites, permissions | Commercial |
 
-: Market examples of sensitive data discovery and classification products (as of December 2026).
 Examples, not recommendations; check the provider's current documentation.
 
 **Example.** The retailer tested its classifiers on a sample of 5,000 files reviewed by hand. The

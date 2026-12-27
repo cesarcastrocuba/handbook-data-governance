@@ -249,9 +249,9 @@ Architecture Handbook* ({SEC:15.1}) calls a cryptographic inventory. Central key
 services instead of keys embedded in code. Configuration rather than hard-coded algorithms. A plan
 for post-quantum migration. NIST published its first post-quantum standards, FIPS 203, 204 and 205,
 in August 2024. NIST IR 8547, finalized in 2026, sets the timeline: quantum-vulnerable public-key
-algorithms are deprecated after 2030 and disallowed after 2035. For data governance, the key
-question is which data must stay confidential beyond those dates. Attackers can harvest encrypted
-data today and decrypt it later.
+algorithms at 112-bit security strength are deprecated after 2030, and all of them are disallowed
+after 2035. For data governance, the key question is which data must stay confidential beyond those
+dates. Attackers can harvest encrypted data today and decrypt it later.
 
 **Why it is needed.** Data with long confidentiality needs is exposed to "harvest now, decrypt
 later". Health records, contracts and personal data kept for decades fall in this group. Governance
@@ -687,9 +687,10 @@ regulator's questionnaire on encryption and key control was due in six months.
 **Step 1 — Inventory.** The platform teams exported encryption settings and key details from every
 data store. The posture tool filled the gaps for object storage and shares. The result was sobering.
 Nine database instances were not encrypted at rest. Sixty-four instances held Restricted data, and
-41 of those relied only on provider-managed keys. Most of them belonged to the 42 legacy systems
-behind the exceptions of Chapter 4; the other legacy instances held no Restricted data. Twenty-three
-internal connections ran without TLS. Nobody could say who owned 30 % of the keys.
+41 of those had no customer-managed keys, one of them the unencrypted object database. Most of them
+belonged to the 42 legacy systems behind the exceptions of Chapter 4; the other legacy instances
+held no Restricted data. Twenty-three internal connections ran without TLS. Nobody could say who
+owned 30 % of the keys.
 
 **Step 2 — The standard.** The team wrote a standard of one page of rules and one table per class.
 The baseline of Section 12.1 became its core. Data owners own keys, and the platform team holds

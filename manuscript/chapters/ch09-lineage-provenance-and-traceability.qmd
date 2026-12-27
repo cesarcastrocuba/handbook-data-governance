@@ -252,6 +252,8 @@ retrieval.
 **Why it is needed.** An assistant that quotes a deleted document shows that lineage of unstructured
 data was missing. Tracing chunks back to documents makes deletion and correction possible.
 
+**Market examples (as of December 2026).** Lineage tools:
+
 | Product | Type | Lineage capture | Licence |
 | :--- | :--- | :--- | :--- |
 | Atlan | Data catalog | Connectors, parsing, OpenLineage | Commercial |
@@ -261,8 +263,7 @@ data was missing. Tracing chunks back to documents makes deletion and correction
 | Marquez | Lineage service | OpenLineage reference implementation | Open source (Apache 2.0) |
 | Microsoft Purview | Data governance service | Connectors, scanning | Commercial |
 
-: Market examples of lineage tools (as of December 2026). Examples, not recommendations; check the
-provider's current documentation.
+Examples, not recommendations; check the provider's current documentation.
 
 **Example.** The retailer required all new pipelines in the lakehouse to emit OpenLineage events
 from month three. Stewards curated the 30 percent of board-report flows that passed through
@@ -498,8 +499,8 @@ the report. Together they show where a change really matters.
 
 **Example.** The retailer used lineage and usage data before retiring its Hadoop cluster. Of about
 1,900 tables on the cluster, about 760 had not been read for 18 months. Lineage showed that 23 of
-the remaining tables still fed reports outside the lakehouse. Those were migrated first, and the
-rest were archived or deleted.
+the remaining tables still fed reports outside the lakehouse. Those were migrated first. The other
+tables still in use followed, and unread ones were archived or deleted.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Analysing only direct consumers. A team checks the reports that read a changed table directly. It

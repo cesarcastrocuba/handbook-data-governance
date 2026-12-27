@@ -451,17 +451,21 @@ users, judged on search quality and adoption, not on demos.
 **Why it is needed.** Catalog failures are rarely technical. A proof of concept with real users
 shows whether people will use it.
 
+**Market examples (as of December 2026).** Data catalogs:
+
 | Product | Type | Typical strengths | Licence |
 | :--- | :--- | :--- | :--- |
 | Alation | Independent catalog | Search, glossary, stewardship workflows | Commercial |
+| Amazon SageMaker Catalog | Platform catalog | Assets and access within one cloud | Commercial |
 | Atlan | Independent catalog | Collaboration, lineage, broad connectors | Commercial |
 | Collibra | Independent governance platform | Glossary, workflows, policy management | Commercial |
+| Databricks Unity Catalog | Platform catalog | Access, lineage and tags in the lakehouse | Commercial; open source core |
 | DataHub | Independent catalog | Metadata platform, lineage, open interfaces | Open source and commercial |
+| Google Cloud Knowledge Catalog | Platform catalog | Discovery and metadata within one cloud | Commercial |
 | Microsoft Purview | Platform suite | Scanning, classification, Microsoft ecosystem | Commercial |
 | OpenMetadata | Independent catalog | Unified metadata model, quality, lineage | Open source and commercial |
 
-: Market examples of data catalogs (as of December 2026). Examples, not recommendations; check the
-provider's current documentation.
+Examples, not recommendations; check the provider's current documentation.
 
 ### 5.4.5 Catalog Security and Privacy
 
@@ -709,3 +713,6 @@ adoption more than training. Treat AI suggestions as drafts.
 - Atlan. *Atlan Documentation*.
 - Collibra. *Collibra Documentation*.
 - Microsoft. *Microsoft Purview Data Map Documentation*. Microsoft Learn.
+- Amazon Web Services. *Amazon SageMaker Catalog Documentation*.
+- Databricks. *Unity Catalog Documentation*.
+- Google Cloud. *Knowledge Catalog Documentation* (formerly Dataplex Universal Catalog).

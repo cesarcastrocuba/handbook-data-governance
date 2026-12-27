@@ -558,6 +558,8 @@ treats these requirements.
 **Why it is needed.** A retrieval system that finds an outdated procedure gives a confident wrong
 answer. Quality rules for documents, such as review dates and owners, prevent it.
 
+**Market examples (as of December 2026).** Data quality and observability products:
+
 | Product | Type | Typical use | Licence |
 | :--- | :--- | :--- | :--- |
 | Ataccama ONE | Data quality and governance platform | Profiling, rules, master data | Commercial |
@@ -566,8 +568,7 @@ answer. Quality rules for documents, such as review dates and owners, prevent it
 | Monte Carlo | Data observability platform | Anomaly detection on freshness, volume, schema | Commercial |
 | Soda | Data quality checks | Checks as code and monitoring | Open source and commercial |
 
-: Market examples of data quality and observability products (as of December 2026). Examples, not
-recommendations; check the provider's current documentation.
+Examples, not recommendations; check the provider's current documentation.
 
 **Example.** The stock view promised 60 seconds of freshness and 99.5 percent completeness. In its
 first month, freshness breached its objective on four days because of a store network fault.

@@ -493,6 +493,8 @@ continued monitoring.
 **Why it is needed.** Immediate enforcement of a new rule breaks work and creates resentment.
 Warnings with a date build compliance.
 
+**Market examples (as of December 2026).** Data policy enforcement products:
+
 | Product | Type | Typical use | Licence |
 | :--- | :--- | :--- | :--- |
 | Apache Ranger | Access policy framework | Policies for Hadoop and open data platforms | Open source |
@@ -501,8 +503,7 @@ Warnings with a date build compliance.
 | Open Policy Agent | General-purpose policy engine | Policy decisions for platforms, pipelines and services | Open source |
 | Unity Catalog | Catalog with governance | Access, lineage and tagging for lakehouse data | Open source and commercial |
 
-: Market examples of data policy enforcement products (as of December 2026). Examples, not
-recommendations; check the provider's current documentation.
+Examples, not recommendations; check the provider's current documentation.
 
 **Example.** The retailer coded five rules in its lakehouse publication workflow: owner present,
 class present, retention tag present, restricted columns masked by default, and no personal data in
@@ -684,9 +685,9 @@ closed all three earlier findings. Evidence for 41 requirements came from automa
 one day to assemble instead of three weeks.
 
 **What went wrong.** The protection standard required encryption with customer-managed keys for all
-restricted data from the first day. Forty-two legacy systems could not comply, and exceptions
-flooded the forum. The standard was revised with a transition period of 18 months for existing
-systems and immediate compliance for new ones.
+restricted data from the first day. Forty-two legacy systems failed one or more protection
+requirements, and exceptions flooded the forum. The standard was revised with a transition period of
+18 months for existing systems and immediate compliance for new ones.
 
 **Lessons.** Short policies are approved and read. Testable requirements make audits fast. Scope and
 transition periods matter as much as the requirements themselves.

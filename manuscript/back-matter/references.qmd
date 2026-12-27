@@ -45,6 +45,7 @@ of market examples, which are examples and not recommendations.
 - European Union. Directive (EU) 2022/2464, Corporate Sustainability Reporting Directive. 2022.
 - Fellegi, I. P. and Sunter, A. B. "A Theory for Record Linkage". *Journal of the American Statistical Association*, 64(328), 1969.
 - Gebru, T. et al. "Datasheets for Datasets". *Communications of the ACM*, 64(12), 2021.
+- Google Cloud. *Knowledge Catalog Documentation* (formerly Dataplex Universal Catalog).
 - GS1. *GS1 General Specifications*. GS1.
 - ISO 17442-1:2020. *Financial services — Legal entity identifier (LEI) — Part 1: Assignment*. ISO, 2020.
 - ISO 3166-1:2020. *Codes for the representation of names of countries and their subdivisions — Part 1: Country code*. ISO, 2020.
@@ -177,7 +178,7 @@ of market examples, which are examples and not recommendations.
 - Amazon Kendra. *Product documentation*.
 - Amazon Macie. *Product documentation*.
 - Amazon S3 Glacier Deep Archive. *Product documentation*.
-- Amazon SageMaker Catalog. *Product documentation*.
+- Amazon Web Services. *Amazon SageMaker Catalog Documentation*.
 - Apache Software Foundation. *Apache Ranger Documentation*.
 - Apache Superset. *Product documentation*.
 - Apptio Cloudability (IBM). *Product documentation*.
@@ -210,7 +211,7 @@ of market examples, which are examples and not recommendations.
 - Collibra. *Collibra Documentation*.
 - Commvault. *Product documentation*.
 - Cyera. *Product documentation*.
-- Databricks Unity Catalog. *Product documentation*.
+- Databricks. *Unity Catalog Documentation*.
 - DataGrail. *DataGrail Documentation*.
 - DataHub. *DataHub Documentation*.
 - Delos Cloud. *Product documentation*.

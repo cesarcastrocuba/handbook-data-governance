@@ -61,10 +61,10 @@ project copies personal data into a test system, and an archive grows because no
 Each decision looks sensible on its own. Together they produce data that nobody trusts and risks
 that nobody owns.
 
-**Example.** At the retailer, the marketing team counted 4.6 million active loyalty members, and
-finance counted 3.9 million. Both were correct for their own definition. The board saw both numbers
-in the same month and asked which one to believe. The answer required a decision about a definition,
-not a better report.
+**Example.** At the retailer, the marketing team counted all 4.6 million loyalty members as active,
+and finance counted 3.9 million. Both were correct for their own definition. The board saw both
+numbers in the same month and asked which one to believe. The answer required a decision about a
+definition, not a better report.
 
 ### 1.1.2 Decisions about Data
 
@@ -665,7 +665,8 @@ The retailer of this book is the mid-size omnichannel retailer of the other tril
 stores, 7,200 employees, a web shop, an app and a marketplace, and about 7.2 million customer
 accounts. Its enterprise architecture had already defined four data domains and chosen a lakehouse
 as the platform direction. Chapter 10 of the *Enterprise Architecture Handbook* ({EA:10}) describes
-both. Governance existed only on paper: a data policy from 2019 that nobody could find.
+both. Governance existed only on paper: a data policy from 2019 and four other rule documents that
+nobody followed.
 
 **Context.** Three events in one quarter raised the question. The board saw two figures for active
 loyalty members. A data protection authority asked how long order histories were kept, and nobody

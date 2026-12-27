@@ -554,9 +554,10 @@ longer exist in any copy.
 
 **What it includes.** A sample of records that should have been deleted, such as accounts closed
 more than two years ago. Searches across the source, the lakehouse, indexes, extracts and archives.
-Results per copy. Follow-up actions for copies that still hold the records. A frequency by risk,
-such as quarterly for customer data. Testing complements reports, because reports only cover the
-jobs that exist.
+Checks that time-to-live settings in document and key-value stores match the class. Results per
+copy. Follow-up actions for copies that still hold the records. A frequency by risk, such as
+quarterly for customer data. Testing complements reports, because reports only cover the jobs that
+exist.
 
 **Why it is needed.** Reports show what jobs did. Tests show what jobs missed. The copies nobody
 built a job for appear only in tests.

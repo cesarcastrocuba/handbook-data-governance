@@ -155,9 +155,10 @@ nobody deletes is a governance failure. Only the breakdown tells them apart.
 **Example.** The retailer's portfolio review found about 2.1 petabytes in total. The lakehouse held
 about 0.9 petabytes, and backups and the vault about 0.7. File shares and collaboration held about
 0.3 petabytes, and databases about 0.2. The storage bill was about 1.9 million euros a year. At
-baseline, the 370 terabytes still on the Hadoop cluster are counted with the lakehouse figure. After
-its retirement about 150 terabytes remained in the lakehouse. The order database had a multiplier of
-seven: replicas, snapshots, backups, the vault copy and three full copies in test environments.
+baseline, the 370 terabytes still on the Hadoop cluster were counted with the lakehouse figure.
+After its retirement about 150 terabytes remained in the lakehouse. The order database had a
+multiplier of seven: replicas, snapshots, backups, the vault copy and three full copies in test
+environments.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Counting only primary data. The storage team reports the size of the order database as 2.3 terabytes

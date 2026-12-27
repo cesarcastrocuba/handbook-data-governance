@@ -249,6 +249,8 @@ officer.
 **Why it is needed.** A spreadsheet works for a small organization. At thousands of requests and
 hundreds of systems, tools save time and leave evidence.
 
+**Market examples (as of December 2026).** Privacy management tools:
+
 | Product | Focus | Licence |
 | :--- | :--- | :--- |
 | BigID | Data discovery, privacy and security | Commercial |
@@ -258,8 +260,7 @@ hundreds of systems, tools save time and leave evidence.
 | Securiti | Data security and privacy platform | Commercial |
 | TrustArc | Privacy management suite | Commercial |
 
-: Market examples of privacy management tools (as of December 2026). Examples, not recommendations;
-check the provider's current documentation.
+Examples, not recommendations; check the provider's current documentation.
 
 **Example.** The retailer's first records of processing listed 74 activities in a spreadsheet. After
 they were linked to the catalog, discovery found 19 systems with personal data that no record

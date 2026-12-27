@@ -731,9 +731,9 @@ retailer.
 ![Figure 23.6 — The divestment separated about 80 data sets in seven months](../../assets/diagrams/rendered/ch23-divestment-flow.png){#fig-23-6 width="100%"}
 
 **Step 4 — Extracts and checks.** Each extract was tested against its rule before transfer. Checks
-counted records, compared totals and searched for loyalty numbers and retail order identifiers that
-should not be present. The buyer's access during the TSA was limited to the unit's own data in the
-shared systems, with logging.
+counted records, compared totals and searched the extract's own columns for loyalty numbers and
+retail order keys that should not be present. The buyer's access during the TSA was limited to the
+unit's own data in the shared systems, with logging.
 
 **Step 5 — Exit and deletion.** The data office tracked the TSA exit plan monthly with the buyer.
 The buyer's systems took over order processing and finance in seven months, two months before the
@@ -749,9 +749,10 @@ customers in them, because a shared address table linked some business contacts 
 orders. The check had searched for loyalty numbers but not for retail orders linked through
 addresses. The retailer informed its data protection officer and recorded the event in its breach
 log under GDPR Article 33(5). On the officer's advice, the retailer judged the breach unlikely to
-result in a risk to the rights and freedoms of the people concerned. The buyer had not processed the
-records. The authority was therefore not notified. The buyer deleted the records and confirmed it in
-writing. The check was extended to all links between business and retail records.
+result in a risk to the rights and freedoms of the people concerned. The buyer had not used or
+further disclosed the records. The authority was therefore not notified. The buyer deleted the
+records and confirmed it in writing. The check was extended to all links between business and retail
+records.
 
 **Lessons.** A divestment is a governance event, and its data plan should start before signature.
 Rules for shared data must be written per data set by the owners. Checks must look for every path by

@@ -661,10 +661,11 @@ with the retailer, and the exit plan was refreshed with a tested export of the m
 
 **Results.** No member data in identifiable form left the European Economic Area. Pseudonymized
 views did reach the support centre, so the route kept processor-to-processor standard contractual
-clauses. The keys to re-identify stayed in the EU. The forum recorded a dated exception for support
-from abroad, reviewed each year. Support tickets handled abroad rose to 70 % of second-level volume,
-with escalations to European staff for the rest. The assessment and its evidence were later
-requested by a supervisory authority in an unrelated inquiry and were accepted without questions.
+clauses. The keys to re-identify stayed in the EU. Level 3 normally limits support to EU staff, so
+the forum and the data protection officer approved a dated exception, reviewed each year. Support
+tickets handled abroad rose to 70 % of second-level volume, with escalations to European staff for
+the rest. The assessment and its evidence were later requested by a supervisory authority in an
+unrelated inquiry and were accepted without questions.
 
 **What went wrong.** The provider's announcement had reached the retailer through a newsletter, not
 through the contract notice process. It was found by chance by a loyalty manager. Had she missed it,
