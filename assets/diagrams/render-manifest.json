@@ -41,9 +41,9 @@
       "styled_source_sha256": "bad9b42ad83093cdae195ddf26b93903838ea034229f68a7a0f884a8119537f4"
     },
     "ch02-roadmap": {
-      "png_sha256": "d6fb95030acc4cdde304a1f8447c2efb3a5910c871ee7663b83c50f8fd886eba",
-      "source_sha256": "dabc721b7e70e9d8097f3fb6d3bbbb71cfde130c1088fa2f50c05df11357d763",
-      "styled_source_sha256": "9d795afc32d54796cfcfd542eab23d2c04138608e2496c36c7a79bb17c5a3ce3"
+      "png_sha256": "043bf8ab0b44b900679c03aa836b0b507a8274aa5a266d83719eb96afa9e51bd",
+      "source_sha256": "8d613dcb268af4120d63730df10c891754f8c232df7fea7e06ac5afed9bf1255",
+      "styled_source_sha256": "f9866f21d857bf2b7f1599660fffb9ad9205be66d54444f092027a1242362bc3"
     },
     "ch02-sharing": {
       "png_sha256": "58beff0e0227a28113c8f530e2f8932e46326edc4be33a147444c0c4ee908808",
@@ -441,9 +441,9 @@
       "styled_source_sha256": "88c075bf7765ba48d77309b1d4c7cd1343ab174b8deaf334fe8f79a712e50ef6"
     },
     "ch15-retailer-lifecycle": {
-      "png_sha256": "2698f4f06f16c630fc8d1e58e2a3239159d2d525168a4f9a788921eaebc43e0f",
-      "source_sha256": "4034abd0c18ad32d6b2ca6f8bbf3f9984f2fe5a1aed3155c183632175957cec6",
-      "styled_source_sha256": "6e1714d35a836aa0162a804ebeb66b0ceef1a6c1e8604f9cb0edad5ae739fdfd"
+      "png_sha256": "95a9f88a2703da12832e25a73b70672db812e68f0c74b994de56dee2bb12311d",
+      "source_sha256": "f94aa81cd7936ca9b7f3b8291211ff76de14cae1e39a960c070755e566212fe7",
+      "styled_source_sha256": "0c03772ff4473d5a767146b6c9ad210a6ebaa41a4bd1a77a4c5abe4db8fa668c"
     },
     "ch15-unstructured": {
       "png_sha256": "5210f0b440587cb220b394080eab7453fce9efa7714848fd8a35fb8791f02368",

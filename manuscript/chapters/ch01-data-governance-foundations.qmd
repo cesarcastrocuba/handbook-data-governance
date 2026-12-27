@@ -276,10 +276,11 @@ again.
 **Why it is needed.** Data debt rarely appears in a budget, but it slows every initiative. A
 register of the largest items, with an owner and an estimate, turns complaints into a plan.
 
-**Example.** The retailer rated 60 critical data sets in value and risk bands. Eleven were low in
-value and high in risk. Most of them were old copies: exports for a closed loyalty partner, test
-databases with real customers and order histories of closed accounts. Deleting or anonymizing them
-removed about 30 terabytes and 2.3 million personal records from scope.
+**Example.** The retailer rated its data sets in value and risk bands. Among 140 candidate data sets
+in the inventory, eleven were low in value and high in risk. Most of them were old copies: exports
+for a closed loyalty partner, test databases with real customers and order histories of closed
+accounts. Deleting or anonymizing them removed about 30 terabytes and 2.3 million personal records
+from scope.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Collecting data because it might be valuable one day. A project adds every field it can capture, and
@@ -639,8 +640,7 @@ Programmes that report fewer disputes, faster requests and less data held beyond
 
 **Example.** The retailer assessed itself in four weeks instead of the six months that a consultancy
 had proposed. It chose critical data elements across domains as its starting scope, because the
-disputed figures crossed commerce and finance. Twelve months later it reassessed and found level 2
-to 3, with stewardship the weakest component.
+disputed figures crossed commerce and finance.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Assessing for months before acting. A detailed maturity assessment of every capability takes half a
@@ -713,9 +713,7 @@ was medium value and low risk and received baseline rules.
 **Results after six months.** One figure for active loyalty members was published, with a definition
 approved by the commerce director: a member with a transaction in the last 12 months, 4.1 million at
 the time. 52 of the 60 critical data sets had a named owner. The retention question to the authority
-was answered with a schedule for order data. Returns caused by wrong product dimensions fell by a
-fifth after the threshold and a fix at the supplier interface. The shared drives were scanned, as
-Chapter 6 describes.
+was answered with a schedule for order data. The shared drives were scanned, as Chapter 6 describes.
 
 **What went wrong.** The forum spent its first two meetings on its charter. The chief operating
 officer stopped this and asked for one decision per meeting. Eight data sets still had no owner

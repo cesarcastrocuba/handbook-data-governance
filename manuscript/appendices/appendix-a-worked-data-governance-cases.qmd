@@ -24,10 +24,12 @@ recovery vault 0.7, file shares and drives 0.3, and about 310 database instances
 The storage bill was about 1.9 million euros a year before
 the review of Chapter 18.
 
-**Starting point.** Three events in one year raised the question of data governance. An audit found
-that nobody could list the owners of the data behind the board report. Access requests took 19 days
+**Starting point.** Three events in one quarter raised the question of data governance (Section
+1.6). The board saw two figures for active loyalty members. A data protection authority asked how
+long order histories were kept, and nobody could answer within the deadline. The store assistant was
+about to search the procedures library. Older problems lay behind them. Access requests took 19 days
 at the median, and 7 percent missed the legal deadline. The storage bill grew by about 12 percent a
-year, and nobody could say which data could be deleted (Section 1.6).
+year, and nobody could say which data could be deleted.
 
 **Organization.** A chief data officer leads a data governance office of five people. A data
 platform
@@ -41,7 +43,7 @@ and leads a privacy office of four (Section 10.1).
 | Year | Main steps | Chapters |
 | :--- | :--- | :--- |
 | First year | Scope and strategy, owners for 60 critical data sets, policy set, catalog, classification of files, product data quality, customer matching, privacy request programme | 1–11 |
-| Second year | Encryption standard, loyalty transfer review, footfall ethics review, lifecycle and retention, recovery tiers, storage savings, procedures library for the assistant, obligations map, inspection, second-year review, divestment of the wholesale unit | 12–23 |
+| Years one–two (in parallel) | Encryption standard, loyalty transfer review, footfall ethics review, lifecycle and retention, recovery tiers, storage savings, procedures library for the assistant, obligations map, inspection, second-year review, divestment of the wholesale unit | 12–23 |
 | Third year | Scaling governance with domains, automation and AI in governance | 23 |
 
 : The retailer's data governance over three years
@@ -65,8 +67,7 @@ date
 of birth merged 2,300 strangers in the first run, which was rolled back (Section 8.6).
 
 **Privacy at scale.** The enterprise identifier became the key for access and erasure requests
-across
-43 systems. The median response fell from 19 days to 12 in the first year and 9 in the second. Late
+across the 43 systems that held customer data (Section 8.1). The median response fell from 19 days to 12 in the first year and 9 in the second. Late
 answers fell from 7 percent to 0.5 percent (Section 10.6). An inspection after complaints closed
 with
 two minor findings; the complaints had come from confusion about merged customer numbers (Section

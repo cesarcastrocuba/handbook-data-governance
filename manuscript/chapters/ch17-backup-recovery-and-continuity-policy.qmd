@@ -138,10 +138,11 @@ costs.
 
 **Example.** The retailer's online ordering service has a tolerance of four hours. Its order
 database holds about 2.3 terabytes. The commerce owner placed it in tier 1: at most five minutes of
-lost orders and one hour to recover from an operational failure. A full restore from backup was set
-at four hours, and cyber recovery from the vault at 24 hours. The *Data Architecture Handbook*,
-Chapter 18, shows the point-in-time recovery that meets the first objective. The *Data Engineering
-Handbook*, Chapter 18, reports a restore drill of the whole database in three hours and ten minutes.
+lost orders and one hour to recover from an operational failure, by failover to a replica. A
+point-in-time restore from backup was set at four hours, and cyber recovery from the vault at 24
+hours. The *Data Architecture Handbook*, Chapter 18, shows the replica failover that meets the first
+objective. The *Data Engineering Handbook*, Chapter 18, reports a restore drill of the whole
+database in three hours and ten minutes.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Setting recovery objectives per server instead of per data set. Operations assigns each server a
@@ -628,9 +629,10 @@ cyber recovery. The report became quarterly.
 
 **What went wrong.** Three months after the report, ransomware hit the file servers of the acquired
 chain, which were outside the vault scope. Their snapshots survived, but the restore took about 31
-hours. Nobody had tested the restore of millions of small files. The forum added the servers to the
-vault scope and added a file restore test to tier 2. The board report gained a line for data outside
-the vault, with its owners' accepted risk.
+hours. Nobody had tested the restore of millions of small files. The forum proposed adding the
+servers to the vault scope, and the audit committee approved it (Section 21.5). A file restore test
+was added to tier 2. The board report gained a line for data outside the vault, with its owners'
+accepted risk.
 
 **Lessons.** Recovery objectives are business decisions that owners make when they see the cost.
 Tests by people who did not build the system find what experts take for granted. Scope gaps are

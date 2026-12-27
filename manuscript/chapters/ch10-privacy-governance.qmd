@@ -500,7 +500,7 @@ that cause delays. Reports to the data protection officer and the governance for
 the maximum and the share within the deadline shows real compliance.
 
 **Example.** The retailer received about 4,000 access requests and 1,100 erasure requests a year.
-Before the programme, each access request took a privacy officer about five hours of work across 40
+Before the programme, each access request took a privacy officer about five hours of work across 43
 systems. The median response time was 19 days, and 7 percent of requests missed the one-month
 deadline.
 
@@ -648,7 +648,7 @@ Choose the rule for inferred sensitive traits.
 ## 10.6 Worked Example — Answering Four Thousand Access Requests a Year {#sec-worked-example-access-requests}
 
 **Context.** The retailer received about 4,000 access requests and 1,100 erasure requests a year.
-Each access request took about five hours of manual work across 40 systems. The median response was
+Each access request took about five hours of manual work across 43 systems. The median response was
 19 days, and 7 percent missed the deadline. Complaints to authorities had risen. The data protection
 officer asked for a programme to fix it within a year.
 

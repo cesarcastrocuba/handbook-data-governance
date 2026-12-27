@@ -593,11 +593,11 @@ Choose how quality commitments are formalized.
 
 ## 7.6 Worked Example — Fixing Product Data at the Source {#sec-worked-example-product-data}
 
-**Context.** The retailer sold about 180,000 products, of which 60,000 were active online. Product
-data came from about 1,100 suppliers through a supplier portal and file interfaces. Wrong dimensions
-and weights caused parcels to be sent with the wrong carrier service. They also caused web shop
-errors that customers reported. Returns marked "not as described" cost an estimated 2.4 million
-euros a year. A central team corrected product data in the warehouse each night.
+**Context.** The retailer sold about 85,000 active products in about 240,000 variants. Product data
+came from about 1,100 suppliers through a supplier portal and file interfaces. Wrong dimensions and
+weights caused parcels to be sent with the wrong carrier service. They also caused web shop errors
+that customers reported. Returns marked "not as described" cost an estimated 2.4 million euros a
+year. A central team corrected product data in the warehouse each night.
 
 **Step 1 — Measure.** The steward appointed in Chapter 3 defined 22 mandatory attributes and wrote
 rules for completeness, validity and accuracy. A sample of 2,000 products was measured physically in

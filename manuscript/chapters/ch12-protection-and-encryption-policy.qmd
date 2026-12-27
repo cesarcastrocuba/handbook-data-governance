@@ -644,10 +644,11 @@ Examples, not recommendations; check the provider's current documentation.
 
 **Example.** The retailer started posture scans in its cloud accounts and file shares in the second
 quarter of the standard. The first scan found 17 copies of customer data outside the catalog: nine
-test databases, five exports in object storage and three spreadsheets on a shared drive. Each
-finding went to the owner of the source data, who chose deletion, masking or registration. Fourteen
-copies were deleted within a month. The alert rules started small, with eight rules for Restricted
-data, and grew only as the security operations centre showed it could handle them.
+test databases, five exports in object storage and three spreadsheets on a shared drive. Eleven were
+full copies and six were partial extracts. Each finding went to the owner of the source data, who
+chose deletion, masking or registration. Eight full copies and all six extracts were deleted within
+a month. The alert rules started small, with eight rules for Restricted data, and grew only as the
+security operations centre showed it could handle them.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Turning on every monitoring rule on the first day. The tool raises thousands of alerts in the first
@@ -670,7 +671,7 @@ Choose the source of truth for where sensitive data lives.
 ## 12.6 Worked Example — An Encryption Standard for All Stores {#sec-worked-example-encryption-standard}
 
 The policy set of Chapter 4 had a short protection standard with an 18-month transition for legacy
-systems. When the transition ended, nobody could show where it was met. Each platform team had
+systems. Halfway through the transition, nobody could show where it was met. Each platform team had
 chosen its own settings over fifteen years. The cloud teams used platform defaults, and the database
 team used transparent encryption on some engines. The file shares relied on disk encryption in the
 data centre. The vault exercise in the *Security Architecture Handbook* ({SEC:21.6}) had shown what

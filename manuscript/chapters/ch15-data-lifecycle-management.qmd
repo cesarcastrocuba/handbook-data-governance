@@ -113,9 +113,9 @@ Lifecycle metadata is the bridge between the schedule and the systems.
 
 **Example.** The retailer's catalog recorded retention classes for only 9 of its 60 critical data
 sets at the start. The governance office added lifecycle attributes to the catalog template and
-asked each owner to fill them. Within four months, 57 data sets had a purpose, a retention class and
-a trigger event. The three missing ones were shared finance and commerce sets whose owner was still
-being decided.
+asked each owner to fill them. By the end of the first year, 57 data sets had a purpose, a retention
+class and a trigger event. The three missing ones were shared finance and commerce sets whose owner
+was still being decided.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Defining lifecycle stages without trigger events. The policy says that order data is archived when
@@ -578,7 +578,7 @@ Examples, not recommendations; check the provider's current documentation.
 
 **Example.** The retailer's file shares and 14 shared drives held about 12 million files. About 8 %
 held personal data. About 4.3 million files had not been modified for more than seven years. A first
-sweep found 2,100 shares and folders without a living owner.
+sweep found 410 shares and folders without a living owner (Section 6.6).
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Starting with file classification instead of ownership. A tool scans millions of files and labels
@@ -599,10 +599,11 @@ Choose the default rule for old files.
 
 ## 15.6 Worked Example — Ending Keep-Everything {#sec-worked-example-keep-everything}
 
-The retailer had never deleted data on purpose. The data warehouse kept every order since 2005, the
-online division's cluster held every click since 2016, and file shares went back to the 1990s. The
-total estate was about 2.1 petabytes. The first governance assessment named "keep everything" as a
-top liability, after the discovery of order histories of customers who had left nine years earlier.
+Deletion had been rare and ad hoc at the retailer. The data warehouse kept every order since 2005,
+the online division's cluster held every click since 2016, and file shares went back to the 1990s.
+The total estate was about 2.1 petabytes. The first governance assessment named "keep everything" as
+a top liability, after the discovery of order histories of customers who had left nine years
+earlier.
 
 **Context.** The chief data officer proposed a programme to the forum with a simple goal. Within two
 years, all critical data sets and all file containers would have an owner, a retention class and a
@@ -611,12 +612,12 @@ working disposal rule. The programme would also reduce storage costs as part of 
 process.
 
 **Step 1 — Policy defaults.** The forum approved three defaults. Every data set without a retention
-class received the default of seven years from Chapter 1 until its owner chose a class. Raw data in
-the lakehouse received a default expiry of 13 months, enough for a year-on-year comparison, unless
-an owner approved longer. Files not modified for seven years were to be reviewed by their owners and
-deleted unless kept.
+class kept its existing period under the interim rule of Chapter 1 until its owner chose a class.
+Raw data in the lakehouse received a default expiry of 13 months, enough for a year-on-year
+comparison, unless an owner approved longer. Files not modified for seven years were to be reviewed
+by their owners and deleted unless kept.
 
-**Step 2 — Ownership of files.** The 2,100 containers without a living owner were assigned by rule.
+**Step 2 — Ownership of files.** The 410 containers without a living owner were assigned by rule.
 The successor role took over where the creator's team still existed. Otherwise the head of the
 function took over. Owners received a list of their containers, their size, the date of last change
 and the classification findings from Chapter 6.

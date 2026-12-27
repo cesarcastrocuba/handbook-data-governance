@@ -145,7 +145,7 @@ A register shows what was decided and stops endless reopening.
 
 : Fields of a governance decision record
 
-**Example.** The retailer's forum published 31 decision records in its first year. Two decisions
+**Example.** The retailer's forum published 13 decision records in its first year. Two decisions
 were reopened. Both reopenings were triggered by new facts: a change in the loyalty programme rules
 and a new regulation on payment data. The register also answered 14 questions from projects that
 would otherwise have gone to the forum.
@@ -410,8 +410,9 @@ evolution avoids a reorganization crisis.
 : Factors in choosing a governance operating model
 
 **Example.** The retailer started central for six months, because domains had no stewards. It then
-moved to a federated model with four domain councils. Computational checks were added with the
-lakehouse in year two: no table could be published without an owner, a class and a retention tag.
+moved to a federated model with four domain councils. Computational checks were added in year two,
+once the lakehouse was in use: no table could be published without an owner, a class and a retention
+tag.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Declaring a data mesh before domains can own data. A reorganization makes each domain responsible

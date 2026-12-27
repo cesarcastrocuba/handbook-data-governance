@@ -605,8 +605,8 @@ recovery, compliance or analytics. The bill sat in the infrastructure budget, be
 budget of about 4.2 million euros a year.
 
 **Context.** The portfolio review gave the baseline. About 2.1 petabytes were stored, with storage
-multipliers of five to seven for the main databases. Tag coverage was 61 % of cost. Nobody had ever
-deleted data on purpose. The keep-everything programme of Chapter 15 and the retention schedule of
+multipliers of five to seven for the main databases. Tag coverage was 61 % of cost. Deletion had
+been rare and ad hoc. The keep-everything programme of Chapter 15 and the retention schedule of
 Chapter 16 were starting at the same time, which helped.
 
 **Step 1 — Visibility.** The platform team set a tagging standard with five mandatory tags: data

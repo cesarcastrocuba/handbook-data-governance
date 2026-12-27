@@ -497,7 +497,7 @@ columns. AI assets outside the catalog escape retention, classification and acce
 
 **Example.** The retailer ran a six-week proof of concept with two catalogs and 30 users from four
 domains. The winner was not the one with the most features. Its search found the right table for 24
-of 30 test questions, against 15 for the other. The platform catalog of the lakehouse stayed in
+of 30 test questions, against 11 for the old one. The platform catalog of the lakehouse stayed in
 place for enforcement, synchronized with the enterprise catalog each night.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}

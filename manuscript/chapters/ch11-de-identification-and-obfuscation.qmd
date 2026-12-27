@@ -391,9 +391,9 @@ Handbook* covers AI risk assessment.
 data and leakage tests reduce the risk.
 
 **Example.** The retailer's privacy office ran a motivated intruder test on a pseudonymized basket
-data set proposed for a research partner. Using store, date and two rare products, testers matched
-14 of 50 sampled baskets to staff who had shared receipts on social media. The data set was
-generalized to week and region before release.
+data set proposed for a research partner. Using store, date and two rare products, testers matched 9
+of 40 sampled baskets to staff who had shared receipts on social media. The data set was generalized
+to week and region before release.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Assessing data in isolation. A team computes k-anonymity on a data set without considering a public

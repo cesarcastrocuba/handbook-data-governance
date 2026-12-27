@@ -576,9 +576,9 @@ value will ignore risk. Reporting both supports balanced decisions.
 
 **Example.** The retailer's quarterly report to the audit committee fitted on one page. It showed
 the top ten data risks, six tolerance measures and the breaches of the quarter. Control test results
-and three items of regulatory change followed. In its second year, the committee asked for one
-decision: whether to extend the recovery vault to file servers after the ransomware event of Chapter
-17. It approved the extension in the same meeting.
+and three items of regulatory change followed. In its second year, the forum brought one decision to
+the committee: whether to extend the recovery vault to file servers after the ransomware event of
+Chapter 17. It approved the extension in the same meeting.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Reporting activity instead of risk. The board report lists policies written, trainings delivered and

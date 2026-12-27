@@ -143,8 +143,8 @@ and AI.
 
 : Master data domains at a retailer
 
-**Example.** The retailer's customer data lived in seven places. They were CRM, the web shop, the
-app, loyalty, the contact centre tool, the marketplace connector and the acquired chain's shop.
+**Example.** The retailer's customer accounts lived in seven systems of record: CRM, the web shop,
+the app, loyalty, the contact centre tool, the marketplace connector and the acquired chain's shop.
 About 7.2 million accounts existed across them. Nobody knew how many distinct people they
 represented.
 
@@ -276,7 +276,7 @@ duplicate rate and a stable false match rate show that it works.
 
 **Example.** The retailer matched its 7.2 million accounts deterministically on verified e-mail and
 loyalty number, then probabilistically on name, address and date of birth. The result was about 5.6
-million distinct customers. A sample of 2,000 merged pairs, reviewed by stewards, had 1.2 percent
+million distinct customers. A sample of 2,000 merged pairs, reviewed by stewards, had 1.4 percent
 false matches. Most of them were family members sharing an e-mail address, which led to a rule
 against merging on a shared e-mail alone.
 
@@ -647,9 +647,9 @@ Use by privacy request workflows to find every record about a person.
 applied in some places and not in others. A shared service applies them once for all.
 
 **Example.** The retailer introduced an enterprise customer identifier with consolidation. It was
-used first by the privacy team to answer access requests across seven systems. For analytics, a
-separate pseudonymous identifier was issued, which analysts could not resolve to the enterprise
-identifier.
+used first by the privacy team to answer access requests across the 43 systems that held customer
+data. For analytics, a separate pseudonymous identifier was issued, which analysts could not resolve
+to the enterprise identifier.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Using a natural identifier as the key. Customer accounts are keyed by e-mail address. When customers
@@ -694,9 +694,10 @@ accounts matched existing customers. Stewards reviewed 18,000 uncertain pairs ov
 : Customer matching after the acquisition
 
 **Step 3 — Survivorship and consent.** Survivorship followed the rules of Section 8.2. Consent was
-the hardest attribute. The acquired chain's consents had been collected under different wording. The
-privacy officer ruled that marketing consent did not transfer. Matched customers kept their existing
-consent with the retailer, and others were asked again.
+the hardest attribute. The acquired chain's consents had been collected under different wording.
+About a third of the acquired consents covered only the old brand's newsletters. The privacy officer
+ruled that those did not transfer. Matched customers kept their existing consent with the retailer,
+and the others were asked again (Section 23.3).
 
 ![Figure 8.6 — Matching the acquired chain's customers](../../assets/diagrams/rendered/ch08-acquisition-match.png){#fig-8-6 width="100%"}
 
