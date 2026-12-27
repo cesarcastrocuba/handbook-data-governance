@@ -222,10 +222,11 @@ its data change.
 | Decision | Options compared | Section |
 | :--- | :--- | :--- |
 | Choose how to build the storage portfolio view. | Bills and invoices by platform; Inventory per data set from the catalog; Storage management tools across platforms; Tags on cloud resources linked to data sets | 18.1 |
-| Choose how data moves between tiers. | Rules by age; Rules by last access; Automatic tiering service; Owner decisions per data set | 18.2 |
-| Choose how storage cost reaches owners. | Central budget, no reports; Showback reports; Chargeback to domain budgets; Targets in owner objectives | 18.3 |
-| Choose the first target for reducing storage footprint. | Test environment copies; Old backups and snapshots; Stale files and shares; Duplicate analytical stores | 18.4 |
-| Choose the level of dependence on one storage provider. | One provider, deep integration; One provider, open formats; Two providers by workload; Hybrid with on-premises | 18.5 |
+| Choose how to apply the policy set to non-relational engines. | One engine review for every kind; Approved engine list with rules per engine; Exceptions only, case by case | 18.2 |
+| Choose how data moves between tiers. | Rules by age; Rules by last access; Automatic tiering service; Owner decisions per data set | 18.3 |
+| Choose how storage cost reaches owners. | Central budget, no reports; Showback reports; Chargeback to domain budgets; Targets in owner objectives | 18.4 |
+| Choose the first target for reducing storage footprint. | Test environment copies; Old backups and snapshots; Stale files and shares; Duplicate analytical stores | 18.5 |
+| Choose the level of dependence on one storage provider. | One provider, deep integration; One provider, open formats; Two providers by workload; Hybrid with on-premises | 18.6 |
 
 : Decisions from Chapter 18
 

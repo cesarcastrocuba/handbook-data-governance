@@ -393,7 +393,7 @@ are usable and that recovery objectives can be met.
 with their dependencies, and cyber recovery from the vault. A schedule by tier, as in the tier
 table. Measured times and recovery points compared with objectives. Checks of integrity and business
 consistency, including consistency across shards and replicas of distributed databases. Restore
-tests for search, graph and object databases, whose tools differ (Section 18.1.3). Use of escrowed
+tests for search, graph and object databases, whose tools differ (Section 18.2). Use of escrowed
 keys and documented procedures only, without the knowledge of the expert who built the system.
 Records of results, failures and fixes. Contingency planning guidance, such as NIST SP 800-34,
 treats testing as part of the plan.

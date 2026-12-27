@@ -688,10 +688,10 @@ between commerce and finance.
 
 : Five of the eight shared data sets and their final owners
 
-**Step 4 — Escalation.** The forum could not agree on the eight within 30 days. The escalation went
-to the executive committee with a two-page paper. The committee assigned six to finance and two to
-commerce in 20 minutes. It used one question: who is held to account by an external party for this
-data?
+**Step 4 — Escalation.** Six months into the programme, the forum took up the last eight and could
+not agree within 30 days. The escalation went to the executive committee with a two-page paper. The
+committee assigned six to finance and two to commerce in 20 minutes. It used one question: who is
+held to account by an external party for this data?
 
 ![Figure 3.6 — Two rules and two escalation levels gave all 60 critical data sets an owner](../../assets/diagrams/rendered/ch03-owner-flow.png){#fig-3-6 width="100%"}
 

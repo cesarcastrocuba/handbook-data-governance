@@ -173,12 +173,20 @@ of market examples, which are examples and not recommendations.
 
 ## Documentation for the Market Examples
 
+- Actian NoSQL. *Product documentation*.
 - Alation. *Alation Documentation*.
+- Amazon Aurora DSQL. *Product documentation*.
 - Amazon Bedrock Knowledge Bases. *Product documentation*.
+- Amazon DynamoDB. *Product documentation*.
+- Amazon EMR. *Product documentation*.
 - Amazon Kendra. *Product documentation*.
 - Amazon Macie. *Product documentation*.
+- Amazon Neptune. *Product documentation*.
 - Amazon S3 Glacier Deep Archive. *Product documentation*.
 - Amazon Web Services. *Amazon SageMaker Catalog Documentation*.
+- Apache Cassandra. *Product documentation*.
+- Apache Hudi. *Product documentation*.
+- Apache Iceberg. *Product documentation*.
 - Apache Software Foundation. *Apache Ranger Documentation*.
 - Apache Superset. *Product documentation*.
 - Apptio Cloudability (IBM). *Product documentation*.
@@ -197,6 +205,7 @@ of market examples, which are examples and not recommendations.
 - Azure Backup. *Product documentation*.
 - Azure Blob Storage archive tier. *Product documentation*.
 - Azure Blob Storage Hot/Cool/Cold/Archive. *Product documentation*.
+- Azure Cosmos DB. *Product documentation*.
 - Azure Key Vault. *Product documentation*.
 - Azure Managed HSM. *Product documentation*.
 - Bacula. *Product documentation*.
@@ -206,15 +215,19 @@ of market examples, which are examples and not recommendations.
 - Blob lifecycle management. *Product documentation*.
 - Ceph. *Product documentation*.
 - CISO Assistant. *Product documentation*.
+- Cloudera Data Platform. *Product documentation*.
 - CloudZero. *Product documentation*.
+- CockroachDB. *Product documentation*.
 - Cohesity (including NetBackup). *Product documentation*.
 - Collibra. *Collibra Documentation*.
 - Commvault. *Product documentation*.
+- Couchbase. *Product documentation*.
 - Cyera. *Product documentation*.
 - Databricks. *Unity Catalog Documentation*.
 - DataGrail. *DataGrail Documentation*.
 - DataHub. *DataHub Documentation*.
 - Delos Cloud. *Product documentation*.
+- Delta Lake. *Product documentation*.
 - Didomi. *Product documentation*.
 - Drata. *Product documentation*.
 - Eclipse Dataspace Components. *Product documentation*.
@@ -224,17 +237,21 @@ of market examples, which are examples and not recommendations.
 - Ethyca. *Fides Documentation*.
 - Everlaw. *Product documentation*.
 - Exterro. *Product documentation*.
+- FAISS. *Product documentation*.
 - Flexera One. *Product documentation*.
 - Forcepoint. *Product documentation*.
 - Fortanix Data Security Manager. *Product documentation*.
 - Gimmal. *Product documentation*.
 - Glean. *Product documentation*.
 - Google Cloud Backup and DR Service. *Product documentation*.
+- Google Cloud Bigtable. *Product documentation*.
 - Google Cloud Billing reports. *Product documentation*.
+- Google Cloud Dataproc. *Product documentation*.
 - Google Cloud HSM. *Product documentation*.
 - Google Cloud Key Management Service. *Product documentation*.
 - Google Cloud Knowledge Catalog (formerly Dataplex Universal Catalog). *Product documentation*.
 - Google Cloud sovereign offerings. *Product documentation*.
+- Google Cloud Spanner. *Product documentation*.
 - Google Cloud Storage Archive class. *Product documentation*.
 - Google Cloud Storage Standard/Nearline/Coldline/Archive. *Product documentation*.
 - Google Cloud. *Sensitive Data Protection Documentation*.
@@ -247,7 +264,9 @@ of market examples, which are examples and not recommendations.
 - Informatica (Salesforce). *Product documentation*.
 - Informatica. *Cloud Data Quality Documentation*.
 - Informatica. *Informatica MDM Documentation*.
+- InterSystems IRIS. *Product documentation*.
 - IONOS. *Product documentation*.
+- JanusGraph. *Product documentation*.
 - Klaro. *Product documentation*.
 - Looker. *Product documentation*.
 - LTO tape. *Product documentation*.
@@ -256,19 +275,25 @@ of market examples, which are examples and not recommendations.
 - MetricStream. *Product documentation*.
 - Microsoft 365 Copilot. *Product documentation*.
 - Microsoft Cost Management. *Product documentation*.
+- Microsoft Fabric. *Product documentation*.
 - Microsoft Power BI. *Product documentation*.
 - Microsoft Purview Data Lifecycle Management. *Product documentation*.
 - Microsoft Purview eDiscovery. *Product documentation*.
 - Microsoft Sovereign Cloud. *Product documentation*.
 - Microsoft. *Microsoft Purview Documentation*.
 - Microsoft. *Presidio Documentation*.
+- Milvus. *Product documentation*.
 - Mimecast. *Product documentation*.
+- MongoDB Atlas Vector Search. *Product documentation*.
+- MongoDB. *Product documentation*.
 - Monte Carlo. *Monte Carlo Documentation*.
 - MOSTLY AI. *MOSTLY AI Documentation*.
+- Neo4j. *Product documentation*.
 - Netskope. *Product documentation*.
 - Netwrix. *Product documentation*.
 - NotebookLM Enterprise. *Product documentation*.
 - nwipe. *Product documentation*.
+- ObjectDB. *Product documentation*.
 - OneTrust. *OneTrust Documentation*.
 - OpenBao. *Product documentation*.
 - OpenCost. *Product documentation*.
@@ -276,12 +301,17 @@ of market examples, which are examples and not recommendations.
 - OpenSearch. *Product documentation*.
 - OpenText Content Management. *Product documentation*.
 - OpenText InfoArchive. *Product documentation*.
+- Oracle AI Vector Search. *Product documentation*.
 - OVHcloud. *Product documentation*.
 - Perforce. *Delphix Documentation*.
+- pgvector. *Product documentation*.
+- Pinecone. *Product documentation*.
 - Profisee. *Profisee Documentation*.
 - Proofpoint Archive. *Product documentation*.
+- Qdrant. *Product documentation*.
 - Qlik Sense. *Product documentation*.
 - RAG Engine in Gemini Enterprise Agent Platform. *Product documentation*.
+- Redis. *Product documentation*.
 - Relativity. *Product documentation*.
 - Reltio. *Reltio Documentation*.
 - restic. *Product documentation*.
@@ -293,6 +323,7 @@ of market examples, which are examples and not recommendations.
 - S3 Standard. *Product documentation*.
 - S3NS. *Product documentation*.
 - Scaleway. *Product documentation*.
+- ScyllaDB. *Product documentation*.
 - Search in Gemini Enterprise Agent Platform (formerly Vertex AI Search). *Product documentation*.
 - Securiti. *Securiti Documentation*.
 - Semarchy. *Semarchy Documentation*.
@@ -305,13 +336,18 @@ of market examples, which are examples and not recommendations.
 - Symantec (Broadcom). *Product documentation*.
 - Tableau. *Product documentation*.
 - Thales CipherTrust Manager. *Product documentation*.
+- TiDB. *Product documentation*.
+- TigerGraph. *Product documentation*.
 - Tonic.ai. *Tonic Documentation*.
 - TrustArc. *TrustArc Documentation*.
 - Usercentrics. *Product documentation*.
+- Valkey. *Product documentation*.
 - Vanta. *Product documentation*.
 - Varonis. *Varonis Documentation*.
 - Veeam. *Product documentation*.
 - Velero. *Product documentation*.
 - Vespa. *Product documentation*.
+- Weaviate. *Product documentation*.
 - WhiteCanyon WipeDrive. *Product documentation*.
+- YugabyteDB. *Product documentation*.
 - Zapproved. *Product documentation*.

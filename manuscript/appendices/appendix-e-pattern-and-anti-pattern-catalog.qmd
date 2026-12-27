@@ -135,10 +135,11 @@ and the better course.
 | Testing restores with the expert who built the system | Test with written procedures, escrowed keys and a different person. | 17.4 |
 | Planning to recover applications without their data | Name the data in every plan, with a degraded procedure for each data set. | 17.5 |
 | Counting only primary data | Report storage per data set with all its copies. | 18.1 |
-| Moving everything old to the archive tier | Model transition and retrieval costs, and keep data that may be needed quickly on a cold tier, not in the archive. | 18.2 |
-| Charging storage back before attribution works | Start with showback, fix tagging and move to chargeback when attribution is trusted. | 18.3 |
-| Treating sustainability as a reporting task only | Use the footprint as one more reason in retention, tiering and duplication decisions, and show its trend next to cost. | 18.4 |
-| Consolidating platforms without cleaning the data | Apply lifecycle rules during migration: move what is needed, archive what must be kept and delete the rest. | 18.5 |
+| Writing policy for the relational estate only | Ask the same five questions of every engine, and record each "no" as an exception. | 18.2 |
+| Moving everything old to the archive tier | Model transition and retrieval costs, and keep data that may be needed quickly on a cold tier, not in the archive. | 18.3 |
+| Charging storage back before attribution works | Start with showback, fix tagging and move to chargeback when attribution is trusted. | 18.4 |
+| Treating sustainability as a reporting task only | Use the footprint as one more reason in retention, tiering and duplication decisions, and show its trend next to cost. | 18.5 |
+| Consolidating platforms without cleaning the data | Apply lifecycle rules during migration: move what is needed, archive what must be kept and delete the rest. | 18.6 |
 | Assuming that internal data is free to use for AI | Check purpose, basis and contracts first, and prefer grounding on curated content to training on raw records. | 19.1 |
 | Indexing a drive because the assistant respects permissions | Fix permissions before indexing. | 19.2 |
 | Keeping old indexes after a model change | Give each index version a retention, and delete old versions once rollback is no longer needed. | 19.3 |

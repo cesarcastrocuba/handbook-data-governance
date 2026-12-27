@@ -671,13 +671,13 @@ folders.
 
 ![Figure 19.6 — The procedures library passed a readiness gate before indexing, and deletion reaches the index within a guaranteed limit](../../assets/diagrams/rendered/ch19-retailer-library.png){#fig-19-6 width="100%"}
 
-**Step 3 — Index rules.** The index inherited the Internal class and stayed in a European region of
-the search service. Freshness was set at 15 minutes for changes. Deletions usually reached the index
-with the 15-minute change feed. The guaranteed limit was 24 hours, enforced by a nightly
-reconciliation that caught deletions the feed missed, and verified by a monthly test. Prompts and
-answers were kept 30 days for operations. De-identified samples were kept for a year for evaluation.
-The *Data Architecture Handbook*, Chapter 21, and the *Data Engineering Handbook*, Chapter 21,
-describe the index of about 410,000 passages.
+**Step 3 — Index rules.** The indexer read the four library drives, not every drive. The index
+inherited the Internal class and stayed in a European region of the search service. Freshness was
+set at 15 minutes for changes. Deletions usually reached the index with the 15-minute change feed.
+The guaranteed limit was 24 hours, enforced by a nightly reconciliation that caught deletions the
+feed missed, and verified by a monthly test. Prompts and answers were kept 30 days for operations.
+De-identified samples were kept for a year for evaluation. The *Data Architecture Handbook*, Chapter
+21, and the *Data Engineering Handbook*, Chapter 21, describe the index of about 410,000 passages.
 
 **Step 4 — Feedback to owners.** Employees could flag an answer as outdated. Each flag went to the
 steward of the cited document. The flags became a quality signal for the library, and stewards fixed
@@ -697,8 +697,9 @@ because grants change and drives join the library. It also added an alert on any
 grants access to all staff.
 
 **Lessons.** An assistant makes the state of a document collection visible to everyone. Readiness
-before indexing prevents most exposure, and monitoring catches the rest. Feedback from users can
-raise the quality of the sources, not only of the answers.
+before indexing prevents most exposure, and monitoring catches the rest. Index an allow-list of
+curated folders, not whole drives, because a whole drive brings drafts with it. Feedback from users
+can raise the quality of the sources, not only of the answers.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Governing Data for AI"}
 - [ ] Is the right to use data decided per AI purpose, separately for training and grounding?

@@ -86,8 +86,8 @@ differently in each engine.
 **What it includes.** One classification per data set, whatever the engine. Deletion mechanisms per
 engine, such as row deletes, time-to-live settings or index rebuilds. Backup consistency across
 shards and replicas. Encryption and key options per engine. Catalog harvest and lineage, which many
-non-relational engines expose poorly. The *Data Architecture Handbook* explains the engines in
-Chapter 3, Chapter 7 and Chapter 9.
+non-relational engines expose poorly. Section 18.2 sets the rules for each kind. The *Data
+Architecture Handbook* explains the engines in Chapters 5 to 10.
 
 | Database kind | Deletion | Backup and restore | Keys and lineage |
 | :--- | :--- | :--- | :--- |
@@ -178,14 +178,191 @@ Choose how to build the storage portfolio view.
 | Tags on cloud resources linked to data sets | Mostly cloud estate | Automatic and current; depends on tagging discipline |
 :::
 
-## 18.2 Tiering and Placement Policy {#sec-tiering-and-placement}
+## 18.2 Governance across Engines and Platforms {#sec-governance-across-engines}
+
+The policy set is written once, but data lives in many engines. Each engine keeps, deletes, copies
+and protects data in its own way. This section applies classification, retention, deletion, backup,
+keys and residency to distributed, non-relational, object and vector databases and to data lakes. It
+sets what the policy requires of each kind. The design and the choice of each engine belong to the
+*Data Architecture Handbook*, Chapters 5 to 13.
+
+![Figure 18.2 — An engine review asks the same five policy questions of every database kind; a "no" becomes a dated exception, not silence](../../assets/diagrams/rendered/ch18-engine-review.png){#fig-18-2 width="100%"}
+
+### 18.2.1 Distributed and Multi-Region Databases
+
+**Definition.** A distributed database stores one logical database across several nodes, zones or
+regions, with replication and partitioning.
+
+**Purpose.** Governing it keeps residency, deletion and recovery true for every copy the engine
+makes on its own.
+
+**What it includes.** A register of the regions that hold replicas, checked against the residency
+rules of each class (Chapter 13). Deletion that is complete only when every replica and every
+pending log has applied it. Backups that are consistent across partitions, or restores that bring
+partitions to one point in time. Keys per region, each listed in the escrow inventory (Chapter 12).
+Read replicas and caches counted as copies in the storage portfolio. Failover tested as part of the
+recovery tier (Chapter 17). The *Data Architecture Handbook*, Chapter 10, explains replication,
+partitioning and consistency.
+
+**Why it is needed.** The engine copies data without asking anyone. A replica added for performance
+can move personal data out of the European Union. A regional key outside escrow can make a replica
+unreadable after a disaster.
+
+**Example.** The retailer's order platform ran in two cloud regions, both in the European Union. A
+restore test found that the second-region replica used a regional key missing from the escrow
+inventory. The inventory now lists keys per region, and the test is part of every new replica.
+
+### 18.2.2 Document, Key-Value and Wide-Column Stores
+
+**Definition.** Document, key-value and wide-column stores are non-relational databases that hold
+data without a fixed table schema.
+
+**Purpose.** Governing them keeps classification, retention and deletion working where no schema
+shows what the data holds.
+
+**What it includes.** Classification per collection, table or key space, set by the owner and
+confirmed by sampling, because fields vary between records. Scans for personal data in nested and
+free-form fields. Time-to-live settings recorded as retention rules, approved by the owner and
+tested. Deletion markers, known as tombstones, that keep data until compaction removes them.
+Compaction schedules that meet the erasure deadline. Catalog harvest that infers schemas, and
+lineage recorded where the engine exposes none. The *Data Architecture Handbook*, Chapter 6,
+explains these stores.
+
+**Why it is needed.** A time-to-live setting is a retention decision made by a developer. A delete
+that waits weeks for compaction is not yet a deletion. Without a schema, personal data hides in
+fields that nobody listed.
+
+**Market examples (as of December 2026).** Distributed SQL and non-relational databases, by kind:
+
+| Kind | Examples | What differs for governance |
+| :--- | :--- | :--- |
+| Distributed SQL | Amazon Aurora DSQL, CockroachDB, Google Cloud Spanner, TiDB, YugabyteDB | Placement of data by region; consistent point-in-time restore across nodes |
+| Document | Azure Cosmos DB, Couchbase, MongoDB | Time-to-live per item or collection; schema inferred for the catalog |
+| Key-value | Amazon DynamoDB, Redis, Valkey | Expiry as the usual retention; caches often left out of the inventory |
+| Wide-column | Apache Cassandra, Google Cloud Bigtable, ScyllaDB | Tombstones until compaction; snapshots per node |
+
+Examples, not recommendations; check the provider's current documentation.
+
+### 18.2.3 Graph and Object Databases
+
+**Definition.** Graph and object databases store data as nodes, links or programming-language
+objects rather than as rows in tables.
+
+**Purpose.** Governing them makes deletion, classification and exit work where data is defined by
+its links.
+
+**What it includes.** Classification of node and object types, not only of whole databases. Deletion
+that removes a person's node and the links and properties that still identify them. Cascading
+deletes tested on a copy before use. Lineage recorded by hand where catalog connectors are missing.
+Encryption and key options, often weaker in older object engines. An export format and an exit plan,
+because object databases tie data to one application. The *Data Architecture Handbook*, Chapter 7,
+explains these engines.
+
+**Why it is needed.** A deleted customer can still be found through the links around them. An old
+object database can hold critical data that no tool sees, under no customer-managed key, with one
+vendor and no export.
+
+**Market examples (as of December 2026).** Graph and object databases:
+
+| Kind | Examples | What differs for governance |
+| :--- | :--- | :--- |
+| Graph | Amazon Neptune, Neo4j, TigerGraph; JanusGraph (open source) | Deletion of nodes and their links; few catalog connectors |
+| Object and multi-model | Actian NoSQL (formerly Versant Object Database), InterSystems IRIS, ObjectDB | Data tied to application classes; export and exit need planning |
+
+Examples, not recommendations; check the provider's current documentation.
+
+### 18.2.4 Vector Databases
+
+**Definition.** A vector database stores embeddings, numeric representations of content, and finds
+the nearest ones to a query.
+
+**Purpose.** Governing it treats every embedding as a copy of its source, with the source's class,
+owner and deletion duties.
+
+**What it includes.** Class and owner inherited from the source documents or records. A link from
+each vector to its source passage and version, so deletion and correction can follow. Deletion that
+removes vectors at once, even where the engine purges old segments later. A deadline for that purge.
+Permission labels stored with each vector and checked at query time (Chapter 19). Re-embedding when
+the model changes, with the old vectors deleted. Backups of the index, or its rebuild from source,
+in the recovery tier. Vector features of general databases governed like dedicated engines. The
+*Data Architecture Handbook*, Chapter 9, explains vector stores.
+
+**Why it is needed.** Embeddings look like numbers but can reveal their text. A vector store without
+links to its sources cannot honour an erasure request. After a model change, it may keep two copies
+of everything.
+
+**Market examples (as of December 2026).** Vector databases and vector features of general engines:
+
+| Kind | Examples | What differs for governance |
+| :--- | :--- | :--- |
+| Dedicated vector databases | Milvus, Pinecone, Qdrant, Weaviate | Metadata filters for permissions; deletion and segment purge per engine |
+| Vector features of general databases | MongoDB Atlas Vector Search, Oracle Database (AI Vector Search), pgvector for PostgreSQL | Vectors inherit the host database's keys, backup and access control |
+| Libraries | Facebook AI Similarity Search (FAISS) | No access control or deletion log; the application must provide them |
+
+Examples, not recommendations; check the provider's current documentation.
+
+### 18.2.5 Data Lakes and Hadoop Platforms
+
+**Definition.** A data lake stores raw and processed data as files on distributed or object storage,
+read by many engines.
+
+**Purpose.** Governing it keeps zones, owners, retention and access clear in a store built to accept
+anything.
+
+**What it includes.** Zones, such as raw, cleaned and curated, each with an owner and a default
+retention. Default expiry for raw data that no owner claims. Snapshots and time travel of open table
+formats, whose expiry is a retention setting. Tags for class and purpose, used by policy engines to
+grant access. Migration of old metastores into the catalog. Replication factors and copies counted
+in the storage portfolio. A retirement plan for Hadoop clusters, with each data set kept, archived
+or deleted by its owner. The *Data Architecture Handbook*, Chapters 12 and 13, explains lakes,
+Hadoop and the lakehouse.
+
+**Why it is needed.** A lake without owners becomes a swamp that nobody dares to delete. Snapshots
+can keep erased records for months. Triple replication on Hadoop triples every copy that nobody
+uses.
+
+**Market examples (as of December 2026).** Lake and lakehouse platforms and open table formats:
+
+| Kind | Examples | What differs for governance |
+| :--- | :--- | :--- |
+| Managed Spark and Hadoop services | Amazon EMR, Cloudera Data Platform, Google Cloud Dataproc | Cluster or serverless; catalog and policy engine chosen separately |
+| Lakehouse platforms | Databricks, Microsoft Fabric, Snowflake | Built-in catalog, tags and access policies; exit depends on open formats |
+| Open table formats | Apache Hudi, Apache Iceberg, Delta Lake | Snapshot expiry and time travel set how long deleted rows survive |
+
+Examples, not recommendations; check the provider's current documentation.
+
+**Example.** The retailer reviewed its 310 database instances on nine engines against the five
+questions of the engine review. The document store kept deleted customer profiles as tombstones
+until a weekly compaction. An erasure was then counted complete only after the next compaction. The
+shopping-basket store's 30-day expiry was approved by Commerce as its retention rule. The warehouse
+management system's object database had no catalog connector and no customer-managed key. It stayed
+on a dated exception, with lineage recorded by hand, until its replacement.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Writing policy for the relational estate only. The policy speaks of tables, rows and columns, so
+teams with document, graph or vector stores assume it does not apply. Deletion stops at the
+relational copy, and the vector store answers with an erased customer's text. Ask the same five
+questions of every engine, and record each "no" as an exception.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how to apply the policy set to non-relational engines.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| One engine review for every kind | Many engines, mixed teams | Uniform evidence; needs engine experts in the review |
+| Approved engine list with rules per engine | Large estates, platform teams | Fast for teams; the list must be kept current |
+| Exceptions only, case by case | Few non-relational engines | Light; gaps stay hidden until an incident |
+:::
+
+## 18.3 Tiering and Placement Policy {#sec-tiering-and-placement}
 
 Placement policy decides on which tier each data set lives, and when it moves. This section sets the
 rules that make placement follow access and retention.
 
-![Figure 18.2 — Placement decides the tier from access, recovery tier and retention class; disposal ends the path](../../assets/diagrams/rendered/ch18-tiers.png){#fig-18-2 width="100%"}
+![Figure 18.3 — Retention is checked first; within it, recovery tier and access decide the tier](../../assets/diagrams/rendered/ch18-tiers.png){#fig-18-3 width="100%"}
 
-### 18.2.1 Storage Tiers
+### 18.3.1 Storage Tiers
 
 **Definition.** A storage tier is a class of storage with a defined level of performance,
 availability, retrieval time and cost.
@@ -202,7 +379,7 @@ and maps them to products.
 **Why it is needed.** Most data is read often in its first weeks and rarely afterwards. Keeping all
 of it on the hottest tier pays premium prices for data that nobody touches.
 
-### 18.2.2 Placement Policy
+### 18.3.2 Placement Policy
 
 **Definition.** A placement policy is a set of rules that assigns data sets to tiers by their access
 pattern, recovery objectives, retention and classification.
@@ -219,7 +396,7 @@ owners. Automatic lifecycle rules in object storage execute most of the policy.
 revisited. Data written in the first month of a project still sits on premium storage ten years
 later.
 
-### 18.2.3 Lifecycle Automation
+### 18.3.3 Lifecycle Automation
 
 **Definition.** Lifecycle automation is the use of storage rules that move or delete data
 automatically by age, access or tags.
@@ -236,7 +413,7 @@ Care with small objects and minimum durations, where transitions can cost more t
 **Why it is needed.** Manual tiering never keeps up with growth. Automated rules apply the policy
 every day to every object.
 
-### 18.2.4 Placement and Retrieval Risk
+### 18.3.4 Placement and Retrieval Risk
 
 **Definition.** Retrieval risk is the chance that data on a cold or archive tier cannot come back
 fast or cheaply enough when needed.
@@ -288,14 +465,14 @@ Choose how data moves between tiers.
 | Owner decisions per data set | Few large data sets | Informed; does not scale |
 :::
 
-## 18.3 Ownership of Storage Cost {#sec-ownership-of-storage-cost}
+## 18.4 Ownership of Storage Cost {#sec-ownership-of-storage-cost}
 
 Cost that nobody sees is cost that nobody controls. This section assigns storage cost to the owners
 whose retention and copy decisions create it.
 
-![Figure 18.3 — Storage cost flows from data sets to owners through tags, showback and budgets](../../assets/diagrams/rendered/ch18-cost-flow.png){#fig-18-3 width="100%"}
+![Figure 18.4 — Storage cost flows from data sets to owners through tags, showback and budgets](../../assets/diagrams/rendered/ch18-cost-flow.png){#fig-18-4 width="100%"}
 
-### 18.3.1 Cost Accountability for Data
+### 18.4.1 Cost Accountability for Data
 
 **Definition.** Cost accountability for data assigns the cost of storing and processing each data
 set to its owner or domain.
@@ -311,7 +488,7 @@ which teams take ownership of their cloud usage, supported by a central function
 **Why it is needed.** When storage is a central cost, every domain keeps everything, because keeping
 is free for them. When they see the cost, deletion and tiering become their own interest.
 
-### 18.3.2 Showback and Chargeback
+### 18.4.2 Showback and Chargeback
 
 **Definition.** Showback reports the cost of consumption to the consuming team without billing it;
 chargeback bills it to the team's budget.
@@ -328,7 +505,7 @@ work. The FinOps Open Cost and Usage Specification, known as FOCUS, defines one.
 energy than the savings. Showback builds understanding first. Chargeback then follows with less
 friction.
 
-### 18.3.3 Tagging and Attribution
+### 18.4.3 Tagging and Attribution
 
 **Definition.** Tagging labels storage resources with metadata such as data set, owner, domain and
 retention class, to attribute cost and apply rules.
@@ -344,7 +521,7 @@ projects or departed owners. Tag coverage is a governance metric, measured as a 
 **Why it is needed.** Untagged storage is unowned storage. In most first reviews, a large share of
 cost cannot be attributed at all, and that share holds most of the waste.
 
-### 18.3.4 Unit Cost of Storage
+### 18.4.4 Unit Cost of Storage
 
 **Definition.** The unit cost of storage is the full monthly cost of one terabyte on a tier,
 including copies, protection and operation.
@@ -362,7 +539,7 @@ of unit costs at least yearly, when contracts and prices change.
 several. Owners who see the full unit cost make better decisions about what to keep. Finance can
 then compare a cloud tier with an on-premises one on the same basis.
 
-### 18.3.5 Storage Budgets and Targets
+### 18.4.5 Storage Budgets and Targets
 
 **Definition.** A storage budget is a planned limit on storage cost or volume for a domain or
 platform, reviewed against actual consumption.
@@ -402,14 +579,14 @@ Choose how storage cost reaches owners.
 | Targets in owner objectives | Leadership wants visible accountability | Personal focus; risk of gaming |
 :::
 
-## 18.4 Footprint, Duplication and Sustainability {#sec-footprint-duplication-sustainability}
+## 18.5 Footprint, Duplication and Sustainability {#sec-footprint-duplication-sustainability}
 
 Every unnecessary copy costs money, adds risk and consumes energy. This section treats duplication
 and environmental impact as governance concerns.
 
-![Figure 18.4 — Reducing copies cuts cost, risk and energy together](../../assets/diagrams/rendered/ch18-footprint.png){#fig-18-4 width="100%"}
+![Figure 18.5 — Reducing copies cuts cost, risk and energy together](../../assets/diagrams/rendered/ch18-footprint.png){#fig-18-5 width="100%"}
 
-### 18.4.1 Data Duplication
+### 18.5.1 Data Duplication
 
 **Definition.** Data duplication is the existence of multiple copies of the same data beyond those
 needed for availability, recovery or performance.
@@ -426,7 +603,7 @@ with governed access to one source, such as data products or shared tables.
 It must also be deleted at the end of retention. Duplicates multiply cost and risk without adding
 value.
 
-### 18.4.2 Dark Data
+### 18.5.2 Dark Data
 
 **Definition.** Dark data is data that an enterprise stores but does not use, does not know about or
 cannot interpret.
@@ -445,7 +622,7 @@ written.
 also where unknown personal data often hides. Finding it is the first step of every storage
 reduction.
 
-### 18.4.3 Test Data Copies
+### 18.5.3 Test Data Copies
 
 **Definition.** Test data copies are copies of production data used in development, testing and
 training environments.
@@ -462,7 +639,7 @@ Subsets sized to the test, not full copies. Expiry of test copies. Owners for ea
 large part of the storage bill. They are also usually unnecessary: most tests need realistic data,
 not real data.
 
-### 18.4.4 Environmental Footprint of Data
+### 18.5.4 Environmental Footprint of Data
 
 **Definition.** The environmental footprint of data is the energy, carbon emissions and resources
 consumed by storing, copying and processing it.
@@ -480,7 +657,7 @@ centres to report energy performance.
 increasingly asks enterprises to account for technology emissions. Deleting unused data is one of
 the few reductions that also saves money.
 
-### 18.4.5 Data Minimization as Cost Control
+### 18.5.5 Data Minimization as Cost Control
 
 **Definition.** Data minimization as cost control is the use of the minimization and retention
 principles to reduce storage and processing costs.
@@ -518,14 +695,14 @@ Choose the first target for reducing storage footprint.
 | Duplicate analytical stores | Several marts and lakes overlap | Savings plus simpler platform; migration effort |
 :::
 
-## 18.5 Consolidation and Exit {#sec-consolidation-and-exit}
+## 18.6 Consolidation and Exit {#sec-consolidation-and-exit}
 
 Storage strategies end with platforms that are hard to leave. This section governs the consolidation
 of storage platforms and the ability to exit them.
 
-![Figure 18.5 — Consolidation reduces platforms; exit planning keeps the remaining ones replaceable](../../assets/diagrams/rendered/ch18-exit.png){#fig-18-5 width="100%"}
+![Figure 18.6 — Consolidation reduces platforms; exit planning keeps the remaining ones replaceable](../../assets/diagrams/rendered/ch18-exit.png){#fig-18-6 width="100%"}
 
-### 18.5.1 Storage Consolidation
+### 18.6.1 Storage Consolidation
 
 **Definition.** Storage consolidation is the reduction of the number of storage platforms, products
 and locations that hold enterprise data.
@@ -542,7 +719,7 @@ strategy.
 **Why it is needed.** Each additional platform needs its own backup, security, monitoring and
 skills. Consolidation removes that overhead and the gaps between platforms where data hides.
 
-### 18.5.2 Vendor Lock-in for Data
+### 18.6.2 Vendor Lock-in for Data
 
 **Definition.** Vendor lock-in for data is a dependence on a provider that makes moving data
 elsewhere slow, costly or lossy.
@@ -559,7 +736,7 @@ from 12 January 2027. Ordinary egress for other purposes can still be charged.
 **Why it is needed.** Lock-in is not always bad. Deep use of a provider's services may be worth the
 dependence. It must be a conscious choice, with the cost of leaving known.
 
-### 18.5.3 Exit Plans for Storage
+### 18.6.3 Exit Plans for Storage
 
 **Definition.** An exit plan for storage describes how data would leave a storage platform: in which
 formats, how fast, at what cost and with what verification.
@@ -575,7 +752,7 @@ contracts.
 **Why it is needed.** An exit plan written once and never tested underestimates time and cost. A
 test export of the largest data set often shows that a "simple" migration would take months.
 
-### 18.5.4 Portfolio Review
+### 18.6.4 Portfolio Review
 
 **Definition.** A storage portfolio review is a periodic assessment of platforms, tiers, costs,
 copies and exit readiness, leading to decisions.
@@ -626,7 +803,7 @@ Choose the level of dependence on one storage provider.
 | Hybrid with on-premises | Data that must stay on premises | Control for that data; two operating models |
 :::
 
-## 18.6 Worked Example — Aiming to Cut the Storage Bill by a Third {#sec-worked-example-storage-bill}
+## 18.7 Worked Example — Aiming to Cut the Storage Bill by a Third {#sec-worked-example-storage-bill}
 
 The retailer's storage bill was about 1.9 million euros a year and growing by about 12 % a year. The
 chief financial officer asked for a plan to reduce it by a third over two years without risking
@@ -662,7 +839,7 @@ runs under the retention schedule removed data beyond its period.
 
 : Savings by lever at the retailer
 
-![Figure 18.6 — The storage saving: visibility first, then placement, copies and retention](../../assets/diagrams/rendered/ch18-retailer-storage.png){#fig-18-6 width="100%"}
+![Figure 18.7 — The storage saving: visibility first, then placement, copies and retention](../../assets/diagrams/rendered/ch18-retailer-storage.png){#fig-18-7 width="100%"}
 
 **Step 4 — Governance.** The storage measures entered the governance dashboard: cost per domain,
 cost per terabyte per tier, share of data on each tier, multipliers of critical data sets and tag
@@ -693,9 +870,9 @@ to override them.
 - [ ] Does every major storage platform have a tested exit plan?
 :::
 
-## 18.7 Chapter Review
+## 18.8 Chapter Review
 
-### 18.7.1 Key Takeaways
+### 18.8.1 Key Takeaways
 
 - Storage is a portfolio to govern, not an infrastructure detail.
 - The real cost of a data set includes all its copies; measure the multiplier.
@@ -706,7 +883,7 @@ to override them.
 - Deleting unused data is one of the few changes that saves money and carbon.
 - Keep an exit route open for each major platform, and test it.
 
-### 18.7.2 Review Questions
+### 18.8.2 Review Questions
 
 1. What is a storage multiplier, and why does it matter for cost governance?
 2. Which rules should a placement policy use to assign data to tiers?
@@ -714,7 +891,7 @@ to override them.
 4. How can data minimization support both privacy and cost goals?
 5. What makes an exit plan for storage credible?
 
-## 18.8 Further Reading
+## 18.9 Further Reading
 
 - FinOps Foundation. *FinOps Framework*. Linux Foundation.
 - FinOps Foundation. *FinOps Open Cost and Usage Specification (FOCUS)*, version 1.3. Linux

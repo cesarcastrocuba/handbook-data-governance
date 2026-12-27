@@ -630,14 +630,15 @@ phone.
 
 : Outputs proposed and decisions of the review
 
-![Figure 14.6 — The footfall review: each output tied to a decision, and the design changed until it identified nobody](../../assets/diagrams/rendered/ch14-retailer-footfall.png){#fig-14-6 width="100%"}
+![Figure 14.6 — The footfall review: each output tied to a decision, and the design changed until its outputs identified nobody](../../assets/diagrams/rendered/ch14-retailer-footfall.png){#fig-14-6 width="100%"}
 
 **Step 3 — Redesign.** The vendor offered an alternative: overhead counting sensors that process
 images on the device and output only counts per zone. No images and no identifiers leave the sensor.
 The forum approved this design with conditions. Counts are kept per 15 minutes per zone. No images
 are stored. Signs at entrances explain the counting. The data is not linked to loyalty or payment
-data. Staff are counted like everyone else, without separation. The works council reviewed the
-design and agreed.
+data. Staff are counted like everyone else, without separation. Because the sensors still process
+images for a moment, the privacy officer recorded a legitimate-interest assessment, with the
+vendor's evidence that no frame is kept. The works council reviewed the design and agreed.
 
 **Results.** The review took five weeks from questionnaire to decision. The pilot in 12 stores
 delivered staffing improvements within a quarter: queues at peak hours fell, and cleaning rounds

@@ -697,8 +697,9 @@ accounts matched existing customers. Stewards reviewed 18,000 uncertain pairs ov
 **Step 3 — Survivorship and consent.** Survivorship followed the rules of Section 8.2. Consent was
 the hardest attribute. The acquired chain's consents had been collected under different wording.
 About a third of the acquired consents covered only the old brand's newsletters. The privacy officer
-ruled that those did not transfer. Matched customers kept their existing consent with the retailer,
-and the others were asked again (Section 23.3).
+ruled that those did not transfer. Matched customers kept their existing consent with the retailer.
+The others were asked again at their next login, checkout or store visit (Section 23.3). Nobody was
+asked by e-mail, because a request for marketing consent sent by e-mail is itself marketing.
 
 ![Figure 8.6 — Matching the acquired chain's customers: definitions first, stewards for doubtful pairs, consent decided per brand](../../assets/diagrams/rendered/ch08-acquisition-match.png){#fig-8-6 width="100%"}
 

@@ -15,8 +15,8 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Adoption Measures | Adoption measures track how many people use the catalog and for what. | 5.5.4 |
 | AI Literacy | AI literacy is the ability of staff to understand how AI systems use data, what they can do and which rules apply. | 3.5.5 |
 | Anonymization | Anonymization is the processing of personal data so that people can no longer be identified by any means reasonably likely to be used. | 11.1.3 |
-| Application Retirement | Application retirement switches off a system after moving its required data to an archive or a successor, and ends its contracts and infrastructure. | 23.4.2 |
 | Application Retirement Archives | An application retirement archive keeps the data of a decommissioned system, in readable form, for as long as retention requires. | 15.3.4 |
+| Application Retirement | Application retirement switches off a system after moving its required data to an archive or a successor, and ends its contracts and infrastructure. | 23.4.2 |
 | Archive versus Backup | An archive keeps data for retention and retrieval. A backup keeps copies for recovery after loss. | 15.3.2 |
 | Archiving | Archiving moves data out of active use into a separate store, where it is kept for retention, legal or historical needs. | 15.3.1 |
 | Assessment Frameworks | Assessment frameworks are published models that define the capabilities and levels against which data management maturity is scored. | 22.5.2 |
@@ -60,7 +60,7 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Crypto-Shredding | Crypto-shredding is the deliberate destruction of the keys that protect a data set, so that every copy encrypted with them becomes unreadable. | 12.3.4 |
 | Cryptographic Agility | Cryptographic agility is the ability to replace algorithms, key lengths and protocols without redesigning the systems that use them. | 12.2.5 |
 | Customer Master Data | Customer master data describes the people and organizations that buy from the enterprise. | 8.1.3 |
-| Dark Data | Dark data is data that an enterprise stores but does not use, does not know about or cannot interpret. | 18.4.2 |
+| Dark Data | Dark data is data that an enterprise stores but does not use, does not know about or cannot interpret. | 18.5.2 |
 | Dark Patterns | Dark patterns, or deceptive design patterns, are interface designs that push people into choices they would not otherwise make about their data or purchases. | 14.3.3 |
 | Data Access Monitoring | Data access monitoring records and analyses who reads, changes or exports sensitive data, and alerts when behaviour departs from policy or habit. | 12.5.1 |
 | Data Access Policy | A data access policy states who may access which classes of data, for what purposes, under what conditions and with whose approval. | 12.4.1 |
@@ -74,11 +74,12 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Data Custodian | A data custodian is the person or team that runs the systems holding a data set and implements its technical controls. | 3.2.4 |
 | Data Debt | Data debt is the accumulated cost of past shortcuts in how data was defined, captured, integrated and kept. | 1.2.5 |
 | Data Disposal | Data disposal is the final step of the lifecycle: deletion, anonymization, return or transfer of data whose retention has ended. | 15.4.1 |
-| Data Duplication | Data duplication is the existence of multiple copies of the same data beyond those needed for availability, recovery or performance. | 18.4.1 |
+| Data Duplication | Data duplication is the existence of multiple copies of the same data beyond those needed for availability, recovery or performance. | 18.5.1 |
 | Data Encryption Policy | A data encryption policy states which data is encrypted, in which states, with which algorithms and keys, and under whose accountability. | 12.2.1 |
 | Data Ethics | Data ethics is the evaluation of whether the collection, use and sharing of data respects the interests, rights and dignity of the people concerned. | 14.1.1 |
-| Data Governance | Data governance is the exercise of authority, control and shared decision-making over the management of data assets. | 1.1.1 |
 | Data Governance Principles | A data governance principle is a general rule, agreed by the leadership, that guides decisions about data across the enterprise. | 1.4.1 |
+| Data Governance | Data governance is the exercise of authority, control and shared decision-making over the management of data assets. | 1.1.1 |
+| Data Lakes and Hadoop Platforms | A data lake stores raw and processed data as files on distributed or object storage, read by many engines. | 18.2.5 |
 | Data Lifecycle | The data lifecycle is the sequence of stages that data passes through, from creation or collection to final disposal. | 15.1.1 |
 | Data Lineage | Data lineage is a record of how data moves from its sources through transformations to its destinations. | 9.1.1 |
 | Data Literacy | Data literacy is the ability to read, work with, analyse and argue with data. | 3.5.1 |
@@ -92,16 +93,16 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Data Policy | A data policy is a short, approved statement of the enterprise's intent and rules for managing data, and of who is accountable. | 4.1.1 |
 | Data Product Owner | A data product owner is the person accountable for a data product: its consumers, its interface, its quality promises and its roadmap. | 3.3.4 |
 | Data Provenance | Data provenance is a record of the origin of data and of the processes and parties that created or changed it. | 9.3.1 |
-| Data Quality | Data quality is the degree to which data is fit for its intended uses in operations, decisions and planning. | 7.1.1 |
 | Data Quality Issues | A data quality issue is a recorded problem with data that breaches a rule, a threshold or a user's reasonable expectation. | 7.4.1 |
 | Data Quality Metrics | Data quality metrics measure how well data meets its agreed rules, along dimensions such as completeness, validity, accuracy, timeliness and consistency. | 22.2.1 |
+| Data Quality | Data quality is the degree to which data is fit for its intended uses in operations, decisions and planning. | 7.1.1 |
 | Data Residency | Data residency is the physical or geographic location where data is stored and processed. | 13.1.1 |
-| Data Risk | A data risk is the possibility that an event involving data causes harm to the enterprise, to people or to third parties. | 21.1.1 |
 | Data Risk Appetite | Data risk appetite is the amount and kind of data risk that the board is willing to accept in pursuit of its objectives. | 21.1.3 |
 | Data Risk Indicators | A data risk indicator is a measure that signals a change in the likelihood or impact of a data risk before harm occurs. | 21.1.4 |
+| Data Risk | A data risk is the possibility that an event involving data causes harm to the enterprise, to people or to third parties. | 21.1.1 |
 | Data Roadmap | A data roadmap is a time-ordered plan of the use cases, foundations and obligations that implement the data strategy. | 2.5.1 |
-| Data Sharing | Data sharing is the provision of data by one organization to another for a defined use, under agreed terms. | 13.3.1 |
 | Data Sharing Agreement | A data sharing agreement is a contract that sets the purpose, scope, conditions, duration and end of a data exchange between parties. | 13.3.2 |
+| Data Sharing | Data sharing is the provision of data by one organization to another for a defined use, under agreed terms. | 13.3.1 |
 | Data Sovereignty | Data sovereignty is the principle that data is subject to the laws and control of the jurisdictions that can reach it. | 13.1.3 |
 | Data Spaces | A data space is a federated arrangement for sharing data under common rules and standards, in which each participant keeps control. | 13.4.3 |
 | Data Steward | A data steward looks after a data set on behalf of its owner, through definitions, quality monitoring, issue resolution and user support. | 3.2.2 |
@@ -120,7 +121,9 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Deletion Reports | A deletion report records what each disposal run deleted, under which rule, with counts, exceptions and failures. | 16.5.1 |
 | Differential Privacy | Differential privacy is a mathematical guarantee that the output of an analysis reveals little about any single person in the data. | 11.5.3 |
 | Dimensions beyond Sensitivity | Dimensions beyond sensitivity are additional attributes that, together with the class, determine how data is handled. | 6.1.4 |
+| Distributed and Multi-Region Databases | A distributed database stores one logical database across several nodes, zones or regions, with replication and partitioning. | 18.2.1 |
 | Document Exposure | Document exposure is the set of documents an AI assistant can retrieve and show, as determined by its indexes and permission checks. | 19.2.1 |
+| Document, Key-Value and Wide-Column Stores | Document, key-value and wide-column stores are non-relational databases that hold data without a fixed table schema. | 18.2.2 |
 | Domain Data Councils | A domain data council is a body within a business domain that decides about the domain's data under enterprise rules. | 3.1.4 |
 | Electronic Discovery | Electronic discovery is the identification, preservation, collection, processing, review and production of electronically stored information for legal matters. | 16.3.4 |
 | Employee Data | Employee data is personal data about staff, applicants and contractors. | 10.5.4 |
@@ -144,6 +147,7 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Golden Record | A golden record is the best available version of a master data entity, assembled from all matched source records. | 8.2.2 |
 | Governance versus Management | The difference between governance and management is the difference between deciding what should happen and making it happen. | 1.3.2 |
 | Governing Privacy-Enhancing Technologies | Governing privacy-enhancing technologies means applying privacy rules, assessments and controls to their use. | 11.5.6 |
+| Graph and Object Databases | Graph and object databases store data as nodes, links or programming-language objects rather than as rows in tables. | 18.2.3 |
 | Grounding Data | Grounding data is content retrieved at question time and given to a model so that its answer rests on that content. | 19.1.2 |
 | Handling Breaches | Handling breaches is the process followed when data fails its quality service level. | 7.5.4 |
 | Handling Rules | Handling rules are the requirements that apply to data of a given class during its creation, storage, use, transfer and disposal. | 6.4.1 |
@@ -167,7 +171,7 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Key Ownership | Key ownership is the accountability for decisions about the cryptographic keys that protect a data set: their type, their location, who may use them, their rotation and their destruction. | 12.3.1 |
 | Labelling Structured Data | Labelling structured data means attaching classes and tags to databases, tables and columns. | 6.3.3 |
 | Legal Hold | A legal hold is an instruction to preserve data that may be relevant to litigation, an investigation or an audit, suspending normal deletion. | 16.3.1 |
-| Lifecycle Automation | Lifecycle automation is the use of storage rules that move or delete data automatically by age, access or tags. | 18.2.3 |
+| Lifecycle Automation | Lifecycle automation is the use of storage rules that move or delete data automatically by age, access or tags. | 18.3.3 |
 | Lifecycle Metadata | Lifecycle metadata is the set of attributes that records where a data set or record stands in its lifecycle and which rules apply. | 15.1.4 |
 | Lifecycle Ownership | Lifecycle ownership assigns to the data owner the accountability for decisions at every stage of a data set's life, including its end. | 15.1.3 |
 | Lifecycle Transitions | A lifecycle transition moves data from one stage to the next, triggered by an event or a time and governed by a rule. | 15.1.2 |
@@ -200,10 +204,10 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Payment Card Data | Payment card data is the cardholder data and sensitive authentication data protected by the Payment Card Industry Data Security Standard. | 6.2.3 |
 | Payment Data Rules | Payment data rules govern how payment card and account data is collected, stored, transmitted and shared. | 20.3.1 |
 | Permission-Aware Retrieval | Permission-aware retrieval returns to each user only the documents and passages that the user is entitled to see in the source. | 19.2.3 |
-| Personal Data | Personal data is any information relating to an identified or identifiable natural person. | 6.2.1 |
 | Personal Data Breach | A personal data breach is a security breach that leads to destruction, loss, alteration, disclosure of or access to personal data. | 21.4.1 |
-| Placement Policy | A placement policy is a set of rules that assigns data sets to tiers by their access pattern, recovery objectives, retention and classification. | 18.2.2 |
-| Portfolio Review | A storage portfolio review is a periodic assessment of platforms, tiers, costs, copies and exit readiness, leading to decisions. | 18.5.4 |
+| Personal Data | Personal data is any information relating to an identified or identifiable natural person. | 6.2.1 |
+| Placement Policy | A placement policy is a set of rules that assigns data sets to tiers by their access pattern, recovery objectives, retention and classification. | 18.3.2 |
+| Portfolio Review | A storage portfolio review is a periodic assessment of platforms, tiers, costs, copies and exit readiness, leading to decisions. | 18.6.4 |
 | Post-Quantum Cryptography | Post-quantum cryptography uses algorithms designed to resist attacks by future quantum computers, replacing algorithms such as RSA and elliptic curves. | 23.5.4 |
 | Prioritizing Use Cases | Prioritizing use cases means ranking them by value, feasibility and risk to decide which to fund first. | 2.2.3 |
 | Privacy Management Tools | Privacy management tools are software that supports records of processing, assessments, consent and data subject requests. | 10.2.6 |
@@ -224,8 +228,8 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Quality Scores | A quality score summarizes how well data meets its rules, for a rule, an element, a data set or a domain. | 7.3.2 |
 | Quality Service Level | A quality service level is a producer's commitment to meet stated quality thresholds for a data set, with consequences if it fails. | 7.5.1 |
 | Quasi-identifiers | Quasi-identifiers are attributes that do not identify a person alone but do in combination. | 11.3.2 |
-| Re-identification | Re-identification is the process of linking de-identified data back to the people it describes. | 11.3.1 |
 | Re-identification Risk Assessment | A re-identification risk assessment estimates the likelihood that de-identified data can be linked to people in its release context. | 11.3.4 |
+| Re-identification | Re-identification is the process of linking de-identified data back to the people it describes. | 11.3.1 |
 | Recipient-Based Controls | Recipient-based controls adjust de-identification and safeguards to the trust and environment of the recipient. | 11.2.2 |
 | Reclassification | Reclassification is the change of a data set's class when its content, context or sensitivity changes. | 6.4.5 |
 | Recording Ethical Decisions | Recording ethical decisions means documenting each review's proposal, considerations, decision, conditions and review date. | 14.5.4 |
@@ -235,14 +239,14 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Recovery Priorities | Recovery priorities are the agreed order in which data sets and services are restored after a major incident. | 17.5.2 |
 | Recovery Tiers | A recovery tier is a class of data sets that share the same recovery objectives and the same backup and testing requirements. | 17.1.4 |
 | Recovery Time Objective | A recovery time objective is the maximum time within which a data set must be restored to a usable state after an incident. | 17.1.2 |
-| Reference Data | Reference data is a set of permissible values used to classify or categorize other data. | 8.4.1 |
 | Reference Data Management | Reference data management is the set of processes and tools that maintain reference data and distribute it to systems. | 8.4.5 |
+| Reference Data | Reference data is a set of permissible values used to classify or categorize other data. | 8.4.1 |
 | Regulatory Horizon Scanning | Regulatory horizon scanning is the systematic watch of proposed and adopted laws, guidance and court decisions that may affect the enterprise's data. | 20.5.1 |
 | Regulatory Inspections | A regulatory inspection is an examination by a supervisory authority of the enterprise's compliance with data laws, on site or by written requests. | 21.3.3 |
 | Regulatory Relationships | Regulatory relationships are the enterprise's ongoing contacts with supervisory authorities and regulators about data. | 20.5.4 |
 | Release Review | A release review is the decision process that approves de-identified data for use or sharing. | 11.3.5 |
-| Remediation | Remediation is the set of actions taken on hot spots to reduce risk. | 6.5.4 |
 | Remediation Options | Remediation options are the ways to deal with a quality issue, from correcting data to changing processes. | 7.4.3 |
+| Remediation | Remediation is the set of actions taken on hot spots to reduce risk. | 6.5.4 |
 | Reporting Recovery Readiness | Recovery readiness reporting summarizes, for owners and leadership, whether critical data sets can be recovered within their objectives. | 17.4.4 |
 | Representativeness | Representativeness is the degree to which a data set reflects the population and conditions in which its results will be used. | 14.2.2 |
 | Restore Test Scope | Restore test scope defines what a test must cover to count as proof for a data set or service. | 17.4.2 |
@@ -264,10 +268,10 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Special Category Data | Special category data is personal data that privacy laws treat as particularly sensitive. | 10.5.1 |
 | Standards | A data standard is a mandatory, measurable requirement that implements the data policy in a specific area. | 4.1.2 |
 | Stopping Initiatives | Stopping an initiative is the deliberate decision to end data work whose value hypothesis has failed or whose priority has fallen. | 2.4.4 |
-| Storage Consolidation | Storage consolidation is the reduction of the number of storage platforms, products and locations that hold enterprise data. | 18.5.1 |
+| Storage Consolidation | Storage consolidation is the reduction of the number of storage platforms, products and locations that hold enterprise data. | 18.6.1 |
 | Storage Growth | Storage growth is the rate at which consumed storage increases, broken down by drivers such as new data, new copies and retained old data. | 18.1.6 |
 | Storage Portfolio | A storage portfolio is the full set of storage services and systems that hold enterprise data, with their capacity, cost, location and owners. | 18.1.1 |
-| Storage Tiers | A storage tier is a class of storage with a defined level of performance, availability, retrieval time and cost. | 18.2.1 |
+| Storage Tiers | A storage tier is a class of storage with a defined level of performance, availability, retrieval time and cost. | 18.3.1 |
 | Strategic Data Questions | Strategic data questions are the few questions about data whose answers would most change the enterprise's ability to achieve its business strategy. | 2.1.3 |
 | Sub-processor Control | Sub-processor control is the enterprise's oversight of the parties to whom its processors delegate processing. | 13.5.2 |
 | Supplementary Measures | Supplementary measures are technical, contractual or organizational controls that close gaps found by a transfer impact assessment. | 13.2.4 |
@@ -278,7 +282,7 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Technical Lineage | Technical lineage is lineage at the level of physical objects: tables, columns, files, jobs and queries. | 9.1.2 |
 | Technical Metadata | Technical metadata describes the structure and location of data: schemas, tables, columns, data types, keys, formats and storage locations. | 5.3.2 |
 | Technical Steward | A technical steward is an engineer or analyst who maintains the technical side of a data set: models, pipelines, metadata and quality rules in code. | 3.2.3 |
-| Test Data Copies | Test data copies are copies of production data used in development, testing and training environments. | 18.4.3 |
+| Test Data Copies | Test data copies are copies of production data used in development, testing and training environments. | 18.5.3 |
 | Testable Requirements | A testable requirement is a rule written so that an independent reviewer can decide whether it is met. | 4.2.1 |
 | Thresholds | A threshold is the minimum score at which data is considered fit for a use. | 7.2.2 |
 | Tokenization | Tokenization replaces a sensitive value with a token that has no meaning outside a protected mapping service. | 11.1.5 |
@@ -295,6 +299,7 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Usage Data | Usage data records who reads which data, how often and through which tools. | 9.4.6 |
 | Usage Metadata | Usage metadata records how data is used: who queries it, how often, from which tools and for which reports. | 5.3.4 |
 | Using External Standards | Using external standards means adopting or referencing published standards and frameworks instead of writing every requirement from scratch. | 4.3.2 |
+| Vector Databases | A vector database stores embeddings, numeric representations of content, and finds the nearest ones to a query. | 18.2.4 |
 | Warn, Then Enforce | Warn-then-enforce is a rollout pattern in which a new rule first reports violations without blocking, and blocks only after a set period. | 4.4.6 |
 | Working Groups | A working group is a time-limited team that prepares a decision or delivers a governance artefact. | 3.1.5 |
 | Workplace Monitoring | Workplace monitoring is the systematic observation of employees' activities, communications, performance or location through technology. | 14.4.2 |

@@ -409,7 +409,7 @@ indexes removed (Chapter 19). Backups handled by expiry or crypto-shredding rath
 (Chapter 12). Older snapshots of open table formats keep deleted rows until they expire and orphan
 files are removed. The erasure deadline must cover that expiry, such as 35 days, as a recorded
 decision. Non-relational engines behave alike: time-to-live settings, deletion markers awaiting
-compaction and lagging replicas (Section 18.1.3). Reports that confirm deletion in each target.
+compaction and lagging replicas (Section 18.2). Reports that confirm deletion in each target.
 Chapter 16 of the *Security Architecture Handbook* ({SEC:16.4}) describes the retailer's deletion
 across 150 applications.
 
@@ -621,10 +621,11 @@ Raw data in the lakehouse received a default expiry of 13 months, enough for a y
 comparison, unless an owner approved longer. Files not modified for seven years were to be reviewed
 by their owners and deleted unless kept.
 
-**Step 2 — Ownership of files.** The 410 containers without a living owner were assigned by rule.
-The successor role took over where the creator's team still existed. Otherwise the head of the
-function took over. Owners received a list of their containers, their size, the date of last change
-and the classification findings from Chapter 6.
+**Step 2 — Ownership of files.** The 410 containers without a living owner had been assigned
+provisionally in Chapter 6. Their ownership was now confirmed by rule. The successor role took over
+where the creator's team still existed. Otherwise the head of the function took over. Owners
+received a list of their containers, their size, the date of last change and the classification
+findings from Chapter 6.
 
 | Category | Files | Decision | Outcome |
 | :--- | :--- | :--- | :--- |

@@ -31,7 +31,7 @@ year, and nobody could say which data could be deleted.
 
 **Organization.** A chief data officer leads a data governance office of five people. A data
 platform team of 14 and about 30 engineers in the four business domains build on it. The domains are
-Commerce, Merchandising, Supply Chain and Finance. A data governance forum of the four domain owners and the chief data officer, with privacy, security, architecture and records management, met monthly for six months and then when decisions were pending (Section 3.1). The data protection
+Commerce, Merchandising, Supply Chain and Finance. A data governance forum of the four domain owners and the chief data officer, the privacy officer and the security chief met monthly for six months and then when decisions were pending (Section 3.1). The data protection
 officer reports to the board and leads a privacy office of four (Section 10.1).
 
 | Year | Main steps | Chapters |
@@ -48,7 +48,7 @@ officer reports to the board and leads a privacy office of four (Section 10.1).
 Customer data appears in most chapters. Its history shows how the parts of this book depend on each
 other.
 
-**Ownership and meaning.** Commerce became the owner of customer data (Section 21.6). The glossary
+**Ownership and meaning.** Commerce became the owner of customer data (Section 8.1). The glossary
 defined a customer and, separately, a household for marketing (Section 8.6). The catalog listed the
 seven systems of record for customer accounts (Section 8.1).
 
@@ -104,7 +104,7 @@ exercise recovered the minimum viable company in about 22 hours (Section 17.6).
 
 **Cost.** Lifecycle tiering, backup retention alignment and deletion cut the storage bill by about
 29 percent in year two, about 550,000 euros a year. Copies of customer data fell from 11 to 3.
-Showback per domain started in month four (Section 18.6).
+Showback per domain started in month four (Section 18.7).
 
 ## A.5 Data for an Assistant
 
@@ -157,22 +157,22 @@ Three patterns recur. Automation trusted without review produced wrong results a
 | Stores | About 180 own, 40 acquired, 62 franchise | Introduction |
 | Employees and countries | 7,200; nine countries | Introduction |
 | Stored volume | About 2.1 PB | 1.2 |
-| Storage bill | About 1.9 million euros a year before review | 18.6 |
+| Storage bill | About 1.9 million euros a year before review | 18.7 |
 | Database instances | About 310 on nine engines | 12.6 |
 | Critical data sets | 60, all owned after eight months | 3.6 |
-| Customer accounts and customers | 7.2 million accounts, about 5.6 million people | 8.6 |
+| Customer accounts and customers | 7.2 million accounts, about 5.6 million distinct customers | 8.6 |
 | Loyalty members | About 4.6 million | 13.6 |
 | Files | About 12 million in shares and 14 drives | 6.6 |
 | Access and erasure requests | About 4,000 and 1,100 a year | 10.6 |
 | Median access request time | 19 days, then 12, then 9 | 10.6 |
 | Retention classes | 64, from about 180 record series | 16.6 |
 | Data sets with recovery tiers | 40 | 17.6 |
-| Storage saving in year two | About 29 percent, about 550,000 euros a year | 18.6 |
+| Storage saving in year two | About 29 percent, about 550,000 euros a year | 18.7 |
 | Procedures library | About 38,000 documents | 19.6 |
 | Data obligations and controls | About 150 obligations, 52 controls | 20.6 |
 | Data risks in the register | 38, top 10 reported quarterly | 21.1 |
 | Systems holding customer data | 43; seven systems of record for accounts | 8.1, 10.6 |
-| Copies of customer data outside the catalog | 11 full copies, down to 3 | 12.6, 18.6 |
+| Full copies of customer data | 11, then 3 | 18.5.1, 18.7 |
 | Restricted instances on customer-managed keys | 23 of 64, then 61 of 64 | 12.6 |
 | Automated disposal | 54 of 60 critical data sets within a year | 16.6 |
 | Retention requirements | 214, grouped into 34 retention obligations | 16.6, 20.6 |

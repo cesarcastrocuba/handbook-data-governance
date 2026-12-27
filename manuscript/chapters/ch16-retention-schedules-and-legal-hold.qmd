@@ -635,9 +635,10 @@ requirement was cited with its source and jurisdiction.
 **Step 2 — Classes.** About 180 record series from the old documents were consolidated into 64
 retention classes. Where countries differed, the class took the longest period, and fields not
 needed for that period were removed from what was kept. Order personal data of closed accounts was
-set at two years after closure, which covered warranty claims and most disputes. Accounting records
-kept the longest statutory period among the countries, with customer identity reduced to what tax
-law needed.
+set at two years after closure, which covered warranty claims and most disputes. Where a country's
+limitation period was longer, a country rule kept the order data needed for claims, and the forum
+recorded the residual risk. Accounting records kept the longest statutory period among the
+countries, with customer identity reduced to what tax law needed.
 
 **Step 3 — Holds first.** Before any deletion, legal moved its active holds into the new register.
 The platform team made every disposal job query it. A test confirmed that records covered by the

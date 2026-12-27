@@ -632,7 +632,9 @@ sample, measured monthly.
 
 **Results.** After nine months, weight accuracy reached 97 percent and completeness 99 percent for
 active products. Returns marked "not as described" fell by 22 percent, about 530,000 euros a year.
-The nightly cleaning team of four moved to steward roles.
+Weight accuracy stayed one point below the 98 percent service level. The owner kept the level and
+asked the 20 worst suppliers for a correction plan. The nightly cleaning team of four moved to
+steward roles.
 
 **What went wrong.** Rejecting supplier records without units stopped 6,000 product updates in the
 first week, including price changes. Prices were then wrong in the opposite direction. The rule was

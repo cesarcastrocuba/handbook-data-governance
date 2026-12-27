@@ -711,7 +711,7 @@ received a two-page summary with the indicators, the value register and the matu
 **What went wrong.** The first draft showed coverage of 100 percent for classification. A sample by
 internal audit found that 30 percent of data sets carried the default class "Internal", set by the
 catalog on creation. Their owners had never checked them. The indicator was changed to count only
-classes confirmed by an owner. Coverage fell to 74 percent and then rose again over six months.
+classes confirmed by an owner. Coverage fell to 70 percent and then rose again over six months.
 
 **Lessons.** Outcome indicators convinced the chief financial officer where activity lists had not.
 Measured savings and contributions were accepted; inflated claims were not. Every indicator that
