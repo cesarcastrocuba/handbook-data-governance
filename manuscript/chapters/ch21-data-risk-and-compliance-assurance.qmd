@@ -38,7 +38,7 @@ report data risk to the board against an appetite it has approved.
 A risk register turns worries about data into decisions about risk. This section defines data risk,
 the register and the appetite that tells owners how much risk is acceptable.
 
-![Figure 21.1 — Data risks are identified, assessed, treated and monitored against appetite](../../assets/diagrams/rendered/ch21-risk-cycle.png){#fig-21-1 width="100%"}
+![Figure 21.1 — Data risks are identified, assessed, treated and monitored against appetite](../../assets/diagrams/rendered/ch21-risk-cycle.png){#fig-21-1 width="97%"}
 
 ### 21.1.1 Data Risk
 
@@ -165,7 +165,7 @@ Choose where data risks are recorded.
 A control that is not tested may not work. This section sets out how data controls are tested, from
 automated checks to sample-based reviews.
 
-![Figure 21.2 — Controls are tested by automated checks, owner reviews and independent tests](../../assets/diagrams/rendered/ch21-control-testing.png){#fig-21-2 width="75%"}
+![Figure 21.2 — Controls are tested by automated checks, owner reviews and independent tests](../../assets/diagrams/rendered/ch21-control-testing.png){#fig-21-2 width="69%"}
 
 ### 21.2.1 Control Testing
 
@@ -262,7 +262,7 @@ Choose the main method for testing data controls.
 Audits and certifications give outsiders confidence in the enterprise's data practices. This section
 explains what they cover and how to prepare without turning governance into audit theatre.
 
-![Figure 21.3 — Internal audit, external audit and certification look at the same controls from different angles](../../assets/diagrams/rendered/ch21-audits.png){#fig-21-3 width="60%"}
+![Figure 21.3 — Internal audit, external audit and certification look at the same controls from different angles](../../assets/diagrams/rendered/ch21-audits.png){#fig-21-3 width="54%"}
 
 ### 21.3.1 Internal Audit of Data Governance
 
@@ -392,7 +392,7 @@ Choose whether to certify data practices.
 When a data breach happens, the first hours decide its cost. This section sets out what governance
 must have ready before a breach, and how notification decisions are made.
 
-![Figure 21.4 — Breach response runs on prepared roles, facts and clocks](../../assets/diagrams/rendered/ch21-breach-flow.png){#fig-21-4 width="40%"}
+![Figure 21.4 — Breach response runs on prepared roles, facts and clocks](../../assets/diagrams/rendered/ch21-breach-flow.png){#fig-21-4 width="24%"}
 
 ### 21.4.1 Personal Data Breach
 
@@ -509,7 +509,7 @@ Choose who decides on breach notification.
 The board sets the appetite for data risk and must know whether the enterprise stays within it. This
 section describes what to report and how.
 
-![Figure 21.5 — The board receives data risk against appetite, with trends and decisions needed](../../assets/diagrams/rendered/ch21-board-report.png){#fig-21-5 width="50%"}
+![Figure 21.5 — The board receives data risk against appetite, with trends and decisions needed](../../assets/diagrams/rendered/ch21-board-report.png){#fig-21-5 width="45%"}
 
 ### 21.5.1 Board Oversight of Data
 
@@ -630,7 +630,7 @@ visit. Both were also disclosed openly in the submission, with the dates of corr
 
 : Areas, evidence and findings of the inspection
 
-![Figure 21.6 — The inspection: questions answered from the register and evidence index, gaps disclosed before the visit](../../assets/diagrams/rendered/ch21-retailer-inspection.png){#fig-21-6 width="95%"}
+![Figure 21.6 — The inspection: questions answered from the register and evidence index, gaps disclosed before the visit](../../assets/diagrams/rendered/ch21-retailer-inspection.png){#fig-21-6 width="90%"}
 
 **Step 3 — The visit.** Inspectors spent two days on site. They interviewed the data protection
 officer, the commerce director as owner of customer data and two customer service agents. They asked

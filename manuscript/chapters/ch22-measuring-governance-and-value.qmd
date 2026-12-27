@@ -167,7 +167,7 @@ Choose how many indicators the enterprise-level report carries.
 Each governance area has its own metrics. This section describes those for quality, privacy,
 retention, protection, recovery and AI data, and how they roll up.
 
-![Figure 22.2 — Area metrics roll up into a few enterprise indicators](../../assets/diagrams/rendered/ch22-area-metrics.png){#fig-22-2 width="50%"}
+![Figure 22.2 — Area metrics roll up into a few enterprise indicators](../../assets/diagrams/rendered/ch22-area-metrics.png){#fig-22-2 width="43%"}
 
 ### 22.2.1 Data Quality Metrics
 
@@ -460,8 +460,8 @@ disposal runs. A small data product that joins these sources and keeps history.
 
 **Why it is needed.** Manual surveys are slow, costly and optimistic. Owners report what they
 believe, not what systems show. Metadata measurement shows the real state every day and frees
-stewards for work that needs judgement. The *Data Architecture Handbook*, Chapter 22, describes the
-data observability that supplies many of these signals.
+stewards for work that needs judgement. The *Data Architecture Handbook*, Chapter 22 (Data
+Operations and Observability), describes the data observability that supplies many of these signals.
 
 ### 22.4.3 Review Cadence
 
@@ -534,7 +534,7 @@ Choose how governance indicators are collected.
 Maturity models help an enterprise see where it stands and what to improve next. This section covers
 re-assessment, frameworks, benchmarks and target setting.
 
-![Figure 22.5 — Maturity is re-assessed against the same model, and the gaps set the next targets](../../assets/diagrams/rendered/ch22-maturity-loop.png){#fig-22-5 width="100%"}
+![Figure 22.5 — Maturity is re-assessed against the same model, and the gaps set the next targets](../../assets/diagrams/rendered/ch22-maturity-loop.png){#fig-22-5 width="95%"}
 
 ### 22.5.1 Maturity Re-assessment
 

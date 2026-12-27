@@ -16,9 +16,10 @@ treats indexes and embeddings as copies that follow the rules of their sources. 
 documentation of data for models and the data requirements of AI regulation. The governance of AI
 systems as a whole is the subject of the *Enterprise AI Governance Handbook* ({AIG:17.1}). The *AI
 Systems Architecture Handbook* ({AIS:6.5}) designs retrieval with permissions, freshness and
-citations. The *Data Architecture Handbook*, Chapter 21, and the *Data Engineering Handbook*,
-Chapter 21, build the retailer's index over storage. The chapter closes with the retailer opening
-its procedures library to the store assistant.
+citations. The *Data Architecture Handbook* designs the retailer's index in Chapter 21 (Retrieval
+over Enterprise Storage). The *Data Engineering Handbook* builds it in Chapter 21 (Building
+Ingestion for Retrieval). The chapter closes with the retailer opening its procedures library to the
+store assistant.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - An assistant, agent or search service will read documents from file shares, drives or storage.
@@ -350,8 +351,8 @@ index, including deletions and permission changes.
 set as a guaranteed upper bound that a reconciliation run enforces, even when most deletions arrive
 faster. A target for permission changes, which affect exposure immediately. Monitoring of the delay.
 Full re-indexing runs that remove entries whose sources no longer exist. Tests that delete a sample
-document and confirm that it disappears from answers. The *Data Architecture Handbook*, Chapter 21,
-sets the retailer's freshness target at 15 minutes.
+document and confirm that it disappears from answers. The *Data Architecture Handbook*, Chapter 21
+(Retrieval over Enterprise Storage), sets the retailer's freshness target at 15 minutes.
 
 **Why it is needed.** A person who exercises the right to erasure, or a manager who withdraws a
 document, expects it gone. If the index keeps serving it for weeks, the enterprise has not deleted
@@ -369,7 +370,7 @@ Evaluation sets: kept while the system is in service, de-identified where possib
 logs: short operational retention, longer only for de-identified quality data. Model versions and
 their training data references: kept as evidence for the life of the system and a period after,
 where regulation requires. Re-embedding when models change, with deletion of the old vectors (*Data
-Engineering Handbook*, Chapter 22).
+Engineering Handbook*, Chapter 22 (Working with Vector and Search Stores)).
 
 **Why it is needed.** Every model change creates a new index and often leaves the old one in place.
 Without rules, AI systems accumulate copies faster than any other data platform.
@@ -403,7 +404,7 @@ Choose the deletion target for content removed from sources.
 Models and assistants are only as trustworthy as the data behind them. This section sets the
 documentation that governance requires for data used in AI.
 
-![Figure 19.4 — Documentation travels with data from source to model to answer](../../assets/diagrams/rendered/ch19-documentation.png){#fig-19-4 width="85%"}
+![Figure 19.4 — Documentation travels with data from source to model to answer](../../assets/diagrams/rendered/ch19-documentation.png){#fig-19-4 width="79%"}
 
 ### 19.4.1 Data Documentation for AI
 
@@ -669,15 +670,16 @@ folders.
 
 : Gates for the procedures library
 
-![Figure 19.6 — The procedures library passed a readiness gate before indexing, and deletion reaches the index within a guaranteed limit](../../assets/diagrams/rendered/ch19-retailer-library.png){#fig-19-6 width="100%"}
+![Figure 19.6 — The procedures library passed a readiness gate before indexing, and deletion reaches the index within a guaranteed limit](../../assets/diagrams/rendered/ch19-retailer-library.png){#fig-19-6 width="99%"}
 
 **Step 3 — Index rules.** The indexer read the four library drives, not every drive. The index
 inherited the Internal class and stayed in a European region of the search service. Freshness was
 set at 15 minutes for changes. Deletions usually reached the index with the 15-minute change feed.
 The guaranteed limit was 24 hours, enforced by a nightly reconciliation that caught deletions the
 feed missed, and verified by a monthly test. Prompts and answers were kept 30 days for operations.
-De-identified samples were kept for a year for evaluation. The *Data Architecture Handbook*, Chapter
-21, and the *Data Engineering Handbook*, Chapter 21, describe the index of about 410,000 passages.
+De-identified samples were kept for a year for evaluation. The index holds about 410,000 passages.
+The *Data Architecture Handbook* designs it in Chapter 21 (Retrieval over Enterprise Storage). The
+*Data Engineering Handbook* builds it in Chapter 21 (Building Ingestion for Retrieval).
 
 **Step 4 — Feedback to owners.** Employees could flag an answer as outdated. Each flag went to the
 steward of the cited document. The flags became a quality signal for the library, and stewards fixed
@@ -691,10 +693,10 @@ answers in the monthly sample.
 **What went wrong.** Six weeks after the pilot started, the assistant cited draft HR procedures. A
 "temporary" group, added months earlier to share one approved document during a migration, gave all
 staff read access to the HR drive. That drive was one of the four library drives. The drive held
-about 230 drafts. The *Data Architecture Handbook*, Chapter 21, records the technical side. The
-drafts were removed within a day. The forum added a monthly permission review of all 14 drives,
-because grants change and drives join the library. It also added an alert on any new group that
-grants access to all staff.
+about 230 drafts. The *Data Architecture Handbook*, Chapter 21 (Retrieval over Enterprise Storage),
+records the technical side. The drafts were removed within a day. The forum added a monthly
+permission review of all 14 drives, because grants change and drives join the library. It also added
+an alert on any new group that grants access to all staff.
 
 **Lessons.** An assistant makes the state of a document collection visible to everyone. Readiness
 before indexing prevents most exposure, and monitoring catches the rest. Index an allow-list of

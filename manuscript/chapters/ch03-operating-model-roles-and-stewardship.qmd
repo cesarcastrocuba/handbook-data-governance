@@ -36,7 +36,7 @@ final.
 Bodies are where decisions that cross domains are made. This section describes the usual bodies,
 their mandates and the habits that keep them useful.
 
-![Figure 3.1 — Governance bodies from the board to working groups](../../assets/diagrams/rendered/ch03-bodies.png){#fig-3-1 width="60%"}
+![Figure 3.1 — Governance bodies from the board to working groups](../../assets/diagrams/rendered/ch03-bodies.png){#fig-3-1 width="55%"}
 
 ### 3.1.1 The Governing Body and Data
 
@@ -173,7 +173,7 @@ Choose how the data governance forum is composed.
 Three roles carry most of the work of data governance. This section defines each one, their limits
 and how they work together.
 
-![Figure 3.2 — Owner decides, steward looks after, custodian runs](../../assets/diagrams/rendered/ch03-roles.png){#fig-3-2 width="95%"}
+![Figure 3.2 — Owner decides, steward looks after, custodian runs](../../assets/diagrams/rendered/ch03-roles.png){#fig-3-2 width="88%"}
 
 ### 3.2.1 Data Owner
 
@@ -364,8 +364,9 @@ its interface, its quality promises and its roadmap.
 **What it includes.** Understanding of consumers and their needs. A published contract with schema,
 quality and service levels. A backlog and a roadmap. Funding for the product's life, not only its
 build. Cooperation with the data owner, who keeps accountability for the underlying data. In small
-domains, one person holds both roles. Data products are treated in Chapter 15 of the *Data
-Architecture Handbook* and Chapter 13 of the *Data Engineering Handbook*.
+domains, one person holds both roles. The *Data Architecture Handbook* treats data products in
+Chapter 15 (Data Mesh, Fabric and Data Products). The *Data Engineering Handbook* builds them in
+Chapter 13 (Building Data Products).
 
 **Why it is needed.** Without a product owner, shared data sets are maintained for their first
 consumer and neglected for later ones. A product owner treats every consumer as a customer.
@@ -436,7 +437,7 @@ Choose the operating model for the next two years.
 Governance fails when nobody knows who may decide or when decisions stall. This section sets out
 decision rights and a fast escalation path.
 
-![Figure 3.4 — Decisions start low and escalate only when needed](../../assets/diagrams/rendered/ch03-escalation.png){#fig-3-4 width="40%"}
+![Figure 3.4 — Decisions start low and escalate only when needed](../../assets/diagrams/rendered/ch03-escalation.png){#fig-3-4 width="34%"}
 
 ### 3.4.1 Decision Rights Matrix
 
@@ -693,7 +694,7 @@ not agree within 30 days. The escalation went to the executive committee with a 
 committee assigned six to finance and two to commerce in 20 minutes. It used one question: who is
 held to account by an external party for this data?
 
-![Figure 3.6 — Two rules and two escalation levels gave all 60 critical data sets an owner](../../assets/diagrams/rendered/ch03-owner-flow.png){#fig-3-6 width="100%"}
+![Figure 3.6 — Two rules and two escalation levels gave all 60 critical data sets an owner](../../assets/diagrams/rendered/ch03-owner-flow.png){#fig-3-6 width="97%"}
 
 **Step 5 — Stewards and custodians.** Each owner named a steward. Custodians were taken from the
 system inventory. The catalog recorded all three roles for each data set. Data sets without an

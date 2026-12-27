@@ -159,7 +159,7 @@ Choose the first scope of lineage.
 
 Lineage is only useful if it is complete and current. This section describes how to capture it.
 
-![Figure 9.2 — Ways of capturing lineage](../../assets/diagrams/rendered/ch09-capture.png){#fig-9-2 width="50%"}
+![Figure 9.2 — Ways of capturing lineage](../../assets/diagrams/rendered/ch09-capture.png){#fig-9-2 width="47%"}
 
 ### 9.2.1 Lineage Capture Methods
 
@@ -231,7 +231,8 @@ releasing pipelines and reports.
 **What it includes.** Pipelines must emit runtime lineage or be parsable. New reports on critical
 measures must have business lineage. Changes to transformations update lineage automatically. Checks
 in the deployment pipeline (Chapter 4). Exceptions for legacy systems with a retirement date. The
-*Data Engineering Handbook* describes how pipelines emit lineage.
+*Data Engineering Handbook*, Chapter 14 (Metadata, Lineage and Catalog Engineering), describes how
+pipelines emit lineage.
 
 **Why it is needed.** Lineage captured once and never updated is wrong within months. Making it part
 of delivery keeps it current at little extra cost.
@@ -246,8 +247,8 @@ copies, extractions and indexes.
 **What it includes.** Source repositories, such as shared drives and document libraries. Extraction
 of text and metadata. Chunking and embedding for search indexes. Copies in data lakes and caches.
 Links from index entries back to source documents, so that deletion in the source can be propagated
-(Chapter 19). The *Data Architecture Handbook* describes indexers that read files from storage for
-retrieval.
+(Chapter 19). The *Data Architecture Handbook*, Chapter 21 (Retrieval over Enterprise Storage),
+describes indexers that read files from storage for retrieval.
 
 **Why it is needed.** An assistant that quotes a deleted document shows that lineage of unstructured
 data was missing. Tracing chunks back to documents makes deletion and correction possible.
@@ -293,7 +294,7 @@ Choose the main capture method.
 Much data comes from outside: from suppliers, partners, data brokers, public sources and the web.
 This section describes how to govern its provenance.
 
-![Figure 9.3 — Provenance records origin, terms and handling](../../assets/diagrams/rendered/ch09-provenance.png){#fig-9-3 width="90%"}
+![Figure 9.3 — Provenance records origin, terms and handling](../../assets/diagrams/rendered/ch09-provenance.png){#fig-9-3 width="86%"}
 
 ### 9.3.1 Data Provenance
 
@@ -524,7 +525,7 @@ Choose how impact analysis is triggered.
 Auditors and regulators increasingly ask how numbers are produced. This section describes lineage as
 evidence.
 
-![Figure 9.5 — Lineage, controls and reconciliations provide evidence](../../assets/diagrams/rendered/ch09-evidence.png){#fig-9-5 width="65%"}
+![Figure 9.5 — Lineage, controls and reconciliations provide evidence](../../assets/diagrams/rendered/ch09-evidence.png){#fig-9-5 width="57%"}
 
 ### 9.5.1 Lineage for Audit and Regulation
 
@@ -668,7 +669,7 @@ were subtracted, so franchise margin came out too high.
 pipeline with runtime lineage. A data contract with the billing provider defined the file format and
 a notice period for changes. A daily reconciliation compared franchise margin with the ledger.
 
-![Figure 9.6 — The wrong franchise margin came through a spreadsheet that automated lineage did not show](../../assets/diagrams/rendered/ch09-margin-trace.png){#fig-9-6 width="100%"}
+![Figure 9.6 — The wrong franchise margin came through a spreadsheet that automated lineage did not show](../../assets/diagrams/rendered/ch09-margin-trace.png){#fig-9-6 width="96%"}
 
 **Step 4 — Restatement.** Finance restated the three months in the next board pack, with a note
 explaining the cause and the fix.

@@ -39,7 +39,7 @@ Scan the horizon yearly, and change policies before the change arrives.
 As data use grows, central governance cannot review every decision. This section explains how to
 move decisions to domains while keeping common rules.
 
-![Figure 23.1 — Common rules stay central while domains decide within them](../../assets/diagrams/rendered/ch23-federated-scale.png){#fig-23-1 width="55%"}
+![Figure 23.1 — Common rules stay central while domains decide within them](../../assets/diagrams/rendered/ch23-federated-scale.png){#fig-23-1 width="48%"}
 
 ### 23.1.1 Federated Governance
 
@@ -94,7 +94,8 @@ of the Bitol project offers a common format for contracts.
 
 **Why it is needed.** Data products make governance part of delivery rather than a review at the
 end. A contract states the sensitivity and retention class at the source, so every consumer inherits
-them. The *Data Engineering Handbook* covers how products and contracts are built.
+them. The *Data Engineering Handbook*, Chapter 13 (Building Data Products), covers how products and
+contracts are built.
 
 ### 23.1.4 Governance as a Platform Service
 
@@ -306,7 +307,7 @@ Choose how AI suggestions enter the catalog.
 When businesses are bought or sold and systems are moved, data crosses boundaries in bulk. This
 section explains the governance of data in these events.
 
-![Figure 23.3 — Acquisitions, divestments and migrations move data across boundaries](../../assets/diagrams/rendered/ch23-boundary-events.png){#fig-23-3 width="60%"}
+![Figure 23.3 — Acquisitions, divestments and migrations move data across boundaries](../../assets/diagrams/rendered/ch23-boundary-events.png){#fig-23-3 width="56%"}
 
 ### 23.3.1 Data in Due Diligence
 
@@ -437,7 +438,7 @@ Choose how shared data is handled in a divestment.
 Every system and data set reaches its end. This section explains how to retire them so that records
 survive, copies disappear and costs stop.
 
-![Figure 23.4 — Retirement keeps what is required, deletes the rest and proves both](../../assets/diagrams/rendered/ch23-retirement.png){#fig-23-4 width="70%"}
+![Figure 23.4 — Retirement keeps what is required, deletes the rest and proves both](../../assets/diagrams/rendered/ch23-retirement.png){#fig-23-4 width="67%"}
 
 ### 23.4.1 Retirement of Data Sets
 
@@ -450,8 +451,8 @@ archive under its retention class.
 of the business process. A check of consumers through lineage and access logs. Notice to remaining
 consumers with a date. A decision to delete or archive, based on the retention schedule and legal
 holds. Deletion from copies, backups after their cycle, and search indexes. Removal from the
-catalog, with a record of the retirement. The *Data Architecture Handbook*, Chapter 23, describes
-retiring data stores.
+catalog, with a record of the retirement. The *Data Architecture Handbook*, Chapter 23 (Evolving
+Data Architectures), describes retiring data stores.
 
 **Why it is needed.** Data sets rarely die by themselves. They keep running, costing storage and
 compute, and carrying risk for data nobody uses. A routine for retirement keeps the estate lean and
@@ -470,7 +471,7 @@ decision per data set: migrate, archive or delete (Chapter 15). An archive that 
 readable without the old system, with search and retention. Legal holds carried into the archive.
 Tested access to archived records before switch-off. End of licences, support contracts and
 infrastructure. Destruction of media according to the sanitization rules of Chapter 15. The *Data
-Engineering Handbook*, Chapter 23, describes retiring legacy ETL.
+Engineering Handbook*, Chapter 23 (Evolving Data Platforms), describes retiring legacy ETL.
 
 **Why it is needed.** Old systems are often kept running only to read a few old records. Their
 licences, hardware and security gaps cost more than an archive. Planned retirement with a readable
@@ -567,7 +568,7 @@ Choose how to keep data from a retired system.
 Data governance changes with law, technology and use. This section describes directions that are
 likely to matter in the coming years, and how to prepare without chasing every trend.
 
-![Figure 23.5 — Several directions will shape data governance in the coming years](../../assets/diagrams/rendered/ch23-emerging.png){#fig-23-5 width="50%"}
+![Figure 23.5 — Several directions will shape data governance in the coming years](../../assets/diagrams/rendered/ch23-emerging.png){#fig-23-5 width="47%"}
 
 ### 23.5.1 Horizon Scanning
 
@@ -694,9 +695,10 @@ Choose how to respond to an emerging direction.
 
 ## 23.6 Worked Example — Governance after a Divestment {#sec-worked-example-divestment}
 
-A year after it acquired the regional chain, the retailer sold the chain's small wholesale unit. The
-*Enterprise Architecture Handbook* ({EA:19.3}) describes the carve-out and its transition service
-agreement of nine months for order processing and finance. This example follows the data side.
+At the end of the programme's second year, the retailer sold the acquired chain's small wholesale
+unit. The *Enterprise Architecture Handbook* ({EA:19.3}) describes the carve-out and its transition
+service agreement of nine months for order processing and finance. This example follows the data
+side.
 
 **Context.** The wholesale unit served about 1,300 business customers. Its data had been partly
 merged into the retailer's systems during the integration. Some business customers also bought in

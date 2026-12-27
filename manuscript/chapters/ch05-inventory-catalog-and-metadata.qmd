@@ -36,7 +36,7 @@ maintain it.
 Before data can be described, it must be found. This section covers what to inventory, how to
 discover it and how deep to go.
 
-![Figure 5.1 — Data assets are found from several sources and merged into one inventory](../../assets/diagrams/rendered/ch05-discovery.png){#fig-5-1 width="60%"}
+![Figure 5.1 — Data assets are found from several sources and merged into one inventory](../../assets/diagrams/rendered/ch05-discovery.png){#fig-5-1 width="54%"}
 
 ### 5.1.1 Data Asset
 
@@ -166,7 +166,7 @@ Choose how to build the first inventory.
 Data is only useful when people agree on what it means. This section describes the business
 glossary, how terms are defined and how they connect to data.
 
-![Figure 5.2 — A glossary term connects meaning to data and rules](../../assets/diagrams/rendered/ch05-glossary.png){#fig-5-2 width="65%"}
+![Figure 5.2 — A glossary term connects meaning to data and rules](../../assets/diagrams/rendered/ch05-glossary.png){#fig-5-2 width="60%"}
 
 ### 5.2.1 Business Glossary
 
@@ -282,7 +282,7 @@ Choose how to handle a term that differs between domains.
 Metadata describes data. This section distinguishes the kinds of metadata, their sources and the
 standards that make them exchangeable.
 
-![Figure 5.3 — Four kinds of metadata describe one data asset](../../assets/diagrams/rendered/ch05-metadata-kinds.png){#fig-5-3 width="55%"}
+![Figure 5.3 — Four kinds of metadata describe one data asset](../../assets/diagrams/rendered/ch05-metadata-kinds.png){#fig-5-3 width="50%"}
 
 ### 5.3.1 Business Metadata
 
@@ -322,8 +322,8 @@ freshness, volumes, errors and quality results.
 
 **What it includes.** Run histories of pipelines and jobs. Timestamps of last update. Row counts and
 volume changes. Quality check results. Incidents. Operational metadata comes from orchestrators,
-data platforms and observability tools, as described in Chapter 22 of the *Data Architecture
-Handbook*.
+data platforms and observability tools, as described in Chapter 22 (Data Operations and
+Observability) of the *Data Architecture Handbook*.
 
 **Why it is needed.** Users decide whether to trust data partly by its freshness and recent errors.
 Operational metadata in the catalog answers "is this up to date?" without a call to the data team.
@@ -353,8 +353,8 @@ that metadata can be exchanged between tools and organizations.
 **What it includes.** DCAT, the Data Catalog Vocabulary of the World Wide Web Consortium, describes
 data sets and services; its version 3 became a recommendation in 2024. Dublin Core for general
 resource description. ISO/IEC 11179 for metadata registries. OpenLineage for lineage events (Chapter
-9). The Open Data Contract Standard for data contracts, treated in the *Data Engineering Handbook*.
-Schema registries for event formats.
+9). The Open Data Contract Standard for data contracts, treated in the *Data Engineering Handbook*,
+Chapter 12 (Data Contracts in Code). Schema registries for event formats.
 
 **Why it is needed.** Catalogs change every few years. Metadata in a standard form can move with the
 enterprise. Partners and data spaces (Chapter 13) increasingly expect DCAT descriptions.
@@ -387,7 +387,7 @@ Choose the source of truth for business metadata.
 A data catalog brings inventory, glossary and metadata together in one searchable place. This
 section describes what catalogs do, how to choose one and how they relate to other tools.
 
-![Figure 5.4 — A data catalog connects people to data, meaning and rules](../../assets/diagrams/rendered/ch05-catalog.png){#fig-5-4 width="85%"}
+![Figure 5.4 — A data catalog connects people to data, meaning and rules](../../assets/diagrams/rendered/ch05-catalog.png){#fig-5-4 width="81%"}
 
 ### 5.4.1 Data Catalog
 

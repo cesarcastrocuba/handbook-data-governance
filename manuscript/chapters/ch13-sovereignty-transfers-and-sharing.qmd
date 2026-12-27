@@ -38,7 +38,7 @@ providers through contracts, keys and exit plans.
 Residency, localization and sovereignty are often used as synonyms. They are different demands with
 different answers. This section separates them so that the enterprise asks for what it really needs.
 
-![Figure 13.1 — Residency, localization and sovereignty are three levels of control over data](../../assets/diagrams/rendered/ch13-sovereignty-layers.png){#fig-13-1 width="80%"}
+![Figure 13.1 — Residency, localization and sovereignty are three levels of control over data](../../assets/diagrams/rendered/ch13-sovereignty-layers.png){#fig-13-1 width="75%"}
 
 ### 13.1.1 Data Residency
 
@@ -492,7 +492,8 @@ Examples, not recommendations; check the provider's current documentation.
 monitored cabinets came from two manufacturers, and the readings flowed to the manufacturers'
 portals first. Under the Data Act, the retailer as user could request access to that data on fair
 terms. It asked for a direct feed to its own platform and received it within three months. The *Data
-Architecture Handbook*, Chapter 8, describes the store for the readings.
+Architecture Handbook*, Chapter 8 (Time-Series, Search, Ledger and In-Memory Stores), describes the
+store for the readings.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Treating the Data Act as a law only for manufacturers. A retailer assumes that it has no duties and
@@ -517,7 +518,7 @@ Choose how to take part in sector data sharing.
 Most data that leaves the enterprise goes to its own providers. This section treats processors and
 cloud services as part of data governance, with registers, contracts, reviews and exit plans.
 
-![Figure 13.5 — Each processor and sub-processor extends the reach of the enterprise's data](../../assets/diagrams/rendered/ch13-processor-chain.png){#fig-13-5 width="75%"}
+![Figure 13.5 — Each processor and sub-processor extends the reach of the enterprise's data](../../assets/diagrams/rendered/ch13-processor-chain.png){#fig-13-5 width="68%"}
 
 ### 13.5.1 Processor Governance
 

@@ -15,9 +15,9 @@ policy around the 3-2-1-1-0 rule, and explains why immutable and isolated copies
 requirement. It sets the rules for testing restores, because an untested backup is a hope. It places
 data in business continuity and crisis management, where decisions about which data to restore first
 are made under pressure. The *Security Architecture Handbook* ({SEC:21.2}) describes the cyber
-recovery vault and clean rooms. The *Data Architecture Handbook*, Chapter 18, designs the backup and
-disaster recovery of each store. The chapter closes with the retailer setting recovery objectives
-for forty critical data sets.
+recovery vault and clean rooms. The *Data Architecture Handbook*, Chapter 18 (Backup, Restore and
+Disaster Recovery), designs the backup and disaster recovery of each store. The chapter closes with
+the retailer setting recovery objectives for forty critical data sets.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Nobody can say how much data each critical service may lose, or how long its recovery may take.
@@ -39,7 +39,7 @@ recovery priorities before the crisis.
 Recovery objectives turn a vague wish for safety into two numbers that systems can be designed for.
 This section explains the objectives, who sets them and how data sets are grouped into tiers.
 
-![Figure 17.1 — RPO looks back to the last good copy; RTO looks forward to restored service](../../assets/diagrams/rendered/ch17-rpo-rto.png){#fig-17-1 width="100%"}
+![Figure 17.1 — RPO looks back to the last good copy; RTO looks forward to restored service](../../assets/diagrams/rendered/ch17-rpo-rto.png){#fig-17-1 width="99%"}
 
 ### 17.1.1 Recovery Point Objective
 
@@ -86,8 +86,11 @@ unavailable before the damage becomes unacceptable.
 **What it includes.** A period set by the service owner through business impact analysis. Impacts
 over time: revenue, customer harm, regulatory breaches and reputation. A link from each important
 service to the data sets it needs. The recovery time objectives of those data sets, plus the time to
-restart applications, must fit inside it. The retailer's tolerance for online ordering is four
-hours, as Chapter 15 of the *Enterprise Architecture Handbook* records.
+restart applications, must fit inside it. Tolerances can differ by scenario, because a severe attack
+takes longer to survive than a hardware fault. The retailer's tolerance for online ordering is four
+hours, as Chapter 15 of the *Enterprise Architecture Handbook* records. It covers infrastructure
+failure. Corruption of data has a six-hour tolerance, and a severe cyber attack 24 hours for the
+minimum viable company, both accepted by the board.
 
 **Why it is needed.** Recovery objectives set by data teams without the business limit are guesses.
 Derived from the limit, they become commitments that can be funded and tested.
@@ -109,12 +112,12 @@ so that owners see what their choice means.
 **Why it is needed.** Without tiers, every owner asks for the best protection, and nobody can pay
 for it. With tiers and their costs, owners choose deliberately.
 
-| Tier | Operational RPO / RTO | Cyber recovery | Restore test |
-| :--- | :--- | :--- | :--- |
-| 1 | 5 minutes / 1 hour | Within 24 hours from the vault | Quarterly, full data set |
-| 2 | 4 hours / 24 hours | Within 72 hours | Half-yearly |
-| 3 | 24 hours / 72 hours | Within one week | Yearly |
-| 4 | 7 days / 2 weeks | Best effort | Sample every two years |
+| Tier | Infrastructure failure: RPO / RTO | Corruption: restore from backup | Cyber recovery | Restore test |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | 5 minutes / 1 hour | Within 4 hours | Within 24 hours from the vault | Quarterly, full data set |
+| 2 | 4 hours / 24 hours | Within 24 hours | Within 72 hours | Half-yearly |
+| 3 | 24 hours / 72 hours | Within 72 hours | Within one week | Yearly |
+| 4 | 7 days / 2 weeks | Within 2 weeks | Best effort | Sample every two years |
 
 : Recovery tiers at the retailer
 
@@ -138,11 +141,13 @@ costs.
 
 **Example.** The retailer's online ordering service has a tolerance of four hours. Its order
 database holds about 2.3 terabytes. The commerce owner placed it in tier 1: at most five minutes of
-lost orders and one hour to recover from an operational failure, by failover to a replica. A
-point-in-time restore from backup was set at four hours, and cyber recovery from the vault at 24
-hours. The *Data Architecture Handbook*, Chapter 18, shows the replica failover that meets the first
-objective. The *Data Engineering Handbook*, Chapter 18, reports a restore drill of the whole
-database in three hours and ten minutes.
+lost orders and one hour to recover from an infrastructure failure, by failover to a replica.
+Failover does not help against corruption, which replicates. A point-in-time restore from backup was
+set at four hours, inside the six-hour tolerance for corruption with time to restart. Cyber recovery
+from the vault was set at 24 hours, the board's tolerance for that scenario. The *Data Architecture
+Handbook*, Chapter 18 (Backup, Restore and Disaster Recovery), shows the replica failover that meets
+the first objective. The *Data Engineering Handbook*, Chapter 18 (Backup, Restore and Recovery
+Drills), reports a restore drill of the whole database in three hours and ten minutes.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Setting recovery objectives per server instead of per data set. Operations assigns each server a
@@ -167,7 +172,7 @@ Choose how recovery objectives are set.
 A backup policy states which copies must exist, where, for how long and under whose control. This
 section sets out the 3-2-1-1-0 rule and the decisions a policy must make.
 
-![Figure 17.2 — The 3-2-1-1-0 rule: copies, media, location, isolation and verified restores](../../assets/diagrams/rendered/ch17-rule-32110.png){#fig-17-2 width="100%"}
+![Figure 17.2 — The 3-2-1-1-0 rule: copies, media, location, isolation and verified restores](../../assets/diagrams/rendered/ch17-rule-32110.png){#fig-17-2 width="51%"}
 
 ### 17.2.1 Backup Policy
 
@@ -354,8 +359,8 @@ by checking first.
 they were due for migration. Ransomware encrypted about 9 terabytes and about 4.2 million files on
 them. Immutable snapshots allowed recovery with at most 24 hours of loss. The restore took about 31
 hours instead of the planned six, because of small files and metadata. The *Data Architecture
-Handbook*, Chapter 18, tells the story. The governance forum added all file servers of the acquired
-chain to the vault scope the following month.
+Handbook*, Chapter 18 (Backup, Restore and Disaster Recovery), tells the story. The governance forum
+added all file servers of the acquired chain to the vault scope the following month.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Making backups immutable but leaving their keys mutable. The copies are locked for 35 days, but the
@@ -456,8 +461,9 @@ when that was last proved.
 objectives. Thirty-one passed. Nine failed. Three needed keys that were not in escrow. Two had
 undocumented dependencies on reference data that nobody backed up. Two lakehouse tables could not be
 restored to the requested date, because snapshot expiry was shorter than the backup promise. The
-*Data Engineering Handbook*, Chapter 18, describes that fix. The last two exceeded their recovery
-time because procedures were missing. All nine passed in the second round.
+*Data Engineering Handbook*, Chapter 18 (Backup, Restore and Recovery Drills), describes that fix.
+The last two exceeded their recovery time because procedures were missing. All nine passed in the
+second round.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Testing restores with the expert who built the system. The test succeeds because the engineer knows
@@ -482,7 +488,7 @@ Choose the depth of restore testing for tier 1 data.
 Business continuity plans often list applications and people, but not the data that both depend on.
 This section places data in continuity planning and in the decisions taken during a crisis.
 
-![Figure 17.5 — In a crisis, data decisions follow priorities agreed beforehand](../../assets/diagrams/rendered/ch17-crisis-data.png){#fig-17-5 width="90%"}
+![Figure 17.5 — In a crisis, data decisions follow priorities agreed beforehand](../../assets/diagrams/rendered/ch17-crisis-data.png){#fig-17-5 width="83%"}
 
 ### 17.5.1 Data in Business Continuity Plans
 
@@ -613,7 +619,7 @@ catalog.
 
 : Tier 1 data sets of the retailer
 
-![Figure 17.6 — Owners set tiers from the services that depend on their data; policy, vault scope and tests follow](../../assets/diagrams/rendered/ch17-retailer-recovery.png){#fig-17-6 width="100%"}
+![Figure 17.6 — Owners set tiers from the services that depend on their data; policy, vault scope and tests follow](../../assets/diagrams/rendered/ch17-retailer-recovery.png){#fig-17-6 width="89%"}
 
 **Step 3 — Policy and vault scope.** The backup policy applied the 3-2-1-1-0 rule to tiers 1 to 3.
 Tier 4 received a simpler rule. The vault scope was set to tiers 1 and 2, with configuration,

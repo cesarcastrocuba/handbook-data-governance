@@ -38,7 +38,7 @@ A classification scheme is useful only when each class carries a known set of co
 turns the four classes of the retailer into requirements that a platform can implement and an
 auditor can test.
 
-![Figure 12.1 — Each class carries one set of protection requirements, applied wherever the data goes](../../assets/diagrams/rendered/ch12-class-controls.png){#fig-12-1 width="95%"}
+![Figure 12.1 — Each class carries one set of protection requirements, applied wherever the data goes](../../assets/diagrams/rendered/ch12-class-controls.png){#fig-12-1 width="91%"}
 
 ### 12.1.1 Protection Requirements
 
@@ -156,7 +156,7 @@ Encryption is the control that most policies mention and fewest define. This sec
 decisions that a data encryption policy must make, and leaves the engineering to the architecture
 books.
 
-![Figure 12.2 — Encryption policy covers data in three states and the keys behind them](../../assets/diagrams/rendered/ch12-encryption-states.png){#fig-12-2 width="60%"}
+![Figure 12.2 — Encryption policy covers data in three states and the keys behind them](../../assets/diagrams/rendered/ch12-encryption-states.png){#fig-12-2 width="53%"}
 
 ### 12.2.1 Data Encryption Policy
 
@@ -347,10 +347,15 @@ when the key service is lost.
 
 **What it includes.** An inventory of keys that protect backups and recovery copies. Escrowed copies
 in a separate, protected location, such as a dedicated partition of a hardware security module in
-the recovery vault. Dual control for access to escrowed keys. Tests that restore data with escrowed
-keys only. A rule that a new encrypted store is not accepted until its keys are escrowed. The
-*Security Architecture Handbook* ({SEC:21.6}) describes the retailer's first vault exercise. It was
-blocked for about nine hours because the order database key had not been escrowed.
+the recovery vault. Many keys cannot leave the provider's key service or the hardware module. For
+them, escrow means recovery evidence instead: replica keys in another region or recovery account,
+deletion protection with a waiting period, or a backup of the hardware module's domain. Keys the
+enterprise imports keep an escrowed copy. Dual control for access to escrowed keys. Tests that
+restore data with escrowed keys only. A rule that a new encrypted store is not accepted until its
+keys are escrowed or their recovery evidence is recorded. Escrowed copies are destroyed with the key
+when data is crypto-shredded. The *Security Architecture Handbook* ({SEC:21.6}) describes the
+retailer's first vault exercise. It was blocked for about nine hours because the order database key
+had not been escrowed.
 
 **Why it is needed.** Ransomware attackers and careless administrators both destroy keys. Without
 escrow, the immutable backup is intact and unreadable. Key recovery belongs in the backup policy
@@ -369,8 +374,8 @@ backup generation, a tenant or, rarely, one person. A decision by the data owner
 retention rule that triggered it (Chapter 16). Verification that no escrowed copy survives.
 Awareness of limits: data already decrypted into other systems is not affected. Chapter 9 of the
 *Solutions Architecture Handbook* ({SA:9.2}) describes the technique in system design. The *Data
-Architecture Handbook*, Chapter 17, explains why the retailer rejected one key per customer and
-chose keys per data set and per backup generation.
+Architecture Handbook*, Chapter 17 (Encryption and Key Management for Data), explains the retailer's
+choice. It rejected one key per customer and chose keys per data set and per backup generation.
 
 **Why it is needed.** Deletion in immutable backups is hard by design. Crypto-shredding reconciles
 retention with immutability: the copy stays, and the key that made it readable is gone.
@@ -400,7 +405,7 @@ Governance of the lifecycle prevents them.
 | Key service of a cloud platform | AWS Key Management Service, Azure Key Vault, Google Cloud Key Management Service | Integrated with the platform's storage and databases |
 | Hardware security modules as a service | AWS CloudHSM, Azure Managed HSM, Google Cloud HSM | Keys in dedicated hardware under the customer's control |
 | External key management | Entrust KeyControl, Fortanix Data Security Manager, Thales CipherTrust Manager | Keys held outside the cloud, for several providers |
-| Open source | HashiCorp Vault (Business Source License), OpenBao | Run in house; secrets and keys for applications |
+| Self-hosted | HashiCorp Vault (IBM; Business Source License), OpenBao (open source) | Run in house; secrets and keys for applications |
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -408,7 +413,8 @@ Examples, not recommendations; check the provider's current documentation.
 Restricted data goes live until its keys are in the escrow inventory and a test restore has used
 them. In the first quarter, the rule held back two new databases for a week each. A restore test
 later found a regional key of a second-region replica missing from the inventory. The *Data
-Architecture Handbook*, Chapter 17, tells that story. It was found in a test and not in an incident.
+Architecture Handbook*, Chapter 17 (Encryption and Key Management for Data), tells that story. It
+was found in a test and not in an incident.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Letting the platform team own the keys. Keys are created by engineers, named after projects and
@@ -434,7 +440,7 @@ Encryption protects data from people who should not reach it. Access governance 
 This section treats access to data as a decision owned by the data owner, granted for a purpose,
 reviewed and withdrawn.
 
-![Figure 12.4 — Access to sensitive data is requested, approved, granted, reviewed and removed](../../assets/diagrams/rendered/ch12-access-cycle.png){#fig-12-4 width="40%"}
+![Figure 12.4 — Access to sensitive data is requested, approved, granted, reviewed and removed](../../assets/diagrams/rendered/ch12-access-cycle.png){#fig-12-4 width="23%"}
 
 ### 12.4.1 Data Access Policy
 
@@ -523,13 +529,15 @@ out. The *Security Architecture Handbook* ({SEC:9.1}) describes workload identit
 
 **Why it is needed.** Service accounts outnumber people in most data platforms and are reviewed
 least. A scheduled extract under a broad service account can bypass every column rule designed for
-people. The *Data Architecture Handbook*, Chapter 16, describes such a case at the retailer.
+people. The *Data Architecture Handbook*, Chapter 16 (Data Security Architecture), describes such a
+case at the retailer.
 
 **Example.** The retailer's first review of the customer table found about 410 people who could read
 every column. Most had inherited access through broad reporting groups. The commerce owner approved
 a rule: clear values for customer service and fraud roles only, masked values for analysts, and
-aggregates for everyone else. Thirty-eight people now see clear values. Chapter 16 of the *Data
-Architecture Handbook* describes the column and row security that implements the rule.
+aggregates for everyone else. Thirty-eight people now see clear values. Chapter 16 (Data Security
+Architecture) of the *Data Architecture Handbook* describes the column and row security that
+implements the rule.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Reviewing access with lists that nobody can read. A manager receives a spreadsheet of 2,000 group
@@ -554,7 +562,7 @@ Rules and reviews prevent most misuse. Monitoring finds the rest, and it finds t
 rules missed. This section sets what governance should require from monitoring, not how a security
 operations centre builds it.
 
-![Figure 12.5 — Monitoring watches where sensitive data is, who touches it and where it goes](../../assets/diagrams/rendered/ch12-monitoring.png){#fig-12-5 width="55%"}
+![Figure 12.5 — Monitoring watches where sensitive data is, who touches it and where it goes](../../assets/diagrams/rendered/ch12-monitoring.png){#fig-12-5 width="49%"}
 
 ### 12.5.1 Data Access Monitoring
 
@@ -719,10 +727,11 @@ custodian role went to the central data platform team.
 **Step 4 — Migration.** The move to customer-managed keys ran in waves by engine. It started with
 cloud databases, where a setting and a re-encryption sufficed. The lakehouse followed. Its design,
 with one key-encryption key per domain and class, is described in the *Data Architecture Handbook*,
-Chapter 17. The connections without TLS were fixed by replacing two old reporting drivers. The last
-three Restricted instances could not move. Two were in a payroll package awaiting replacement, and
-one was the object database of the warehouse management system. Each received a dated exception with
-compensating controls: network isolation, restricted administrators and extra monitoring.
+Chapter 17 (Encryption and Key Management for Data). The connections without TLS were fixed by
+replacing two old reporting drivers. The last three Restricted instances could not move. Two were in
+a payroll package awaiting replacement, and one was the object database of the warehouse management
+system. Each received a dated exception with compensating controls: network isolation, restricted
+administrators and extra monitoring.
 
 **Results after nine months.** Sixty-one of 64 Restricted instances used customer-managed keys.
 Every data store was encrypted at rest, and every internal connection used TLS. The escrow inventory

@@ -14,9 +14,9 @@ places each data set on the right tier. It assigns the cost of storage to the ow
 create it. It looks at duplication and at the energy and carbon behind every stored byte. It ends
 with consolidation and exit, because a storage strategy that cannot leave a provider is not a
 strategy. The design of storage tiers and lifecycle rules belongs to the *Data Architecture
-Handbook*, Chapter 4. Chapter 10 of the *Enterprise Architecture Handbook* ({EA:10.7}) treats the
-analytics and data platform portfolio. The chapter closes with the retailer's programme to cut its
-storage bill by a third.
+Handbook*, Chapter 4 (Storage Architecture). Chapter 10 of the *Enterprise Architecture Handbook*
+({EA:10.7}) treats the analytics and data platform portfolio. The chapter closes with the retailer's
+programme to cut its storage bill by a third.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - The storage bill grows every year, and nobody can explain which decisions drive it.
@@ -37,7 +37,7 @@ copies, count the energy behind storage and keep an exit route open for every ma
 An enterprise holds data on many kinds of storage, bought at different times for different reasons.
 This section describes the portfolio and the governance questions it raises.
 
-![Figure 18.1 — The storage portfolio spans kinds of storage, locations and copies](../../assets/diagrams/rendered/ch18-storage-portfolio.png){#fig-18-1 width="60%"}
+![Figure 18.1 — The storage portfolio spans kinds of storage, locations and copies](../../assets/diagrams/rendered/ch18-storage-portfolio.png){#fig-18-1 width="54%"}
 
 ### 18.1.1 Storage Portfolio
 
@@ -70,7 +70,8 @@ databases. File storage presents shared folders and suits documents and legacy a
 storage holds objects with metadata in flat namespaces. It scales to petabytes and is the basis of
 lakes, lakehouses and most backups. Archive storage and tape offer the lowest cost with slow
 retrieval. Storage inside databases, such as table spaces, adds its own overhead. Each kind has
-tiers of performance and price. The *Data Architecture Handbook*, Chapter 4, explains the designs.
+tiers of performance and price. The *Data Architecture Handbook*, Chapter 4 (Storage Architecture),
+explains the designs.
 
 **Why it is needed.** Data placed on the wrong kind of storage costs more and performs worse.
 Documents on block storage, or rarely read logs on premium file storage, are common examples.
@@ -201,8 +202,8 @@ rules of each class (Chapter 13). Deletion that is complete only when every repl
 pending log has applied it. Backups that are consistent across partitions, or restores that bring
 partitions to one point in time. Keys per region, each listed in the escrow inventory (Chapter 12).
 Read replicas and caches counted as copies in the storage portfolio. Failover tested as part of the
-recovery tier (Chapter 17). The *Data Architecture Handbook*, Chapter 10, explains replication,
-partitioning and consistency.
+recovery tier (Chapter 17). The *Data Architecture Handbook*, Chapter 10 (Distributed Data Systems),
+explains replication, partitioning and consistency.
 
 **Why it is needed.** The engine copies data without asking anyone. A replica added for performance
 can move personal data out of the European Union. A regional key outside escrow can make a replica
@@ -225,8 +226,8 @@ confirmed by sampling, because fields vary between records. Scans for personal d
 free-form fields. Time-to-live settings recorded as retention rules, approved by the owner and
 tested. Deletion markers, known as tombstones, that keep data until compaction removes them.
 Compaction schedules that meet the erasure deadline. Catalog harvest that infers schemas, and
-lineage recorded where the engine exposes none. The *Data Architecture Handbook*, Chapter 6,
-explains these stores.
+lineage recorded where the engine exposes none. The *Data Architecture Handbook*, Chapter 6
+(Key-Value, Document and Wide-Column Stores), explains these stores.
 
 **Why it is needed.** A time-to-live setting is a retention decision made by a developer. A delete
 that waits weeks for compaction is not yet a deletion. Without a schema, personal data hides in
@@ -255,8 +256,8 @@ its links.
 that removes a person's node and the links and properties that still identify them. Cascading
 deletes tested on a copy before use. Lineage recorded by hand where catalog connectors are missing.
 Encryption and key options, often weaker in older object engines. An export format and an exit plan,
-because object databases tie data to one application. The *Data Architecture Handbook*, Chapter 7,
-explains these engines.
+because object databases tie data to one application. The *Data Architecture Handbook*, Chapter 7
+(Graph, Object and Multi-Model Databases), explains these engines.
 
 **Why it is needed.** A deleted customer can still be found through the links around them. An old
 object database can hold critical data that no tool sees, under no customer-managed key, with one
@@ -285,7 +286,7 @@ removes vectors at once, even where the engine purges old segments later. A dead
 Permission labels stored with each vector and checked at query time (Chapter 19). Re-embedding when
 the model changes, with the old vectors deleted. Backups of the index, or its rebuild from source,
 in the recovery tier. Vector features of general databases governed like dedicated engines. The
-*Data Architecture Handbook*, Chapter 9, explains vector stores.
+*Data Architecture Handbook*, Chapter 9 (Vector Databases and Indexes), explains vector stores.
 
 **Why it is needed.** Embeddings look like numbers but can reveal their text. A vector store without
 links to its sources cannot honour an erasure request. After a model change, it may keep two copies
@@ -314,8 +315,9 @@ retention. Default expiry for raw data that no owner claims. Snapshots and time 
 formats, whose expiry is a retention setting. Tags for class and purpose, used by policy engines to
 grant access. Migration of old metastores into the catalog. Replication factors and copies counted
 in the storage portfolio. A retirement plan for Hadoop clusters, with each data set kept, archived
-or deleted by its owner. The *Data Architecture Handbook*, Chapters 12 and 13, explains lakes,
-Hadoop and the lakehouse.
+or deleted by its owner. The *Data Architecture Handbook* explains lakes and Hadoop in Chapter 12
+(Data Lakes and the Hadoop Ecosystem). Its Chapter 13 (Lakehouse and Open Table Formats) covers the
+lakehouse.
 
 **Why it is needed.** A lake without owners becomes a swamp that nobody dares to delete. Snapshots
 can keep erased records for months. Triple replication on Hadoop triples every copy that nobody
@@ -408,7 +410,7 @@ work.
 class or the data set. Transitions between tiers and expiry at the end of retention. Automatic
 tiering services that move objects by observed access. Monitoring of the rules and their effects.
 Care with small objects and minimum durations, where transitions can cost more than they save. The
-*Data Architecture Handbook*, Chapter 4, describes the design of these rules.
+*Data Architecture Handbook*, Chapter 4 (Storage Architecture), describes the design of these rules.
 
 **Why it is needed.** Manual tiering never keeps up with growth. Automated rules apply the policy
 every day to every object.
@@ -445,7 +447,8 @@ Examples, not recommendations; check the provider's current documentation.
 **Example.** The retailer measured access to its object storage for three months. About 12 % of the
 data was read weekly, 30 % occasionally and 58 % rarely or never. The placement policy moved data by
 access and retention class. Data of recovery tier 1 stayed hot whatever its access. Lifecycle rules
-saved about 420,000 euros a year. The *Data Architecture Handbook*, Chapter 4, describes the tiers.
+saved about 420,000 euros a year. The *Data Architecture Handbook*, Chapter 4 (Storage
+Architecture), describes the tiers.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Moving everything old to the archive tier. A savings project moves all data older than a year to the
@@ -584,7 +587,7 @@ Choose how storage cost reaches owners.
 Every unnecessary copy costs money, adds risk and consumes energy. This section treats duplication
 and environmental impact as governance concerns.
 
-![Figure 18.5 — Reducing copies cuts cost, risk and energy together](../../assets/diagrams/rendered/ch18-footprint.png){#fig-18-5 width="50%"}
+![Figure 18.5 — Reducing copies cuts cost, risk and energy together](../../assets/diagrams/rendered/ch18-footprint.png){#fig-18-5 width="47%"}
 
 ### 18.5.1 Data Duplication
 
@@ -633,7 +636,8 @@ personal data.
 **What it includes.** A rule that personal and Restricted data are not copied to non-production
 environments in clear form (Chapter 12). Masked, subsetted or synthetic data instead (Chapter 11).
 Subsets sized to the test, not full copies. Expiry of test copies. Owners for each environment. The
-*Data Engineering Handbook* treats masking and synthetic test data in practice.
+*Data Engineering Handbook*, Chapter 16 (Privacy Engineering in Pipelines), treats masking and
+synthetic test data in practice.
 
 **Why it is needed.** Full production copies in test environments are a classic breach source and a
 large part of the storage bill. They are also usually unnecessary: most tests need realistic data,
@@ -673,9 +677,9 @@ Business cases that count avoided storage, backup and discovery costs.
 storage savings, minimization gains sponsors in finance as well as in legal.
 
 **Example.** The retailer's analysis found eleven copies of customer data. The *Data Architecture
-Handbook*, Chapter 1, records the same count. The owners kept three: the customer data product, its
-backup and the vault copy. Analytics used governed access to the product, and test environments used
-masked subsets. The other eight copies were deleted.
+Handbook*, Chapter 1 (Data Architecture Foundations), records the same count. The owners kept three:
+the customer data product, its backup and the vault copy. Analytics used governed access to the
+product, and test environments used masked subsets. The other eight copies were deleted.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Treating sustainability as a reporting task only. The enterprise reports technology emissions every
@@ -700,7 +704,7 @@ Choose the first target for reducing storage footprint.
 Storage strategies end with platforms that are hard to leave. This section governs the consolidation
 of storage platforms and the ability to exit them.
 
-![Figure 18.6 — Consolidation reduces platforms; exit planning keeps the remaining ones replaceable](../../assets/diagrams/rendered/ch18-exit.png){#fig-18-6 width="95%"}
+![Figure 18.6 — Consolidation reduces platforms; exit planning keeps the remaining ones replaceable](../../assets/diagrams/rendered/ch18-exit.png){#fig-18-6 width="89%"}
 
 ### 18.6.1 Storage Consolidation
 
@@ -848,7 +852,8 @@ coverage. The yearly portfolio review became a standing item of the forum.
 **Results.** The saving reached about 29 % in year two, about 550,000 euros a year, against a target
 of a third. Storage growth slowed from about 12 % to about 4 % a year, despite new data products.
 The commerce domain, the largest consumer, cut its share from 38 % to 27 % of storage cost. The
-*Data Architecture Handbook*, Chapter 4, records the tiering design behind most of the saving.
+*Data Architecture Handbook*, Chapter 4 (Storage Architecture), records the tiering design behind
+most of the saving.
 
 **What went wrong.** The target of a third was missed by four points. Two reasons stood out. A long
 legal hold kept a large set of order archives frozen for the whole period. Two analytical data sets

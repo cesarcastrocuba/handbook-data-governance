@@ -204,7 +204,12 @@ recommendations, and carry no scores, prices or rankings.
 
 **Cross-references.** References such as "Section 6.2" point within this handbook. References to the
 books of the other trilogies name the book and link to the exact section in its published edition.
-References to the sibling data books name the book and the topic it continues.
+References to the sibling data books name the book, the chapter and its title; they become keyed links
+once all three books are listed in the library.
+
+**Figures.** Solid arrows show the normal flow. Dashed arrows show a failure and its fix. Dotted lines attach a note. Diamonds
+are decisions, each branch labelled. The element under discussion has a blue outline. Charts and
+timelines carry their own legend in the caption.
 
 **Sources.** Each chapter lists its further reading. The References bring all sources together.
 

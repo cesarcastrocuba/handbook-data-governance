@@ -11,10 +11,11 @@ need loyalty numbers. De-identification removes or hides identity so that data c
 risk. It is not one technique but a family: pseudonymization, masking, generalization, aggregation,
 noise, synthetic data and privacy-enhancing technologies. Each protects against some risks and not
 others. Chapter 14 of the *Security Architecture Handbook* ({SEC:14}) covers the cryptography behind
-tokenization and encryption. The *Data Engineering Handbook* covers how masking runs in pipelines.
-This chapter covers the governance: the techniques and their legal status, choosing a technique by
-purpose, re-identification risk, synthetic data and privacy-enhancing technologies. It closes with
-the retailer sharing basket data with a large supplier.
+tokenization and encryption. The *Data Engineering Handbook*, Chapter 16 (Privacy Engineering in
+Pipelines), covers how masking runs in pipelines. This chapter covers the governance: the techniques
+and their legal status, choosing a technique by purpose, re-identification risk, synthetic data and
+privacy-enhancing technologies. It closes with the retailer sharing basket data with a large
+supplier.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Analysts, testers or partners ask for personal data they may not need in identified form.
@@ -98,7 +99,8 @@ values.
 **What it includes.** Static masking: a masked copy of a data set. Dynamic masking: values masked at
 query time based on the user's role. Format-preserving masking, keeping lengths and formats valid.
 Consistency across tables to keep joins working. Masking of free text, which is hard. The *Data
-Engineering Handbook* describes masking in pipelines.
+Engineering Handbook*, Chapter 16 (Privacy Engineering in Pipelines), describes masking in
+pipelines.
 
 **Why it is needed.** Test systems with production data are a frequent source of breaches. Masked
 copies keep tests realistic without real customers.
@@ -172,7 +174,7 @@ Choose the default for analytics data.
 The right technique depends on what the data is for and who receives it. This section describes how
 to choose.
 
-![Figure 11.2 — Choosing a technique by purpose and recipient](../../assets/diagrams/rendered/ch11-choose.png){#fig-11-2 width="55%"}
+![Figure 11.2 — Choosing a technique by purpose and recipient](../../assets/diagrams/rendered/ch11-choose.png){#fig-11-2 width="48%"}
 
 ### 11.2.1 Purpose-Based Selection
 
@@ -243,7 +245,8 @@ users from the same data.
 **What it includes.** Column masking by role, such as showing only the last four digits of a phone
 number. Row filters by region or domain. Policies based on classification tags (Chapter 6). Central
 policy definitions enforced by the platform. Logging of access to unmasked data. The *Data
-Architecture Handbook* describes policy enforcement in the lakehouse.
+Architecture Handbook*, Chapter 16 (Data Security Architecture), describes policy enforcement in the
+lakehouse.
 
 **Why it is needed.** Making a masked copy for each audience multiplies copies and their risks.
 Dynamic masking keeps one copy and many views.
@@ -299,7 +302,7 @@ Choose the default for test data.
 De-identified data can sometimes be re-identified. This section describes the risk and how to assess
 it.
 
-![Figure 11.3 — Ways de-identified data is re-identified](../../assets/diagrams/rendered/ch11-reid.png){#fig-11-3 width="55%"}
+![Figure 11.3 — Ways de-identified data is re-identified](../../assets/diagrams/rendered/ch11-reid.png){#fig-11-3 width="52%"}
 
 ### 11.3.1 Re-identification
 
@@ -546,7 +549,7 @@ Choose when to use synthetic data.
 
 Some technologies allow analysis without exposing the underlying data. This section describes them.
 
-![Figure 11.5 — Privacy-enhancing technologies](../../assets/diagrams/rendered/ch11-pets.png){#fig-11-5 width="60%"}
+![Figure 11.5 — Privacy-enhancing technologies](../../assets/diagrams/rendered/ch11-pets.png){#fig-11-5 width="56%"}
 
 ### 11.5.1 Privacy-Enhancing Technologies
 
@@ -691,7 +694,7 @@ size were suppressed. The retailer operated the clean room through its platform 
 processor. The supplier saw only results above the threshold. A legitimate-interest assessment and
 an updated privacy notice covered the joint promotion analysis.
 
-![Figure 11.6 — Basket analysis for a supplier: the need decided the option, and an output review held the line](../../assets/diagrams/rendered/ch11-basket-sharing.png){#fig-11-6 width="100%"}
+![Figure 11.6 — Basket analysis for a supplier: the need decided the option, and an output review held the line](../../assets/diagrams/rendered/ch11-basket-sharing.png){#fig-11-6 width="96%"}
 
 **Step 4 — Contract and review.** The contract banned re-identification attempts and onward sharing
 and gave audit rights. The privacy office reviewed the first three months of outputs.

@@ -40,7 +40,7 @@ book as the way to meet many laws at once.
 Data protection law is the base layer of data regulation. This section summarizes the duties it
 creates and the main frameworks an international enterprise meets.
 
-![Figure 20.1 — Data protection law creates duties across the lifecycle of personal data](../../assets/diagrams/rendered/ch20-privacy-duties.png){#fig-20-1 width="60%"}
+![Figure 20.1 — Data protection law creates duties across the lifecycle of personal data](../../assets/diagrams/rendered/ch20-privacy-duties.png){#fig-20-1 width="55%"}
 
 ### 20.1.1 The General Data Protection Regulation
 
@@ -151,7 +151,7 @@ Choose how to handle privacy laws in several jurisdictions.
 The European Union's data laws go beyond privacy. They govern access, sharing and switching for all
 data. This section summarizes their duties for a typical enterprise.
 
-![Figure 20.2 — The European data laws cover access, sharing, intermediaries and switching](../../assets/diagrams/rendered/ch20-eu-data-laws.png){#fig-20-2 width="65%"}
+![Figure 20.2 — The European data laws cover access, sharing, intermediaries and switching](../../assets/diagrams/rendered/ch20-eu-data-laws.png){#fig-20-2 width="61%"}
 
 ### 20.2.1 Data Act Duties
 
@@ -264,7 +264,7 @@ Choose how to organize controls for data laws.
 Sector rules add specific duties for specific data. This section covers the ones a retailer most
 often meets: payments, health and finance, together with rules for online marketplaces.
 
-![Figure 20.3 — Sector rules add duties on top of general data law](../../assets/diagrams/rendered/ch20-sector.png){#fig-20-3 width="55%"}
+![Figure 20.3 — Sector rules add duties on top of general data law](../../assets/diagrams/rendered/ch20-sector.png){#fig-20-3 width="50%"}
 
 ### 20.3.1 Payment Data Rules
 
@@ -392,7 +392,7 @@ Choose how to reduce the scope of sector rules.
 Resilience laws treat the availability and integrity of data as a matter of public interest. This
 section summarizes their data duties, especially recovery and incident reporting.
 
-![Figure 20.4 — Resilience laws require recoverable data and fast incident reporting](../../assets/diagrams/rendered/ch20-resilience-laws.png){#fig-20-4 width="65%"}
+![Figure 20.4 — Resilience laws require recoverable data and fast incident reporting](../../assets/diagrams/rendered/ch20-resilience-laws.png){#fig-20-4 width="58%"}
 
 ### 20.4.1 NIS2 and Data
 
@@ -627,7 +627,7 @@ national laws, for example, could share one request process.
 
 : The retailer's obligations by duty type
 
-![Figure 20.6 — About 150 obligations from 24 laws, grouped into 11 duty types and met by 52 owned controls](../../assets/diagrams/rendered/ch20-retailer-obligations.png){#fig-20-6 width="85%"}
+![Figure 20.6 — About 150 obligations from 24 laws, grouped into 11 duty types and met by 52 owned controls](../../assets/diagrams/rendered/ch20-retailer-obligations.png){#fig-20-6 width="80%"}
 
 **Step 3 — Controls and owners.** The 11 duty types were met by 52 controls. Each control had an
 owner and an evidence source, such as a deletion report, an access review record or a test result.

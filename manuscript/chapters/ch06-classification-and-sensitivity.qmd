@@ -150,7 +150,7 @@ Choose the default class for unlabelled data.
 Some kinds of data carry legal obligations. This section describes the main categories and how they
 map to classes.
 
-![Figure 6.2 — Legal categories add obligations on top of the sensitivity class](../../assets/diagrams/rendered/ch06-categories.png){#fig-6-2 width="85%"}
+![Figure 6.2 — Legal categories add obligations on top of the sensitivity class](../../assets/diagrams/rendered/ch06-categories.png){#fig-6-2 width="77%"}
 
 ### 6.2.1 Personal Data in the Classification Scheme
 
@@ -270,7 +270,7 @@ Choose how to handle inferred sensitive data.
 Classification by hand does not scale. This section describes how tools find sensitive data and
 apply labels, and how to keep their errors under control.
 
-![Figure 6.3 — Classifiers suggest labels, stewards confirm, platforms enforce](../../assets/diagrams/rendered/ch06-autolabel.png){#fig-6-3 width="50%"}
+![Figure 6.3 — Classifiers suggest labels, stewards confirm, platforms enforce](../../assets/diagrams/rendered/ch06-autolabel.png){#fig-6-3 width="45%"}
 
 ### 6.3.1 Content Classifiers
 
@@ -390,7 +390,7 @@ Choose when labels are applied automatically.
 A class means nothing until it determines what people and systems do. This section describes
 handling rules and how they are applied.
 
-![Figure 6.4 — Each class has rules for the full lifecycle of data](../../assets/diagrams/rendered/ch06-handling.png){#fig-6-4 width="50%"}
+![Figure 6.4 — Each class has rules for the full lifecycle of data](../../assets/diagrams/rendered/ch06-handling.png){#fig-6-4 width="46%"}
 
 ### 6.4.1 Handling Rules
 
@@ -441,7 +441,7 @@ production.
 **What it includes.** Confidential data in test only after masking or with synthetic data (Chapter
 11). Restricted data never in test. Exceptions with compensating controls and expiry. Automated
 checks that scan test environments for personal data. Masking tools in the delivery pipeline, as
-described in Chapter 16 of the *Data Engineering Handbook*.
+described in Chapter 16 (Privacy Engineering in Pipelines) of the *Data Engineering Handbook*.
 
 **Why it is needed.** Test environments are less protected and more widely accessed than production.
 Real customer data there multiplies exposure without adding value.
@@ -572,8 +572,9 @@ cleaned before enterprise search or assistants index them.
 
 **What it includes.** A rule that no collection is indexed without an owner and a class. Exclusion
 of restricted collections. Permission checks so that the index respects access rights. Removal of
-broad permissions before indexing. Monitoring of what assistants retrieve. Chapter 21 of the *Data
-Architecture Handbook* describes permission-aware retrieval in depth.
+broad permissions before indexing. Monitoring of what assistants retrieve. Chapter 21 (Retrieval
+over Enterprise Storage) of the *Data Architecture Handbook* describes permission-aware retrieval in
+depth.
 
 **Why it is needed.** Files that were safe because nobody could find them become exposed once an
 assistant can search them in seconds. Many enterprises discovered their permission problems through
@@ -610,7 +611,8 @@ employees.
 
 **Step 1 — Collections.** The inventory listed 3,400 collections: shares, sites and drives. Each got
 an owner and a default class from its purpose. 410 had no clear owner. They were assigned to the
-department of the person who created them, or marked for archiving when that person had left.
+department of the person who created them. Where that person had left, the head of the function took
+them provisionally, and archiving was left to the lifecycle programme (Chapter 15).
 
 **Step 2 — Scan.** A content scan ran over eight weeks. It used pattern classifiers for card
 numbers, bank accounts and national identifiers, dictionaries for product and medical terms, and a

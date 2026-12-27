@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- subgraph cluster_r {label="All five conditions hold at the same time"; c3 [label="3 copies\nof the data"]; m2 [label="2 different\nmedia or services"]; o1 [label="1 copy\noff site"]; i1 [class="focal", label="1 copy immutable\nor isolated"]; z0 [label="0 errors in\nverified restores"];} c3 -> m2 -> o1 -> i1 -> z0 [style=invis];
+ rankdir=TB; subgraph cluster_r {label="All five conditions hold at the same time"; c3 [label="3 copies\nof the data"]; m2 [label="2 different\nmedia or services"]; o1 [label="1 copy\noff site"]; i1 [class="focal", label="1 copy immutable\nor isolated"]; z0 [label="0 errors in\nverified restores"];} c3 -> o1 -> z0 [style=invis]; m2 -> i1 [style=invis];
 }

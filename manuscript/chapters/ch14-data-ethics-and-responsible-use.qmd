@@ -39,7 +39,7 @@ Ethics becomes useful in an enterprise when it is written as principles that gui
 This section proposes such principles and shows how they relate to law and to the governance
 principles of Chapter 1.
 
-![Figure 14.1 — Data ethics covers the space between what is lawful and what is acceptable](../../assets/diagrams/rendered/ch14-ethics-scope.png){#fig-14-1 width="85%"}
+![Figure 14.1 — Data ethics covers the space between what is lawful and what is acceptable](../../assets/diagrams/rendered/ch14-ethics-scope.png){#fig-14-1 width="77%"}
 
 ### 14.1.1 Data Ethics
 
@@ -151,7 +151,7 @@ Choose where ethical questions are decided.
 Decisions built on data inherit its gaps and distortions. This section explains the main kinds of
 bias in data and what governance should require before data is used to decide about people.
 
-![Figure 14.2 — Bias enters at collection, labelling, selection and use](../../assets/diagrams/rendered/ch14-bias-sources.png){#fig-14-2 width="70%"}
+![Figure 14.2 — Bias enters at collection, labelling, selection and use](../../assets/diagrams/rendered/ch14-bias-sources.png){#fig-14-2 width="63%"}
 
 ### 14.2.1 Bias in Data
 
@@ -278,7 +278,7 @@ Choose how to handle a data set with known representativeness gaps.
 Consent and transparency are the means by which people understand and steer the use of their data.
 This section sets governance rules for both and names the design practices that defeat them.
 
-![Figure 14.3 — Valid consent is informed, free, specific and as easy to withdraw as to give](../../assets/diagrams/rendered/ch14-consent-quality.png){#fig-14-3 width="50%"}
+![Figure 14.3 — Valid consent is informed, free, specific and as easy to withdraw as to give](../../assets/diagrams/rendered/ch14-consent-quality.png){#fig-14-3 width="44%"}
 
 ### 14.3.1 Consent
 

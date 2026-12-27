@@ -34,7 +34,7 @@ are fulfilled through repeatable processes that reach every copy.
 Privacy laws share a set of principles. This section describes them and the requirement for a lawful
 basis.
 
-![Figure 10.1 — Privacy principles in data governance](../../assets/diagrams/rendered/ch10-principles.png){#fig-10-1 width="55%"}
+![Figure 10.1 — Privacy principles in data governance](../../assets/diagrams/rendered/ch10-principles.png){#fig-10-1 width="47%"}
 
 ### 10.1.1 Personal Data
 
@@ -156,7 +156,7 @@ Choose where the privacy office sits.
 Accountability requires knowing what the enterprise does with personal data. This section describes
 records of processing and how to keep them current.
 
-![Figure 10.2 — Records of processing link purposes, data and systems](../../assets/diagrams/rendered/ch10-ropa.png){#fig-10-2 width="50%"}
+![Figure 10.2 — Records of processing link purposes, data and systems](../../assets/diagrams/rendered/ch10-ropa.png){#fig-10-2 width="47%"}
 
 ### 10.2.1 Records of Processing Activities
 
@@ -482,7 +482,8 @@ requests with little manual work.
 **What it includes.** Self-service portals for logged-in customers. Workflows that send tasks to
 each system. Integrations that export or delete data automatically. Templates for responses.
 Dashboards of open requests and deadlines. Human review of exports before sending, to remove other
-people's data. The *Data Engineering Handbook* describes erasure pipelines.
+people's data. The *Data Engineering Handbook*, Chapter 16 (Privacy Engineering in Pipelines),
+describes erasure pipelines.
 
 **Why it is needed.** Manual requests across forty systems take days of staff time each. Automation
 turns days into hours and reduces errors.
@@ -527,7 +528,7 @@ Choose the approach to fulfilling requests.
 Some personal data needs extra protection. This section describes children's data and special
 category data.
 
-![Figure 10.5 — Extra protection for sensitive data](../../assets/diagrams/rendered/ch10-special.png){#fig-10-5 width="55%"}
+![Figure 10.5 — Extra protection for sensitive data](../../assets/diagrams/rendered/ch10-special.png){#fig-10-5 width="51%"}
 
 ### 10.5.1 Special Category Data
 
