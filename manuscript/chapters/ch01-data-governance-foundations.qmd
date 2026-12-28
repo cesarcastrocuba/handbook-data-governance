@@ -204,7 +204,8 @@ lead to future losses.
 **Purpose.** The liability view makes the enterprise ask whether it should hold a data set at all.
 
 **What it includes.** Breach risk: every record of personal data can be stolen. Regulatory risk:
-fines and orders for unlawful processing or over-retention. Legal risk: data kept is data that can
+fines and orders for unlawful processing or over-retention. Contractual risk: card data brings the
+obligations of PCI DSS, set by the card brands, to every system that stores or sees it (Section 20.3.1). Legal risk: data kept is data that can
 be requested in litigation. Cost: storage, backup copies, licences and staff. Reputational risk when
 data is used in ways customers do not expect. The liability grows with volume, sensitivity and age,
 while the value of most operational data falls with age.
@@ -314,7 +315,7 @@ programmes and practices that deliver, control, protect and enhance the value of
 **Purpose.** It is the daily work that makes data usable: modeling, integrating, storing, cleaning,
 documenting and protecting it.
 
-**What it includes.** The DAMA wheel names eleven areas around governance. Among them are
+**What it includes.** The DAMA wheel names ten areas around governance, eleven knowledge areas in all. Among them are
 architecture, modeling, storage and operations, security, and integration. Others are content
 management, master data, warehousing, metadata and data quality. The revised second edition of the
 DAMA body of knowledge, published in 2024, keeps this structure and updates its content. Data
