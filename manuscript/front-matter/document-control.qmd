@@ -6,7 +6,7 @@
 | Subtitle | Policy, Privacy and Lifecycle |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.0.0 |
+| Version | 1.0.1 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -22,6 +22,7 @@
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
 | 1.0.0 | December 2026 | First edition: front matter, Chapters 1–23 in five parts, Conclusions, Appendices A–H and References, written to the standard handbook profile with the omnichannel retailer reference scenario |
+| 1.0.1 | December 2026 | Corrections: the DAMA wheel has ten knowledge areas around governance, eleven in all (Section 1.3.1); Section 1.2.2 adds the contractual risk of card data under PCI DSS; Section 12.2.2 cites PCI DSS 4.0.1 Requirements 3.5.1, 3.5.1.2 and 4.2.1 for stored and transmitted card numbers, with the standard in Chapter 12's Further Reading and Appendix G. |
 
 : Version history
 

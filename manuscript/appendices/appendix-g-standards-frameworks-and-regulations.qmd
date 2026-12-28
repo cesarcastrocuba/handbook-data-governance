@@ -92,7 +92,7 @@ detail. Check the current edition before you rely on a clause or a date.
 | NIST SP 800-34 | NIST, 2010 | Contingency planning | 17 |
 | NIST SP 800-162 | NIST, 2014 | Attribute-based access control | 4, 12 |
 | NIST IR 8547 | NIST, 2026 | Transition to post-quantum cryptography | 12, 23 |
-| PCI DSS | PCI Security Standards Council, version 4.0.1, 2024 | Protection of payment card data | 4, 6, 11, 20 |
+| PCI DSS | PCI Security Standards Council, version 4.0.1, 2024 | Protection of payment card data | 1, 4, 6, 11, 12, 20 |
 | NIS2 | Directive (EU) 2022/2555 | Cybersecurity duties for essential and important entities | 17, 20, 21 |
 | DORA | Regulation (EU) 2022/2554 | Operational resilience in finance | 13, 17, 20 |
 | Cyber Resilience Act | Regulation (EU) 2024/2847 | Security of products with digital elements | 20 |

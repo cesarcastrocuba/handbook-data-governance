@@ -194,7 +194,12 @@ rest is therefore a baseline, not a substitute for access control.
 **Why it is needed.** Regulators and customers expect encryption at rest as hygiene. Article 32 of
 the General Data Protection Regulation names encryption as an example of an appropriate measure.
 Under Article 34, notifying the people affected by a breach may not be required if the data was
-unintelligible to the attacker.
+unintelligible to the attacker. For card data, PCI DSS 4.0.1 is more specific. Requirement 3.5.1 asks
+that the primary account number be unreadable wherever it is stored, by strong cryptography with key
+management, truncation, index tokens or keyed hashes. Requirement 3.5.1.2 no longer accepts disk or
+partition encryption alone on non-removable media, which is the same limit stated above.
+Requirement 4.2.1 asks for strong cryptography whenever the number crosses open, public networks. The
+retailer avoids most of this by keeping card numbers out of its stores altogether (Section 20.3.1).
 
 ### 12.2.3 Encryption in Transit
 
@@ -788,6 +793,8 @@ dangerous when they are permanent.
 
 - ISO/IEC 27002:2022. *Information security, cybersecurity and privacy protection — Information
   security controls*. ISO, 2022.
+- PCI Security Standards Council. *Payment Card Industry Data Security Standard*, version 4.0.1. PCI
+  SSC, 2024: Requirements 3 and 4 on stored and transmitted account data.
 - NIST. *Recommendation for Key Management: Part 1 — General*. SP 800-57 Part 1 Rev. 5, 2020.
 - NIST. *Recommendation for Key Management: Part 2 — Best Practices for Key Management
   Organizations*. SP 800-57 Part 2 Rev. 1, 2019.
