@@ -482,8 +482,8 @@ requests with little manual work.
 **What it includes.** Self-service portals for logged-in customers. Workflows that send tasks to
 each system. Integrations that export or delete data automatically. Templates for responses.
 Dashboards of open requests and deadlines. Human review of exports before sending, to remove other
-people's data. The *Data Engineering Handbook*, Chapter 16 (Privacy Engineering in Pipelines),
-describes erasure pipelines.
+people's data. The *Data Engineering Handbook*, [Chapter 16 (Privacy Engineering in
+Pipelines)]({DE:16}), describes erasure pipelines.
 
 **Why it is needed.** Manual requests across forty systems take days of staff time each. Automation
 turns days into hours and reduces errors.

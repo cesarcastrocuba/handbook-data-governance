@@ -176,8 +176,8 @@ write them and where to concentrate.
 **What it includes.** The data element or record set. The condition, such as "not null", "in
 reference list" or "sum equals finance total". The dimension it measures. The owner who approved it.
 The frequency of checking. Rules come from business rules, regulations, contracts and past
-incidents. Many are written as code in pipelines, as described in Chapter 11 (Data Testing and
-Quality Engineering) of the *Data Engineering Handbook*.
+incidents. Many are written as code in pipelines, as described in [Chapter 11 (Data Testing and
+Quality Engineering)]({DE:11}) of the *Data Engineering Handbook*.
 
 **Why it is needed.** Without rules, quality is judged by complaints. With rules, it is measured
 before users see the problem.
@@ -290,7 +290,8 @@ changed.
 **What it includes.** Checks embedded in pipelines and data platforms. Scheduled checks for data
 that changes without pipelines. Results stored with timestamps. Alerts when thresholds are breached.
 Data observability tools that also detect unexpected changes in volume, schema or distribution. The
-*Data Architecture Handbook* describes them in Chapter 22 (Data Operations and Observability).
+*Data Architecture Handbook* describes them in [Chapter 22 (Data Operations and
+Observability)]({DA:22}).
 
 **Why it is needed.** Annual quality assessments describe last year's data. Continuous measurement
 describes today's.
@@ -495,8 +496,8 @@ for a data set, with consequences if it fails.
 **What it includes.** The data set and its consumers. Thresholds per dimension, such as
 completeness, freshness and accuracy. Measurement method and frequency. Support hours and response
 times for issues. Notification of breaches. Review periods. Quality service levels are often part of
-data contracts, as treated in Chapter 12 (Data Contracts in Code) of the *Data Engineering
-Handbook*.
+data contracts, as treated in [Chapter 12 (Data Contracts in Code)]({DE:12}) of the *Data
+Engineering Handbook*.
 
 **Why it is needed.** Without commitments, consumers build defensive checks and copies. With them,
 they can rely on the producer and build less.

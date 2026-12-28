@@ -16,32 +16,131 @@
       "source_sha256": "843a08c9a6b7851c3dcdc8db3698939d83960876723886d74a4ddd52333d53fa",
       "tag": "v1.8.0"
     },
+    "DA": {
+      "edition": "1.0.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-data-architecture/",
+      "slug": "data-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-data-architecture/releases/download/v1.0.0/book-source.zip",
+      "source_sha256": "fde7bf6217d3fcc2cbb41a396c35e78b476863f518f7de6e5965b28956b19d99",
+      "tag": "v1.0.0"
+    },
+    "DE": {
+      "edition": "1.0.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-data-engineering/",
+      "slug": "data-engineering-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-data-engineering/releases/download/v1.0.0/book-source.zip",
+      "source_sha256": "27c8d676bb922d9e2d33eeaa629f975bc44f7cc7616fe51292d5450ada8688b5",
+      "tag": "v1.0.0"
+    },
     "EA": {
-      "edition": "1.10.0",
+      "edition": "1.10.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/",
       "slug": "enterprise-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/book-source.zip",
-      "source_sha256": "45cd7b347a39babf73cfa925398d966a563b788ed71fa3b02961f259862c9b3f",
-      "tag": "v1.10.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.1/book-source.zip",
+      "source_sha256": "c22f425bff17643ad5a14a3c308f526aba1ee507d4471d1009d456ed081e5837",
+      "tag": "v1.10.1"
     },
     "SA": {
-      "edition": "6.13.0",
+      "edition": "6.13.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
       "slug": "solutions-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.0/book-source.zip",
-      "source_sha256": "a38e56556c5c70a2d9d41bfaebb1d907d0ea614bc8455a7d232457cd08b5ea54",
-      "tag": "v6.13.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.1/book-source.zip",
+      "source_sha256": "7fab16eab49d4fc58099ecfb45bc0378f4f1377faa73a284ca393252e85893a8",
+      "tag": "v6.13.1"
     },
     "SEC": {
-      "edition": "1.13.0",
+      "edition": "1.13.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
       "slug": "security-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/book-source.zip",
-      "source_sha256": "ba7288c868c7c90590252790488b184f2a18535efcc005a4d4a8f0d4f0f392de",
-      "tag": "v1.13.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.1/book-source.zip",
+      "source_sha256": "dd4ee5880d4e9eba90abc081cb68ef08b304eed91b6db446a978330629ba668c",
+      "tag": "v1.13.1"
     }
   },
-  "companions": [],
+  "companions": [
+    {
+      "cases": [
+        {
+          "sections": [
+            "6.6",
+            "15.6",
+            "16.6"
+          ],
+          "slug": "files-and-retention",
+          "title": "Twelve million files and one retention schedule",
+          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/files-and-retention/index.html"
+        },
+        {
+          "sections": [
+            "1.6",
+            "3.6",
+            "4.6"
+          ],
+          "slug": "governance-office",
+          "title": "Sixty owners and one policy set",
+          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/governance-office/index.html"
+        },
+        {
+          "sections": [
+            "8.6",
+            "8.2",
+            "8.3"
+          ],
+          "slug": "one-customer",
+          "title": "One customer behind two accounts",
+          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/one-customer/index.html"
+        },
+        {
+          "sections": [
+            "11.6",
+            "13.6",
+            "11.3"
+          ],
+          "slug": "partner-sharing",
+          "title": "Patterns, not people",
+          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/partner-sharing/index.html"
+        },
+        {
+          "sections": [
+            "19.6",
+            "19.2",
+            "19.3",
+            "19.4",
+            "20.6",
+            "20.3",
+            "21.6",
+            "21.1",
+            "21.2",
+            "21.5",
+            "16.6"
+          ],
+          "slug": "procedures-library",
+          "title": "Ready before the assistant reads, and before the inspector asks",
+          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/procedures-library/index.html"
+        },
+        {
+          "sections": [
+            "17.6",
+            "12.6",
+            "17.1",
+            "17.4",
+            "12.1",
+            "12.2",
+            "12.3"
+          ],
+          "slug": "recovery-and-keys",
+          "title": "Which data can we recover, and with which keys?",
+          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/recovery-and-keys/index.html"
+        }
+      ],
+      "index": "https://github.com/cesarcastrocuba/docforge-data-governance/releases/latest/download/cases-index.json",
+      "index_sha256": "661631e58dccc1bc54de44b82d5d665021e2acabe113bf8d0deb34d2ea9ca620",
+      "release_url": "https://github.com/cesarcastrocuba/docforge-data-governance/releases/download/v1.0.0/",
+      "repository": "https://github.com/cesarcastrocuba/docforge-data-governance",
+      "site": "https://cesarcastrocuba.github.io/docforge-data-governance/",
+      "title": "Data governance cases"
+    }
+  ],
   "schema_version": "1.1",
   "targets": {
     "AIG:10.1": {
@@ -113,6 +212,116 @@
       "number": "6.6",
       "title": "6.6 Worked Example \u2014 Retrieval for Store Procedures",
       "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch06-retrieval-and-knowledge-architecture.html#sec-retrieval-store-procedures"
+    },
+    "DA:1": {
+      "number": "1",
+      "title": "1. Data Architecture Foundations",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch01-data-architecture-foundations.html#sec-data-architecture-foundations"
+    },
+    "DA:10": {
+      "number": "10",
+      "title": "10. Distributed Data Systems",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch10-distributed-data-systems.html#sec-distributed-data-systems"
+    },
+    "DA:12": {
+      "number": "12",
+      "title": "12. Data Lakes and the Hadoop Ecosystem",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch12-data-lakes-and-the-hadoop-ecosystem.html#sec-data-lakes-hadoop"
+    },
+    "DA:15": {
+      "number": "15",
+      "title": "15. Data Mesh, Fabric and Data Products",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch15-data-mesh-fabric-data-products.html#sec-data-mesh-fabric-data-products"
+    },
+    "DA:16": {
+      "number": "16",
+      "title": "16. Data Security Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch16-data-security-architecture.html#sec-data-security-architecture"
+    },
+    "DA:17": {
+      "number": "17",
+      "title": "17. Encryption and Key Management for Data",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch17-encryption-key-management-data.html#sec-encryption-key-management-data"
+    },
+    "DA:18": {
+      "number": "18",
+      "title": "18. Backup, Restore and Disaster Recovery",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch18-backup-restore-disaster-recovery.html#sec-backup-restore-disaster-recovery"
+    },
+    "DA:2": {
+      "number": "2",
+      "title": "2. Data Modeling",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch02-data-modeling.html#sec-data-modeling"
+    },
+    "DA:21": {
+      "number": "21",
+      "title": "21. Retrieval over Enterprise Storage",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch21-retrieval-over-enterprise-storage.html#sec-retrieval-over-enterprise-storage"
+    },
+    "DA:22": {
+      "number": "22",
+      "title": "22. Data Operations and Observability",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch22-data-operations-observability.html#sec-data-operations-observability"
+    },
+    "DA:23": {
+      "number": "23",
+      "title": "23. Evolving Data Architectures",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch23-evolving-data-architectures.html#sec-evolving-data-architectures"
+    },
+    "DA:4": {
+      "number": "4",
+      "title": "4. Storage Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch04-storage-architecture.html#sec-storage-architecture"
+    },
+    "DA:6": {
+      "number": "6",
+      "title": "6. Key-Value, Document and Wide-Column Stores",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch06-key-value-document-and-wide-column-stores.html#sec-key-value-document-wide-column"
+    },
+    "DA:7": {
+      "number": "7",
+      "title": "7. Graph, Object and Multi-Model Databases",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch07-graph-object-and-multi-model-databases.html#sec-graph-object-multi-model"
+    },
+    "DA:9": {
+      "number": "9",
+      "title": "9. Vector Databases and Indexes",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch09-vector-databases-and-indexes.html#sec-vector-databases-indexes"
+    },
+    "DE:11": {
+      "number": "11",
+      "title": "11. Data Testing and Quality Engineering",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-engineering/manuscript/chapters/ch11-data-testing-and-quality-engineering.html#sec-data-testing-quality-engineering"
+    },
+    "DE:12": {
+      "number": "12",
+      "title": "12. Data Contracts in Code",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-engineering/manuscript/chapters/ch12-data-contracts-in-code.html#sec-data-contracts-in-code"
+    },
+    "DE:13": {
+      "number": "13",
+      "title": "13. Building Data Products",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-engineering/manuscript/chapters/ch13-building-data-products.html#sec-building-data-products"
+    },
+    "DE:14": {
+      "number": "14",
+      "title": "14. Metadata, Lineage and Catalog Engineering",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-engineering/manuscript/chapters/ch14-metadata-lineage-and-catalog-engineering.html#sec-metadata-lineage-catalog-engineering"
+    },
+    "DE:16": {
+      "number": "16",
+      "title": "16. Privacy Engineering in Pipelines",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-engineering/manuscript/chapters/ch16-privacy-engineering-in-pipelines.html#sec-privacy-engineering-pipelines"
+    },
+    "DE:18": {
+      "number": "18",
+      "title": "18. Backup, Restore and Recovery Drills",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-engineering/manuscript/chapters/ch18-backup-restore-and-recovery-drills.html#sec-backup-restore-recovery-drills"
+    },
+    "DE:21": {
+      "number": "21",
+      "title": "21. Building Ingestion for Retrieval",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-engineering/manuscript/chapters/ch21-building-ingestion-for-retrieval.html#sec-building-ingestion-retrieval"
     },
     "EA:10": {
       "number": "10",

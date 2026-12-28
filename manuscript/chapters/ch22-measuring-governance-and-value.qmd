@@ -460,8 +460,9 @@ disposal runs. A small data product that joins these sources and keeps history.
 
 **Why it is needed.** Manual surveys are slow, costly and optimistic. Owners report what they
 believe, not what systems show. Metadata measurement shows the real state every day and frees
-stewards for work that needs judgement. The *Data Architecture Handbook*, Chapter 22 (Data
-Operations and Observability), describes the data observability that supplies many of these signals.
+stewards for work that needs judgement. The *Data Architecture Handbook*, [Chapter 22 (Data
+Operations and Observability)]({DA:22}), describes the data observability that supplies many of
+these signals.
 
 ### 22.4.3 Review Cadence
 

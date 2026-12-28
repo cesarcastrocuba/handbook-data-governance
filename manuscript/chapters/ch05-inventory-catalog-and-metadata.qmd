@@ -322,8 +322,8 @@ freshness, volumes, errors and quality results.
 
 **What it includes.** Run histories of pipelines and jobs. Timestamps of last update. Row counts and
 volume changes. Quality check results. Incidents. Operational metadata comes from orchestrators,
-data platforms and observability tools, as described in Chapter 22 (Data Operations and
-Observability) of the *Data Architecture Handbook*.
+data platforms and observability tools, as described in [Chapter 22 (Data Operations and
+Observability)]({DA:22}) of the *Data Architecture Handbook*.
 
 **Why it is needed.** Users decide whether to trust data partly by its freshness and recent errors.
 Operational metadata in the catalog answers "is this up to date?" without a call to the data team.
@@ -354,7 +354,7 @@ that metadata can be exchanged between tools and organizations.
 data sets and services; its version 3 became a recommendation in 2024. Dublin Core for general
 resource description. ISO/IEC 11179 for metadata registries. OpenLineage for lineage events (Chapter
 9). The Open Data Contract Standard for data contracts, treated in the *Data Engineering Handbook*,
-Chapter 12 (Data Contracts in Code). Schema registries for event formats.
+[Chapter 12 (Data Contracts in Code)]({DE:12}). Schema registries for event formats.
 
 **Why it is needed.** Catalogs change every few years. Metadata in a standard form can move with the
 enterprise. Partners and data spaces (Chapter 13) increasingly expect DCAT descriptions.

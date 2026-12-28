@@ -441,7 +441,8 @@ production.
 **What it includes.** Confidential data in test only after masking or with synthetic data (Chapter
 11). Restricted data never in test. Exceptions with compensating controls and expiry. Automated
 checks that scan test environments for personal data. Masking tools in the delivery pipeline, as
-described in Chapter 16 (Privacy Engineering in Pipelines) of the *Data Engineering Handbook*.
+described in [Chapter 16 (Privacy Engineering in Pipelines)]({DE:16}) of the *Data Engineering
+Handbook*.
 
 **Why it is needed.** Test environments are less protected and more widely accessed than production.
 Real customer data there multiplies exposure without adding value.
@@ -572,9 +573,9 @@ cleaned before enterprise search or assistants index them.
 
 **What it includes.** A rule that no collection is indexed without an owner and a class. Exclusion
 of restricted collections. Permission checks so that the index respects access rights. Removal of
-broad permissions before indexing. Monitoring of what assistants retrieve. Chapter 21 (Retrieval
-over Enterprise Storage) of the *Data Architecture Handbook* describes permission-aware retrieval in
-depth.
+broad permissions before indexing. Monitoring of what assistants retrieve. [Chapter 21 (Retrieval
+over Enterprise Storage)]({DA:21}) of the *Data Architecture Handbook* describes permission-aware
+retrieval in depth.
 
 **Why it is needed.** Files that were safe because nobody could find them become exposed once an
 assistant can search them in seconds. Many enterprises discovered their permission problems through

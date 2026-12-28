@@ -458,8 +458,8 @@ the indexes that assistants search.
 Rules that block labelled content from leaving approved locations. Rules that keep restricted
 documents out of search indexes for assistants, or that carry permissions into the index. Checks on
 prompts and outputs for personal data. Logs of what was blocked and why. Chapter 19 treats the data
-rules for AI. The *Data Architecture Handbook*, Chapter 21 (Retrieval over Enterprise Storage),
-designs retrieval over storage.
+rules for AI. The *Data Architecture Handbook*, [Chapter 21 (Retrieval over Enterprise
+Storage)]({DA:21}), designs retrieval over storage.
 
 **Why it is needed.** Rules for tables protect a minority of sensitive data. Documents hold much of
 the rest, and assistants can now read them at scale. Automated rules are the only way to keep up.
