@@ -665,7 +665,9 @@ sets. It also shows how the mean time to erase a customer across those data sets
 to four. That is a different measure from the access request times of Chapter 10.
 
 **Results.** Within a year, 57 of 60 critical data sets were mapped and 54 had automated disposal.
-Monthly reports covered every mapped data set. Quarterly tests across copies found fewer stragglers
+Monthly reports covered every mapped data set. At the end of the first year, they measured about 410
+terabytes held beyond retention. By the second-year review it was about 120 terabytes, down 71 %
+(Section 22.6). Quarterly tests across copies found fewer stragglers
 each time. At the first test, 43 of 50 sample accounts survived in some copy other than backups,
 which expire by design; at the fourth, two. The question from the authority that had started it all
 could now be answered on the day: order details of closed accounts are kept two years, and here is

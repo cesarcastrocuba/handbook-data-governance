@@ -6,9 +6,9 @@
       "styled_source_sha256": "cd768bef6b82e29fe348fb411029d7328bbc7c2b3f4804d1815bcb7afa1a1e25"
     },
     "ch01-disciplines": {
-      "png_sha256": "7f4b09caf3cbc84f061a7e77c70e515f3b24e4419fcdd7777350c7ebe8ec8b6d",
-      "source_sha256": "4da852c1580378d721feb35b933ba80ba2d3404140a61cfafb3ecb33d8a1f31a",
-      "styled_source_sha256": "92346c934c0211184ac43d6a5522483069b1d7b60afb83ee5f0459e8be91b633"
+      "png_sha256": "0fc950b4e524c689ff3a9da8e0e58dc90497c9cdc0936b2f160299ec866e982e",
+      "source_sha256": "5a7e257406fd0a863c257f76db505e5643353720a6a7333115cf076dd7eb73fc",
+      "styled_source_sha256": "127e94e25d4ef51dad17e3457a75001c04799c0a235046ea3e25581743225614"
     },
     "ch01-principles": {
       "png_sha256": "aa260a54b9a588bb53445a8096645b3ffdcf857286b1483d44740b0fc204baf5",
@@ -331,9 +331,9 @@
       "styled_source_sha256": "991d4d2b5ee263d034c873b2cb75f9dc3ae9959b5505590c85b737a667c2203b"
     },
     "ch12-access-cycle": {
-      "png_sha256": "eb94b04fdb55c1fd4c5c5d1f22f1094d1e50dbbb263bcd87140eb14cc6e6f2d7",
-      "source_sha256": "3fc25042cdb19019d85019e5fa17d0f16d40c3a750ae2f910d7be2a66891872d",
-      "styled_source_sha256": "eeed807caf5ce52824a8e110cd832ef42fffdd78de8c7a25ad3a50410506a2e2"
+      "png_sha256": "304b931be704e48867103c0be3b3a5cbabd8c317fc92f81b0918c685cd1951f5",
+      "source_sha256": "3b4c562b8b8237df9ea247f493f77ec66c2e59f17dfbb7c6909a1612f9ea29cc",
+      "styled_source_sha256": "3427a89eaf1550c852c76c629353996bc33da7ac745e27204727e998c514e40a"
     },
     "ch12-class-controls": {
       "png_sha256": "c4a1465ace070b8748fc304e567252537932187ceb6ba82cd3d204d59637f1f7",
@@ -636,9 +636,9 @@
       "styled_source_sha256": "3d0d6fe03ec76ac5ee93f5f28536ad245ac57864d850b987bfbf30e4dad796fb"
     },
     "ch22-area-metrics": {
-      "png_sha256": "34d5d522b621d1616e237fcdf0b891f51110f8235257be36d3d7b6f1015bdaf5",
-      "source_sha256": "ed134ce99e5547a2d065fcf91ddb6b1b601854d0d2c63f2ebd44236334f6b6b4",
-      "styled_source_sha256": "88e169dac8186a22102a761dad8c4e345644a733ddddc11c4ef1db596efd1aae"
+      "png_sha256": "56e09ee87736603aa27381ad67fc9c6c221718c532f815660dafcbe3392a20ac",
+      "source_sha256": "597db7915a60872159000d42102ad1e88f4bae10dfde395f3160af7352712082",
+      "styled_source_sha256": "629cea262d1a79a56a202f100bec821b2e45216c58d2eb645d3daae3004708fa"
     },
     "ch22-indicator-chain": {
       "png_sha256": "196fce7679b5355ec4ed3d4ead9933ab18a984a5ef806afeb97d657d51a833c7",
@@ -656,9 +656,9 @@
       "styled_source_sha256": "4dc1218e6afe28ed56423e4c1a72f808214a4c346033b981f888bc42a840b9e7"
     },
     "ch22-second-year-review": {
-      "png_sha256": "fd7eb33f06d76f4c61e532c0712e1cd57e1a2f65b02e903578976c0026e21450",
-      "source_sha256": "d91551f478dd3b8062f7e9b3369b43fa35fc849dc540e0fc5d053045a2836f27",
-      "styled_source_sha256": "163b4a72c8d6f3d6e4f9d5326a2bd1a087bfec3868319b61d4712a927a5e3a85"
+      "png_sha256": "6bc1006b7ef61b29135e741382a029aeea827cbd86595ea73e3a01abda7cbc5c",
+      "source_sha256": "cbb9473c535c8a223234defc3a61069cfe351c277bc289ecc9c6c641171c1e5a",
+      "styled_source_sha256": "39a2ffe4fc825bceab24294cd7b6055804926fbb84f1a0e27eabbdab9243c9c9"
     },
     "ch22-value-chain": {
       "png_sha256": "91fdf554ddb1d76d8eff4b7463977487f4361d8105894439b9793bab0754e998",

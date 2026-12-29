@@ -14,8 +14,8 @@ tool. It is the part of management that answers two questions. Who decides about
 we know that the decision is followed? This chapter explains what data governance is for and why
 data is both an asset and a liability. It separates governance from data management and from
 architecture, and sets out principles that last. It shows how to start without a programme that
-collapses under its own weight. It closes with the retailer, which had three versions of the truth
-about stock and none about who owned the customer.
+collapses under its own weight. It closes with the retailer, which had two figures for active loyalty
+members and no answer on how long it kept orders.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Nobody can say who decides about an important data set.
@@ -128,8 +128,8 @@ somebody to ask. Trust is specific to a use. Stock data that is good enough for 
 be too late for promising a delivery.
 
 **Why it is needed.** Users who do not trust data build their own copies. Each copy is a new source
-of disagreement, cost and risk. Surveys of data professionals regularly name low trust as the main
-reason why analytics and AI projects fail to deliver value.
+of disagreement, cost and risk. Low trust makes users rebuild data and check it again, which delays
+analytics and AI projects.
 
 ### 1.1.5 The Scope of Data Governance
 
@@ -305,7 +305,7 @@ Choose how to express the value of data.
 Governance is often confused with data management or with data architecture. This section separates
 them and shows how they work together.
 
-![Figure 1.3 — Governance directs, management executes, architecture designs](../../assets/diagrams/rendered/ch01-disciplines.png){#fig-1-3 width="92%"}
+![Figure 1.3 — Governance directs management and coordinates security, privacy and records; architecture designs](../../assets/diagrams/rendered/ch01-disciplines.png){#fig-1-3 width="92%"}
 
 ### 1.3.1 Data Management
 
@@ -407,7 +407,8 @@ now read in seconds. A document that was hard to find is exposed to everyone onc
 **Example.** The retailer had a security policy, a privacy policy and a records policy, each with
 its own inventory. The privacy inventory listed 140 systems with personal data, the security
 inventory 96 and the records inventory 51. One shared inventory in the catalog replaced all three.
-It found 173 systems, because each list had missed systems that another had found.
+It found 173 systems and data stores, counting applications, file shares and cloud storage accounts,
+because each list had missed some that another had found.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Letting the governance office do the data work. The office cleans customer records, maintains the
@@ -579,6 +580,10 @@ the next step.
 
 : Five levels of data governance maturity
 
+[DCAM]{source=dcam-3} uses its own six-level scale, from Not Initiated through Conceptual,
+Developmental, Defined and Achieved to Enhanced. The retailer's scores in this book use the DCAM
+scale, not the table above.
+
 ### 1.5.2 Assessing the Current State
 
 **Definition.** An assessment of the current state measures governance capabilities and identifies
@@ -662,8 +667,8 @@ Choose the starting scope of governance.
 
 ## 1.6 Worked Example — Scoping Governance for the Retailer {#sec-worked-example-scoping}
 
-The retailer of this book is the mid-size omnichannel retailer of the other trilogies: about 180
-stores, 7,200 employees, a web shop, an app and a marketplace, and about 7.2 million customer
+The retailer of this book is the mid-size omnichannel retailer of the other trilogies: about 220
+stores (180 own and 40 acquired), 7,200 employees, a web shop, an app and a marketplace, and about 7.2 million customer
 accounts. Its enterprise architecture had already defined four data domains and chosen a lakehouse
 as the platform direction. Chapter 10 of the *Enterprise Architecture Handbook* ({EA:10}) describes
 both. Governance existed only on paper: a data policy from 2019 and four other rule documents that
@@ -677,7 +682,7 @@ chief operating officer asked for a plan within six weeks.
 
 **Step 1 — Assessment.** A new chief data officer and two analysts interviewed 34 people in four
 weeks. They reviewed incidents, audit findings and the data inventory of the privacy team. They
-scored the retailer at level 1 to 2 on the [DCAM]{source=dcam-3} components. They listed eleven pain points with
+scored the retailer at levels 1 to 2, Not Initiated to Conceptual, on the [DCAM]{source=dcam-3} components. They listed eleven pain points with
 rough costs. The top five were disputed loyalty figures and unknown retention for order data.
 Unowned product data caused returns. Personal data lay in file shares, and no rules covered data
 used by AI.
