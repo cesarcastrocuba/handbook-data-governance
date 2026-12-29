@@ -26,7 +26,7 @@ procedures library to the store assistant.
 - A team wants to train or tune a model on enterprise, customer or purchased data.
 - Nobody can say whether embeddings and indexes must be deleted when their sources are.
 - Prompts and conversation logs are kept without a retention rule.
-- An AI system falls under the data requirements of the AI Act or of privacy law.
+- An AI system falls under the data requirements of the [AI Act]{source=eu-regulation-2024-1689} or of privacy law.
 :::
 
 ::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
@@ -88,10 +88,10 @@ permission and purpose compatibility that allows a specific AI use.
 reverse.
 
 **What it includes.** For personal data: a lawful basis and a purpose compatible with collection, or
-a new basis. The European Data Protection Board's Opinion 28/2024 discusses legitimate interest for
+a new basis. The European Data Protection Board's [Opinion 28/2024]{source=edpb-2024-opinion-28-2024} discusses legitimate interest for
 AI models and the anonymity of models. For purchased data and software-as-a-service content: the
 licence and the provider's terms. For copyrighted works: in the European Union, text and data mining
-is allowed under Article 4 of Directive (EU) 2019/790 unless rightsholders reserve their rights. For
+is allowed under Article 4 of [Directive (EU) 2019/790]{source=eu-directive-2019-790} unless rightsholders reserve their rights. For
 employee data: works council agreements. The *Enterprise AI Governance Handbook* ({AIG:17.4}) treats
 rights, consent and copyright in depth.
 
@@ -155,7 +155,7 @@ model.
 to recover training records. A register of the data sets used for each model and version, so that a
 request can be traced. Rules for erasure: remove the person from the training set, then retrain or
 fine-tune again at the next scheduled version, with output filters meanwhile. A retention period for
-model versions, aligned with that of their training data. The EDPB's Opinion 28/2024 on AI models
+model versions, aligned with that of their training data. The EDPB's [Opinion 28/2024]{source=edpb-2024-opinion-28-2024} on AI models
 says that a model trained on personal data is not anonymous by default; anonymity must be shown case
 by case. Chapter 11 covers inference and membership attacks.
 
@@ -418,7 +418,7 @@ which groups and periods. Collection: how, by whom, under which terms. Processin
 labelling and filtering. Known gaps and biases (Chapter 14). Rights and licences. Maintenance: who
 updates it and how. Gebru and colleagues proposed *Datasheets for Datasets* in 2018, published in
 *Communications of the ACM* in 2021. Google researchers proposed Data Cards in 2022. MLCommons
-published the Croissant metadata format for machine learning data sets in 2024.
+published the [Croissant]{source=mlcommons-2024-croissant} metadata format for machine learning data sets in 2024.
 
 **Why it is needed.** Without documentation, a data set is used for purposes it cannot support, and
 the limits are discovered after a harm. Documentation also answers the first questions of any audit.
@@ -505,7 +505,7 @@ Choose the level of data documentation for AI uses.
 | :--- | :--- | :--- |
 | Collection record only | Grounding on internal documents; low risk | Light; enough for most assistants |
 | Datasheet per data set | Training or tuning; external data | Thorough; effort per data set |
-| Full provenance with versions | High-risk systems under the AI Act | Audit-ready; needs tooling and discipline |
+| Full provenance with versions | High-risk systems under the [AI Act]{source=eu-regulation-2024-1689} | Audit-ready; needs tooling and discipline |
 | None beyond the catalog | Experiments without production use | Fast; not acceptable for production |
 :::
 
@@ -519,7 +519,7 @@ Handbook*.
 
 ### 19.5.1 AI Act Data Governance Duties
 
-**Definition.** The AI Act's data governance duties are the requirements on training, validation and
+**Definition.** The [AI Act]{source=eu-regulation-2024-1689}'s data governance duties are the requirements on training, validation and
 testing data of high-risk AI systems, set mainly in Article 10.
 
 **Purpose.** They define what data governance must deliver when the enterprise provides a high-risk
@@ -545,7 +545,7 @@ certain AI systems and retention of the logs.
 
 **Purpose.** They make AI systems traceable and connect AI logs to the retention schedule.
 
-**What it includes.** Article 12 of the AI Act requires high-risk systems to allow automatic
+**What it includes.** Article 12 of the [AI Act]{source=eu-regulation-2024-1689} requires high-risk systems to allow automatic
 recording of events. Deployers of high-risk systems must keep the logs under their control for at
 least six months, under Article 26, unless other law says otherwise. Logs may contain personal data,
 so privacy rules apply. Retention classes for AI logs in the schedule (Chapter 16). Access rules for
@@ -562,7 +562,7 @@ of general-purpose AI models must publish, together with a copyright policy.
 **Purpose.** They create transparency about training data and bring copyright duties into data
 governance for model providers.
 
-**What it includes.** Article 53 of the AI Act requires providers of general-purpose models to
+**What it includes.** Article 53 of the [AI Act]{source=eu-regulation-2024-1689} requires providers of general-purpose models to
 publish a sufficiently detailed summary of training content. The summary follows a template from the
 AI Office. The Commission published the template in July 2025. Providers must also have a policy to
 respect rights reservations under copyright law. The General-Purpose AI Code of Practice of July
@@ -582,8 +582,8 @@ evaluate or operate an AI system.
 **What it includes.** Lawful basis and purpose compatibility for each AI use. Impact assessments for
 high-risk processing (Chapter 10). Rights of access, rectification and erasure, including in logs
 and indexes. Rules on automated decisions with legal or similarly significant effects, under Article
-22 of the General Data Protection Regulation. Opinion 28/2024 of the European Data Protection Board
-on AI models. The possible effect of the pending Digital Omnibus changes to the GDPR, which were not
+22 of the General Data Protection Regulation. [Opinion 28/2024]{source=edpb-2024-opinion-28-2024} of the European Data Protection Board
+on AI models. The possible effect of the pending Digital Omnibus changes to the [GDPR]{source=eu-regulation-2016-679}, which were not
 adopted as of December 2026.
 
 **Why it is needed.** AI teams sometimes treat privacy as an issue for the model provider. The
@@ -592,10 +592,10 @@ answers for it.
 
 | Duty | Source | Data control | Owner |
 | :--- | :--- | :--- | :--- |
-| Data quality and bias examination | AI Act Article 10 | Datasheets, quality rules, bias tests | AI system owner with data owners |
+| Data quality and bias examination | [AI Act]{source=eu-regulation-2024-1689} Article 10 | Datasheets, quality rules, bias tests | AI system owner with data owners |
 | Event logging and log retention | AI Act Articles 12 and 26 | Retention class for AI logs | AI system owner |
 | Training content summary | AI Act Article 53 | Request from providers; own summary if provider | Procurement; AI system owner |
-| Rights reservations | Directive (EU) 2019/790, Article 4 | Rights record per source | Legal |
+| Rights reservations | [Directive (EU) 2019/790]{source=eu-directive-2019-790}, Article 4 | Rights record per source | Legal |
 | Lawful basis and rights | GDPR | Records of processing, deletion in indexes | Privacy officer with data owners |
 
 : AI data duties and the controls that meet them
@@ -605,10 +605,10 @@ assistants:
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Search services with indexers over cloud storage | Amazon Kendra, Azure AI Search, Search in Gemini Enterprise Agent Platform (formerly Vertex AI Search) | Connectors to storage and business applications; permission trimming |
-| Managed retrieval for agents | Amazon Bedrock Knowledge Bases, RAG Engine in Gemini Enterprise Agent Platform | Ingestion, chunking and vector storage handled by the platform |
-| Search engines with vectors, run or bought | Elasticsearch, OpenSearch, Vespa | Full control of indexing, ranking and deletion |
-| Assistants over workplace content | Glean, Microsoft 365 Copilot, NotebookLM Enterprise | Ready-made assistants over mail, files and sites |
+| Search services with indexers over cloud storage | [Amazon Kendra]{product=amazon-kendra}, [Azure AI Search]{product=azure-ai-search}, [Search in Gemini Enterprise Agent Platform]{product=search-gemini-enterprise-agent-platform} (formerly Vertex AI Search) | Connectors to storage and business applications; permission trimming |
+| Managed retrieval for agents | [Amazon Bedrock Knowledge Bases]{product=amazon-bedrock-knowledge-bases}, [RAG Engine in Gemini Enterprise Agent Platform]{product=rag-engine-gemini-enterprise-agent-platform} | Ingestion, chunking and vector storage handled by the platform |
+| Search engines with vectors, run or bought | [Elasticsearch]{product=elasticsearch}, [OpenSearch]{product=opensearch}, [Vespa]{product=vespa} | Full control of indexing, ranking and deletion |
+| Assistants over workplace content | [Glean]{product=glean}, [Microsoft 365 Copilot]{product=microsoft-365-copilot}, [NotebookLM Enterprise]{product=notebooklm-enterprise} | Ready-made assistants over mail, files and sites |
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -734,21 +734,23 @@ can raise the quality of the sources, not only of the answers.
 2. Why does permission-aware retrieval not remove the need to review permissions?
 3. Should embeddings of personal data be treated as personal data? Why?
 4. Which records would you require before indexing a document collection for an assistant?
-5. Which data duties does the AI Act place on high-risk systems, and who should own them?
+5. Which data duties does the [AI Act]{source=eu-regulation-2024-1689} place on high-risk systems, and who should own them?
 
 ## 19.8 Further Reading
 
-- European Parliament and Council. *Regulation (EU) 2024/1689 (Artificial Intelligence Act)*, as
-  amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI). Official Journal of the EU, 2024 and
-  2026.
-- European Data Protection Board. *Opinion 28/2024 on certain data protection aspects related to the
-  processing of personal data in the context of AI models*. 2024.
-- European Parliament and Council. *Directive (EU) 2019/790 on copyright and related rights in the
-  Digital Single Market*, Article 4. Official Journal of the EU, 2019.
-- Gebru, T. et al. "Datasheets for Datasets". *Communications of the ACM* 64(12), 2021.
+<!-- library:further-reading ch19 -->
+- Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
+  Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).
+- European Data Protection Board. *Opinion 28/2024 on Certain Data Protection Aspects Related to the
+  Processing of Personal Data in the Context of AI Models*. December 2024.
+- Directive (EU) 2019/790. *Directive on Copyright and Related Rights in the Digital Single Market*.
+  2019. Article 4: the text and data mining exception and the opt-out.
+- Gebru, T. et al. "Datasheets for Datasets". *Communications of the ACM*, 64(12), 2021.
 - Pushkarna, M., Zaldivar, A. and Kjartansson, O. "Data Cards: Purposeful and Transparent Dataset
   Documentation for Responsible AI". *ACM FAccT*, 2022.
 - MLCommons. *Croissant Format Specification*, version 1.0. 2024.
 - Longpre, S. et al. "Consent in Crisis: The Rapid Decline of the AI Data Commons". *NeurIPS
   Datasets and Benchmarks Track*, 2024.
-- OWASP. *Top 10 for Large Language Model Applications*, 2025 edition. OWASP Foundation, 2024.
+- OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.
+
+<!-- /library -->

@@ -178,7 +178,7 @@ operates effectively over a period.
 obligation? Operating effectiveness: did it work over the period, on a sample or on all cases? Test
 methods: inquiry, observation, inspection of evidence and re-performance. Test frequency by risk.
 Findings classified by severity, with owners and dates. The approach follows the internal control
-frameworks used in financial audit, such as COSO's *Internal Control — Integrated Framework*.
+frameworks used in financial audit, such as [COSO]{source=coso-2013-internal-control}'s *Internal Control — Integrated Framework*.
 
 **Why it is needed.** Most control failures are found in tests, not in incidents, when tests exist.
 Without tests, the first evidence of failure is the breach, the fine or the wrong report.
@@ -227,7 +227,7 @@ assurance.
 Second line: the data governance office, privacy, security and compliance functions, which set
 rules, monitor and challenge. Third line: internal audit, independent of both, reporting to the
 audit committee. The Institute of Internal Auditors published the current *Three Lines Model* in
-2020. Its *Global Internal Audit Standards* took effect in January 2025.
+2020. Its *[Global Internal Audit Standards]{source=iia-2024-global-internal-audit-standards}* took effect in January 2025.
 
 **Why it is needed.** When the governance office both runs the catalog and audits it, nobody checks
 the checker. Clear lines prevent self-assessment from passing as assurance.
@@ -288,7 +288,7 @@ enterprise's management system or controls meet a published standard.
 
 **Purpose.** It gives customers, partners and regulators a recognized signal of maturity.
 
-**What it includes.** ISO/IEC 27001 for information security management systems. ISO/IEC 27701,
+**What it includes.** [ISO/IEC 27001]{source=iso-iec-27001} for information security management systems. ISO/IEC 27701,
 revised in 2025 as a standalone standard for privacy information management systems. ISO/IEC 42001
 for AI management systems, which the *Enterprise AI Governance Handbook* ({AIG:10.1}) covers. SOC 2
 reports under the trust services criteria of the American Institute of Certified Public Accountants,
@@ -325,7 +325,7 @@ that third parties process its data as agreed.
 
 **Purpose.** It extends control testing to the providers who hold much of the enterprise's data.
 
-**What it includes.** Independent reports from providers, such as SOC 2 reports and ISO/IEC 27001 or
+**What it includes.** Independent reports from providers, such as SOC 2 reports and [ISO/IEC 27001]{source=iso-iec-27001} or
 27701 certificates, read for scope and exceptions. Questionnaires for providers without reports,
 proportionate to risk. Contractual audit rights, used for the most critical providers. Review of
 sub-processor changes (Chapter 13). Breach history and response. Results recorded in the processor
@@ -356,10 +356,10 @@ Evidence collected continuously costs little and is always ready.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Integrated risk management suites | Archer, MetricStream, ServiceNow Integrated Risk Management | Risks, controls, tests and evidence across the enterprise |
-| Privacy and data governance suites | OneTrust, Securiti, TrustArc | Records of processing, assessments, rights requests, data controls |
-| Compliance automation | Drata, Vanta | Continuous evidence collection for certifications such as ISO/IEC 27001 and SOC 2 |
-| Open source | CISO Assistant, Eramba Community | Registers of risks, controls and audits, run in house |
+| Integrated risk management suites | [Archer]{product=archer}, [MetricStream]{product=metricstream}, [ServiceNow Integrated Risk Management]{product=servicenow-irm} | Risks, controls, tests and evidence across the enterprise |
+| Privacy and data governance suites | [OneTrust]{product=onetrust}, [Securiti]{product=securiti}, [TrustArc]{product=trustarc} | Records of processing, assessments, rights requests, data controls |
+| Compliance automation | [Drata]{product=drata}, [Vanta]{product=vanta} | Continuous evidence collection for certifications such as [ISO/IEC 27001]{source=iso-iec-27001} and SOC 2 |
+| Open source | [CISO Assistant]{product=ciso-assistant}, [Eramba Community]{product=eramba} | Registers of risks, controls and audits, run in house |
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -424,7 +424,7 @@ data breach quickly, correctly and with evidence.
 owners and executives. Data maps that show which data sets hold which categories of personal data,
 for how many people (Chapter 5). Assessment criteria for risk to people. Templates for notifications
 to authorities and people in each country. Contacts at authorities, insurers and forensic firms. A
-breach log for all breaches, notified or not, as Article 33(5) of the GDPR requires. Exercises.
+breach log for all breaches, notified or not, as Article 33(5) of the [GDPR]{source=eu-regulation-2016-679} requires. Exercises.
 
 **Why it is needed.** The first question in every breach is "what data, whose, how many?".
 Enterprises with data maps answer in hours. Others guess, and either over-notify or under-notify.
@@ -440,7 +440,7 @@ is notified, based on an assessment of risk to people.
 consequences, measures taken. Risk assessment: likelihood and severity of harm, considering factors
 such as encryption and identifiability. Decision: notify the authority within 72 hours of awareness,
 inform people without undue delay where risk is high, or record why no notice is needed. Phased
-notification when facts are incomplete. Coordination with other clocks, such as NIS2 (Chapter 20).
+notification when facts are incomplete. Coordination with other clocks, such as [NIS2]{source=eu-directive-2022-2555} (Chapter 20).
 Decision rights, usually the privacy officer with legal, informed by the data owner.
 
 **Why it is needed.** Notification decisions made under pressure without criteria are inconsistent.
@@ -455,7 +455,7 @@ third party processing data for the enterprise.
 duty to notify.
 
 **What it includes.** A contractual duty for the processor to notify the enterprise without undue
-delay, under Article 33(2) of the GDPR. Contact points and expected content of the notice. Joint
+delay, under Article 33(2) of the [GDPR]{source=eu-regulation-2016-679}. Contact points and expected content of the notice. Joint
 assessment of scope with the processor. The enterprise's own clock, which starts when it becomes
 aware. Communication to people affected, coordinated with the processor. Review of the processor
 relationship after the breach. Breaches at shared providers can affect many customers at once, which
@@ -521,8 +521,8 @@ require.
 
 **What it includes.** Approval of the data risk appetite. Regular reports on data risks, incidents,
 compliance and value. Questions to management about specific risks, such as ransomware recovery or
-AI. Approval of major policies. Accountability under laws such as NIS2, which makes management
-bodies responsible for cybersecurity measures. ISO/IEC 38505-1 addresses the governance of data by
+AI. Approval of major policies. Accountability under laws such as [NIS2]{source=eu-directive-2022-2555}, which makes management
+bodies responsible for cybersecurity measures. [ISO/IEC 38505-1]{source=iso-iec-38505-1} addresses the governance of data by
 the governing body.
 
 **Why it is needed.** Boards that see data only when something goes wrong cannot set appetite or
@@ -685,17 +685,18 @@ review, so read them before preparing the defence.
 
 ## 21.8 Further Reading
 
-- ISO 31000:2018. *Risk management — Guidelines*. ISO, 2018.
-- ISO/IEC 27005:2022. *Information security, cybersecurity and privacy protection — Guidance on
-  managing information security risks*. ISO, 2022.
-- ISO/IEC 27701:2025. *Information security, cybersecurity and privacy protection — Privacy
-  information management systems — Requirements and guidance*. ISO, 2025.
-- The Institute of Internal Auditors. *The IIA's Three Lines Model: An Update of the Three Lines of
-  Defense*. IIA, 2020.
+<!-- library:further-reading ch21 -->
+- ISO 31000:2018. *Risk Management — Guidelines*.
+- ISO/IEC 27005:2022. *Guidance on Managing Information Security Risks*.
+- ISO/IEC 27701:2025. *Privacy Information Management Systems — Requirements and Guidance*.
+- Institute of Internal Auditors. *The IIA's Three Lines Model: An Update of the Three Lines of
+  Defense*. 2020.
 - The Institute of Internal Auditors. *Global Internal Audit Standards*. IIA, 2024.
 - COSO. *Internal Control — Integrated Framework*. Committee of Sponsoring Organizations of the
   Treadway Commission, 2013.
 - European Data Protection Board. *Guidelines 9/2022 on personal data breach notification under
-  GDPR*, version 2.0. 2023.
-- AICPA. *2017 Trust Services Criteria for Security, Availability, Processing Integrity,
-  Confidentiality, and Privacy* (revised points of focus, 2022). AICPA.
+  GDPR*. Version 2.0, 2023.
+- AICPA. *Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality,
+  and Privacy*. 2017, revised points of focus 2022.
+
+<!-- /library -->

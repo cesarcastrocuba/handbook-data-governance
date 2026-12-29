@@ -144,7 +144,7 @@ For data used by AI, add Chapter 19. For the whole practice, go through every pa
 - [ ] Does every international transfer have a mechanism, an assessment and a register entry?
 - [ ] Are supplementary measures chosen by what the importer actually needs to see?
 - [ ] Does every external data exchange have an agreement with purpose, duration and deletion terms?
-- [ ] Has the enterprise mapped its roles under the Data Act: data holder, user and cloud customer?
+- [ ] Has the enterprise mapped its roles under the [Data Act]{source=eu-regulation-2023-2854}: data holder, user and cloud customer?
 - [ ] Are processor and sub-processor changes reviewed against the transfer register?
 - [ ] Is there a tested exit plan for the data of each critical cloud service?
 

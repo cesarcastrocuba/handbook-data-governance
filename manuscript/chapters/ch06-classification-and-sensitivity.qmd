@@ -47,7 +47,7 @@ disclosure, change or loss could cause.
 
 **What it includes.** A scheme of classes. Criteria for assigning each class. Labels that record the
 class on data, documents and assets. Handling rules for each class. Roles that assign and review
-classes. ISO/IEC 27001:2022 requires information to be classified according to the organization's
+classes. [ISO/IEC 27001:2022]{source=iso-iec-27001} requires information to be classified according to the organization's
 needs in Annex A control 5.12, and labelled in control 5.13.
 
 **Why it is needed.** Without classification, protection follows the system instead of the data.
@@ -86,7 +86,7 @@ belongs to.
 **What it includes.** Impact on confidentiality, integrity and availability. Legal categories:
 personal data, special categories, payment card data. Contractual obligations, such as
 non-disclosure agreements. Business sensitivity: plans, prices, trade secrets. The highest
-applicable class wins. NIST SP 800-60 maps types of information to impact levels for United States
+applicable class wins. [NIST SP 800-60]{source=nist-sp-800-60v1r1} maps types of information to impact levels for United States
 federal systems and offers a useful structure for others.
 
 **Why it is needed.** Criteria written as examples only leave staff guessing for new cases. Criteria
@@ -165,7 +165,7 @@ identifiers: device identifiers, location, purchase patterns that single out a p
 data, which remains personal data under the General Data Protection Regulation for anyone able to
 re-identify it (Chapter 11). Data about employees, customers, suppliers' contacts and visitors. The
 definition is in Article 4 of the regulation and is wider than "personally identifiable information"
-in some other laws. NIST SP 800-122 gives guidance on protecting such information.
+in some other laws. [NIST SP 800-122]{source=nist-sp-800-122} gives guidance on protecting such information.
 
 **Why it is needed.** Teams often think only of names and addresses. A loyalty card number with a
 purchase history is personal data, and so is a camera image of a shopper.
@@ -190,7 +190,7 @@ Inferring special categories from purchase data needs the same care as collectin
 ### 6.2.3 Payment Card Data
 
 **Definition.** Payment card data is the cardholder data and sensitive authentication data protected
-by the Payment Card Industry Data Security Standard.
+by the [Payment Card Industry Data Security Standard]{source=pci-dss-4-0-1}.
 
 **Purpose.** It carries contractual obligations from card schemes and severe consequences if stolen.
 
@@ -210,7 +210,7 @@ the enterprise or its partners.
 **Purpose.** It protects competitive position and contractual promises.
 
 **What it includes.** Prices and margins before publication. Supplier terms. Strategic plans and
-acquisition targets. Trade secrets, protected in the European Union by Directive (EU) 2016/943 only
+acquisition targets. Trade secrets, protected in the European Union by [Directive (EU) 2016/943]{source=eu-directive-2016-943} only
 if reasonable steps keep them secret. Data received from partners under non-disclosure agreements.
 Board papers.
 
@@ -236,7 +236,7 @@ mapping makes the minimum explicit.
 | Personal data | Confidential | Personal | Lawful basis, rights, retention limits |
 | Bulk extracts of customer data | Restricted | Personal | Named recipients, purpose and expiry date |
 | Special category personal data | Restricted | Special category | Explicit condition, impact assessment |
-| Payment card data | Restricted | PCI | PCI DSS controls, scope limits |
+| Payment card data | Restricted | PCI | [PCI DSS]{source=pci-dss-4-0-1} controls, scope limits |
 | Employee health data | Restricted | Special category, HR | Need-to-know, separate storage |
 | Trade secrets | Confidential or restricted | Trade secret | Reasonable secrecy steps |
 
@@ -352,12 +352,12 @@ quality acceptable.
 
 | Product | Type | Typical scope | Licence |
 | :--- | :--- | :--- | :--- |
-| Amazon Macie | Cloud discovery service | Object storage in one cloud | Commercial |
-| BigID | Discovery and classification platform | Structured and unstructured data across clouds | Commercial |
-| Google Sensitive Data Protection | Cloud discovery and de-identification service | Storage, databases and text in one cloud | Commercial |
-| Microsoft Presidio | Open-source detection library | Text and images, embedded in pipelines | Open source |
-| Microsoft Purview | Classification and labelling suite | Files, mail, databases, Microsoft ecosystem | Commercial |
-| Varonis | Data security platform | File shares, collaboration suites, permissions | Commercial |
+| [Amazon Macie]{product=amazon-macie} | Cloud discovery service | Object storage in one cloud | Commercial |
+| [BigID]{product=bigid} | Discovery and classification platform | Structured and unstructured data across clouds | Commercial |
+| [Google Sensitive Data Protection]{product=google-sensitive-data-protection} | Cloud discovery and de-identification service | Storage, databases and text in one cloud | Commercial |
+| [Microsoft Presidio]{product=microsoft-presidio} | Open-source detection library | Text and images, embedded in pipelines | Open source |
+| [Microsoft Purview]{product=microsoft-purview} | Classification and labelling suite | Files, mail, databases, Microsoft ecosystem | Commercial |
+| [Varonis]{product=varonis} | Data security platform | File shares, collaboration suites, permissions | Commercial |
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -690,20 +690,23 @@ local data before running them at scale. Clean before indexing for AI.
 
 ## 6.8 Further Reading
 
-- ISO/IEC 27001:2022. *Information security, cybersecurity and privacy protection — Information
-  security management systems — Requirements*. ISO, 2022.
+<!-- library:further-reading ch06 -->
+- ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information
+  Security Management Systems — Requirements*.
 - NIST SP 800-60 Vol. 1 Rev. 1. *Guide for Mapping Types of Information and Information Systems to
   Security Categories*. National Institute of Standards and Technology, 2008.
 - NIST SP 800-122. *Guide to Protecting the Confidentiality of Personally Identifiable Information
   (PII)*. National Institute of Standards and Technology, 2010.
-- Regulation (EU) 2016/679 (General Data Protection Regulation). *Official Journal of the European
-  Union*, 2016.
-- PCI Security Standards Council. *Payment Card Industry Data Security Standard*, version 4.0.1. PCI
-  SSC, 2024.
+- Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
+- PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and
+  Testing Procedures, Version 4.0.1*. PCI SSC, 2024.
 - Directive (EU) 2016/943 on the protection of undisclosed know-how and business information (trade
   secrets). *Official Journal of the European Union*, 2016.
-- Microsoft. *Presidio Documentation*.
 - Amazon Web Services. *Amazon Macie User Guide*.
-- BigID. *BigID Documentation*.
-- Google Cloud. *Sensitive Data Protection Documentation*.
-- Varonis. *Varonis Documentation*.
+
+<!-- /library -->
+
+- Microsoft. *[Presidio]{product=microsoft-presidio} Documentation*.
+- [BigID]{product=bigid}. *BigID Documentation*.
+- Google Cloud. *[Sensitive Data Protection]{product=google-sensitive-data-protection} Documentation*.
+- [Varonis]{product=varonis}. *Varonis Documentation*.

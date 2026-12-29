@@ -6,7 +6,7 @@ profile: standard
 # 20. The Regulatory Landscape for Data {#sec-the-regulatory-landscape-for-data}
 
 Data is among the most regulated assets an enterprise holds. Privacy law governs personal data
-everywhere it flows. The Data Act and the Data Governance Act set rules for sharing and switching.
+everywhere it flows. The [Data Act]{source=eu-regulation-2023-2854} and the [Data Governance Act]{source=eu-regulation-2022-868} set rules for sharing and switching.
 Payment, health and financial rules add duties for specific data. Resilience laws demand that data
 can be recovered and that incidents are reported within hours. New laws arrive every year, and old
 ones are amended. No data owner can read them all. This chapter gives a map of the rules that matter
@@ -44,7 +44,7 @@ creates and the main frameworks an international enterprise meets.
 
 ### 20.1.1 The General Data Protection Regulation
 
-**Definition.** The General Data Protection Regulation, Regulation (EU) 2016/679, is the European
+**Definition.** The General Data Protection Regulation, [Regulation (EU) 2016/679]{source=eu-regulation-2016-679}, is the European
 Union's law on the processing of personal data.
 
 **Purpose.** It sets the principles, rights and duties that govern personal data across the European
@@ -72,8 +72,8 @@ jurisdictions where the enterprise operates or sells.
 **Purpose.** Knowing them lets an international enterprise meet local duties without running a
 separate programme for each.
 
-**What it includes.** The United Kingdom's GDPR and Data Protection Act 2018, amended by the Data
-(Use and Access) Act 2025. Switzerland's revised Federal Act on Data Protection, in force since
+**What it includes.** The United Kingdom's [GDPR]{source=eu-regulation-2016-679} and Data Protection Act 2018, amended by the Data
+(Use and Access) Act 2025. Switzerland's revised [Federal Act on Data Protection]{source=ch-fadp}, in force since
 September 2023. In the United States, no general federal law, but about twenty state privacy laws.
 California's Consumer Privacy Act, as amended by the California Privacy Rights Act, is the most
 developed. Its regulations on risk assessments, automated decisions and cybersecurity audits phase
@@ -94,7 +94,7 @@ storing or reading of information on users' devices, such as cookies.
 
 **What it includes.** Article 5(3) of the ePrivacy Directive 2002/58/EC requires consent for storing
 or reading information on a device. The exception is what a requested service strictly needs.
-National laws implement it, and supervisory authorities enforce it alongside the GDPR. Rules on
+National laws implement it, and supervisory authorities enforce it alongside the [GDPR]{source=eu-regulation-2016-679}. Rules on
 electronic marketing by e-mail and text messages. The Commission withdrew its proposal for an
 ePrivacy Regulation in 2025. The Digital Omnibus of November 2025 proposed changes to cookie rules.
 As of December 2026, the Council had rewritten them within the ePrivacy Directive, and the
@@ -112,7 +112,7 @@ force but may change duties within the planning horizon.
 **Purpose.** Watching them lets governance prepare without acting on rules that may still change.
 
 **What it includes.** The Digital Omnibus proposed by the Commission in November 2025. It suggested
-changes to the GDPR, among them the definition of personal data and processing for AI. Other
+changes to the [GDPR]{source=eu-regulation-2016-679}, among them the definition of personal data and processing for AI. Other
 proposals concerned breach notification and cookies. The Council agreed its negotiating mandate on
 21 October 2026, keeping the existing definition of personal data. The Parliament's committees were
 still working on amendments in December 2026. Trilogue negotiations were expected in 2027 at the
@@ -155,7 +155,7 @@ data. This section summarizes their duties for a typical enterprise.
 
 ### 20.2.1 Data Act Duties
 
-**Definition.** The Data Act's duties are the obligations it places on manufacturers, data holders
+**Definition.** The [Data Act]{source=eu-regulation-2023-2854}'s duties are the obligations it places on manufacturers, data holders
 and providers of data processing services.
 
 **Purpose.** They decide when an enterprise must give access to data, on what terms, and how it must
@@ -177,7 +177,7 @@ each role.
 
 ### 20.2.2 Data Governance Act Duties
 
-**Definition.** The Data Governance Act's duties concern re-use of protected public sector data,
+**Definition.** The [Data Governance Act]{source=eu-regulation-2022-868}'s duties concern re-use of protected public sector data,
 data intermediation services and data altruism organizations.
 
 **Purpose.** They tell the enterprise what to expect from intermediaries and how to re-use public
@@ -199,10 +199,10 @@ specific rights and duties for a sector.
 **Purpose.** They show how data sharing becomes mandatory in some sectors, with new duties for data
 holders.
 
-**What it includes.** The European Health Data Space, Regulation (EU) 2025/327, the first of its
+**What it includes.** The European Health Data Space, [Regulation (EU) 2025/327]{source=eu-regulation-2025-327}, the first of its
 kind. It gives people rights over their electronic health data and creates a framework for secondary
 use for research and policy. It applies in stages from 2027. Other data spaces, for mobility, energy
-or agriculture, rely so far on voluntary arrangements, the Data Act and sector rules. A data space
+or agriculture, rely so far on voluntary arrangements, the [Data Act]{source=eu-regulation-2023-2854} and sector rules. A data space
 law may require data holders to make data available through defined infrastructure and formats.
 
 **Why it is needed.** A retailer with a pharmacy or health products may meet health data rules
@@ -227,11 +227,11 @@ and produces one set of evidence.
 
 | Duty type | Examples of laws | One control that meets them |
 | :--- | :--- | :--- |
-| Access on request | GDPR Article 15; Data Act Article 4 | One request process with data maps per data set |
+| Access on request | [GDPR]{source=eu-regulation-2016-679} Article 15; [Data Act]{source=eu-regulation-2023-2854} Article 4 | One request process with data maps per data set |
 | Sharing on terms | Data Act Chapter III; data sharing agreements | Sharing inventory with standard terms (Chapter 13) |
 | Switching and portability | Data Act Chapter VI; GDPR Article 20 | Exit plans and export formats per platform |
 | Retention and deletion | GDPR Article 5; tax and labour laws | Retention schedule and disposal runs (Chapter 16) |
-| Incident notification | GDPR Article 33; NIS2; DORA | One incident process with legal clocks (Chapter 21) |
+| Incident notification | GDPR Article 33; [NIS2]{source=eu-directive-2022-2555}; [DORA]{source=eu-regulation-2022-2554} | One incident process with legal clocks (Chapter 21) |
 
 : Duty types and controls that meet several laws
 
@@ -274,7 +274,7 @@ transmitted and shared.
 **Purpose.** They protect payment data and decide which part of the enterprise is in scope of strict
 controls.
 
-**What it includes.** The Payment Card Industry Data Security Standard, a contractual standard of
+**What it includes.** The [Payment Card Industry Data Security Standard]{source=pci-dss-4-0-1}, a contractual standard of
 the card brands, version 4.0.1 since 2024. Its future-dated requirements became mandatory on 31
 March 2025. Strong customer authentication and data access rules under the second Payment Services
 Directive, Directive (EU) 2015/2366. Its successors, a third directive and a Payment Services
@@ -294,7 +294,7 @@ including data revealing it indirectly.
 **Purpose.** They impose the strictest conditions on a kind of data that retailers hold more often
 than they think.
 
-**What it includes.** Health data is a special category under Article 9 of the GDPR, which requires
+**What it includes.** Health data is a special category under Article 9 of the [GDPR]{source=eu-regulation-2016-679}, which requires
 both a lawful basis and a specific condition. Sources in retail: pharmacy and optician services,
 occupational health, sick leave records, dietary preferences that reveal conditions, and purchase
 histories that allow inference (Chapter 14). National laws on medical records and pharmacy. The
@@ -314,7 +314,7 @@ financial services and the prevention of financial crime.
 privacy-driven periods.
 
 **What it includes.** Accounting and tax laws with retention periods for books and vouchers, which
-differ by country. Financial entities under the Digital Operational Resilience Act, which applies
+differ by country. Financial entities under the [Digital Operational Resilience Act]{source=eu-regulation-2022-2554}, which applies
 from 17 January 2025. Principles for risk data aggregation and reporting for banks, known as BCBS
 239. Anti-money laundering rules: Regulation (EU) 2024/1624 applies from July 2027 and requires
 records of customer due diligence to be kept for five years. A retailer that offers credit, gift
@@ -332,7 +332,7 @@ environmental, social and governance matters under law.
 **Purpose.** Governing it gives sustainability figures the same quality, lineage and evidence as
 financial figures, because auditors will check them.
 
-**What it includes.** The Corporate Sustainability Reporting Directive, as amended by the Omnibus I
+**What it includes.** The [Corporate Sustainability Reporting Directive]{source=eu-directive-2022-2464}, as amended by the [Omnibus I]{source=eu-directive-2026-470}
 Directive (EU) 2026/470, which narrowed its scope to larger companies. European Sustainability
 Reporting Standards that define the data points. Data from energy bills, logistics partners,
 suppliers and human resources. Limited assurance by an auditor. Ownership of the sustainability data
@@ -353,12 +353,12 @@ traders sell to consumers.
 **Purpose.** They add duties for the retailer's marketplace on trader data, transparency and
 record-keeping.
 
-**What it includes.** The Digital Services Act, Regulation (EU) 2022/2065, requires online
+**What it includes.** The Digital Services Act, [Regulation (EU) 2022/2065]{source=eu-regulation-2022-2065}, requires online
 marketplaces to collect and verify identification data of traders before they can sell. Under
 Article 30, platforms keep that data for six months after the relationship ends. Transparency duties
 for recommender systems and advertising. Prohibition of deceptive interface designs, in Article 25.
 Reporting duties for very large platforms, which do not apply to a mid-size retailer. Marketplaces
-may also be in scope of the NIS2 Directive as providers of digital services.
+may also be in scope of the [NIS2 Directive]{source=eu-directive-2022-2555} as providers of digital services.
 
 **Why it is needed.** Running a marketplace makes the retailer a platform with its own duties,
 distinct from its role as a seller. Trader data, like customer data, needs owners, retention and
@@ -396,7 +396,7 @@ section summarizes their data duties, especially recovery and incident reporting
 
 ### 20.4.1 NIS2 and Data
 
-**Definition.** The NIS2 Directive, Directive (EU) 2022/2555, sets cybersecurity risk management and
+**Definition.** The NIS2 Directive, [Directive (EU) 2022/2555]{source=eu-directive-2022-2555}, sets cybersecurity risk management and
 incident reporting duties for essential and important entities in listed sectors.
 
 **Purpose.** It makes data protection, backup and incident handling legal duties for entities in
@@ -409,13 +409,13 @@ hours and a final report within one month. Management bodies must approve measur
 liable. Member states had to transpose the directive by 17 October 2024. Online marketplaces are
 among the digital providers it lists.
 
-**Why it is needed.** Data duties under NIS2 overlap with those of the GDPR. Backup, encryption and
+**Why it is needed.** Data duties under NIS2 overlap with those of the [GDPR]{source=eu-regulation-2016-679}. Backup, encryption and
 incident reporting serve both. One set of controls with one evidence model avoids double work, as
 the *Security Architecture Handbook* ({SEC:22.6}) shows for the retailer.
 
 ### 20.4.2 DORA and Data
 
-**Definition.** The Digital Operational Resilience Act, Regulation (EU) 2022/2554, sets ICT risk
+**Definition.** The [Digital Operational Resilience Act]{source=eu-regulation-2022-2554}, Regulation (EU) 2022/2554, sets ICT risk
 management, incident reporting, testing and third-party rules for financial entities.
 
 **Purpose.** It applies when the enterprise, or one of its subsidiaries, is a financial entity, and
@@ -433,7 +433,7 @@ reference for a backup policy.
 
 ### 20.4.3 Cyber Resilience Act and Data
 
-**Definition.** The Cyber Resilience Act, Regulation (EU) 2024/2847, sets cybersecurity requirements
+**Definition.** The Cyber Resilience Act, [Regulation (EU) 2024/2847]{source=eu-regulation-2024-2847}, sets cybersecurity requirements
 for products with digital elements placed on the European market.
 
 **Purpose.** It adds duties for an enterprise that makes or sells connected products, including data
@@ -456,8 +456,8 @@ tracks every legal notification deadline at once.
 
 **Purpose.** It prevents missed deadlines when one incident triggers several laws.
 
-**What it includes.** Triage that asks which laws are triggered: privacy, NIS2, DORA, sector or
-contractual. Clocks for each: 24 hours for an NIS2 early warning, 72 hours for GDPR and NIS2
+**What it includes.** Triage that asks which laws are triggered: privacy, [NIS2]{source=eu-directive-2022-2555}, [DORA]{source=eu-regulation-2022-2554}, sector or
+contractual. Clocks for each: 24 hours for an NIS2 early warning, 72 hours for [GDPR]{source=eu-regulation-2016-679} and NIS2
 notifications, and contractual deadlines with customers. Pre-approved templates and contacts for
 each authority. Decision rights for notification. A record of when the enterprise became aware,
 because clocks start then. Chapter 21 describes breach readiness in practice.
@@ -471,7 +471,7 @@ some of them.
 | GDPR | 72 hours | Supervisory authority | Personal data breach with risk to people |
 | NIS2 | 24 hours early warning; 72 hours notification | CSIRT or competent authority | Significant incident |
 | DORA | Initial notification within 4 hours of classification and 24 hours of awareness; intermediate report within 72 hours; final report within one month | Competent financial authority | Major ICT-related incident |
-| Cyber Resilience Act | 24 hours early warning | CSIRT and ENISA platform | Actively exploited vulnerability or severe incident in a product |
+| [Cyber Resilience Act]{source=eu-regulation-2024-2847} | 24 hours early warning | CSIRT and ENISA platform | Actively exploited vulnerability or severe incident in a product |
 
 : Incident notification clocks for data incidents
 
@@ -564,7 +564,7 @@ understand regulators' expectations.
 
 **What it includes.** A known contact for each authority, usually the data protection officer for
 privacy. Prior consultation where an impact assessment shows high residual risk, under Article 36 of
-the GDPR. Participation in consultations on guidance. Professional handling of complaints forwarded
+the [GDPR]{source=eu-regulation-2016-679}. Participation in consultations on guidance. Professional handling of complaints forwarded
 by authorities. Records of all contacts. Coordination when several authorities are involved, such as
 the lead authority under the GDPR's one-stop-shop mechanism.
 
@@ -573,7 +573,7 @@ a position of distrust. A record of open, timely contact helps when something go
 
 **Example.** The retailer assigned watch owners for five areas and published a monthly one-page
 summary. In the first year, the summary tracked 31 items. Eleven led to control changes. Among them
-were the trader data retention for the marketplace and the AI log retention for the AI Act. A
+were the trader data retention for the marketplace and the AI log retention for the [AI Act]{source=eu-regulation-2024-1689}. A
 national change to employee data rules in one country was also included. Twelve were noted as
 pending, among them the Digital Omnibus and the payments package. Eight did not apply.
 
@@ -597,8 +597,8 @@ Choose who tracks regulatory change for data.
 ## 20.6 Worked Example — One Map of Data Obligations {#sec-worked-example-obligations-map}
 
 The retailer's data duties were tracked in five places. Privacy had a register per country. Security
-tracked NIS2 and PCI DSS. Finance tracked tax and accounting retention. The AI governance office
-tracked the AI Act. Legal kept contract obligations. Each list was accurate in its own terms, and
+tracked [NIS2]{source=eu-directive-2022-2555} and [PCI DSS]{source=pci-dss-4-0-1}. Finance tracked tax and accounting retention. The AI governance office
+tracked the [AI Act]{source=eu-regulation-2024-1689}. Legal kept contract obligations. Each list was accurate in its own terms, and
 none was complete. An auditor's question about a single data set, the customer data product, took
 two weeks to answer from all five.
 
@@ -608,8 +608,8 @@ of the governance office, with watch owners in legal, privacy, security, finance
 
 **Step 1 — Collection.** The five lists were merged. Duplicates were removed and each obligation was
 written once, with its source and jurisdiction. About 150 data obligations from 24 laws and rules
-remained. Most came from the GDPR and national privacy laws, then from tax and labour laws. NIS2,
-PCI DSS, the Data Act, the Digital Services Act and the AI Act supplied the rest.
+remained. Most came from the [GDPR]{source=eu-regulation-2016-679} and national privacy laws, then from tax and labour laws. NIS2,
+PCI DSS, the [Data Act]{source=eu-regulation-2023-2854}, the [Digital Services Act]{source=eu-regulation-2022-2065} and the AI Act supplied the rest.
 
 **Step 2 — Duty types.** Each obligation was mapped to one of eleven duty types. Examples are access
 on request, retention and deletion, incident notification and record-keeping. The mapping showed
@@ -670,8 +670,8 @@ debate.
 
 - Data duties come from many laws; group them into a few duty types.
 - Meet each duty type with one control, and many laws with few controls.
-- The GDPR is the base layer; other privacy laws mostly need local adjustments.
-- The Data Act gives the enterprise duties and rights in several roles at once.
+- The [GDPR]{source=eu-regulation-2016-679} is the base layer; other privacy laws mostly need local adjustments.
+- The [Data Act]{source=eu-regulation-2023-2854} gives the enterprise duties and rights in several roles at once.
 - Sector rules follow activities: gift cards, pharmacies and marketplaces bring their own duties.
 - One incident process must track every notification clock from the first hour.
 - Watch pending changes, but act on the law in force.
@@ -687,23 +687,24 @@ debate.
 
 ## 20.8 Further Reading
 
-- Regulation (EU) 2016/679 (General Data Protection Regulation). *Official Journal of the European
-  Union*, 2016.
-- Regulation (EU) 2023/2854 of the European Parliament and of the Council on harmonised rules on
-  fair access to and use of data (Data Act). *Official Journal of the European Union*, 2023.
-- European Parliament and Council. *Directive (EU) 2022/2555 (NIS2 Directive)*. Official Journal of
-  the EU, 2022.
+<!-- library:further-reading ch20 -->
+- Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
+- Regulation (EU) 2023/2854. *Data Act*. 2023.
+- Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union
+  (NIS2).
 - European Parliament and Council. *Regulation (EU) 2022/2065 (Digital Services Act)*. Official
   Journal of the EU, 2022.
-- European Parliament and Council. *Regulation (EU) 2024/2847 (Cyber Resilience Act)*. Official
-  Journal of the EU, 2024.
+- Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital
+  elements (Cyber Resilience Act).
 - European Parliament and Council. *Regulation (EU) 2025/327 on the European Health Data Space*.
   Official Journal of the EU, 2025.
-- PCI Security Standards Council. *Payment Card Industry Data Security Standard*, version 4.0.1.
-  2024.
+- PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and
+  Testing Procedures, Version 4.0.1*. PCI SSC, 2024.
 - European Commission. *Digital Omnibus: proposal for a regulation amending the GDPR, the Data Act
   and other acts*. COM(2025) 837, November 2025.
 - Council of the European Union. *Digital Omnibus: Council negotiating mandate*. Brussels, 21
   October 2026.
 - European Parliament and Council. *Directive (EU) 2026/470 (Omnibus I) amending the sustainability
   reporting and due diligence directives*. Official Journal of the EU, February 2026.
+
+<!-- /library -->

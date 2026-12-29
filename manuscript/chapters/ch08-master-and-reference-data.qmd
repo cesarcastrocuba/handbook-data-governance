@@ -403,11 +403,11 @@ team leaves. Master data needs permanent owners and stewards, because the data k
 
 | Product | Focus | Typical styles | Licence |
 | :--- | :--- | :--- | :--- |
-| Informatica MDM | Multi-domain MDM | All styles | Commercial |
-| Profisee | Multi-domain MDM | Consolidation, coexistence | Commercial |
-| Reltio | Cloud multi-domain MDM | Consolidation, coexistence, real time | Commercial |
-| Semarchy | Multi-domain data hub | All styles | Commercial |
-| Stibo Systems | Product and multi-domain MDM | Centralized product authoring | Commercial |
+| [Informatica MDM]{product=informatica-mdm} | Multi-domain MDM | All styles | Commercial |
+| [Profisee]{product=profisee} | Multi-domain MDM | Consolidation, coexistence | Commercial |
+| [Reltio]{product=reltio} | Cloud multi-domain MDM | Consolidation, coexistence, real time | Commercial |
+| [Semarchy]{product=semarchy} | Multi-domain data hub | All styles | Commercial |
+| [Stibo Systems]{product=stibo-systems-step} | Product and multi-domain MDM | Centralized product authoring | Commercial |
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -461,7 +461,7 @@ authorities.
 
 **Purpose.** Adopting them avoids reinventing values and eases exchange with partners.
 
-**What it includes.** ISO 3166 for country codes. ISO 4217 for currency codes. ISO 639 for language
+**What it includes.** ISO 3166 for country codes. [ISO 4217]{source=iso-4217} for currency codes. ISO 639 for language
 codes. UN/ECE Recommendation 20 for units of measure. GS1 standards for product and location
 identifiers in retail. The Legal Entity Identifier under ISO 17442 for organizations in financial
 contexts. The enterprise subscribes to updates and records the version in use.
@@ -753,6 +753,7 @@ privacy first. Profile data for defaults and placeholders before matching on the
 
 ## 8.8 Further Reading
 
+<!-- library:further-reading ch08 -->
 - Loshin, D. *Master Data Management*. Morgan Kaufmann, 2009.
 - Allen, M. and Cervo, D. *Multi-Domain Master Data Management: Advanced MDM and Data Governance in
   Practice*. Morgan Kaufmann, 2015.
@@ -760,12 +761,15 @@ privacy first. Profile data for defaults and placeholders before matching on the
   Statistical Association*, 64(328), 1969.
 - ISO 3166-1:2020. *Codes for the representation of names of countries and their subdivisions — Part
   1: Country code*. ISO, 2020.
-- ISO 4217:2015. *Codes for the representation of currencies*. ISO, 2015.
+- ISO. ISO 4217, *Codes for the representation of currencies*.
 - ISO 17442-1:2020. *Financial services — Legal entity identifier (LEI) — Part 1: Assignment*. ISO,
   2020.
 - GS1. *GS1 General Specifications*. GS1.
-- Informatica. *Informatica MDM Documentation*.
-- Profisee. *Profisee Documentation*.
-- Reltio. *Reltio Documentation*.
-- Semarchy. *Semarchy Documentation*.
-- Stibo Systems. *STEP Documentation*.
+
+<!-- /library -->
+
+- Informatica. *[Informatica MDM]{product=informatica-mdm} Documentation*.
+- [Profisee]{product=profisee}. *Profisee Documentation*.
+- [Reltio]{product=reltio}. *Reltio Documentation*.
+- [Semarchy]{product=semarchy}. *Semarchy Documentation*.
+- [Stibo Systems]{product=stibo-systems-step}. *STEP Documentation*.

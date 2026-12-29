@@ -51,7 +51,7 @@ be lost when a data set is recovered.
 **What it includes.** A period, such as five minutes, four hours or one day. The data set it applies
 to, not the server or application. The kind of event: an operational failure, a regional outage or a
 cyber attack, each of which may need a different objective. The business consequence that justifies
-it, such as orders that would have to be re-entered or refunded. ISO 22301 and ISO/IEC 27031 use the
+it, such as orders that would have to be re-entered or refunded. [ISO 22301]{source=iso-22301} and [ISO/IEC 27031]{source=iso-iec-27031} use the
 recovery point objective within business continuity and ICT readiness.
 
 **Why it is needed.** Without a stated objective, backup frequency is set by habit, usually nightly.
@@ -251,9 +251,9 @@ backups into an unmanageable archive.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Enterprise backup platforms | Cohesity (including NetBackup), Commvault, Rubrik, Veeam | Many sources, immutable storage options, recovery orchestration |
-| Backup services of cloud platforms | AWS Backup, Azure Backup, Google Cloud Backup and DR Service | Native to the platform; policies across its services |
-| Open source | Bacula, restic, Velero | Run in house; Velero for Kubernetes workloads |
+| Enterprise backup platforms | [Cohesity]{product=cohesity} (including NetBackup), [Commvault]{product=commvault}, [Rubrik]{product=rubrik}, [Veeam]{product=veeam} | Many sources, immutable storage options, recovery orchestration |
+| Backup services of cloud platforms | [AWS Backup]{product=aws-backup}, [Azure Backup]{product=azure-backup}, [Google Cloud Backup and DR Service]{product=google-backup-and-dr} | Native to the platform; policies across its services |
+| Open source | [Bacula]{product=bacula}, [restic]{product=restic}, [Velero]{product=velero} | Run in house; Velero for Kubernetes workloads |
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -299,7 +299,7 @@ rights.
 owner cannot shorten retention. Retention set by policy, not by individual operators. Monitoring of
 attempts to change retention or delete copies. Encryption with keys that are themselves protected
 and escrowed. Governance mode, where privileged users can override the lock, is weaker and should
-not be the only protection. NIST SP 800-209 gives security guidelines for storage infrastructure,
+not be the only protection. [NIST SP 800-209]{source=nist-sp-800-209} gives security guidelines for storage infrastructure,
 including protection of backups.
 
 **Why it is needed.** Ransomware groups routinely look for backup consoles and delete copies before
@@ -504,7 +504,7 @@ without its data cannot run.
 owners. Manual or degraded procedures that work without current data, such as offline price lists or
 paper order forms. Data needed by the crisis team itself, such as contact lists and recovery
 procedures, kept offline. Reconciliation steps after recovery, when data captured manually is
-re-entered. ISO 22301 sets requirements for business continuity management systems.
+re-entered. [ISO 22301]{source=iso-22301} sets requirements for business continuity management systems.
 
 **Why it is needed.** Plans that name applications assume that data comes back with them. When it
 does not, or comes back from yesterday, staff need to know what to do with orders taken in between.
@@ -553,7 +553,7 @@ of data.
 **What it includes.** Under the General Data Protection Regulation, a personal data breach includes
 accidental or unlawful loss or destruction, not only disclosure. Notification to the supervisory
 authority within 72 hours where there is a risk to people, under Article 33. Sector rules, such as
-NIS2 and the Digital Operational Resilience Act, with their own deadlines. Contractual duties to
+[NIS2]{source=eu-directive-2022-2555} and the [Digital Operational Resilience Act]{source=eu-regulation-2022-2554}, with their own deadlines. Contractual duties to
 customers and partners. Assessment by privacy and legal with the data owner's facts. Chapter 21
 treats breach readiness in full.
 
@@ -685,15 +685,17 @@ where the next incident lands, so they must be visible and owned.
 
 ## 17.8 Further Reading
 
-- ISO 22301:2019. *Security and resilience — Business continuity management systems — Requirements*.
-  ISO, 2019.
+<!-- library:further-reading ch17 -->
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
 - ISO/IEC 27031:2025. *Cybersecurity — Information and communication technology readiness for
   business continuity*. ISO, 2025.
 - ISO/IEC 27040:2024. *Information technology — Security techniques — Storage security*. ISO, 2024.
-- NIST. *Contingency Planning Guide for Federal Information Systems*. SP 800-34 Rev. 1, 2010.
+- Swanson, M. et al. *NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information
+  Systems*. NIST, May 2010.
 - NIST. *Security Guidelines for Storage Infrastructure*. SP 800-209, 2020.
 - NIST. *Data Integrity: Recovering from Ransomware and Other Destructive Events*. SP 1800-11, 2020.
-- CISA and partners. *#StopRansomware Guide*. Cybersecurity and Infrastructure Security Agency,
-  2023.
-- European Parliament and Council. *Regulation (EU) 2022/2554 (Digital Operational Resilience Act)*,
-  Article 12. Official Journal of the EU, 2022.
+- Cybersecurity and Infrastructure Security Agency and Multi-State Information Sharing and Analysis
+  Center. *#StopRansomware Guide*. 2023.
+- Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).
+
+<!-- /library -->

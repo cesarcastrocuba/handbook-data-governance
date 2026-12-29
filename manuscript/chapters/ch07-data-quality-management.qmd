@@ -47,7 +47,7 @@ decisions and planning.
 **What it includes.** A use and its requirements. Dimensions that matter for that use. Rules and
 thresholds. Measures over time. Richard Wang and Diane Strong showed in 1996 that data consumers
 judge quality on many dimensions beyond accuracy, including relevance, timeliness and accessibility.
-ISO/IEC 25012 defines a data quality model with fifteen characteristics.
+[ISO/IEC 25012]{source=iso-iec-25012} defines a data quality model with fifteen characteristics.
 
 **Why it is needed.** "Good data" means different things to a finance controller and a web shop.
 Without a use, quality debates have no end.
@@ -553,7 +553,7 @@ or evaluate AI systems.
 
 **What it includes.** Representativeness of training data. Label quality. Freshness and correctness
 of documents used for retrieval. Duplicates and contradictions in document collections. Bias in
-data. Article 10 of the European Union's AI Act sets data quality requirements for high-risk AI
+data. Article 10 of the European Union's [AI Act]{source=eu-regulation-2024-1689} sets data quality requirements for high-risk AI
 systems. Data must be relevant, representative and, as far as possible, free of errors. Chapter 19
 treats these requirements.
 
@@ -564,11 +564,11 @@ answer. Quality rules for documents, such as review dates and owners, prevent it
 
 | Product | Type | Typical use | Licence |
 | :--- | :--- | :--- | :--- |
-| Ataccama ONE | Data quality and governance platform | Profiling, rules, master data | Commercial |
-| Great Expectations | Data validation framework | Expectations as code in pipelines | Open source and commercial |
-| Informatica Cloud Data Quality | Data quality suite | Profiling, cleansing, rules at scale | Commercial |
-| Monte Carlo | Data observability platform | Anomaly detection on freshness, volume, schema | Commercial |
-| Soda | Data quality checks | Checks as code and monitoring | Open source and commercial |
+| [Ataccama ONE]{product=ataccama-one} | Data quality and governance platform | Profiling, rules, master data | Commercial |
+| [Great Expectations]{product=great-expectations} | Data validation framework | Expectations as code in pipelines | Open source and commercial |
+| [Informatica Cloud Data Quality]{product=informatica-cloud-data-quality} | Data quality suite | Profiling, cleansing, rules at scale | Commercial |
+| [Monte Carlo]{product=monte-carlo} | Data observability platform | Anomaly detection on freshness, volume, schema | Commercial |
+| [Soda]{product=soda} | Data quality checks | Checks as code and monitoring | Open source and commercial |
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -681,6 +681,7 @@ source, but separate the critical flows from the ones you block.
 
 ## 7.8 Further Reading
 
+<!-- library:further-reading ch07 -->
 - Wang, R. Y. and Strong, D. M. "Beyond Accuracy: What Data Quality Means to Data Consumers".
   *Journal of Management Information Systems*, 12(4), 1996.
 - ISO/IEC 25012:2008. *Software engineering — Software product Quality Requirements and Evaluation
@@ -691,8 +692,11 @@ source, but separate the critical flows from the ones you block.
 - Loshin, D. *The Practitioner's Guide to Data Quality Improvement*. Morgan Kaufmann, 2010.
 - Moses, B., Gavish, L. and Vorwerck, M. *Data Quality Fundamentals*. O'Reilly Media, 2022.
 - GS1. *GS1 General Specifications*. GS1.
-- Great Expectations. *GX Documentation*.
-- Soda. *Soda Documentation*.
-- Ataccama. *Ataccama ONE Documentation*.
-- Informatica. *Cloud Data Quality Documentation*.
-- Monte Carlo. *Monte Carlo Documentation*.
+
+<!-- /library -->
+
+- [Great Expectations]{product=great-expectations}. *GX Documentation*.
+- [Soda]{product=soda}. *Soda Documentation*.
+- Ataccama. *[Ataccama ONE]{product=ataccama-one} Documentation*.
+- Informatica. *[Cloud Data Quality]{product=informatica-cloud-data-quality} Documentation*.
+- [Monte Carlo]{product=monte-carlo}. *Monte Carlo Documentation*.

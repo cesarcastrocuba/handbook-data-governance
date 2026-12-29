@@ -272,10 +272,10 @@ descriptions, search and classification:
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Independent catalogs and governance platforms | Alation, Atlan, Collibra, Informatica (Salesforce) | Work across many platforms and clouds |
-| Platform suites | Microsoft Purview | Governance, classification and protection across one provider's estate |
-| Cloud and data platform catalogs | Amazon SageMaker Catalog, Databricks Unity Catalog, Google Cloud Knowledge Catalog, Snowflake Horizon Catalog | Built into one cloud or data platform |
-| Open source | DataHub, OpenMetadata, Unity Catalog | Run in house, with commercial editions available |
+| Independent catalogs and governance platforms | [Alation]{product=alation}, [Atlan]{product=atlan}, [Collibra]{product=collibra}, [Informatica]{product=informatica-idmc} (Salesforce) | Work across many platforms and clouds |
+| Platform suites | [Microsoft Purview]{product=microsoft-purview} | Governance, classification and protection across one provider's estate |
+| Cloud and data platform catalogs | [Amazon SageMaker Catalog]{product=amazon-sagemaker-catalog}, [Databricks Unity Catalog]{product=unity-catalog}, [Google Cloud Knowledge Catalog]{product=google-cloud-knowledge-catalog}, [Snowflake Horizon Catalog]{product=snowflake-horizon-catalog} | Built into one cloud or data platform |
+| Open source | [DataHub]{product=datahub}, [OpenMetadata]{product=openmetadata}, Unity Catalog | Run in house, with commercial editions available |
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -489,7 +489,7 @@ the system is gone.
 Metadata on origin, meaning, classification and retention class. Search by the keys likely to be
 asked for, such as customer, order or invoice number. Access control and logging like any store of
 the same class. Integrity checks and periodic tests of retrieval. A plan to migrate formats if they
-become obsolete. ISO 14721, the OAIS reference model, describes long-term preservation.
+become obsolete. [ISO 14721]{source=iso-14721}, the OAIS reference model, describes long-term preservation.
 
 **Why it is needed.** An archive that nobody can read fails when a court or auditor asks for a
 record. Proprietary formats tied to the old system are the usual cause. Open formats and tested
@@ -654,7 +654,7 @@ governance of data that leaves the enterprise.
 manufacturing. Connectors and usage policies, for example from the Eclipse Dataspace Components
 project (Chapter 13). Digital product passports under the Ecodesign for Sustainable Products
 Regulation. The battery passport, required for certain batteries from February 2027. European
-Digital Identity Wallets, which member states must offer from late 2026. Duties under the Data Act
+Digital Identity Wallets, which member states must offer from late 2026. Duties under the [Data Act]{source=eu-regulation-2023-2854}
 for data from connected products (Chapter 20).
 
 **Why it is needed.** More data will flow between companies under formal rules. An enterprise that
@@ -750,7 +750,7 @@ catalog and retention schedule were updated on the day of exit.
 customers in them, because a shared address table linked some business contacts to their private
 orders. The check had searched for loyalty numbers but not for retail orders linked through
 addresses. The retailer informed its data protection officer and recorded the event in its breach
-log under GDPR Article 33(5). On the officer's advice, the retailer judged the breach unlikely to
+log under [GDPR]{source=eu-regulation-2016-679} Article 33(5). On the officer's advice, the retailer judged the breach unlikely to
 result in a risk to the rights and freedoms of the people concerned. The buyer had not used or
 further disclosed the records. The authority was therefore not notified. The buyer deleted the
 records and confirmed it in writing. The check was extended to all links between business and retail
@@ -793,15 +793,16 @@ which the wrong data can enter an extract, not only the obvious identifiers.
 
 ## 23.8 Further Reading
 
+<!-- library:further-reading ch23 -->
 - EDM Council. *Data Management Capability Assessment Model (DCAM)*, version 3. EDM Council.
 - DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*, 2nd ed., revised. Technics
   Publications, 2024.
 - ISO 14721:2025. *Space data and information transfer systems — Open archival information system
   (OAIS) — Reference model*. ISO, 2025.
 - National Institute of Standards and Technology. *Transition to Post-Quantum Cryptography
-  Standards*. NIST IR 8547 (final), 2026.
-- European Parliament and Council. *Regulation (EU) 2023/1542 concerning batteries and waste
-  batteries*. Official Journal of the EU, 2023.
-- European Parliament and Council. *Regulation (EU) 2024/1689 (Artificial Intelligence Act)*, as
-  amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI). Official Journal of the EU, 2024 and
-  2026.
+  Standards*. NIST IR 8547, 2026.
+- European Union. *Regulation (EU) 2023/1542 concerning batteries and waste batteries*. 2023.
+- Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
+  Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).
+
+<!-- /library -->

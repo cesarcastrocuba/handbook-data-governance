@@ -502,9 +502,9 @@ raise coverage and lower trust. Checks and samples keep figures meaningful.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Business intelligence platforms | Looker, Microsoft Power BI, Qlik Sense, Tableau | General dashboards built on a metrics data product |
-| Catalogs and governance platforms with health views | Alation, Atlan, Collibra, Microsoft Purview | Coverage, ownership and quality read from the catalog itself |
-| Open source | Apache Superset, DataHub, Metabase, OpenMetadata | Dashboards or catalog metrics run in house |
+| Business intelligence platforms | [Looker]{product=looker}, [Microsoft Power BI]{product=microsoft-power-bi}, [Qlik Sense]{product=qlik-sense}, [Tableau]{product=tableau} | General dashboards built on a metrics data product |
+| Catalogs and governance platforms with health views | [Alation]{product=alation}, [Atlan]{product=atlan}, [Collibra]{product=collibra}, [Microsoft Purview]{product=microsoft-purview} | Coverage, ownership and quality read from the catalog itself |
+| Open source | [Apache Superset]{product=apache-superset}, [DataHub]{product=datahub}, [Metabase]{product=metabase}, [OpenMetadata]{product=openmetadata} | Dashboards or catalog metrics run in house |
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -562,10 +562,10 @@ against which data management maturity is scored.
 **Purpose.** They give a common structure, so that results are complete and comparable across years
 and enterprises.
 
-**What it includes.** The EDM Council's Data Management Capability Assessment Model (DCAM),
+**What it includes.** The EDM Council's Data Management Capability Assessment Model ([DCAM]{source=dcam-3}),
 organized into components with scored capabilities. The DAMA body of knowledge, whose knowledge
 areas are often used as an assessment structure. The CMMI Data Management Maturity model, retired
-but still influential. ISO/IEC 38505-1 for the role of the governing body. Sector models, such as
+but still influential. [ISO/IEC 38505-1]{source=iso-iec-38505-1} for the role of the governing body. Sector models, such as
 supervisory expectations for risk data in banks. Most use five levels, from initial to optimized.
 
 **Why it is needed.** A home-made model is hard to compare and easy to bend. A published framework
@@ -624,7 +624,7 @@ outside the governance programme, such as internal audit or an external assessor
 **Purpose.** It gives sponsors and regulators a view that the programme cannot give of itself.
 
 **What it includes.** Internal audit reviews of governance design and operation (Chapter 21).
-External assessments against a framework such as DCAM, by trained assessors. Peer reviews by data
+External assessments against a framework such as [DCAM]{source=dcam-3}, by trained assessors. Peer reviews by data
 officers of other enterprises. Regulatory reviews in supervised sectors. A scope agreed with the
 sponsor. A report with findings and an action plan tracked to closure.
 
@@ -694,7 +694,7 @@ also accepted the fall in late access requests. The waste reduction in the forec
 accepted with the data work named as a contribution. She rejected two rows that counted the same
 deletion saving twice. Avoided losses were shown as ranges, separately from measured value.
 
-**Step 4 — Maturity.** The office re-assessed the DCAM components with the same model. Most
+**Step 4 — Maturity.** The office re-assessed the [DCAM]{source=dcam-3} components with the same model. Most
 components reached level 3. Data quality and data architecture stayed at level 2 in the commerce
 domain, where product data from suppliers still caused errors. Internal audit reviewed the evidence
 for a sample and lowered two scores.
@@ -752,6 +752,7 @@ looks perfect deserves a sample.
 
 ## 22.8 Further Reading
 
+<!-- library:further-reading ch22 -->
 - EDM Council. *Data Management Capability Assessment Model (DCAM)*, version 3. EDM Council.
 - DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*, 2nd ed., revised. Technics
   Publications, 2024.
@@ -761,3 +762,5 @@ looks perfect deserves a sample.
   Competitive Advantage*. Routledge, 2018.
 - Hubbard, D. W. *How to Measure Anything: Finding the Value of Intangibles in Business*, 3rd ed.
   Wiley, 2014.
+
+<!-- /library -->

@@ -53,7 +53,7 @@ unexpected.
 fairness across groups. Questions about autonomy: whether people can understand and choose.
 Questions about power: whether the enterprise uses its position against weaker parties. Questions
 about transparency: whether the use could be explained in public. Frameworks such as the United
-Kingdom government's *Data Ethics Framework* and the Open Data Institute's *Data Ethics Canvas* turn
+Kingdom government's *[Data Ethics Framework]{source=cddo-2020-data-ethics-framework}* and the Open Data Institute's *[Data Ethics Canvas]{source=odi-2021-data-ethics-canvas}* turn
 these questions into structured checklists.
 
 **Why it is needed.** Laws lag behind technology. Many harmful practices were lawful before they
@@ -116,7 +116,7 @@ upset, to learn how their data is used.
 **What it includes.** A plain description of the use, written as it would appear in a newspaper. A
 check with a small group of customers or employees where the answer is unclear. Comparison with the
 privacy notice: if the notice would need a new paragraph that people would dislike, the test fails.
-The test links to the legal idea of reasonable expectations. Recital 47 of the GDPR uses it for
+The test links to the legal idea of reasonable expectations. Recital 47 of the [GDPR]{source=eu-regulation-2016-679} uses it for
 legitimate interests.
 
 **Why it is needed.** Most data scandals are surprises. People discover a use they did not expect,
@@ -183,8 +183,8 @@ people.
 **What it includes.** A description of the target population. A comparison of the data with that
 population on relevant attributes, such as region, age band or store format. Known gaps and how they
 are handled: more data, weighting or a limited scope of use. Documentation in the catalog or in
-datasheets (Chapter 19). ISO/IEC 5259-2 includes representativeness among its data quality measures
-for analytics and machine learning. Article 10 of the EU AI Act requires training, validation and
+datasheets (Chapter 19). [ISO/IEC 5259-2]{source=iso-iec-5259-2} includes representativeness among its data quality measures
+for analytics and machine learning. Article 10 of the [EU AI Act]{source=eu-regulation-2024-1689} requires training, validation and
 testing data of high-risk systems to be relevant and sufficiently representative.
 
 **Why it is needed.** Representativeness is a quality dimension like completeness, but with a direct
@@ -291,7 +291,7 @@ must be meaningful to count.
 **What it includes.** A clear statement of purpose and of who processes the data. A separate choice
 for each purpose. An affirmative action: no pre-ticked boxes and no silence. A record of what was
 agreed, when and through which text. Withdrawal as easy as giving, with effect on downstream uses.
-The GDPR defines consent in Article 4(11) and sets conditions in Article 7. The European Data
+The [GDPR]{source=eu-regulation-2016-679} defines consent in Article 4(11) and sets conditions in Article 7. The European Data
 Protection Board's Guidelines 05/2020 explain them. Consent for storing or reading information on a
 device, such as cookies, comes from Article 5(3) of the ePrivacy Directive.
 
@@ -310,7 +310,7 @@ precondition for trust.
 **What it includes.** Privacy notices in plain language, layered from summary to detail. Information
 at the moment of collection, such as a notice beside a camera. Explanations of automated decisions
 and profiling. Information about sharing and transfers (Chapter 13). Records that show which notice
-version applied to which data. Articles 12 to 14 of the GDPR set what must be provided. Ethics asks
+version applied to which data. Articles 12 to 14 of the [GDPR]{source=eu-regulation-2016-679} set what must be provided. Ethics asks
 for more where uses are complex or surprising.
 
 **Why it is needed.** A notice that nobody reads does not create understanding. Good transparency is
@@ -327,7 +327,7 @@ into choices they would not otherwise make about their data or purchases.
 "refuse" is hidden. Confirm-shaming: wording that shames refusal. Endless repetition of requests
 after a refusal. Obstruction: easy sign-up and hard cancellation. Hidden settings. The European Data
 Protection Board's Guidelines 03/2022 describe deceptive design patterns in platform interfaces.
-Article 25 of the Digital Services Act prohibits online platforms from designing interfaces that
+Article 25 of the [Digital Services Act]{source=eu-regulation-2022-2065} prohibits online platforms from designing interfaces that
 deceive or manipulate users.
 
 **Why it is needed.** Dark patterns raise consent rates and destroy the value of consent. Regulators
@@ -354,9 +354,9 @@ usually means that refusing is hard. An ethics review reads the numbers before i
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Consent management platforms | Didomi, OneTrust, Usercentrics | Banners, consent records and preference centres for web and apps |
-| Suites for privacy programmes | OneTrust, Securiti, TrustArc | Consent together with records of processing, assessments and rights requests |
-| Open source | Klaro | Consent banner and manager run on the enterprise's own site |
+| Consent management platforms | [Didomi]{product=didomi}, [OneTrust]{product=onetrust}, [Usercentrics]{product=usercentrics} | Banners, consent records and preference centres for web and apps |
+| Suites for privacy programmes | OneTrust, [Securiti]{product=securiti}, [TrustArc]{product=trustarc} | Consent together with records of processing, assessments and rights requests |
+| Open source | [Klaro]{product=klaro} | Consent banner and manager run on the enterprise's own site |
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -401,7 +401,7 @@ questions, because of the imbalance of power.
 
 **What it includes.** Recruitment data, contracts, payroll, performance and absence records. Data
 from workplace systems: logins, devices, e-mail, handheld scanners and productivity tools. Data from
-monitoring: cameras, access badges and location. Article 88 of the GDPR allows national rules for
+monitoring: cameras, access badges and location. Article 88 of the [GDPR]{source=eu-regulation-2016-679} allows national rules for
 employment contexts. Many countries require consultation or agreement with works councils for
 monitoring. The Article 29 Working Party's Opinion 2/2017 on data processing at work remains a
 common reference.
@@ -421,8 +421,8 @@ and staff.
 **What it includes.** A stated need, such as safety, security or legal duty. Proportionality: the
 least intrusive means that meets the need. Transparency: employees know what is monitored and why.
 Limits on use: data collected for security is not used for performance ranking. Consultation with
-employee representatives. Time limits for retention. Article 5 of the EU AI Act prohibits AI systems
-that infer emotions in the workplace, except for medical or safety reasons. Directive (EU) 2024/2831
+employee representatives. Time limits for retention. Article 5 of the [EU AI Act]{source=eu-regulation-2024-1689} prohibits AI systems
+that infer emotions in the workplace, except for medical or safety reasons. [Directive (EU) 2024/2831]{source=eu-directive-2024-2831}
 on platform work restricts automated monitoring of platform workers.
 
 **Why it is needed.** Monitoring tools are cheap and often bundled with software the enterprise
@@ -439,7 +439,7 @@ such as Wi-Fi, Bluetooth, GPS or cell towers.
 Bluetooth beacons or cameras. Location derived from payments, check-ins and deliveries. Patterns
 that reveal home, work, religion or health from repeated visits. Device identifiers that allow
 tracking over time. Reading signals from a phone, such as Wi-Fi probe requests with device
-identifiers, raises questions under the ePrivacy rules as well as the GDPR. Location history over
+identifiers, raises questions under the ePrivacy rules as well as the [GDPR]{source=eu-regulation-2016-679}. Location history over
 time is among the most identifying data types: a few points are often enough to single out a person.
 
 **Why it is needed.** Location data is easy to collect and hard to anonymize. A data set of
@@ -691,10 +691,10 @@ must back them.
 
 ## 14.8 Further Reading
 
+<!-- library:further-reading ch14 -->
 - Central Digital and Data Office. *Data Ethics Framework*. UK Government, updated 2020.
 - Open Data Institute. *Data Ethics Canvas*. ODI, 2021.
-- European Data Protection Board. *Guidelines 05/2020 on consent under Regulation 2016/679*, version
-  1.1. 2020.
+- European Data Protection Board. *Guidelines 05/2020 on Consent under Regulation 2016/679*. 2020.
 - European Data Protection Board. *Guidelines 03/2022 on deceptive design patterns in social media
   platform interfaces*, version 2.0. 2023.
 - Article 29 Data Protection Working Party. *Opinion 2/2017 on data processing at work* (WP 249).
@@ -705,3 +705,5 @@ must back them.
   Part 2: Data quality measures*. ISO, 2024.
 - European Parliament and Council. *Directive (EU) 2024/2831 on improving working conditions in
   platform work*. Official Journal of the EU, 2024.
+
+<!-- /library -->

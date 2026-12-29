@@ -125,7 +125,7 @@ privacy and records management form a single coherent structure.
 
 **What it includes.** One data policy that names all data-related standards. Shared definitions and
 classification. Standards owned by different functions but published together. Cross-references
-instead of copies. A common review cycle. Information security policies follow ISO/IEC 27001:2022
+instead of copies. A common review cycle. Information security policies follow [ISO/IEC 27001:2022]{source=iso-iec-27001}
 and its Annex A controls. Privacy rules follow the applicable law. The data policy links to both.
 
 **Why it is needed.** When security, privacy and records each publish their own classification,
@@ -304,10 +304,10 @@ frameworks instead of writing every requirement from scratch.
 
 **Purpose.** It saves effort and makes the enterprise's rules recognizable to auditors and partners.
 
-**What it includes.** ISO/IEC 27001:2022 and ISO/IEC 27002:2022 for security controls. ISO/IEC 27701
-for privacy management. ISO/IEC 25012 for data quality. ISO 8000 for data quality and master data
+**What it includes.** [ISO/IEC 27001:2022]{source=iso-iec-27001} and [ISO/IEC 27002:2022]{source=iso-iec-27002} for security controls. ISO/IEC 27701
+for privacy management. [ISO/IEC 25012]{source=iso-iec-25012} for data quality. ISO 8000 for data quality and master data
 exchange. ISO 15489-1:2016 for records management. The NIST Privacy Framework for privacy risk.
-Sector standards such as PCI DSS 4.0.1 for card data. The enterprise standard cites the clause it
+Sector standards such as [PCI DSS 4.0.1]{source=pci-dss-4-0-1} for card data. The enterprise standard cites the clause it
 adopts and states any tailoring.
 
 **Why it is needed.** Writing requirements that duplicate an external standard wastes effort and
@@ -362,17 +362,17 @@ people doubt the others.
 
 | Standard | Main owner | Key external references | Typical controls |
 | :--- | :--- | :--- | :--- |
-| Classification and handling | Data office with security | ISO/IEC 27001 Annex A 5.12–5.13 | Labels, scans, handling checks |
-| Quality | Data office | ISO/IEC 25012, ISO 8000 | Quality rules and scores |
-| Retention and deletion | Records management, legal | ISO 15489-1 | Retention tags, deletion logs |
+| Classification and handling | Data office with security | [ISO/IEC 27001]{source=iso-iec-27001} Annex A 5.12–5.13 | Labels, scans, handling checks |
+| Quality | Data office | [ISO/IEC 25012]{source=iso-iec-25012}, ISO 8000 | Quality rules and scores |
+| Retention and deletion | Records management, legal | [ISO 15489-1]{source=iso-15489-1} | Retention tags, deletion logs |
 | Protection and encryption | Security | ISO/IEC 27002, NIST guidance | Key management, encryption checks |
-| Privacy aspects | Privacy officer | GDPR, ISO/IEC 27701 | Records of processing, assessments |
+| Privacy aspects | Privacy officer | [GDPR]{source=eu-regulation-2016-679}, ISO/IEC 27701 | Records of processing, assessments |
 
 : Core data standards, owners and external references
 
 **Example.** The retailer's eight standards cited 14 external documents. The classification standard
 adopted the information labelling controls of ISO/IEC 27001 Annex A. It added four classes of its
-own, defined in Chapter 6. The card data rules referred to PCI DSS 4.0.1 instead of restating its
+own, defined in Chapter 6. The card data rules referred to [PCI DSS 4.0.1]{source=pci-dss-4-0-1} instead of restating its
 requirements.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -426,7 +426,7 @@ point applies the decision.
 **What it includes.** Decision points: a central policy engine or the platform's governance service.
 Enforcement points: query engines, data access gateways, pipeline runners, catalogs, storage
 services. Attributes that rules use: user roles, data classification, purpose, location. The terms
-come from attribute-based access control, described in NIST SP 800-162.
+come from attribute-based access control, described in [NIST SP 800-162]{source=nist-sp-800-162}.
 
 **Why it is needed.** When each system implements its own rules, they drift apart. A shared decision
 point keeps them consistent.
@@ -497,11 +497,11 @@ Warnings with a date build compliance.
 
 | Product | Type | Typical use | Licence |
 | :--- | :--- | :--- | :--- |
-| Apache Ranger | Access policy framework | Policies for Hadoop and open data platforms | Open source |
-| Immuta | Data security platform | Attribute-based policies across cloud data platforms | Commercial |
-| Microsoft Purview | Data governance and protection suite | Classification, access and compliance policies | Commercial |
-| Open Policy Agent | General-purpose policy engine | Policy decisions for platforms, pipelines and services | Open source |
-| Unity Catalog | Catalog with governance | Access, lineage and tagging for lakehouse data | Open source and commercial |
+| [Apache Ranger]{product=apache-ranger} | Access policy framework | Policies for Hadoop and open data platforms | Open source |
+| [Immuta]{product=immuta} | Data security platform | Attribute-based policies across cloud data platforms | Commercial |
+| [Microsoft Purview]{product=microsoft-purview} | Data governance and protection suite | Classification, access and compliance policies | Commercial |
+| [Open Policy Agent]{product=open-policy-agent} | General-purpose policy engine | Policy decisions for platforms, pipelines and services | Open source |
+| [Unity Catalog]{product=unity-catalog} | Catalog with governance | Access, lineage and tagging for lakehouse data | Open source and commercial |
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -725,17 +725,23 @@ transition periods matter as much as the requirements themselves.
 
 ## 4.8 Further Reading
 
-- ISO/IEC 27001:2022. *Information security, cybersecurity and privacy protection — Information
-  security management systems — Requirements*. ISO, 2022.
-- ISO/IEC 27002:2022. *Information security, cybersecurity and privacy protection — Information
-  security controls*. ISO, 2022.
-- NIST SP 800-162. *Guide to Attribute Based Access Control (ABAC) Definition and Considerations*.
-  National Institute of Standards and Technology, 2014, updated 2019.
-- Open Policy Agent. *Open Policy Agent Documentation*. Cloud Native Computing Foundation.
-- Ray, J. *Policy as Code: Improving Cloud Native Security*. O'Reilly Media, 2024.
+<!-- library:further-reading ch04 -->
+- ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information
+  Security Management Systems — Requirements*.
+- ISO/IEC 27002:2022. *Information Security, Cybersecurity and Privacy Protection — Information
+  Security Controls*.
+- Hu, V. C., Ferraiolo, D., Kuhn, R., Schnitzer, A., Sandlin, K., Miller, R. and Scarfone, K. *Guide
+  to Attribute Based Access Control (ABAC) Definition and Considerations*. NIST Special Publication
+  800-162, 2014.
+- Open Policy Agent project. *Open Policy Agent documentation*, as a labelled example. Current
+  version.
+- Ray, J. *Policy as Code: Improving Cloud Native Security*. O'Reilly, 2024.
 - ISO 15489-1:2016. *Information and documentation — Records management — Part 1: Concepts and
   principles*. ISO, 2016.
-- Apache Software Foundation. *Apache Ranger Documentation*.
-- Immuta. *Immuta Documentation*.
 - Microsoft. *Microsoft Purview Documentation*. Microsoft Learn.
 - Unity Catalog. *Unity Catalog Documentation*. LF AI & Data Foundation.
+
+<!-- /library -->
+
+- Apache Software Foundation. *[Apache Ranger]{product=apache-ranger} Documentation*.
+- [Immuta]{product=immuta}. *Immuta Documentation*.

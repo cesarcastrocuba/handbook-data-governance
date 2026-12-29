@@ -167,7 +167,7 @@ that a stated purpose needs.
 **What it includes.** A review of each field in forms, interfaces and event schemas against the
 stated aim. Optional fields that are truly optional. Coarser values where precise ones are not
 needed, such as year of birth instead of date of birth. No collection of special category data
-without a specific need and basis. Reviews when forms or schemas change. Article 5(1)(c) of the GDPR
+without a specific need and basis. Reviews when forms or schemas change. Article 5(1)(c) of the [GDPR]{source=eu-regulation-2016-679}
 sets the principle for personal data. The same logic applies to confidential business data.
 
 **Why it is needed.** Every field collected must be protected, documented, backed up, answered for
@@ -247,7 +247,7 @@ retention, legal or historical needs.
 **What it includes.** Selection rules: which data, after which event. A target store, usually
 cheaper, slower and immutable. Context kept with the data: definitions, formats and the application
 logic needed to read it. Access rules, narrower than in the active system. Retention and disposal
-rules that continue in the archive. Retrieval procedures and expected retrieval times. ISO 14721,
+rules that continue in the archive. Retrieval procedures and expected retrieval times. [ISO 14721]{source=iso-14721},
 the Open Archival Information System reference model, describes long-term preservation of digital
 information.
 
@@ -323,8 +323,8 @@ and communications:
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Application archiving platforms | Archive360, OpenText InfoArchive | Structured data of retired systems, with search and retention |
-| Archiving of communications | Mimecast, Proofpoint Archive, Smarsh | E-mail, chat and messaging kept for retention and discovery |
+| Application archiving platforms | [Archive360]{product=archive360}, [OpenText InfoArchive]{product=opentext-infoarchive} | Structured data of retired systems, with search and retention |
+| Archiving of communications | [Mimecast]{product=mimecast}, [Proofpoint Archive]{product=proofpoint-archive}, [Smarsh]{product=smarsh} | E-mail, chat and messaging kept for retention and discovery |
 | Archive tiers of cloud object storage | Amazon S3 Glacier Deep Archive, Azure Blob Storage archive tier, Google Cloud Storage Archive class | Low-cost storage with slow retrieval |
 
 Examples, not recommendations; check the provider's current documentation.
@@ -449,7 +449,7 @@ decommissioned devices.
 erase, which destroys the keys of self-encrypting drives. Verification and certificates of
 sanitization. Chain of custody for media handled by third parties. Rules for cloud storage, where
 the provider sanitizes media and the customer relies on contracts and certifications. NIST published
-SP 800-88 Revision 2, *Guidelines for Media Sanitization*, in 2025. IEEE 2883-2022 specifies
+[SP 800-88]{source=nist-sp-800-88r2} Revision 2, *Guidelines for Media Sanitization*, in 2025. IEEE 2883-2022 specifies
 sanitization methods for modern storage technologies.
 
 **Why it is needed.** Disks sold second-hand regularly turn out to hold readable data from their
@@ -469,9 +469,9 @@ breach.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Commercial erasure software | Blancco Drive Eraser, WhiteCanyon WipeDrive | Certificates and reports for audits; many device types |
+| Commercial erasure software | [Blancco Drive Eraser]{product=blancco-drive-eraser}, [WhiteCanyon WipeDrive]{product=whitecanyon-wipedrive} | Certificates and reports for audits; many device types |
 | Erasure by device makers | Secure erase and sanitize commands of drive vendors | Built into drives; varies by model |
-| Open source | nwipe | Free overwrite tool for disks, without certified reporting |
+| Open source | [nwipe]{product=nwipe} | Free overwrite tool for disks, without certified reporting |
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -575,9 +575,9 @@ A clear rule protects both sides.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Lifecycle features of collaboration suites | Google Vault, Microsoft Purview Data Lifecycle Management | Retention labels and policies inside the suite |
-| File analysis and data access governance | Netwrix, Varonis | Ownership, permissions and stale data across file shares |
-| Records management for documents | Gimmal, OpenText Content Management | Retention schedules applied to document repositories |
+| Lifecycle features of collaboration suites | [Google Vault]{product=google-vault}, [Microsoft Purview Data Lifecycle Management]{product=microsoft-purview} | Retention labels and policies inside the suite |
+| File analysis and data access governance | [Netwrix]{product=netwrix}, [Varonis]{product=varonis} | Ownership, permissions and stale data across file shares |
+| Records management for documents | [Gimmal]{product=gimmal}, [OpenText Content Management]{product=opentext-content-management} | Retention schedules applied to document repositories |
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -697,16 +697,20 @@ Deletion is trusted when it is consistent, reported and reversible for a short t
 
 ## 15.8 Further Reading
 
+<!-- library:further-reading ch15 -->
 - ISO 15489-1:2016. *Information and documentation — Records management — Part 1: Concepts and
   principles*. ISO, 2016.
 - ISO 14721:2025. *Space data and information transfer systems — Open archival information system
   (OAIS) — Reference model*. ISO, 2025.
 - ISO/IEC 8183:2023. *Information technology — Artificial intelligence — Data life cycle framework*.
   ISO, 2023.
-- NIST. *Guidelines for Media Sanitization*. SP 800-88 Rev. 2, 2025.
+- National Institute of Standards and Technology. *Guidelines for Media Sanitization*. NIST Special
+  Publication 800-88 Revision 2, 2025.
 - IEEE. *IEEE Standard for Sanitizing Storage*. IEEE 2883-2022, 2022.
 - The Sedona Conference. "Commentary on Defensible Disposition". *The Sedona Conference Journal* 20,
   2019.
 - ARMA International. *Generally Accepted Recordkeeping Principles*. ARMA.
 - ISO 19005-4:2020. *Document management — Electronic document file format for long-term
   preservation — Part 4: Use of ISO 32000-2 (PDF/A-4)*. ISO, 2020.
+
+<!-- /library -->
