@@ -278,8 +278,9 @@ controls.
 the card brands, version 4.0.1 since 2024. Its future-dated requirements became mandatory on 31
 March 2025. Strong customer authentication and data access rules under the second Payment Services
 Directive, Directive (EU) 2015/2366. Its successors, a third directive and a Payment Services
-Regulation, were agreed politically in November 2025. In late 2026, their formal adoption was still
-pending. Tokenization reduces scope: the retailer's card data is tokenized at the payment provider,
+Regulation, were agreed politically in November 2025 and adopted when the European Parliament
+approved them on 15 December 2026. At the end of 2026 they awaited publication in the Official
+Journal; the regulation applies 21 months after it enters into force. Tokenization reduces scope: the retailer's card data is tokenized at the payment provider,
 and no card numbers enter its data platform. The *Security Architecture Handbook* ({SEC:14.4})
 describes tokenization and scope reduction.
 

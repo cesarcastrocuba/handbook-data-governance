@@ -615,8 +615,9 @@ act on data.
 
 **What it includes.** How models learn from data and why data quality shapes results. What happens
 to data entered into assistants. Which documents an assistant may search. How to recognize errors
-and report them. Article 4 of the European Union's [AI Act]{source=eu-regulation-2024-1689} requires providers and deployers to ensure
-sufficient AI literacy among their staff. The obligation applies since February 2025. Chapter 19
+and report them. Article 4 of the European Union's [AI Act]{source=eu-regulation-2024-1689} has applied since February 2025. As amended
+by Regulation (EU) 2026/1744, it requires providers and deployers to take measures that support AI
+literacy among their staff, rather than to ensure a sufficient level. Chapter 19
 covers the data rules for AI.
 
 **Why it is needed.** Staff paste customer data into public assistants and trust answers built from

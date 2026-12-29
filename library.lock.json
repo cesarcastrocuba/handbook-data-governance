@@ -1,5 +1,5 @@
 {
-  "commit": "db904a55adc9f02c8f8a529914dd7d87e61b0426",
+  "commit": "26c95a38bd293d4a9bf82d0dfb41d594ea784447",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "actian-nosql": {
@@ -2356,6 +2356,12 @@
         "data"
       ],
       "definition": "An access review, or recertification, is the periodic confirmation by an accountable person that each access right to a data set is still needed.",
+      "example": {
+        "source": "book:DG:12.4.5",
+        "text": "At the retailer, most of the excess access found by the first reviews had been inherited through broad reporting groups."
+      },
+      "note": "Each right is confirmed by the data owner or revoked; inherited group access is where reviews find most excess.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:12.4.3",
       "term": "Access Reviews"
     },
@@ -2377,6 +2383,12 @@
         "data"
       ],
       "definition": "Accuracy is the degree to which data correctly represents the real-world object or event it describes.",
+      "example": {
+        "source": "book:DG:7.1.6",
+        "text": "For product master data the retailer measured accuracy of dimensions and weights, beside completeness, validity and timeliness."
+      },
+      "note": "Usually measured against a sample checked in the real world, since no rule inside the data can prove it.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:7.1.2",
       "term": "Accuracy"
     },
@@ -2385,6 +2397,12 @@
         "data"
       ],
       "definition": "Adoption indicators measure how much people actually use governance services, such as the catalog, the glossary and the request processes.",
+      "example": {
+        "source": "book:DG:22.1.5",
+        "text": "The data office cut its 34 monthly indicators to four coverage, three decision, three adoption and four outcome indicators."
+      },
+      "note": "One of four indicator families beside coverage, decision and outcome indicators.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:22.1.5",
       "term": "Adoption Indicators"
     },
@@ -2393,6 +2411,12 @@
         "data"
       ],
       "definition": "Adoption measures track how many people use the catalog and for what.",
+      "example": {
+        "source": "book:DG:5.5.5",
+        "text": "Catalog users rose to 900 a month once access requests moved into the catalog, publication required entries and board reports linked to glossary terms."
+      },
+      "note": "Counts use and the purposes behind it, which tells a catalog team what to improve.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:5.5.4",
       "term": "Adoption Measures"
     },
@@ -2429,6 +2453,12 @@
         "data"
       ],
       "definition": "Application retirement switches off a system after moving its required data to an archive or a successor, and ends its contracts and infrastructure.",
+      "example": {
+        "source": "book:DG:23.4.5",
+        "text": "The retailer retired the acquired chain's old order system after migration and archived seven years of orders in an open format, searchable by order and customer number."
+      },
+      "note": "The data decision comes first; contracts and infrastructure end only after the data has a home.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:23.4.2",
       "term": "Application Retirement"
     },
@@ -2437,6 +2467,8 @@
         "data"
       ],
       "definition": "An application retirement archive keeps the data of a decommissioned system, in readable form, for as long as retention requires.",
+      "note": "Kept in open formats with definitions, so the data stays readable without the retired application.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:15.3.4",
       "term": "Application Retirement Archives"
     },
@@ -2445,6 +2477,8 @@
         "data"
       ],
       "definition": "An archive keeps data for retention and retrieval. A backup keeps copies for recovery after loss.",
+      "note": "Backups expire within weeks or months; an archive follows the retention schedule. Backups are not used as archives.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:15.3.2",
       "term": "Archive versus Backup"
     },
@@ -2453,6 +2487,12 @@
         "data"
       ],
       "definition": "Archiving moves data out of active use into a separate store, where it is kept for retention, legal or historical needs.",
+      "example": {
+        "source": "book:DG:15.3.4",
+        "text": "When the Hadoop cluster was retired, about 70 terabytes went to an archive in open formats, with definitions."
+      },
+      "note": "Archived data leaves active systems but stays under the retention schedule and is still disposed of at the end.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:15.3.1",
       "term": "Archiving"
     },
@@ -2461,6 +2501,12 @@
         "data"
       ],
       "definition": "Assessment frameworks are published models that define the capabilities and levels against which data management maturity is scored.",
+      "example": {
+        "source": "book:DG:22.5.5",
+        "text": "The data office repeated the assessment after two years with the same model and two of the same assessors."
+      },
+      "note": "Repeating the same model with the same assessors makes progress comparable over time.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:22.5.2",
       "term": "Assessment Frameworks"
     },
@@ -2469,6 +2515,8 @@
         "data"
       ],
       "definition": "Assurance over processors is the set of checks that give the enterprise confidence that third parties process its data as agreed.",
+      "note": "Built from provider reports, certificates, questionnaires and audit rights, proportionate to the risk.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:21.3.4",
       "term": "Assurance over Processors"
     },
@@ -2477,6 +2525,12 @@
         "data"
       ],
       "definition": "Automated discovery is the use of tools to find data stores and their contents by connecting to systems and scanning them.",
+      "example": {
+        "source": "book:DG:5.1.6",
+        "text": "Scans, the application inventory, the records of processing and interviews produced 1,240 data assets, and personal data in 23 assets that the privacy records did not list."
+      },
+      "note": "Finds stores and contents that no register lists, but still needs people to confirm owners and meaning.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:5.1.3",
       "term": "Automated Discovery"
     },
@@ -2485,6 +2539,12 @@
         "data"
       ],
       "definition": "Automating requests uses workflows and system integrations to fulfil data subject requests with little manual work.",
+      "example": {
+        "source": "book:DG:10.4.6",
+        "text": "Before automation the retailer handled about 4,000 access requests a year with a median of 19 days, and 7 percent missed the deadline."
+      },
+      "note": "Connects the request workflow to the systems that hold personal data, using the data maps of the catalog.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:10.4.5",
       "term": "Automating Requests"
     },
@@ -2493,6 +2553,8 @@
         "data"
       ],
       "definition": "Avoided loss is the value of harm that governance prevents or reduces, such as fines, breach costs, outage losses or wasted spend.",
+      "note": "Reported as a range and kept apart from measured value.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:22.3.4",
       "term": "Avoided Loss"
     },
@@ -2501,6 +2563,12 @@
         "data"
       ],
       "definition": "A backup policy states which data is backed up, how often, in how many copies, where, for how long and how verified.",
+      "example": {
+        "source": "book:DG:17.2.4",
+        "text": "The backup review found 14 software-as-a-service applications with no backup beyond the provider's recycle bin; the owners of six chose third-party backup."
+      },
+      "note": "Set per recovery tier; the 3-2-1-1-0 rule is the usual baseline.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:17.2.1",
       "term": "Backup Policy"
     },
@@ -2509,6 +2577,8 @@
         "data"
       ],
       "definition": "Backup retention is the period for which backup copies are kept before they expire.",
+      "note": "Kept short, such as 35 days, with longer periodic copies only where late detection of corruption justifies them.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:17.2.4",
       "term": "Backup Retention"
     },
@@ -2525,6 +2595,12 @@
         "data"
       ],
       "definition": "Benefit tracking records the expected and achieved benefits of data initiatives in a register, with an owner, a baseline and a method.",
+      "example": {
+        "source": "book:DG:22.3.5",
+        "text": "The retailer's value register held 19 rows after the first year, drawn from use cases, cost savings and other sources."
+      },
+      "note": "Accepted by finance only with a baseline and a method; double counting is the usual error.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:22.3.2",
       "term": "Benefit Tracking"
     },
@@ -2533,6 +2609,12 @@
         "data"
       ],
       "definition": "A big bucket schedule groups many detailed record types into a small number of broad classes with the same period and trigger.",
+      "example": {
+        "source": "book:DG:16.2.5",
+        "text": "The retailer consolidated about 180 record series into 64 retention classes, merging classes until each data set could be mapped within minutes."
+      },
+      "note": "Fewer classes make mapping fast; the number grows with countries whose periods differ.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:16.2.2",
       "term": "Big Bucket Classes"
     },
@@ -2541,6 +2623,8 @@
         "data"
       ],
       "definition": "Biometric data is personal data from physical or behavioural characteristics, such as faces, fingerprints or voices.",
+      "note": "Special category data under the GDPR when processed to identify a person uniquely.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:10.5.5",
       "term": "Biometric Data"
     },
@@ -2549,6 +2633,8 @@
         "data"
       ],
       "definition": "A breach exercise is a rehearsal of response to a simulated data breach, testing roles, decisions, clocks and communications.",
+      "note": "Test the notification clocks and decisions as well as the technical response.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:21.4.5",
       "term": "Breach Exercises"
     },
@@ -2557,6 +2643,12 @@
         "data"
       ],
       "definition": "Breach readiness is the set of preparations that let the enterprise respond to a data breach quickly, correctly and with evidence.",
+      "example": {
+        "source": "book:DG:21.4.5",
+        "text": "The retailer's breach log recorded 41 breaches in a year."
+      },
+      "note": "Includes a breach log, roles, legal clock sheets and rehearsed decisions.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:21.4.2",
       "term": "Breach Readiness"
     },
@@ -2565,6 +2657,12 @@
         "data"
       ],
       "definition": "A business glossary is a controlled list of business terms with approved definitions, owners and relationships.",
+      "example": {
+        "source": "book:DG:5.2.5",
+        "text": "The retailer's first glossary held 40 disputed terms; after a year it held 310 approved terms, with 85 critical data elements linked to lakehouse columns."
+      },
+      "note": "Starts with disputed terms and grows; terms are linked to the columns that hold them.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:5.2.1",
       "term": "Business Glossary"
     },
@@ -2573,6 +2671,15 @@
         "data"
       ],
       "definition": "Business lineage is lineage expressed in business terms: from source processes through business rules to reports and measures.",
+      "example": {
+        "source": "book:DG:9.1.6",
+        "text": "Automated lineage from the lakehouse covered about 70 percent of the flows into board reports; stewards curated the rest."
+      },
+      "not_confused_with": [
+        "technical-lineage"
+      ],
+      "note": "Often curated by stewards where flows pass through spreadsheets or manual steps.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:9.1.3",
       "term": "Business Lineage"
     },
@@ -2581,6 +2688,12 @@
         "data"
       ],
       "definition": "Business metadata describes data in business terms: meaning, owner, classification, purpose, quality expectations and rules.",
+      "example": {
+        "source": "book:DG:5.3.5",
+        "text": "After six months, 70 percent of critical tables had a description, but only 20 percent of the rest."
+      },
+      "note": "The part of metadata that tools cannot harvest; it depends on owners and stewards writing it.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:5.3.1",
       "term": "Business Metadata"
     },
@@ -2589,6 +2702,12 @@
         "data"
       ],
       "definition": "Catalog capabilities are the functions a catalog offers, which differ widely between products.",
+      "example": {
+        "source": "book:DG:5.4.6",
+        "text": "A six-week proof of concept with 30 users chose the catalog whose search found the right table for 24 of 30 test questions."
+      },
+      "note": "Compared in a proof of concept with real users and questions, not by feature lists.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:5.4.2",
       "term": "Catalog Capabilities"
     },
@@ -2597,6 +2716,12 @@
         "data"
       ],
       "definition": "In a central model, one data office sets the rules, makes most decisions and performs much of the governance work.",
+      "example": {
+        "source": "book:DG:3.3.6",
+        "text": "The retailer started central for six months, because domains had no stewards, and then moved to a federated model with four domain councils."
+      },
+      "note": "A common starting point while domains have no stewards; it does not scale as the only model.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:3.3.1",
       "term": "Central Model"
     },
@@ -2625,6 +2750,12 @@
         "data"
       ],
       "definition": "Change notification informs owners and consumers of affected assets before a change goes live.",
+      "example": {
+        "source": "book:DG:9.4.6",
+        "text": "Before the Hadoop cluster was retired, lineage showed that 23 tables still fed reports outside the lakehouse; they were migrated first."
+      },
+      "note": "Relies on lineage to find the affected assets and their owners.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:9.4.3",
       "term": "Change Notification"
     },
@@ -2633,6 +2764,8 @@
         "data"
       ],
       "definition": "Children's data is personal data about people below the age set by law for special protection.",
+      "note": "Raises the bar for consent, profiling and design, as in age-appropriate design codes.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:10.5.3",
       "term": "Children's Data"
     },
@@ -2641,6 +2774,12 @@
         "data"
       ],
       "definition": "Classification criteria are the rules that decide which class a data set or document belongs to.",
+      "example": {
+        "source": "book:DG:6.1.5",
+        "text": "The new standard replaced schemes of three, two and zero levels with four levels and three tags: personal data category, regulatory scope and residency."
+      },
+      "note": "Written so that two people reach the same class for the same data.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:6.1.3",
       "term": "Classification Criteria"
     },
@@ -2649,6 +2788,12 @@
         "data"
       ],
       "definition": "A collection gate is a checkpoint in design or change processes where a new data collection is reviewed for purpose, necessity, retention and ownership.",
+      "example": {
+        "source": "book:DG:15.2.4",
+        "text": "The retailer reviewed the checkout form of its web shop with the collection gate questions."
+      },
+      "note": "Stops unnecessary data at the point of collection, where minimization is cheapest.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:15.2.3",
       "term": "Collection Gates"
     },
@@ -2657,6 +2802,12 @@
         "data"
       ],
       "definition": "Communicating policies means making rules known, understood and easy to find for the people who must follow them.",
+      "example": {
+        "source": "book:DG:4.1.6",
+        "text": "The retailer found 46 pages of data-related policies in five documents from four functions."
+      },
+      "note": "Short policies, one place to find them and training by role matter more than distribution lists.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:4.1.5",
       "term": "Communicating Policies"
     },
@@ -2665,6 +2816,8 @@
         "data"
       ],
       "definition": "Communications retention governs how long e-mail, chat and meeting recordings are kept and when they are deleted.",
+      "note": "E-mail, chat and recordings follow the retention schedule like other records, subject to legal hold.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:15.5.4",
       "term": "Communications Retention"
     },
@@ -2673,6 +2826,12 @@
         "data"
       ],
       "definition": "Compensating measures are alternative controls that reduce the risk of an exception.",
+      "example": {
+        "source": "book:DG:4.5.5",
+        "text": "In its first year the retailer approved 63 exceptions, 21 of them on the encryption standard for legacy store systems."
+      },
+      "note": "Recorded with the exception, its owner and its end date.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:4.5.3",
       "term": "Compensating Measures"
     },
@@ -2681,6 +2840,12 @@
         "data"
       ],
       "definition": "Completeness is the degree to which required data is present.",
+      "example": {
+        "source": "book:DG:7.6",
+        "text": "Completeness of the 22 mandatory product attributes was 74 percent at the first measurement."
+      },
+      "note": "Measured against the attributes that are mandatory for a use, not against every field.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:7.1.3",
       "term": "Completeness"
     },
@@ -2689,6 +2854,12 @@
         "data"
       ],
       "definition": "Computational governance implements governance rules as code in the data platform, so that compliance is checked and often enforced automatically.",
+      "example": {
+        "source": "book:DG:3.3.6",
+        "text": "In year two no table could be published to the lakehouse without an owner, a class and a retention tag."
+      },
+      "note": "Typical rules are publication checks in the data platform, such as owner, class and retention tag.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:3.3.3",
       "term": "Computational Governance"
     },
@@ -2697,6 +2868,8 @@
         "data"
       ],
       "definition": "Confidential business data is non-personal information whose disclosure would harm the enterprise or its partners.",
+      "note": "Classified by harm like personal data, and protected under trade secret law where kept secret.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:6.2.4",
       "term": "Confidential Business Data"
     },
@@ -2705,6 +2878,12 @@
         "data"
       ],
       "definition": "Consent is a freely given, specific, informed and unambiguous indication of a person's agreement to the processing of their data.",
+      "example": {
+        "source": "book:DG:14.3.4",
+        "text": "After the cookie banner offered equal buttons, consent to analytics cookies fell from 81 % to 58 %."
+      },
+      "note": "One of six lawful bases under the GDPR; it must be as easy to withdraw as to give.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:14.3.1",
       "term": "Consent"
     },
@@ -2713,6 +2892,8 @@
         "data"
       ],
       "definition": "Consulting stakeholders means seeking the views of the people affected and their representatives during an assessment.",
+      "note": "Part of an impact assessment where the views of the people affected change the design.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:10.3.5",
       "term": "Consulting Stakeholders"
     },
@@ -2721,6 +2902,12 @@
         "data"
       ],
       "definition": "A content classifier is a rule or model that detects a type of sensitive information in data.",
+      "example": {
+        "source": "book:DG:6.3.5",
+        "text": "On 5,000 hand-reviewed files, the card number pattern reached 99 percent precision and the name-and-address classifier 81 percent precision and 88 percent recall."
+      },
+      "note": "Measured for precision and recall on a hand-reviewed sample before results are applied automatically.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:6.3.1",
       "term": "Content Classifiers"
     },
@@ -2748,6 +2935,8 @@
         "data"
       ],
       "definition": "Continuous measurement checks data quality automatically each time data is loaded or changed.",
+      "note": "Scores per element, not only per data set, so owners see which rule fails.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:7.3.1",
       "term": "Continuous Measurement"
     },
@@ -2777,6 +2966,12 @@
         "data"
       ],
       "definition": "Control testing is the evaluation of whether a control is designed correctly and operates effectively over a period.",
+      "example": {
+        "source": "book:DG:21.2.4",
+        "text": "Internal audit tested the design of the 52 controls from the register of obligations and the operation of twelve."
+      },
+      "note": "Tests both design and operation; internal audit samples the evidence.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:21.2.1",
       "term": "Control Testing"
     },
@@ -2785,6 +2980,12 @@
         "data"
       ],
       "definition": "Coverage indicators show what share of the data estate falls under governance rules, such as ownership, classification and retention.",
+      "example": {
+        "source": "book:DG:22.6",
+        "text": "Classification coverage fell from 100 to 70 percent once only classes confirmed by an owner were counted."
+      },
+      "note": "Count only what an owner has confirmed; defaults set by tools inflate coverage.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:22.1.3",
       "term": "Coverage Indicators"
     },
@@ -2793,6 +2994,8 @@
         "data"
       ],
       "definition": "Criminal offence data is personal data about criminal convictions, offences or related security measures.",
+      "note": "Processed under the stricter conditions of GDPR Article 10.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:10.5.6",
       "term": "Criminal Offence Data"
     },
@@ -2832,6 +3035,8 @@
         "data"
       ],
       "definition": "Cryptographic agility is the ability to replace algorithms, key lengths and protocols without redesigning the systems that use them.",
+      "note": "Prepares for post-quantum migration by keeping algorithms in configuration and keys in central services.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:12.2.5",
       "term": "Cryptographic Agility"
     },
@@ -2840,6 +3045,12 @@
         "data"
       ],
       "definition": "Customer master data describes the people and organizations that buy from the enterprise.",
+      "example": {
+        "source": "book:DG:8.1.6",
+        "text": "The retailer's customer accounts lived in seven systems of record, from CRM and the web shop to the acquired chain's shop."
+      },
+      "note": "Matched across systems into one identifier per customer.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:8.1.3",
       "term": "Customer Master Data"
     },
@@ -2856,6 +3067,8 @@
         "data"
       ],
       "definition": "Dark data is data that an enterprise stores but does not use, does not know about or cannot interpret.",
+      "note": "Found by scans and usage data; it carries risk and cost without value.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:18.5.2",
       "term": "Dark Data"
     },
@@ -2864,6 +3077,12 @@
         "data"
       ],
       "definition": "Dark patterns, or deceptive design patterns, are interface designs that push people into choices they would not otherwise make about their data or purchases.",
+      "example": {
+        "source": "book:DG:14.3.4",
+        "text": "The web shop cookie banner showed a bright \"Accept all\" and a grey link to \"Settings\", and refusing took four clicks."
+      },
+      "note": "Unequal buttons and extra clicks to refuse are typical; consent obtained this way is not freely given.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:14.3.3",
       "term": "Dark Patterns"
     },
@@ -2872,6 +3091,12 @@
         "data"
       ],
       "definition": "Data access monitoring records and analyses who reads, changes or exports sensitive data, and alerts when behaviour departs from policy or habit.",
+      "example": {
+        "source": "book:DG:12.5.4",
+        "text": "The first scan found 17 copies of customer data outside the catalog: nine test databases, five exports in object storage and three spreadsheets."
+      },
+      "note": "Starts with few alert rules for Restricted data and grows as the operations centre shows it can handle them.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:12.5.1",
       "term": "Data Access Monitoring"
     },
@@ -2880,6 +3105,8 @@
         "data"
       ],
       "definition": "A data access policy states who may access which classes of data, for what purposes, under what conditions and with whose approval.",
+      "note": "Grants access by class and purpose; column and row security implement it in the platform.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:12.4.1",
       "term": "Data Access Policy"
     },
@@ -2888,6 +3115,12 @@
         "data"
       ],
       "definition": "The Data Act's duties are the obligations it places on manufacturers, data holders and providers of data processing services.",
+      "example": {
+        "source": "book:DG:20.2.4",
+        "text": "The retailer listed the Data Act articles that touched it and examined its marketplace for unfair terms imposed on smaller sellers' data."
+      },
+      "note": "Apply in stages from 12 September 2025, with design duties from 12 September 2026 and the end of switching charges from 12 January 2027.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:20.2.1",
       "term": "Data Act Duties"
     },
@@ -2896,6 +3129,12 @@
         "data"
       ],
       "definition": "Data ambition is the level of capability the enterprise wants to reach with data, relative to its competitors and its obligations.",
+      "example": {
+        "source": "book:DG:2.1.6",
+        "text": "The retailer's executives chose seven strategic data questions in one workshop, and the strategy fitted on two pages."
+      },
+      "note": "Expressed as a few strategic data questions the enterprise wants to answer.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:2.1.4",
       "term": "Data Ambition"
     },
@@ -2904,6 +3143,12 @@
         "data"
       ],
       "definition": "A data asset is a body of data that the enterprise manages as a unit. Examples are a table, a file collection or a report.",
+      "example": {
+        "source": "book:DG:5.1.6",
+        "text": "The merged inventory held 1,240 data assets at level 2, including 310 database instances, 61 unknown storage accounts and 14 shared drives."
+      },
+      "note": "The unit at which ownership, class and retention are recorded in the inventory.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:5.1.1",
       "term": "Data Asset"
     },
@@ -2912,6 +3157,12 @@
         "data"
       ],
       "definition": "A data catalog is a tool that holds metadata about the enterprise's data assets and lets people search, understand and request them.",
+      "example": {
+        "source": "book:DG:5.4.6",
+        "text": "The platform catalog of the lakehouse stayed in place for enforcement, synchronized with the enterprise catalog each night."
+      },
+      "note": "An enterprise catalog for search and stewardship often sits beside the platform catalog that enforces access.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:5.4.1",
       "term": "Data Catalog"
     },
@@ -2920,6 +3171,12 @@
         "data"
       ],
       "definition": "Data classification is the assignment of data to classes according to the harm its disclosure, change or loss could cause.",
+      "example": {
+        "source": "book:DG:6.1.5",
+        "text": "Special category became a value of the personal data tag, so that health data could be restricted without a fifth level."
+      },
+      "note": "Classes say how sensitive data is; tags add personal data category, regulatory scope and residency.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:6.1.1",
       "term": "Data Classification"
     },
@@ -2928,6 +3185,8 @@
         "data"
       ],
       "definition": "A data clean room is a controlled environment where two or more parties combine data for agreed analyses without seeing each other's raw records.",
+      "note": "Output controls and approved templates keep results aggregate.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:11.5.2",
       "term": "Data Clean Rooms"
     },
@@ -2936,6 +3195,12 @@
         "data"
       ],
       "definition": "Data cleansing is the correction or removal of inaccurate, incomplete or duplicate data in bulk.",
+      "example": {
+        "source": "book:DG:7.4.5",
+        "text": "Root cause analysis of the 50 most costly issues found three causes; fixing them closed 31 of the 50."
+      },
+      "note": "Treats symptoms; fixing root causes at the source prevents the errors from returning.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:7.4.4",
       "term": "Data Cleansing"
     },
@@ -2944,6 +3209,12 @@
         "data"
       ],
       "definition": "A data custodian is the person or team that runs the systems holding a data set and implements its technical controls.",
+      "not_confused_with": [
+        "data-owner",
+        "data-steward"
+      ],
+      "note": "Operates and secures the data; the owner decides and the steward manages it day to day.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:3.2.4",
       "term": "Data Custodian"
     },
@@ -2952,6 +3223,12 @@
         "data"
       ],
       "definition": "Data debt is the accumulated cost of past shortcuts in how data was defined, captured, integrated and kept.",
+      "example": {
+        "source": "book:DG:1.2.5",
+        "text": "Among 140 candidate data sets, eleven were low in value and high in risk, mostly old copies such as test databases with real customers."
+      },
+      "note": "Paid down by deleting or anonymizing low-value, high-risk data first.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:1.2.5",
       "term": "Data Debt"
     },
@@ -2960,6 +3237,12 @@
         "data"
       ],
       "definition": "Data disposal is the final step of the lifecycle: deletion, anonymization, return or transfer of data whose retention has ended.",
+      "example": {
+        "source": "book:DG:15.4.5",
+        "text": "Lineage showed the data in eleven places, each of which needed a disposal rule."
+      },
+      "note": "Must reach every copy that lineage shows, including indexes and downstream stores.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:15.4.1",
       "term": "Data Disposal"
     },
@@ -2968,6 +3251,12 @@
         "data"
       ],
       "definition": "Data duplication is the existence of multiple copies of the same data beyond those needed for availability, recovery or performance.",
+      "example": {
+        "source": "book:DG:18.5.5",
+        "text": "The analysis found eleven copies of customer data; the owners kept three: the customer data product, its backup and the vault copy."
+      },
+      "note": "Each copy multiplies storage cost, exposure and the work of erasure.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:18.5.1",
       "term": "Data Duplication"
     },
@@ -2976,6 +3265,12 @@
         "data"
       ],
       "definition": "A data encryption policy states which data is encrypted, in which states, with which algorithms and keys, and under whose accountability.",
+      "example": {
+        "source": "book:DG:12.2.5",
+        "text": "The first encryption review found nine database instances not encrypted at rest."
+      },
+      "note": "Set by class and state, with customer-managed keys for Restricted data.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:12.2.1",
       "term": "Data Encryption Policy"
     },
@@ -2984,6 +3279,8 @@
         "data"
       ],
       "definition": "Data ethics is the evaluation of whether the collection, use and sharing of data respects the interests, rights and dignity of the people concerned.",
+      "note": "Asks whether a lawful use is also fair; a forum records the decision.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:14.1.1",
       "term": "Data Ethics"
     },
@@ -3006,6 +3303,12 @@
         "data"
       ],
       "definition": "A data governance principle is a general rule, agreed by the leadership, that guides decisions about data across the enterprise.",
+      "example": {
+        "source": "book:DG:1.4.5",
+        "text": "The most cited principle was \"one accountable owner\": four new data sets were held back until an owner signed."
+      },
+      "note": "Few and short, each used to settle real decisions.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:1.4.1",
       "term": "Data Governance Principles"
     },
@@ -3014,6 +3317,8 @@
         "data"
       ],
       "definition": "A data lake stores raw and processed data as files on distributed or object storage, read by many engines.",
+      "note": "Deleting data from files is harder than from databases; retention and erasure need jobs designed for it.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:18.2.5",
       "term": "Data Lakes and Hadoop Platforms"
     },
@@ -3054,6 +3359,12 @@
         "data"
       ],
       "definition": "Data literacy is the ability to read, work with, analyse and argue with data.",
+      "example": {
+        "source": "book:DG:3.5.6",
+        "text": "The retailer ran a two-hour literacy module for all 1,200 office staff and a two-day course for 38 stewards."
+      },
+      "note": "Taught by role, from short modules for all staff to longer courses for stewards.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:3.5.1",
       "term": "Data Literacy"
     },
@@ -3062,6 +3373,8 @@
         "data"
       ],
       "definition": "Data localization is a legal or contractual requirement that certain data stay within a specified country or region.",
+      "note": "Stricter than residency rules chosen by the enterprise; it comes from law or contract.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:13.1.2",
       "term": "Data Localization"
     },
@@ -3070,6 +3383,8 @@
         "data"
       ],
       "definition": "Data loss notification is the duty to inform regulators, customers or partners when an incident makes data unavailable, lost or corrupted.",
+      "note": "Separate from breach notification under privacy law, though one incident can trigger both.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:17.5.4",
       "term": "Data Loss Notification"
     },
@@ -3096,6 +3411,8 @@
         "data"
       ],
       "definition": "Data management is the development, execution and supervision of plans, policies, programmes and practices that deliver, control, protect and enhance the value of data.",
+      "note": "Management carries out what governance decides; the two are separate roles even when the same people hold both.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:1.3.1",
       "term": "Data Management"
     },
@@ -3104,6 +3421,8 @@
         "data"
       ],
       "definition": "Data masking replaces sensitive values with realistic but fictitious values.",
+      "note": "Used for test and training environments; masked values keep formats so that systems still work.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:11.1.4",
       "term": "Data Masking"
     },
@@ -3112,6 +3431,8 @@
         "data"
       ],
       "definition": "Data monetization is the creation of measurable economic benefit from data, directly by selling or licensing it, or indirectly by improving products and operations.",
+      "note": "Most value is indirect, through better operations; selling data raises privacy, contract and competition questions.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:2.3.1",
       "term": "Data Monetization"
     },
@@ -3120,6 +3441,8 @@
         "data"
       ],
       "definition": "A data owner is accountable for a data set or domain and for decisions about its definition, quality, access, protection and lifecycle.",
+      "note": "Usually a business executive; accountability stays with the owner when work is delegated to stewards.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:3.2.1",
       "term": "Data Owner"
     },
@@ -3128,6 +3451,15 @@
         "data"
       ],
       "definition": "A data policy is a short, approved statement of the enterprise's intent and rules for managing data, and of who is accountable.",
+      "example": {
+        "source": "book:DG:4.1.6",
+        "text": "The data office replaced 46 pages of policies in five documents with one policy of three pages and eight standards."
+      },
+      "not_confused_with": [
+        "data-standard"
+      ],
+      "note": "Short and stable; the detail goes into standards that implement it.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:4.1.1",
       "term": "Data Policy"
     },
@@ -3136,6 +3468,8 @@
         "data"
       ],
       "definition": "A data product owner is the person accountable for a data product: its consumers, its interface, its quality promises and its roadmap.",
+      "note": "Answers to consumers of the product as well as to the domain's data owner.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:3.3.4",
       "term": "Data Product Owner"
     },
@@ -3144,6 +3478,12 @@
         "data"
       ],
       "definition": "Data provenance is a record of the origin of data and of the processes and parties that created or changed it.",
+      "example": {
+        "source": "book:DG:9.3.6",
+        "text": "The provenance record of demographic data bought from a broker showed a restriction on its use, so marketing asked for an extended licence instead."
+      },
+      "note": "Records licences and restrictions on acquired data as well as its origin.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:9.3.1",
       "term": "Data Provenance"
     },
@@ -3166,6 +3506,12 @@
         "data"
       ],
       "definition": "A data quality issue is a recorded problem with data that breaches a rule, a threshold or a user's reasonable expectation.",
+      "example": {
+        "source": "book:DG:7.4.5",
+        "text": "The retailer's issue register held 340 issues after a year; fixing three root causes closed 31 of the 50 most costly."
+      },
+      "note": "Recorded in a register with an owner, so that root causes can be found across issues.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:7.4.1",
       "term": "Data Quality Issues"
     },
@@ -3174,6 +3520,8 @@
         "data"
       ],
       "definition": "Data quality metrics measure how well data meets its agreed rules, along dimensions such as completeness, validity, accuracy, timeliness and consistency.",
+      "note": "Reported per critical data element and rule, against thresholds agreed with consumers.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:22.2.1",
       "term": "Data Quality Metrics"
     },
@@ -3195,6 +3543,12 @@
         "data"
       ],
       "definition": "A data risk is the possibility that an event involving data causes harm to the enterprise, to people or to third parties.",
+      "example": {
+        "source": "book:DG:21.1.5",
+        "text": "The retailer's first data risk register had 38 risks, collected in workshops with owners, security, privacy and internal audit."
+      },
+      "note": "Kept in a register with owners, ratings against appetite and accepted risks recorded as decisions.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:21.1.1",
       "term": "Data Risk"
     },
@@ -3203,6 +3557,12 @@
         "data"
       ],
       "definition": "Data risk appetite is the amount and kind of data risk that the board is willing to accept in pursuit of its objectives.",
+      "example": {
+        "source": "book:DG:21.1.5",
+        "text": "Of the 38 risks in the first register, ten were rated above appetite, and two were accepted for a year with a recorded decision."
+      },
+      "note": "Set by the board; risks above it need treatment or an explicit, dated acceptance.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:21.1.3",
       "term": "Data Risk Appetite"
     },
@@ -3211,6 +3571,12 @@
         "data"
       ],
       "definition": "A data risk indicator is a measure that signals a change in the likelihood or impact of a data risk before harm occurs.",
+      "example": {
+        "source": "book:DG:21.1.5",
+        "text": "The top ten data risks, with their indicators, went to the audit committee every quarter."
+      },
+      "note": "Leading measures reported with the risks they watch.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:21.1.4",
       "term": "Data Risk Indicators"
     },
@@ -3219,6 +3585,12 @@
         "data"
       ],
       "definition": "A data roadmap is a time-ordered plan of the use cases, foundations and obligations that implement the data strategy.",
+      "example": {
+        "source": "book:DG:2.5.6",
+        "text": "The retailer's three-year roadmap fitted on one slide: year one delivered the stock view and the fresh food forecast, with product master data, the catalog and the lakehouse as foundations."
+      },
+      "note": "Funds foundations as part of the use cases that need them rather than as a separate programme.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:2.5.1",
       "term": "Data Roadmap"
     },
@@ -3227,6 +3599,8 @@
         "data"
       ],
       "definition": "Data sharing is the provision of data by one organization to another for a defined use, under agreed terms.",
+      "note": "Governed by an agreement with an end date and a check that the data stops when the agreement ends.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:13.3.1",
       "term": "Data Sharing"
     },
@@ -3235,6 +3609,12 @@
         "data"
       ],
       "definition": "A data sharing agreement is a contract that sets the purpose, scope, conditions, duration and end of a data exchange between parties.",
+      "example": {
+        "source": "book:DG:13.3.4",
+        "text": "A review of data sharing found eleven exchanges with no agreement, nine with no end date and four still sending data to partners whose contracts had expired."
+      },
+      "note": "An agreement without an end date or an exit clause leaves data flowing after the relationship ends.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:13.3.2",
       "term": "Data Sharing Agreement"
     },
@@ -3272,6 +3652,15 @@
         "data"
       ],
       "definition": "A data standard is a mandatory, measurable requirement that implements the data policy in a specific area.",
+      "example": {
+        "source": "book:DG:4.1.6",
+        "text": "The retailer replaced its old documents with one policy of three pages and eight standards, owned by the original functions but published together."
+      },
+      "not_confused_with": [
+        "data-policy"
+      ],
+      "note": "Each requirement is testable and linked to a control; the policy states intent, the standard the rule.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:4.1.2",
       "term": "Standards"
     },
@@ -3280,6 +3669,15 @@
         "data"
       ],
       "definition": "A data steward looks after a data set on behalf of its owner, through definitions, quality monitoring, issue resolution and user support.",
+      "example": {
+        "source": "book:DG:3.2.6",
+        "text": "The product data steward, given one day a week and a technical steward, defined 22 mandatory attributes within a quarter."
+      },
+      "not_confused_with": [
+        "data-custodian"
+      ],
+      "note": "Needs time in the job description; a steward in name only changes nothing.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:3.2.2",
       "term": "Data Steward"
     },
@@ -3288,6 +3686,12 @@
         "data"
       ],
       "definition": "A data strategy is a statement of how an enterprise will use, protect and develop its data to achieve its business strategy.",
+      "example": {
+        "source": "book:DG:2.1.6",
+        "text": "The data strategy was built around seven strategic data questions and fitted on two pages."
+      },
+      "note": "Built around a few strategic data questions and linked to the business strategy it serves.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:2.1.1",
       "term": "Data Strategy"
     },
@@ -3309,6 +3713,12 @@
         "data"
       ],
       "definition": "A data use case is a specific business activity that would improve if certain data were available, trusted and used.",
+      "example": {
+        "source": "book:DG:2.2.5",
+        "text": "The retailer listed 26 data use cases from the business; the first two shared product master data and store sales events as foundations."
+      },
+      "note": "Ranked by value, feasibility, effort, risk and strategic fit before funding.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:2.2.1",
       "term": "Data Use Case"
     },
@@ -3317,6 +3727,12 @@
         "data"
       ],
       "definition": "Data value is the economic benefit an enterprise gains from using data, through better operations, decisions, products or partnerships.",
+      "example": {
+        "source": "book:DG:22.3.5",
+        "text": "The retailer's value register held 19 rows after the first year."
+      },
+      "note": "Measured value is kept apart from estimated and avoided value in the register.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:22.3.1",
       "term": "Data Value"
     },
@@ -3325,6 +3741,12 @@
         "data"
       ],
       "definition": "Day-one data rules are the governance decisions that must hold from the first day of a merger, sale or new system, before full integration.",
+      "example": {
+        "source": "book:DG:23.3.5",
+        "text": "When the retailer acquired the regional chain, the data office checked the acquired marketing consents."
+      },
+      "note": "Decide access, consents, retention and incident handling before integration plans are complete.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:23.3.5",
       "term": "Day-One Data Rules"
     },
@@ -3349,6 +3771,8 @@
         "data"
       ],
       "definition": "De-identification is the general term for techniques that remove or hide the link between data and the people it describes.",
+      "note": "Ranges from pseudonymization, which keeps data personal, to anonymization, which takes it outside privacy law.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:11.1.1",
       "term": "De-identification"
     },
@@ -3357,6 +3781,8 @@
         "data"
       ],
       "definition": "Decision indicators measure how well governance makes its decisions, such as the time taken, the share escalated and the share reversed.",
+      "note": "Show whether governance decides quickly and well, not only whether rules exist.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:22.1.4",
       "term": "Decision Indicators"
     },
@@ -3383,6 +3809,12 @@
         "data"
       ],
       "definition": "A decision about data is a choice that changes how a data set is defined, captured, used, protected, kept or deleted.",
+      "example": {
+        "source": "book:DG:1.1.5",
+        "text": "The retailer listed its data decisions before naming any body; twenty-three decisions came out of four workshops."
+      },
+      "note": "Listed before any body is named, so that each decision gets one place where it is taken.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:1.1.2",
       "term": "Decisions about Data"
     },
@@ -3391,6 +3823,12 @@
         "data"
       ],
       "definition": "Defensible deletion is disposal under a documented, consistently applied policy that the enterprise can justify to courts and regulators.",
+      "example": {
+        "source": "book:DG:15.4.5",
+        "text": "The first deletion run under the new schedule targeted order histories of accounts closed more than two years earlier."
+      },
+      "note": "Rests on the schedule, legal hold checks and deletion evidence, applied the same way every time.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:15.4.2",
       "term": "Defensible Deletion"
     },
@@ -3399,6 +3837,12 @@
         "data"
       ],
       "definition": "Delegation criteria define when a domain may take a governance decision alone and when the decision goes to the centre or the forum.",
+      "example": {
+        "source": "book:DG:23.1.5",
+        "text": "After two years the retailer delegated access to Internal and Confidential data in the supply chain and finance domains, which had all critical data sets owned and met their thresholds."
+      },
+      "note": "Domains earn delegation by meeting coverage and quality thresholds, and can lose it.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:23.1.2",
       "term": "Delegation Criteria"
     },
@@ -3407,6 +3851,8 @@
         "data"
       ],
       "definition": "Deletion evidence is the record that shows which data was disposed of, when, under which rule, by whom and with what result.",
+      "note": "Proves that disposal happened without keeping the deleted data itself.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:15.4.4",
       "term": "Deletion Evidence"
     },
@@ -3415,6 +3861,12 @@
         "data"
       ],
       "definition": "A deletion report records what each disposal run deleted, under which rule, with counts, exceptions and failures.",
+      "example": {
+        "source": "book:DG:16.5.4",
+        "text": "When the report showed no deletions in the returns database for a month, it gained an alert: eligible records with zero deletions raise a ticket."
+      },
+      "note": "A data set with eligible records and zero deletions is a signal, not a success.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:16.5.1",
       "term": "Deletion Reports"
     },
@@ -3444,6 +3896,8 @@
         "data"
       ],
       "definition": "Dimensions beyond sensitivity are additional attributes that, together with the class, determine how data is handled.",
+      "note": "Typical tags are personal data category, regulatory scope and residency.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:6.1.4",
       "term": "Dimensions beyond Sensitivity"
     },
@@ -3452,6 +3906,12 @@
         "data"
       ],
       "definition": "A distributed database stores one logical database across several nodes, zones or regions, with replication and partitioning.",
+      "example": {
+        "source": "book:DG:18.2.1",
+        "text": "A restore test found that a second-region replica of the order platform used a regional key missing from the escrow inventory."
+      },
+      "note": "Recovery and key management must cover every region and replica.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:18.2.1",
       "term": "Distributed and Multi-Region Databases"
     },
@@ -3468,6 +3928,12 @@
         "data"
       ],
       "definition": "Document exposure is the set of documents an AI assistant can retrieve and show, as determined by its indexes and permission checks.",
+      "example": {
+        "source": "book:DG:19.2.4",
+        "text": "A posture scan of the 14 shared drives found 31 folders shared with all staff that held documents marked Confidential."
+      },
+      "note": "Controlled by what is indexed and by permission checks at question time; broad folder grants are the usual leak.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:19.2.1",
       "term": "Document Exposure"
     },
@@ -3476,6 +3942,12 @@
         "data"
       ],
       "definition": "Document, key-value and wide-column stores are non-relational databases that hold data without a fixed table schema.",
+      "example": {
+        "source": "book:DG:18.2.5",
+        "text": "The document store kept deleted customer profiles as tombstones until a weekly compaction."
+      },
+      "note": "Deletion often leaves tombstones or expiry markers until compaction, which erasure deadlines must allow for.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:18.2.2",
       "term": "Document, Key-Value and Wide-Column Stores"
     },
@@ -3484,6 +3956,8 @@
         "data"
       ],
       "definition": "A domain data council is a body within a business domain that decides about the domain's data under enterprise rules.",
+      "note": "Decide within the domain under enterprise rules and escalate what crosses domains.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:3.1.4",
       "term": "Domain Data Councils"
     },
@@ -3533,6 +4007,8 @@
         "data"
       ],
       "definition": "Electronic discovery is the identification, preservation, collection, processing, review and production of electronically stored information for legal matters.",
+      "note": "The EDRM describes its stages; legal hold is the preservation step.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:16.3.4",
       "term": "Electronic Discovery"
     },
@@ -3541,6 +4017,8 @@
         "data"
       ],
       "definition": "Employee data is personal data about staff, applicants and contractors.",
+      "note": "Subject to labour law and works council rules beside privacy law.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:10.5.4",
       "term": "Employee Data"
     },
@@ -3549,6 +4027,12 @@
         "data"
       ],
       "definition": "An enterprise identifier is a persistent identifier assigned to each master entity across the enterprise.",
+      "example": {
+        "source": "book:DG:8.5.6",
+        "text": "With consolidation the retailer introduced an enterprise customer identifier, and a separate pseudonymous identifier for analytics that analysts could not resolve."
+      },
+      "note": "A separate pseudonymous identifier for analytics keeps analysts from resolving people.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:8.5.2",
       "term": "Enterprise Identifiers"
     },
@@ -3565,6 +4049,12 @@
         "data"
       ],
       "definition": "An escalation path is the defined route by which an undecided or disputed data question moves to a higher authority.",
+      "example": {
+        "source": "book:DG:3.4.5",
+        "text": "An escalation to the executive committee settled the owners of eight shared data sets between Commerce and Finance."
+      },
+      "note": "End at a body that must decide, with a deadline at each step.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:3.4.2",
       "term": "Escalation Paths"
     },
@@ -3573,6 +4063,12 @@
         "data"
       ],
       "definition": "An ethics review is a structured evaluation of a proposed data use against the enterprise's ethics principles, leading to a recorded decision.",
+      "example": {
+        "source": "book:DG:14.5.4",
+        "text": "In its first year the forum approved eight of 23 full reviews as proposed, eleven with conditions and three after redesign, and rejected one."
+      },
+      "note": "Results range from approval to conditions, redesign or rejection, each recorded.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:14.5.1",
       "term": "Ethics Review"
     },
@@ -3581,6 +4077,12 @@
         "data"
       ],
       "definition": "Evaluation data governance sets rules for the test questions, expected answers and labelled examples used to measure AI systems.",
+      "example": {
+        "source": "book:DG:19.4.4",
+        "text": "A datasheet described the evaluation set of 300 test questions with their sources."
+      },
+      "note": "Evaluation sets are documented, versioned and kept apart from training and grounding data.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:19.4.4",
       "term": "Evaluation Data Governance"
     },
@@ -3589,6 +4091,12 @@
         "data"
       ],
       "definition": "Evidence management is the systematic collection, storage and retrieval of the records that prove controls operate.",
+      "example": {
+        "source": "book:DG:21.3.5",
+        "text": "The evidence index started with the 52 controls of the register of obligations."
+      },
+      "note": "Indexes evidence per control so that audits draw on what operations already produce.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:21.3.5",
       "term": "Evidence Management"
     },
@@ -3597,6 +4105,8 @@
         "data"
       ],
       "definition": "External code lists are reference data defined and maintained by standards bodies or authorities.",
+      "note": "Adopted with a recorded version and a subscription to updates.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:8.4.2",
       "term": "External Code Lists"
     },
@@ -3605,6 +4115,12 @@
         "data"
       ],
       "definition": "External data sources are suppliers of data from outside the enterprise.",
+      "example": {
+        "source": "book:DG:9.3.6",
+        "text": "The retailer bought demographic data per postal area from a data broker for store location planning."
+      },
+      "note": "Come with licences that limit use; provenance records keep the limits visible.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:9.3.2",
       "term": "External Data Sources"
     },
@@ -3613,6 +4129,8 @@
         "data"
       ],
       "definition": "External identifiers are identifiers issued by bodies outside the enterprise and used by many organizations.",
+      "note": "Examples are GTIN, LEI and country codes; they are reused rather than reinvented.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:8.5.3",
       "term": "External Identifiers"
     },
@@ -3629,6 +4147,8 @@
         "data"
       ],
       "definition": "A fairness requirement is a stated, testable condition on how outcomes based on data may differ across groups.",
+      "note": "Tested before use and reviewed periodically, since data and behaviour change.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:14.2.5",
       "term": "Fairness Requirements"
     },
@@ -3637,6 +4157,8 @@
         "data"
       ],
       "definition": "Federated governance divides decision rights between a central function, which sets common rules, and domains, which decide within them.",
+      "note": "Central rules, domain decisions and computational checks in the platform together.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:23.1.1",
       "term": "Federated Governance"
     },
@@ -3645,6 +4167,8 @@
         "data"
       ],
       "definition": "Federated learning trains a model across several data holders without moving the raw data to one place.",
+      "note": "Reduces data movement, but model updates can still leak information and need assessment.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:11.5.4",
       "term": "Federated Learning"
     },
@@ -3653,6 +4177,12 @@
         "data"
       ],
       "definition": "In a federated model, a central office sets enterprise rules and standards, and domains make and carry out decisions about their own data.",
+      "example": {
+        "source": "book:DG:3.3.6",
+        "text": "After six central months, the retailer moved to a federated model with four domain councils."
+      },
+      "note": "Often reached after a central start, once domains have owners and stewards.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:3.3.2",
       "term": "Federated Model"
     },
@@ -3678,6 +4208,8 @@
         "data"
       ],
       "definition": "Field-level ownership assigns the right to create and change each attribute of a master entity to one system or role.",
+      "note": "Prevents two systems from overwriting each other's changes to the same attribute.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:8.3.4",
       "term": "Field-Level Ownership"
     },
@@ -3686,6 +4218,12 @@
         "data"
       ],
       "definition": "Hot spots are folders or collections with a high concentration of sensitive data or with excessive access.",
+      "example": {
+        "source": "book:DG:6.6",
+        "text": "120 folders open to all employees held 41,000 files with personal data; they were locked within a week."
+      },
+      "note": "Prioritizes remediation where sensitive data and broad access meet.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:6.5.3",
       "term": "Finding Hot Spots"
     },
@@ -3694,6 +4232,8 @@
         "data"
       ],
       "definition": "Finding personal data means locating every record about a person across systems, copies and archives.",
+      "note": "Depends on the inventory and data maps; requests reveal what the maps miss.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:10.4.3",
       "term": "Finding Personal Data"
     },
@@ -3715,6 +4255,8 @@
         "data"
       ],
       "definition": "The glossary workflow is the process by which terms are proposed, reviewed, approved, changed and deprecated.",
+      "note": "Gives each term an owner and makes changes and deprecations visible to users.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:5.2.5",
       "term": "Glossary Workflow"
     },
@@ -3723,6 +4265,12 @@
         "data"
       ],
       "definition": "A golden record is the best available version of a master data entity, assembled from all matched source records.",
+      "example": {
+        "source": "book:DG:8.2.6",
+        "text": "Matching 7.2 million accounts gave about 5.6 million distinct customers, with 1.4 percent false matches in a reviewed sample."
+      },
+      "note": "Built by matching and survivorship rules; false matches are measured and split.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:8.2.2",
       "term": "Golden Record"
     },
@@ -3731,6 +4279,8 @@
         "data"
       ],
       "definition": "The difference between governance and management is the difference between deciding what should happen and making it happen.",
+      "note": "Governance decides and checks; management executes. Keeping them apart keeps accountability clear.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:1.3.2",
       "term": "Governance versus Management"
     },
@@ -3739,6 +4289,12 @@
         "data"
       ],
       "definition": "Governing privacy-enhancing technologies means applying privacy rules, assessments and controls to their use.",
+      "example": {
+        "source": "book:DG:11.5.6",
+        "text": "For its clean room the governance office set a minimum group size of 50 customers, approved query templates and output review."
+      },
+      "note": "Technologies such as clean rooms or synthetic data still need assessments and set parameters.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:11.5.6",
       "term": "Governing Privacy-Enhancing Technologies"
     },
@@ -3747,6 +4303,12 @@
         "data"
       ],
       "definition": "Graph and object databases store data as nodes, links or programming-language objects rather than as rows in tables.",
+      "example": {
+        "source": "book:DG:18.2.5",
+        "text": "The warehouse management system's object database had no catalog connector and no customer-managed key."
+      },
+      "note": "Often lack catalog connectors and fine-grained deletion, which governance must work around.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:18.2.3",
       "term": "Graph and Object Databases"
     },
@@ -3755,6 +4317,8 @@
         "data"
       ],
       "definition": "Grounding data is content retrieved at question time and given to a model so that its answer rests on that content.",
+      "note": "Follows the class, rights and retention of its sources.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:19.1.2",
       "term": "Grounding Data"
     },
@@ -3763,6 +4327,12 @@
         "data"
       ],
       "definition": "Handling breaches is the process followed when data fails its quality service level.",
+      "example": {
+        "source": "book:DG:7.5.5",
+        "text": "When the stock view breached its freshness objective, consumers were notified within 15 minutes and fell back to the last good snapshot."
+      },
+      "note": "Means a breach of a quality service level, with notification of consumers and a fallback.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:7.5.4",
       "term": "Handling Breaches"
     },
@@ -3771,6 +4341,12 @@
         "data"
       ],
       "definition": "Handling rules are the requirements that apply to data of a given class during its creation, storage, use, transfer and disposal.",
+      "example": {
+        "source": "book:DG:6.4.5",
+        "text": "The retailer's handling rules for AI kept Restricted documents out of every index by default."
+      },
+      "note": "Set per class and per activity, including indexing for AI.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:6.4.1",
       "term": "Handling Rules"
     },
@@ -3779,6 +4355,8 @@
         "data"
       ],
       "definition": "Health data rules govern data concerning a person's physical or mental health, including data revealing it indirectly.",
+      "note": "Inferred health data counts too, as the Court of Justice confirmed in OT (C-184/20).",
+      "reviewed": "2026-12-29",
       "source": "book:DG:20.3.2",
       "term": "Health Data Rules"
     },
@@ -3815,6 +4393,8 @@
         "data"
       ],
       "definition": "Identifier governance sets the rules for assigning, using, mapping and retiring identifiers.",
+      "note": "Decides which identifiers may be shared, which stay internal and which are pseudonymous.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:8.5.4",
       "term": "Identifier Governance"
     },
@@ -3823,6 +4403,8 @@
         "data"
       ],
       "definition": "An identifier resolution service translates between enterprise, system and external identifiers on request.",
+      "note": "Access to resolution is itself controlled, since it re-links pseudonymous data.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:8.5.6",
       "term": "Identifier Resolution Services"
     },
@@ -3831,6 +4413,8 @@
         "data"
       ],
       "definition": "An identifier is a value that distinguishes one entity from all others within a scope.",
+      "note": "Their scope matters: unique in one system is not unique in the enterprise.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:8.5.1",
       "term": "Identifiers"
     },
@@ -3860,6 +4444,12 @@
         "data"
       ],
       "definition": "Impact analysis is the assessment of which downstream data, reports, products and processes a proposed change will affect.",
+      "example": {
+        "source": "book:DG:9.4.6",
+        "text": "Of about 1,900 tables on the Hadoop cluster, about 760 had not been read for 18 months; lineage showed 23 others still feeding reports outside the lakehouse."
+      },
+      "note": "Uses lineage and usage data to find what a change will break.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:9.4.1",
       "term": "Impact Analysis"
     },
@@ -3868,6 +4458,8 @@
         "data"
       ],
       "definition": "An independent assessment is a maturity or control assessment performed by people outside the governance programme, such as internal audit or an external assessor.",
+      "note": "Internal audit samples evidence and can lower scores that the programme gave itself.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:22.5.5",
       "term": "Independent Assessment"
     },
@@ -3876,6 +4468,12 @@
         "data"
       ],
       "definition": "Inferred sensitive data is special category information derived from other data, such as health conditions inferred from purchases.",
+      "example": {
+        "source": "book:DG:10.5.6",
+        "text": "The privacy review classified a customer segment built from purchases as inferred health data."
+      },
+      "note": "Treated as special category data even when no sensitive field was collected.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:10.5.2",
       "term": "Inferred Sensitive Data"
     },
@@ -3884,6 +4482,12 @@
         "data"
       ],
       "definition": "Integrating acquired data brings the data of an acquired business under the enterprise's governance, systems and legal bases.",
+      "example": {
+        "source": "book:DG:23.3.5",
+        "text": "About a third of the acquired chain's marketing consents covered only the old brand's newsletters."
+      },
+      "note": "Checks the legal bases of acquired data before using it under the new owner's purposes.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:23.3.2",
       "term": "Integrating Acquired Data"
     },
@@ -3892,6 +4496,12 @@
         "data"
       ],
       "definition": "Internal code lists are reference data defined by the enterprise for its own classifications.",
+      "example": {
+        "source": "book:DG:8.4.6",
+        "text": "The steward of the returns process reduced 211 return reasons across five systems to 14 enterprise reasons, with mappings from each system."
+      },
+      "note": "Kept few and mapped from each system, so reports become comparable.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:8.4.3",
       "term": "Internal Code Lists"
     },
@@ -3913,6 +4523,12 @@
         "data"
       ],
       "definition": "An isolated recovery copy is a backup held in an environment separated from production by identity, network and administration.",
+      "example": {
+        "source": "book:DG:17.3.4",
+        "text": "When ransomware encrypted the acquired chain's file servers, immutable snapshots allowed recovery with at most 24 hours of loss."
+      },
+      "note": "The last line of defence against ransomware that reaches backups; separated by identity as well as network.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:17.3.2",
       "term": "Isolated Recovery Copies"
     },
@@ -3921,6 +4537,12 @@
         "data"
       ],
       "definition": "Keeping records current means updating processing records when systems, purposes or processors change.",
+      "example": {
+        "source": "book:DG:10.2.6",
+        "text": "The retailer's first records of processing listed 74 activities; after linking to the catalog they grew to 112, each with an owner and a review date."
+      },
+      "note": "Linking the records of processing to the catalog shows systems that no record mentions.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:10.2.3",
       "term": "Keeping Records Current"
     },
@@ -3929,6 +4551,8 @@
         "data"
       ],
       "definition": "A key custody model defines who generates, stores and controls the keys: the service provider, the customer through the provider's service or the customer outside the provider.",
+      "note": "Restricted data usually needs keys controlled by the customer, inside or outside the provider.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:12.3.2",
       "term": "Key Custody Models"
     },
@@ -3937,6 +4561,12 @@
         "data"
       ],
       "definition": "Key lifecycle governance is the set of rules for creating, activating, rotating, suspending, revoking and destroying keys over their life.",
+      "example": {
+        "source": "book:DG:12.3.5",
+        "text": "After the vault exercise, no store with Restricted data could go live until its keys were in the escrow inventory and a test restore had used them."
+      },
+      "note": "Escrow and tested restores belong to the lifecycle; a key that cannot be found makes the backup useless.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:12.3.5",
       "term": "Key Lifecycle Governance"
     },
@@ -3945,6 +4575,8 @@
         "data"
       ],
       "definition": "Key ownership is the accountability for decisions about the cryptographic keys that protect a data set: their type, their location, who may use them, their rotation and their destruction.",
+      "note": "Belongs to the data owner; the security function operates the key services.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:12.3.1",
       "term": "Key Ownership"
     },
@@ -3953,6 +4585,8 @@
         "data"
       ],
       "definition": "Labelling structured data means attaching classes and tags to databases, tables and columns.",
+      "note": "Labels on columns let the platform apply masking and access rules automatically.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:6.3.3",
       "term": "Labelling Structured Data"
     },
@@ -3986,6 +4620,12 @@
         "data"
       ],
       "definition": "Lifecycle automation is the use of storage rules that move or delete data automatically by age, access or tags.",
+      "example": {
+        "source": "book:DG:18.3.4",
+        "text": "Lifecycle rules saved about 420,000 euros a year."
+      },
+      "note": "Executes most of the placement and retention policy in object storage.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:18.3.3",
       "term": "Lifecycle Automation"
     },
@@ -3994,6 +4634,12 @@
         "data"
       ],
       "definition": "Lifecycle metadata is the set of attributes that records where a data set or record stands in its lifecycle and which rules apply.",
+      "example": {
+        "source": "book:DG:15.1.4",
+        "text": "The governance office added lifecycle attributes to the catalog template; within a year 57 of 60 critical data sets had a purpose, a retention class and a trigger event."
+      },
+      "note": "Purpose, retention class and trigger event recorded in the catalog for each data set.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:15.1.4",
       "term": "Lifecycle Metadata"
     },
@@ -4002,6 +4648,8 @@
         "data"
       ],
       "definition": "Lifecycle ownership assigns to the data owner the accountability for decisions at every stage of a data set's life, including its end.",
+      "note": "Includes the decision to dispose of data, not only to create and use it.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:15.1.3",
       "term": "Lifecycle Ownership"
     },
@@ -4010,6 +4658,8 @@
         "data"
       ],
       "definition": "A lifecycle transition moves data from one stage to the next, triggered by an event or a time and governed by a rule.",
+      "note": "Triggered by events such as account closure or by age, and executed by rules.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:15.1.2",
       "term": "Lifecycle Transitions"
     },
@@ -4018,6 +4668,12 @@
         "data"
       ],
       "definition": "Lineage capture methods are the techniques used to collect lineage from systems and processes.",
+      "example": {
+        "source": "book:DG:9.2.6",
+        "text": "The retailer required all new lakehouse pipelines to emit OpenLineage events from month three."
+      },
+      "note": "Emitted by pipelines, parsed from code, harvested from platforms or curated by hand.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:9.2.1",
       "term": "Lineage Capture Methods"
     },
@@ -4026,6 +4682,12 @@
         "data"
       ],
       "definition": "Lineage completeness is the extent to which the lineage graph covers the actual flows of data.",
+      "example": {
+        "source": "book:DG:9.2.6",
+        "text": "Within a year, 52 of the 60 critical data sets had end-to-end lineage, and the remaining eight had listed gaps with owners."
+      },
+      "note": "Reported with the known gaps and their owners rather than as a single percentage.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:9.2.4",
       "term": "Lineage Completeness"
     },
@@ -4034,6 +4696,8 @@
         "data"
       ],
       "definition": "Lineage granularity is the level of detail at which lineage is captured and shown.",
+      "note": "Column level for critical data elements, table or job level elsewhere.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:9.1.4",
       "term": "Lineage Granularity"
     },
@@ -4042,6 +4706,8 @@
         "data"
       ],
       "definition": "Lineage history is the record of how lineage changed over time.",
+      "note": "Lets an auditor see how a figure was produced at the time it was reported.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:9.5.3",
       "term": "Lineage History"
     },
@@ -4050,6 +4716,8 @@
         "data"
       ],
       "definition": "Location data shows the position of a person or device, directly or through signals such as Wi-Fi, Bluetooth, GPS or cell towers.",
+      "note": "Reveals habits and sensitive places; continuous tracking of staff needs a strong justification.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:14.4.3",
       "term": "Location Data"
     },
@@ -4058,6 +4726,12 @@
         "data"
       ],
       "definition": "Maintaining standards means reviewing, updating and retiring them as the enterprise, technology and regulation change.",
+      "example": {
+        "source": "book:DG:4.3.5",
+        "text": "The retailer's eight standards cited 14 external documents."
+      },
+      "note": "Tracks the external documents each standard cites, so that new editions trigger a review.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:4.3.5",
       "term": "Maintaining Standards"
     },
@@ -4066,6 +4740,8 @@
         "data"
       ],
       "definition": "Master data is data about the core entities of the enterprise that many processes share and that changes relatively slowly.",
+      "note": "Customer, product, supplier and location are typical domains, each with its own implementation style.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:8.1.1",
       "term": "Master Data"
     },
@@ -4074,6 +4750,12 @@
         "data"
       ],
       "definition": "Matching is the process of finding records in one or more systems that represent the same real-world entity.",
+      "example": {
+        "source": "book:DG:8.2.6",
+        "text": "The retailer matched its 7.2 million accounts on verified e-mail and loyalty number, then probabilistically on name, address and date of birth."
+      },
+      "note": "Deterministic rules first, probabilistic matching after, with steward review of uncertain pairs.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:8.2.1",
       "term": "Matching"
     },
@@ -4082,6 +4764,12 @@
         "data"
       ],
       "definition": "A data management maturity model describes stages of capability in governance and data management, from ad hoc to optimized.",
+      "example": {
+        "source": "book:DG:1.5.5",
+        "text": "The retailer assessed itself in four weeks instead of the six months a consultancy had proposed, starting from critical data elements across domains."
+      },
+      "note": "DCAM and the DAMA framework are common; the scope of the first assessment matters more than the model.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:1.5.1",
       "term": "Maturity Models"
     },
@@ -4090,6 +4778,8 @@
         "data"
       ],
       "definition": "Maturity re-assessment measures data governance capabilities again against the same model used for the baseline, with evidence.",
+      "note": "Same model and evidence rules as the baseline, so that the change is real.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:22.5.1",
       "term": "Maturity Re-assessment"
     },
@@ -4098,6 +4788,12 @@
         "data"
       ],
       "definition": "Maximum tolerable downtime is the longest period that a business service can be unavailable before the damage becomes unacceptable.",
+      "example": {
+        "source": "book:DG:17.1.5",
+        "text": "The online ordering service has a tolerance of four hours, so its order database went to tier 1."
+      },
+      "note": "Recovery objectives for data must fit inside the tolerances of the services that depend on it.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:17.1.3",
       "term": "Maximum Tolerable Downtime"
     },
@@ -4121,6 +4817,12 @@
         "data"
       ],
       "definition": "MDM implementation styles are architectural patterns that differ in where master data is authored, stored and distributed.",
+      "example": {
+        "source": "book:DG:8.3.6",
+        "text": "The retailer chose consolidation for customers, centralized authoring in the product information system for products and centralized authoring in the ERP for suppliers."
+      },
+      "note": "Registry, consolidation, coexistence and centralized authoring; one enterprise may use several.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:8.3.1",
       "term": "MDM Implementation Styles"
     },
@@ -4129,6 +4831,12 @@
         "data"
       ],
       "definition": "Measuring data governance means collecting a small set of indicators that show whether governance decisions are made, rules hold and outcomes improve.",
+      "example": {
+        "source": "book:DG:22.1.5",
+        "text": "In its first year the retailer's data office reported 34 indicators every month, later cut to 14."
+      },
+      "note": "Fewer indicators with formulas, sources and owners work better than many reported by hand.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:22.1.1",
       "term": "Measuring Data Governance"
     },
@@ -4137,6 +4845,8 @@
         "data"
       ],
       "definition": "Measuring progress means tracking whether governance changes the data and the decisions, not only whether its activities take place.",
+      "note": "Tracks outcomes such as resolved disputes and fewer errors, not meetings held.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:1.5.5",
       "term": "Measuring Progress"
     },
@@ -4145,6 +4855,8 @@
         "data"
       ],
       "definition": "Measuring realized value means comparing the actual benefit of a delivered use case with its value hypothesis.",
+      "note": "Compares delivered benefit with the hypothesis recorded when the use case was funded.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:2.2.4",
       "term": "Measuring Realized Value"
     },
@@ -4153,6 +4865,8 @@
         "data"
       ],
       "definition": "Measuring rights fulfilment tracks how well and how fast requests are answered.",
+      "note": "Median response time, late requests, staff hours and systems covered are typical measures.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:10.4.6",
       "term": "Measuring Rights Fulfilment"
     },
@@ -4161,6 +4875,8 @@
         "data"
       ],
       "definition": "Media sanitization is the process of making data on storage media unrecoverable before the media is reused, returned or destroyed.",
+      "note": "NIST SP 800-88 Revision 2 and IEEE 2883 describe clear, purge and destroy methods.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:15.4.5",
       "term": "Media Sanitization"
     },
@@ -4169,6 +4885,8 @@
         "data"
       ],
       "definition": "Metadata standards define common structures and vocabularies for describing data, so that metadata can be exchanged between tools and organizations.",
+      "note": "DCAT, ISO/IEC 11179 and OpenLineage are examples; they make metadata portable between tools.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:5.3.5",
       "term": "Metadata Standards"
     },
@@ -4177,6 +4895,8 @@
         "data"
       ],
       "definition": "Minimum viable governance is the smallest set of roles, rules and tools that lets an enterprise make and enforce its most important data decisions.",
+      "note": "Starts with owners for the most critical data, a short policy and one forum, then grows with need.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:1.5.4",
       "term": "Minimum Viable Governance"
     },
@@ -4185,6 +4905,12 @@
         "data"
       ],
       "definition": "Multi-jurisdiction retention is the handling of records that fall under the retention laws of more than one country.",
+      "example": {
+        "source": "book:DG:16.1.4",
+        "text": "Requirements for nine countries came to 214 distinct requirements in laws, regulations and contracts."
+      },
+      "note": "A class takes the longest period among its countries, with fields not needed for that period removed.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:16.1.3",
       "term": "Multiple Jurisdictions"
     },
@@ -4193,6 +4919,12 @@
         "data"
       ],
       "definition": "Neighbouring disciplines are functions that govern aspects of data under their own mandates: information security, privacy, records management, risk and compliance.",
+      "example": {
+        "source": "book:DG:1.3.5",
+        "text": "The privacy inventory listed 140 systems with personal data, the security inventory 96 and the records inventory 51; one shared inventory found 173."
+      },
+      "note": "Security, privacy, records and risk keep their mandates; data governance joins their inventories and rules.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:1.3.4",
       "term": "Neighbouring Disciplines"
     },
@@ -4232,6 +4964,8 @@
         "data"
       ],
       "definition": "Non-human access is access to data by service accounts, pipelines, applications and AI agents instead of by people.",
+      "note": "Service accounts and agents get owners, least privilege and reviews like people.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:12.4.5",
       "term": "Non-Human Access"
     },
@@ -4240,6 +4974,12 @@
         "data"
       ],
       "definition": "A notification decision is the documented choice whether, when and to whom a breach is notified, based on an assessment of risk to people.",
+      "example": {
+        "source": "book:DG:21.4.5",
+        "text": "Of 41 breaches in a year, three were notified to the authority and one led to informing the people affected."
+      },
+      "note": "Recorded for every breach, including those not notified, with the risk assessment behind the decision.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:21.4.3",
       "term": "Notification Decisions"
     },
@@ -4256,6 +4996,12 @@
         "data"
       ],
       "definition": "Online marketplace rules govern the data duties of platforms that let third-party traders sell to consumers.",
+      "example": {
+        "source": "book:DG:20.3.5",
+        "text": "The schedule received a class for trader data of about 1,100 marketplace sellers: six months after the end of the relationship, unless tax or dispute rules required longer."
+      },
+      "note": "The Digital Services Act requires traceability of traders and limits how long their data is kept.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:20.3.5",
       "term": "Online Marketplace Rules"
     },
@@ -4264,6 +5010,8 @@
         "data"
       ],
       "definition": "Operational metadata describes what happens to data: pipeline runs, load times, freshness, volumes, errors and quality results.",
+      "note": "Harvested from orchestrators and platforms; it feeds freshness and quality monitoring.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:5.3.3",
       "term": "Operational Metadata"
     },
@@ -4272,6 +5020,8 @@
         "data"
       ],
       "definition": "Owner self-assessment is a periodic review by data owners of the controls over their data sets, with evidence and declared gaps.",
+      "note": "Complements continuous monitoring and independent audit; declared gaps are better than hidden ones.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:21.2.3",
       "term": "Owner Self-Assessment"
     },
@@ -4280,6 +5030,8 @@
         "data"
       ],
       "definition": "Payment card data is the cardholder data and sensitive authentication data protected by the Payment Card Industry Data Security Standard.",
+      "note": "Usually kept out of scope by tokenization at the payment provider.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:6.2.3",
       "term": "Payment Card Data"
     },
@@ -4288,6 +5040,8 @@
         "data"
       ],
       "definition": "Payment data rules govern how payment card and account data is collected, stored, transmitted and shared.",
+      "note": "PCI DSS for card data, the payment services directive for access and authentication.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:20.3.1",
       "term": "Payment Data Rules"
     },
@@ -4309,6 +5063,8 @@
         "data"
       ],
       "definition": "Permission-aware retrieval returns to each user only the documents and passages that the user is entitled to see in the source.",
+      "note": "Inherits source permissions, so broad grants in the source become broad answers.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:19.2.3",
       "term": "Permission-Aware Retrieval"
     },
@@ -4317,6 +5073,12 @@
         "data"
       ],
       "definition": "Personal data is any information relating to an identified or identifiable natural person.",
+      "example": {
+        "source": "book:DG:6.2.5",
+        "text": "Sales lines with pharmacy product codes, linked to loyalty accounts, were classified as special category personal data and restricted."
+      },
+      "note": "Pseudonymized data remains personal for anyone with reasonable means to re-identify it.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:6.2.1",
       "term": "Personal Data"
     },
@@ -4325,6 +5087,8 @@
         "data"
       ],
       "definition": "A personal data breach is a security breach that leads to destruction, loss, alteration, disclosure of or access to personal data.",
+      "note": "Includes loss of availability; notification to the authority within 72 hours when there is risk to people.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:21.4.1",
       "term": "Personal Data Breach"
     },
@@ -4353,6 +5117,12 @@
         "data"
       ],
       "definition": "A storage portfolio review is a periodic assessment of platforms, tiers, costs, copies and exit readiness, leading to decisions.",
+      "example": {
+        "source": "book:DG:18.6.4",
+        "text": "The retailer's portfolio had five storage platforms in its data centres and three cloud object stores."
+      },
+      "note": "Looks at copies and exit readiness as well as cost per tier.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:18.6.4",
       "term": "Portfolio Review"
     },
@@ -4373,6 +5143,8 @@
         "data"
       ],
       "definition": "Prioritizing use cases means ranking them by value, feasibility and risk to decide which to fund first.",
+      "note": "Shared foundations are funded through the first use cases that need them.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:2.2.3",
       "term": "Prioritizing Use Cases"
     },
@@ -4381,6 +5153,8 @@
         "data"
       ],
       "definition": "Privacy-enhancing technologies are methods that allow data to be used while limiting what is revealed about individuals.",
+      "note": "Clean rooms, synthetic data, differential privacy and secure computation reduce exposure but need governance.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:11.5.1",
       "term": "Privacy-Enhancing Technologies"
     },
@@ -4389,6 +5163,8 @@
         "data"
       ],
       "definition": "Privacy management tools are software that supports records of processing, assessments, consent and data subject requests.",
+      "note": "Support the privacy office; discovery tools find the systems the records miss.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:10.2.6",
       "term": "Privacy Management Tools"
     },
@@ -4397,6 +5173,12 @@
         "data"
       ],
       "definition": "Privacy metrics measure how well the enterprise meets its duties for personal data, including rights, records, assessments and breaches.",
+      "example": {
+        "source": "book:DG:22.2.5",
+        "text": "Before the request programme the median access request time was 19 days, and no retention figure existed because nobody knew which data was beyond retention."
+      },
+      "note": "Rights, records, assessments and breaches; a metric with no figure reveals a gap.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:22.2.2",
       "term": "Privacy Metrics"
     },
@@ -4405,6 +5187,8 @@
         "data"
       ],
       "definition": "Privacy models are formal criteria that measure how well data protects against re-identification.",
+      "note": "k-anonymity, l-diversity and differential privacy are examples; each fits some releases and not others.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:11.3.3",
       "term": "Privacy Models"
     },
@@ -4413,6 +5197,8 @@
         "data"
       ],
       "definition": "Privacy principles are the basic rules for processing personal data set out in privacy laws.",
+      "note": "The GDPR lists them in Article 5, with accountability as the duty to show compliance.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:10.1.2",
       "term": "Privacy Principles"
     },
@@ -4421,6 +5207,12 @@
         "data"
       ],
       "definition": "Privacy roles are the positions responsible for privacy compliance and advice.",
+      "example": {
+        "source": "book:DG:10.1.6",
+        "text": "The data protection officer reported to the board and led a privacy office of four; each domain had a privacy champion, usually the lead data steward."
+      },
+      "note": "A data protection officer, a privacy office and champions in each domain.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:10.1.6",
       "term": "Privacy Roles"
     },
@@ -4429,6 +5221,12 @@
         "data"
       ],
       "definition": "Processor governance is the selection, contracting, review and exit of third parties that process data on the enterprise's behalf.",
+      "example": {
+        "source": "book:DG:13.5.4",
+        "text": "The processor register held 212 providers; in the first review cycle, eighteen had changed sub-processors without the retailer noticing."
+      },
+      "note": "Includes monitoring sub-processor changes, which providers can make without notice.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:13.5.1",
       "term": "Processor Governance"
     },
@@ -4437,6 +5235,8 @@
         "data"
       ],
       "definition": "Product master data describes the goods and services the enterprise sells or buys.",
+      "note": "Often authored centrally in a product information system and fed by suppliers.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:8.1.4",
       "term": "Product Master Data"
     },
@@ -4445,6 +5245,12 @@
         "data"
       ],
       "definition": "A proportionality assessment weighs the benefit of a data use against its intrusion and looks for less intrusive means.",
+      "example": {
+        "source": "book:DG:14.4.4",
+        "text": "For a proposal to rank warehouse pickers by speed, the assessment found that team-level figures met the planning need."
+      },
+      "note": "Asks whether a less intrusive means meets the need, such as team-level instead of individual figures.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:14.4.4",
       "term": "Proportionality Assessment"
     },
@@ -4453,6 +5259,8 @@
         "data"
       ],
       "definition": "A protection requirement is a mandatory control objective for all data of one class, wherever it is stored, processed or sent.",
+      "note": "Set per class and applied to every copy, including backups, logs and indexes.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:12.1.1",
       "term": "Protection Requirements"
     },
@@ -4479,6 +5287,8 @@
         "data"
       ],
       "definition": "Purpose-based selection chooses the de-identification technique that removes as much identity as the purpose allows.",
+      "note": "Test data, analytics and external release each call for a different technique.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:11.2.1",
       "term": "Purpose-Based Selection"
     },
@@ -4487,6 +5297,8 @@
         "data"
       ],
       "definition": "Purpose specification is the statement, before collection, of the specific purposes for which data will be used.",
+      "note": "Fixes what data may be used for before collection; later uses need a compatibility check or a new basis.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:15.2.1",
       "term": "Purpose Specification"
     },
@@ -4495,6 +5307,12 @@
         "data"
       ],
       "definition": "A quality dashboard shows quality scores, trends and open issues to the people responsible for acting on them.",
+      "example": {
+        "source": "book:DG:7.3.5",
+        "text": "The first dashboard reported data set scores only; owners saw green and did nothing while critical elements failed."
+      },
+      "note": "Show scores per element as well as per data set, so that owners see what fails.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:7.3.3",
       "term": "Quality Dashboards"
     },
@@ -4503,6 +5321,12 @@
         "data"
       ],
       "definition": "A data quality rule is a testable condition that data must satisfy for a stated use.",
+      "example": {
+        "source": "book:DG:7.2.5",
+        "text": "The retailer wrote 240 rules for 85 critical data elements in six months, 40 percent of them business rules written with stewards."
+      },
+      "note": "Many are generated from schemas and reference data; business rules are written with stewards.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:7.2.1",
       "term": "Quality Rules"
     },
@@ -4511,6 +5335,8 @@
         "data"
       ],
       "definition": "A quality score summarizes how well data meets its rules, for a rule, an element, a data set or a domain.",
+      "note": "Aggregate scores hide failing critical elements unless weighted or shown by element.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:7.3.2",
       "term": "Quality Scores"
     },
@@ -4519,6 +5345,12 @@
         "data"
       ],
       "definition": "A quality service level is a producer's commitment to meet stated quality thresholds for a data set, with consequences if it fails.",
+      "example": {
+        "source": "book:DG:7.5.5",
+        "text": "The stock view promised 60 seconds of freshness and 99.5 percent completeness."
+      },
+      "note": "A producer's promise to consumers, with notification and fallback when it is breached.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:7.5.1",
       "term": "Quality Service Level"
     },
@@ -4527,6 +5359,8 @@
         "data"
       ],
       "definition": "A threshold is the minimum score at which data is considered fit for a use.",
+      "note": "Set with the consumers of the data, per use; one data set can have different thresholds for different uses.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:7.2.2",
       "term": "Thresholds"
     },
@@ -4535,6 +5369,12 @@
         "data"
       ],
       "definition": "Quasi-identifiers are attributes that do not identify a person alone but do in combination.",
+      "example": {
+        "source": "book:DG:11.3.6",
+        "text": "Using store, date and two rare products, testers matched 9 of 40 sampled customers in a pseudonymized basket data set."
+      },
+      "note": "Rare combinations, such as a store, a date and unusual products, single out people.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:11.3.2",
       "term": "Quasi-identifiers"
     },
@@ -4560,6 +5400,8 @@
         "data"
       ],
       "definition": "Re-identification is the process of linking de-identified data back to the people it describes.",
+      "note": "Tested with a motivated intruder before data leaves the enterprise.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:11.3.1",
       "term": "Re-identification"
     },
@@ -4568,6 +5410,8 @@
         "data"
       ],
       "definition": "A re-identification risk assessment estimates the likelihood that de-identified data can be linked to people in its release context.",
+      "note": "Depends on the recipient, the release context and the other data available to them.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:11.3.4",
       "term": "Re-identification Risk Assessment"
     },
@@ -4576,6 +5420,8 @@
         "data"
       ],
       "definition": "Recipient-based controls adjust de-identification and safeguards to the trust and environment of the recipient.",
+      "note": "Contracts, secure environments and audits let a trusted recipient receive less de-identified data.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:11.2.2",
       "term": "Recipient-Based Controls"
     },
@@ -4584,6 +5430,8 @@
         "data"
       ],
       "definition": "Reclassification is the change of a data set's class when its content, context or sensitivity changes.",
+      "note": "Recorded and approved by the owner, for example when aggregation removes personal data.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:6.4.5",
       "term": "Reclassification"
     },
@@ -4592,6 +5440,8 @@
         "data"
       ],
       "definition": "Recording ethical decisions means documenting each review's proposal, considerations, decision, conditions and review date.",
+      "note": "A record with conditions and a review date lets later reviews check that conditions held.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:14.5.4",
       "term": "Recording Ethical Decisions"
     },
@@ -4600,6 +5450,8 @@
         "data"
       ],
       "definition": "A recovery exercise is a planned simulation of a major incident in which teams recover several data sets and services together under realistic conditions.",
+      "note": "Recover several data sets and services together, which single restore tests cannot prove.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:17.4.3",
       "term": "Recovery Exercises"
     },
@@ -4608,6 +5460,8 @@
         "data"
       ],
       "definition": "A recovery point decision chooses which copy to restore, weighing data loss against the risk of restoring corruption or an attacker.",
+      "note": "The latest copy may hold the corruption or the attacker; an earlier clean copy costs more data loss.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:17.5.3",
       "term": "Recovery Point Decisions"
     },
@@ -4628,6 +5482,8 @@
         "data"
       ],
       "definition": "Recovery priorities are the agreed order in which data sets and services are restored after a major incident.",
+      "note": "Approved by the executive team before an incident, from service tolerances and dependencies.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:17.5.2",
       "term": "Recovery Priorities"
     },
@@ -4636,6 +5492,12 @@
         "data"
       ],
       "definition": "A recovery tier is a class of data sets that share the same recovery objectives and the same backup and testing requirements.",
+      "example": {
+        "source": "book:DG:17.1.5",
+        "text": "The order database went to tier 1: five minutes of loss and one hour by failover, four hours by restore and 24 hours from the vault."
+      },
+      "note": "Each tier sets objectives for infrastructure failure, corruption and cyber recovery, and a restore test frequency.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:17.1.4",
       "term": "Recovery Tiers"
     },
@@ -4656,6 +5518,12 @@
         "data"
       ],
       "definition": "Reference data is a set of permissible values used to classify or categorize other data.",
+      "example": {
+        "source": "book:DG:8.4.6",
+        "text": "Once return reasons were harmonized, \"Not as described\" turned out to be the largest reason, which led to the product data work."
+      },
+      "note": "Codes, reasons and categories; small in volume but used everywhere.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:8.4.1",
       "term": "Reference Data"
     },
@@ -4664,6 +5532,8 @@
         "data"
       ],
       "definition": "Reference data management is the set of processes and tools that maintain reference data and distribute it to systems.",
+      "note": "Maintains the lists, their versions and the mappings from each system.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:8.4.5",
       "term": "Reference Data Management"
     },
@@ -4672,6 +5542,12 @@
         "data"
       ],
       "definition": "Regulatory horizon scanning is the systematic watch of proposed and adopted laws, guidance and court decisions that may affect the enterprise's data.",
+      "example": {
+        "source": "book:DG:20.5.4",
+        "text": "In the first year the monthly summary tracked 31 items, and eleven led to control changes."
+      },
+      "note": "Watch owners per area and a short periodic summary that leads to control changes.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:20.5.1",
       "term": "Regulatory Horizon Scanning"
     },
@@ -4680,6 +5556,8 @@
         "data"
       ],
       "definition": "A regulatory inspection is an examination by a supervisory authority of the enterprise's compliance with data laws, on site or by written requests.",
+      "note": "Answered from the evidence index and the records of processing, with one coordinator.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:21.3.3",
       "term": "Regulatory Inspections"
     },
@@ -4688,6 +5566,8 @@
         "data"
       ],
       "definition": "Regulatory relationships are the enterprise's ongoing contacts with supervisory authorities and regulators about data.",
+      "note": "Open contact with authorities makes questions, such as on retention periods, easier to settle.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:20.5.4",
       "term": "Regulatory Relationships"
     },
@@ -4696,6 +5576,12 @@
         "data"
       ],
       "definition": "A release review is the decision process that approves de-identified data for use or sharing.",
+      "example": {
+        "source": "book:DG:11.3.6",
+        "text": "After a motivated intruder test, the basket data set was generalized to week and region before release."
+      },
+      "note": "Approves a release only after the re-identification risk in its context is acceptable.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:11.3.5",
       "term": "Release Review"
     },
@@ -4717,6 +5603,8 @@
         "data"
       ],
       "definition": "Remediation options are the ways to deal with a quality issue, from correcting data to changing processes.",
+      "note": "Correct the data, fix the process at the source, accept the issue or change the rule; root causes come first.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:7.4.3",
       "term": "Remediation Options"
     },
@@ -4725,6 +5613,8 @@
         "data"
       ],
       "definition": "Recovery readiness reporting summarizes, for owners and leadership, whether critical data sets can be recovered within their objectives.",
+      "note": "One page per period: objectives, last test date and result, achieved times.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:17.4.4",
       "term": "Reporting Recovery Readiness"
     },
@@ -4733,6 +5623,12 @@
         "data"
       ],
       "definition": "Representativeness is the degree to which a data set reflects the population and conditions in which its results will be used.",
+      "example": {
+        "source": "book:DG:14.2.5",
+        "text": "A replenishment report that prioritized stores with high loyalty sales disadvantaged stores in poorer districts, where fewer customers used the loyalty card."
+      },
+      "note": "Data that under-represents some groups can produce unfair results even without sensitive fields.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:14.2.2",
       "term": "Representativeness"
     },
@@ -4741,6 +5637,12 @@
         "data"
       ],
       "definition": "Restore test scope defines what a test must cover to count as proof for a data set or service.",
+      "example": {
+        "source": "book:DG:17.4.4",
+        "text": "Two lakehouse tables could not be restored to the requested date, because snapshot expiry was shorter than the backup promise."
+      },
+      "note": "A test counts only if it restores the whole data set to the requested point within its objective.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:17.4.2",
       "term": "Restore Test Scope"
     },
@@ -4749,6 +5651,12 @@
         "data"
       ],
       "definition": "Restore testing is the regular recovery of data from backups to prove that copies are usable and that recovery objectives can be met.",
+      "example": {
+        "source": "book:DG:17.4.4",
+        "text": "The retailer's first round of restore tests covered all 40 data sets with recovery objectives."
+      },
+      "note": "The zero in 3-2-1-1-0: copies are proved by restores, not assumed.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:17.4.1",
       "term": "Restore Testing"
     },
@@ -4757,6 +5665,8 @@
         "data"
       ],
       "definition": "Retention compliance measures quantify how far the enterprise holds data beyond its retention period.",
+      "note": "Measured as data held beyond retention, which falls as disposal jobs cover more data sets.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:16.5.3",
       "term": "Retention Compliance Measures"
     },
@@ -4765,6 +5675,8 @@
         "data"
       ],
       "definition": "A retention exception is an approved, dated departure from the schedule for a specific data set, such as a system that cannot yet delete.",
+      "note": "Dated, owned and reviewed; a system that cannot delete gets a plan, not a permanent exemption.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:16.4.4",
       "term": "Retention Exceptions"
     },
@@ -4773,6 +5685,8 @@
         "data"
       ],
       "definition": "Retention metrics measure whether data is kept for as long as rules require and deleted when they end.",
+      "note": "Need disposal jobs and reports before any figure can be produced.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:22.2.3",
       "term": "Retention Metrics"
     },
@@ -4781,6 +5695,12 @@
         "data"
       ],
       "definition": "A retention requirement is a duty or need to keep a record for a minimum period, or to dispose of it after a maximum.",
+      "example": {
+        "source": "book:DG:16.1.4",
+        "text": "The records manager and legal team found 214 distinct retention requirements for nine countries."
+      },
+      "note": "Comes from law, regulation or contract and sets a minimum or a maximum period.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:16.1.1",
       "term": "Retention Requirement"
     },
@@ -4807,6 +5727,12 @@
         "data"
       ],
       "definition": "Retention testing checks, on samples, that records beyond their retention period no longer exist in any copy.",
+      "example": {
+        "source": "book:DG:16.4.5",
+        "text": "The first test across copies took 50 closed accounts: all were gone from the customer database, but 31 remained in the lakehouse and 12 in a search index."
+      },
+      "note": "Searches every copy for sample records; backups are expected to hold them until they expire.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:16.5.2",
       "term": "Retention Testing"
     },
@@ -4815,6 +5741,8 @@
         "data"
       ],
       "definition": "Review cadence sets how often each audience reviews governance indicators and what decisions it takes at each review.",
+      "note": "Monthly for domain councils, quarterly for executives and the audit committee.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:22.4.3",
       "term": "Review Cadence"
     },
@@ -4823,6 +5751,8 @@
         "data"
       ],
       "definition": "Risk-based approval levels assign the authority to approve an exception according to the size of the risk it creates.",
+      "note": "Small exceptions are approved by owners; large ones go to the forum or the executive committee.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:4.5.2",
       "term": "Risk-Based Approval Levels"
     },
@@ -4831,6 +5761,8 @@
         "data"
       ],
       "definition": "Role-based training gives each data role the specific knowledge it needs to perform its duties.",
+      "note": "Short modules for all staff, longer courses for stewards and owners.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:3.5.2",
       "term": "Role-Based Training"
     },
@@ -4839,6 +5771,12 @@
         "data"
       ],
       "definition": "Root cause analysis identifies the underlying reason why data is wrong, beyond the immediate error.",
+      "example": {
+        "source": "book:DG:7.4.5",
+        "text": "Three causes behind the 50 most costly issues were supplier data without validation, manual stock adjustments and a mapping error in a warehouse interface."
+      },
+      "note": "Groups issues by cause; a few causes usually explain most of the cost.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:7.4.2",
       "term": "Root Cause Analysis"
     },
@@ -4889,6 +5827,8 @@
         "data"
       ],
       "definition": "Sharing decision criteria are the questions a data owner answers before approving a data exchange.",
+      "note": "Purpose, minimum data, recipient safeguards, end date and the right to stop.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:13.3.3",
       "term": "Sharing Decision Criteria"
     },
@@ -4897,6 +5837,12 @@
         "data"
       ],
       "definition": "A sharing inventory lists every active data exchange with external parties, with agreement, owner and end date.",
+      "example": {
+        "source": "book:DG:13.3.4",
+        "text": "The retailer listed 58 active exchanges in its first inventory; every new exchange now needs an entry before the interface opens."
+      },
+      "note": "No interface opens before the exchange is entered with an agreement, owner and end date.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:13.3.4",
       "term": "Sharing Inventory"
     },
@@ -4905,6 +5851,12 @@
         "data"
       ],
       "definition": "Software-as-a-service data is enterprise data held in applications run by providers, such as collaboration suites, CRM or HR systems.",
+      "example": {
+        "source": "book:DG:17.2.4",
+        "text": "Fourteen software-as-a-service applications held critical data with no backup beyond the provider's recycle bin."
+      },
+      "note": "The provider runs the service, but backup, retention and exit of the data stay with the customer.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:17.2.3",
       "term": "Software-as-a-Service Data"
     },
@@ -4913,6 +5865,12 @@
         "data"
       ],
       "definition": "A sovereignty requirement is a stated level of control that the enterprise demands over a data set's location, operation, keys and legal exposure.",
+      "example": {
+        "source": "book:DG:13.1.4",
+        "text": "Of 60 critical data sets, forty-one needed level 2, nineteen level 3 and none level 4."
+      },
+      "note": "Graded from standard to sovereign, covering residency, operation, keys and legal exposure.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:13.1.4",
       "term": "Sovereignty Requirements"
     },
@@ -4921,6 +5879,8 @@
         "data"
       ],
       "definition": "Special category data is personal data that privacy laws treat as particularly sensitive.",
+      "note": "GDPR Article 9 lists the categories; processing needs an exception such as explicit consent.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:10.5.1",
       "term": "Special Category Data"
     },
@@ -4929,6 +5889,8 @@
         "data"
       ],
       "definition": "Stopping an initiative is the deliberate decision to end data work whose value hypothesis has failed or whose priority has fallen.",
+      "note": "A recorded stop frees budget and is a sign of a healthy portfolio, not a failure.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:2.4.4",
       "term": "Stopping Initiatives"
     },
@@ -4937,6 +5899,8 @@
         "data"
       ],
       "definition": "Storage consolidation is the reduction of the number of storage platforms, products and locations that hold enterprise data.",
+      "note": "Fewer platforms mean fewer copies, contracts and exit plans to manage.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:18.6.1",
       "term": "Storage Consolidation"
     },
@@ -4945,6 +5909,8 @@
         "data"
       ],
       "definition": "Storage growth is the rate at which consumed storage increases, broken down by drivers such as new data, new copies and retained old data.",
+      "note": "Broken down by drivers, so that copies and retained old data are visible beside new data.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:18.1.6",
       "term": "Storage Growth"
     },
@@ -4953,6 +5919,12 @@
         "data"
       ],
       "definition": "A storage portfolio is the full set of storage services and systems that hold enterprise data, with their capacity, cost, location and owners.",
+      "example": {
+        "source": "book:DG:18.1.6",
+        "text": "The retailer's portfolio review found about 2.1 petabytes in total and a storage bill of about 1.9 million euros a year."
+      },
+      "note": "Measured with copy multipliers per data set, which show where cost comes from.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:18.1.1",
       "term": "Storage Portfolio"
     },
@@ -4961,6 +5933,12 @@
         "data"
       ],
       "definition": "A storage tier is a class of storage with a defined level of performance, availability, retrieval time and cost.",
+      "example": {
+        "source": "book:DG:18.3.4",
+        "text": "Three months of measurement showed about 12 % of object storage read weekly, 30 % occasionally and 58 % rarely or never."
+      },
+      "note": "Placement follows access, recovery tier, retention and sovereignty, not age alone.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:18.3.1",
       "term": "Storage Tiers"
     },
@@ -4969,6 +5947,12 @@
         "data"
       ],
       "definition": "Strategic data questions are the few questions about data whose answers would most change the enterprise's ability to achieve its business strategy.",
+      "example": {
+        "source": "book:DG:2.1.6",
+        "text": "The retailer's executives chose seven strategic data questions in one workshop."
+      },
+      "note": "Few enough to remember; every use case links to one of them.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:2.1.3",
       "term": "Strategic Data Questions"
     },
@@ -4977,6 +5961,8 @@
         "data"
       ],
       "definition": "Sub-processor control is the enterprise's oversight of the parties to whom its processors delegate processing.",
+      "note": "Contracts require notice of changes; the register is checked for changes made without notice.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:13.5.2",
       "term": "Sub-processor Control"
     },
@@ -4985,6 +5971,8 @@
         "data"
       ],
       "definition": "Supplementary measures are technical, contractual or organizational controls that close gaps found by a transfer impact assessment.",
+      "note": "Encryption with keys held by the exporter is the most common technical measure.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:13.2.4",
       "term": "Supplementary Measures"
     },
@@ -4993,6 +5981,8 @@
         "data"
       ],
       "definition": "Survivorship rules decide which value of an attribute survives into the golden record when sources disagree.",
+      "note": "Decide by source trust, recency or completeness per attribute.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:8.2.3",
       "term": "Survivorship Rules"
     },
@@ -5001,6 +5991,8 @@
         "data"
       ],
       "definition": "Sustainability data lineage traces the data behind sustainability reports, such as energy use and emissions.",
+      "note": "Lets the assurance provider recalculate reported figures from their sources.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:9.5.5",
       "term": "Sustainability Data Lineage"
     },
@@ -5009,6 +6001,8 @@
         "data"
       ],
       "definition": "Sustainability reporting data is the data an enterprise collects to report on environmental, social and governance matters under law.",
+      "note": "Under the CSRD as amended by Omnibus I, only larger companies report; the data still needs owners and quality rules.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:20.3.4",
       "term": "Sustainability Reporting Data"
     },
@@ -5034,6 +6028,11 @@
         "data"
       ],
       "definition": "Technical lineage is lineage at the level of physical objects: tables, columns, files, jobs and queries.",
+      "not_confused_with": [
+        "business-lineage"
+      ],
+      "note": "Harvested automatically from platforms and pipelines; business lineage explains it in business terms.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:9.1.2",
       "term": "Technical Lineage"
     },
@@ -5042,6 +6041,12 @@
         "data"
       ],
       "definition": "Technical metadata describes the structure and location of data: schemas, tables, columns, data types, keys, formats and storage locations.",
+      "example": {
+        "source": "book:DG:5.3.5",
+        "text": "The retailer's catalog harvested technical metadata from 22 sources each night."
+      },
+      "note": "The cheapest metadata to collect, harvested nightly from sources.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:5.3.2",
       "term": "Technical Metadata"
     },
@@ -5050,6 +6055,8 @@
         "data"
       ],
       "definition": "A technical steward is an engineer or analyst who maintains the technical side of a data set: models, pipelines, metadata and quality rules in code.",
+      "note": "Works with the business steward; rules written by one are implemented in code by the other.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:3.2.3",
       "term": "Technical Steward"
     },
@@ -5058,6 +6065,8 @@
         "data"
       ],
       "definition": "Test data copies are copies of production data used in development, testing and training environments.",
+      "note": "Replaced by masked or synthetic data; full production copies in test are the most common excess copy.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:18.5.3",
       "term": "Test Data Copies"
     },
@@ -5066,6 +6075,12 @@
         "data"
       ],
       "definition": "A testable requirement is a rule written so that an independent reviewer can decide whether it is met.",
+      "example": {
+        "source": "book:DG:4.2.5",
+        "text": "The retailer rewrote its retention rules from three sentences of prose into nine numbered requirements, DS-RET-01 to DS-RET-09."
+      },
+      "note": "Numbered and phrased so a reviewer can say yes or no.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:4.2.1",
       "term": "Testable Requirements"
     },
@@ -5110,6 +6125,12 @@
         "data"
       ],
       "definition": "Training data is the data used to build, tune or evaluate a model, which shapes the model's parameters and therefore its behaviour.",
+      "example": {
+        "source": "book:DG:19.1.6",
+        "text": "The forum rejected training on raw transcripts."
+      },
+      "note": "Needs rights for training as well as for the original purpose.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:19.1.1",
       "term": "Training Data"
     },
@@ -5118,6 +6139,8 @@
         "data"
       ],
       "definition": "A transfer impact assessment evaluates whether the law and practice of the destination country undermine the safeguards of the transfer mechanism.",
+      "note": "Required with standard contractual clauses; the EDPB recommendations 01/2020 describe the steps.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:13.2.3",
       "term": "Transfer Impact Assessment"
     },
@@ -5126,6 +6149,8 @@
         "data"
       ],
       "definition": "A transfer mechanism is the legal basis under which personal data may be sent to a third country.",
+      "note": "Adequacy decisions, standard contractual clauses and binding corporate rules are the main ones.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:13.2.2",
       "term": "Transfer Mechanisms"
     },
@@ -5134,6 +6159,12 @@
         "data"
       ],
       "definition": "A transfer register is the inventory of all international transfers of personal data, with mechanism, assessment and measures for each.",
+      "example": {
+        "source": "book:DG:13.2.5",
+        "text": "The register started with 34 transfer routes from contracts and privacy records; posture scans and a review of support access added nine more."
+      },
+      "note": "Includes remote support and monitoring access, which contracts often miss.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:13.2.5",
       "term": "Transfer Register"
     },
@@ -5142,6 +6173,8 @@
         "data"
       ],
       "definition": "Transparency is the provision of clear, accessible information about how data is collected, used, shared and kept.",
+      "note": "Notices written for the people concerned, not for lawyers.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:14.3.2",
       "term": "Transparency"
     },
@@ -5150,6 +6183,12 @@
         "data"
       ],
       "definition": "Triage questions are short screening questions that decide which data proposals need a full ethics review.",
+      "example": {
+        "source": "book:DG:14.5.4",
+        "text": "In its first year the forum handled 23 full reviews, while 31 other proposals went through the fast path."
+      },
+      "note": "Send most proposals through a fast path and reserve full reviews for those that need them.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:14.5.2",
       "term": "Triage Questions"
     },
@@ -5158,6 +6197,8 @@
         "data"
       ],
       "definition": "A trigger event starts the retention clock for a record, such as a transaction date, a contract end or an account closure.",
+      "note": "A retention period means little until its trigger is defined.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:16.2.3",
       "term": "Trigger Events"
     },
@@ -5179,6 +6220,8 @@
         "data"
       ],
       "definition": "Unstructured data is data without a predefined model, such as documents, e-mails, presentations, images, audio and video.",
+      "note": "Classified first by collection and default, then by content scans.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:6.5.1",
       "term": "Unstructured Data"
     },
@@ -5187,6 +6230,8 @@
         "data"
       ],
       "definition": "Upstream analysis follows lineage backwards from a figure to its sources.",
+      "note": "Answers where a figure came from, the question auditors ask first.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:9.4.2",
       "term": "Upstream Analysis"
     },
@@ -5195,6 +6240,8 @@
         "data"
       ],
       "definition": "Usage control is the enforcement of conditions on how data may be used after it has been shared.",
+      "note": "Data spaces express usage policies in the protocol; contracts back them.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:13.4.4",
       "term": "Usage Control"
     },
@@ -5203,6 +6250,8 @@
         "data"
       ],
       "definition": "Usage data records who reads which data, how often and through which tools.",
+      "note": "Shows which data is never read and is a candidate for archiving or deletion.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:9.4.6",
       "term": "Usage Data"
     },
@@ -5211,6 +6260,8 @@
         "data"
       ],
       "definition": "Usage metadata records how data is used: who queries it, how often, from which tools and for which reports.",
+      "note": "Harvested from query logs; it ranks search results and finds unused data.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:5.3.4",
       "term": "Usage Metadata"
     },
@@ -5219,6 +6270,8 @@
         "data"
       ],
       "definition": "Using external standards means adopting or referencing published standards and frameworks instead of writing every requirement from scratch.",
+      "note": "Cite the clause adopted and state the tailoring.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:4.3.2",
       "term": "Using External Standards"
     },
@@ -5227,6 +6280,8 @@
         "data"
       ],
       "definition": "A vector database stores embeddings, numeric representations of content, and finds the nearest ones to a query.",
+      "note": "Embeddings of personal data are personal data; deletion must reach the vector index.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:18.2.4",
       "term": "Vector Databases"
     },
@@ -5235,6 +6290,12 @@
         "data"
       ],
       "definition": "Warn-then-enforce is a rollout pattern in which a new rule first reports violations without blocking, and blocks only after a set period.",
+      "example": {
+        "source": "book:DG:4.4.6",
+        "text": "In the warning month 412 tables failed at least one rule; after enforcement, new failures dropped to a few per week."
+      },
+      "note": "The warning period shows the size of the problem before rules block work.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:4.4.6",
       "term": "Warn, Then Enforce"
     },
@@ -5243,6 +6304,8 @@
         "data"
       ],
       "definition": "A working group is a time-limited team that prepares a decision or delivers a governance artefact.",
+      "note": "Time-limited and closed once the decision or artefact is delivered.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:3.1.5",
       "term": "Working Groups"
     },
@@ -5251,6 +6314,8 @@
         "data"
       ],
       "definition": "Workplace monitoring is the systematic observation of employees' activities, communications, performance or location through technology.",
+      "note": "Needs a proportionality assessment and usually works council involvement.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:14.4.2",
       "term": "Workplace Monitoring"
     },
@@ -5259,6 +6324,12 @@
         "data"
       ],
       "definition": "A good definition states what a term means precisely enough that two people would classify the same case in the same way.",
+      "example": {
+        "source": "book:DG:5.2.5",
+        "text": "\"Net sales\" needed two qualified terms, one for finance by posting date and one for commerce by order date, with a published reconciliation."
+      },
+      "note": "Qualify terms that differ between functions instead of forcing one meaning.",
+      "reviewed": "2026-12-29",
       "source": "book:DG:5.2.2",
       "term": "Writing Good Definitions"
     }
