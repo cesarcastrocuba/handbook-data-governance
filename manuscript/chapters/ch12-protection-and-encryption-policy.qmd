@@ -85,6 +85,8 @@ exceptions, not on the rule.
 | Access review | None | Yearly by owner | Half-yearly by owner | Quarterly by owner |
 | Outside production | Allowed | Allowed | Masked or synthetic | Masked or synthetic only |
 | Access logging | Not required | Platform logs | Logged and kept one year | Logged, monitored, kept two years |
+| Copies and exports | Allowed | Approved data stores | Registered in the catalog | Owner approval, logged |
+| Exposure to AI assistants | Allowed | Permission trimming | Permission trimming and logging | Approved systems only; see Chapter 19 |
 
 : Control baseline per class at the retailer
 
@@ -213,13 +215,16 @@ control, including its own.
 **What it includes.** Transport Layer Security for web traffic, interfaces and database connections.
 Mutual authentication between services for Restricted data. Encrypted replication between sites and
 regions. Encrypted file transfer with partners. A minimum protocol version, such as TLS 1.2 with TLS
-1.3 preferred. Rules for internal networks, which are no longer assumed to be safe. Zero trust
-architecture removes the idea of a trusted inside. The *Security Architecture Handbook* ({SEC:10.1})
+1.3 preferred. A date after which Restricted services accept TLS 1.3 only, and tracking of
+post-quantum key exchange. Rules for internal networks, which are no longer assumed to be safe.
+Zero trust architecture removes the idea of a trusted inside. The *Security Architecture Handbook* ({SEC:10.1})
 explains why.
 
 **Why it is needed.** Internal connections are the usual gap. An old reporting tool reads the order
 database in clear text because "it is all inside the data centre". The first attacker who reaches
-that network reads it too.
+that network reads it too. The floor also moves. In November 2026 NIST announced a revision of
+its TLS guidelines, SP 800-52. Servers "may" support TLS 1.2 instead of "should". Weak TLS 1.2
+suites go, and post-quantum algorithms come in.
 
 ### 12.2.4 Encryption in Use
 
@@ -268,7 +273,8 @@ not encrypted at rest, among them the object database of the warehouse managemen
 Twenty-three internal connections ran without TLS, most of them from reporting tools. No data set
 had been assessed for long-term confidentiality. Payroll archives and contracts were the only data
 sets that needed protection beyond 2035. They were placed first on the post-quantum migration list
-of the security team.
+of the security team. The test was retention plus confidentiality need beyond 2035; customer data
+failed it because its retention ends earlier.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Treating encryption at rest as the answer to every question. A team reports that "all customer data
@@ -324,8 +330,9 @@ and how much operational burden it accepts.
 
 **What it includes.** Provider-managed keys: the service encrypts data with keys it creates and
 controls. Customer-managed keys: the customer creates and controls keys inside the provider's key
-management service, and can disable them. Customer-supplied or bring-your-own keys: keys generated
-outside and imported. Hold-your-own or external keys: keys stay in the customer's hardware security
+management service, and can disable them. Bring-your-own keys: keys generated
+outside and imported into the provider's service. Customer-supplied keys: keys sent with each
+request and never stored by the provider. Hold-your-own or external keys: keys stay in the customer's hardware security
 module outside the provider, and each decryption needs a call to it. Each step adds control and adds
 risk of self-inflicted outage. The *Security Architecture Handbook* ({SEC:15.2}) describes the
 designs.
@@ -657,11 +664,10 @@ movement:
 Examples, not recommendations; check the provider's current documentation.
 
 **Example.** The retailer started posture scans in its cloud accounts and file shares in the second
-quarter of the standard. The first scan found 17 copies of customer data outside the catalog: nine
-test databases, five exports in object storage and three spreadsheets on a shared drive. Eleven were
-full copies and six were partial extracts. Each finding went to the owner of the source data, who
-chose deletion, masking or registration. Eight full copies and all six extracts were deleted within
-a month. The alert rules started small, with eight rules for Restricted data, and grew only as the
+quarter of the standard. The first scan found 17 copies of customer data. Three were the governed
+copies that Chapter 18 keeps. Fourteen lay outside the catalog: eight full copies and six extracts,
+in test databases, object storage and a shared drive. Each finding went to the owner of the source
+data, who chose deletion, masking or registration. All fourteen were deleted within a month. The alert rules started small, with eight rules for Restricted data, and grew only as the
 security operations centre showed it could handle them.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -710,7 +716,8 @@ The baseline of Section 12.1 became its core. Data owners own keys, and the plat
 them. Restricted data uses customer-managed keys in the cloud key service, with keys for the most
 sensitive data in a hardware-backed key ring. No data store goes live without keys in the escrow
 inventory and one test restore that used them. Every connection carrying Internal data or above uses
-TLS 1.2 or later. Exceptions are dated, owned and reviewed quarterly.
+TLS 1.2 or later. The standard names a date after which Restricted services accept TLS 1.3 only,
+and it tracks post-quantum key exchange. Exceptions are dated, owned and reviewed quarterly.
 
 | Finding | Rule in the standard | State after nine months |
 | :--- | :--- | :--- |

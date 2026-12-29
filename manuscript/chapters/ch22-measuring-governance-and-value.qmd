@@ -399,8 +399,7 @@ would cut cost without adding risk.
 **Example.** The retailer's value register held 19 rows after the first year. Six came from the use
 cases of Chapter 2, such as the fresh food forecast and the stock view. Four came from cost savings,
 such as the storage work of Chapter 18. Three came from compliance and the rest from risk reduction.
-The finance controller reviewed the register twice a year and struck out two claims that counted the
-same saving twice.
+The finance controller reviewed the register twice a year.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Claiming the whole benefit of a use case for governance. The data office reports the full saving of
@@ -480,6 +479,11 @@ are tracked to closure at the next review.
 **Why it is needed.** Reviews without decisions waste time and teach people to ignore the figures.
 Reviews at the wrong level waste senior time on detail. A clear cadence with actions keeps the right
 people looking at the right indicators.
+
+**Example.** At the retailer, each domain council reviewed its own issues monthly. The governance
+forum reviewed the 14 enterprise indicators every quarter. An action still open at two forum reviews
+went to the executive committee. The board's risk committee received a two-page summary once a year
+(Section 22.6).
 
 ### 22.4.4 Measures Without Gaming
 
@@ -567,6 +571,7 @@ organized into components with scored capabilities. The DAMA body of knowledge, 
 areas are often used as an assessment structure. The CMMI Data Management Maturity model, retired
 but still influential. [ISO/IEC 38505-1]{source=iso-iec-38505-1} for the role of the governing body. Sector models, such as
 supervisory expectations for risk data in banks. Most use five levels, from initial to optimized.
+DCAM scores on its own six levels, from Not Initiated to Enhanced; its level 4 is Defined.
 
 **Why it is needed.** A home-made model is hard to compare and easy to bend. A published framework
 brings a checked structure and a common language with auditors and peers. Its levels still need
@@ -598,6 +603,9 @@ results. A note on differences in definitions and methods, which limit compariso
 **Why it is needed.** An enterprise that compares itself only with its own past may be improving
 slowly while peers move faster. Benchmarks give context, but differences in method make precise
 comparison unreliable. They should inform targets, not replace them.
+
+**Example.** The retailer compared request times and restore results with three peers through a
+confidential exchange of data officers. It used them to set targets, not as scores.
 
 ### 22.5.4 Setting the Next Targets
 
@@ -632,7 +640,8 @@ sponsor. A report with findings and an action plan tracked to closure.
 find what insiders no longer see. An external assessment every few years, between self-assessments,
 balances cost and credibility.
 
-**Example.** The retailer's baseline in its first year scored levels 1 to 2 on the DCAM components.
+**Example.** The retailer's baseline in its first year scored DCAM levels 1 to 2, Not Initiated to
+Conceptual, on the components.
 The data office repeated the assessment after two years with the same model and two of the same
 assessors. Internal audit reviewed the evidence for a sample of scores and lowered two of them.
 
@@ -660,13 +669,14 @@ Two years after the retailer started its governance programme, the executive com
 review. The chief financial officer wanted to know what the programme had delivered and whether its
 budget should continue. The chief data officer had three months to answer.
 
-**Context.** The baseline of Chapter 1 had scored the retailer at levels 1 to 2. It had found eleven
+**Context.** The baseline of Chapter 1 had scored the retailer at DCAM levels 1 to 2. It had found eleven
 pain points, among them disputed loyalty figures and unknown retention for order data. Since then,
 owners had been assigned, policies approved and the request programme rebuilt. The work on
 retention, storage, protection and recovery of Chapters 12 to 18 had also been done. Nobody had yet
 put the results side by side.
 
-**Step 1 — The indicator set.** The data office cut its 34 monthly indicators to 14. It defined each
+**Step 1 — The indicator set.** The data office used the 14 indicators adopted in the second year,
+cut from 34 (Section 22.1.5). It defined each
 with a formula, a source and an owner. Most were collected from the catalog, the identity system,
 the backup tool, the privacy workflow and the deletion reports. Three needed manual input: decision
 lead time, value figures and training tests.
@@ -679,7 +689,7 @@ first year, when the schedule was applied.
 | :--- | :--- | :--- |
 | Critical data sets with an owner | 52 of 60 (after six months) | 60 of 60 |
 | Median access request time | 19 days | 9 days |
-| Data held beyond retention | First measured at end of year one | Down 71 % |
+| Data held beyond retention | About 410 terabytes at end of year one | About 120 terabytes, down 71 % (Section 16.6) |
 | Copies of customer data | 11 | 3 |
 | Restricted data on customer-managed keys | 23 of 64 instances | 61 of 64 |
 | Tier 1 to 4 restore tests passed | 31 of 40 in first round | All 40 in latest round |
@@ -688,15 +698,15 @@ first year, when the schedule was applied.
 
 ![Figure 22.6 — The second-year review: few indicators, accepted value, audited maturity and full cost behind one decision](../../assets/diagrams/rendered/ch22-second-year-review.png){#fig-22-6 width="100%"}
 
-**Step 3 — Value.** The value register held 19 rows. The finance controller accepted measured
+**Step 3 — Value.** The value register now held 23 rows. The finance controller accepted measured
 savings, such as the storage saving of about 550,000 euros a year from Chapter 18. The controller
 also accepted the fall in late access requests. The waste reduction in the forecast pilot stores was
 accepted with the data work named as a contribution. She rejected two rows that counted the same
 deletion saving twice. Avoided losses were shown as ranges, separately from measured value.
 
 **Step 4 — Maturity.** The office re-assessed the [DCAM]{source=dcam-3} components with the same model. Most
-components reached level 3. Data quality and data architecture stayed at level 2 in the commerce
-domain, where product data from suppliers still caused errors. Internal audit reviewed the evidence
+components reached DCAM level 3, Developmental. Data quality and data architecture stayed at level 2,
+Conceptual, in the commerce domain, where product data from suppliers still caused errors. Internal audit reviewed the evidence
 for a sample and lowered two scores.
 
 **Step 5 — Cost.** The full cost of governance included the data office, tools and an estimate of

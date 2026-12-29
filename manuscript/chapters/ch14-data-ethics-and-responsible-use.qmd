@@ -569,7 +569,7 @@ drift. Publication of summaries internally, and of selected decisions externally
 enterprise wants to show its approach. A link from the data set in the catalog to the decision.
 
 **Why it is needed.** Conditions that are not recorded are forgotten. A pilot approved for 12 stores
-without tracking can become a roll-out to 180 stores with tracking. Only a written, checked
+without tracking can become a roll-out to 220 stores with tracking. Only a written, checked
 condition prevents it.
 
 **Example.** The retailer's forum met monthly and handled 23 full reviews in its first year.
