@@ -1,5 +1,5 @@
 {
-  "commit": "96d774774a0287dee71da8e747a2d9829b46cf26",
+  "commit": "9468ad211aaad7e2451ce6bd080dac7d683b9a6b",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "actian-nosql": {
@@ -69,6 +69,9 @@
       "url": "https://aws.amazon.com/neptune/"
     },
     "amazon-sagemaker-catalog": {
+      "aliases": [
+        "Amazon DataZone"
+      ],
       "category": "data-catalogs",
       "licence": "proprietary cloud service",
       "name": "Amazon SageMaker Catalog",
@@ -479,7 +482,8 @@
     },
     "google-backup-and-dr": {
       "aliases": [
-        "Google Cloud Backup and DR Service"
+        "Google Cloud Backup and DR Service",
+        "Google Cloud Backup and DR"
       ],
       "category": "disaster-recovery",
       "licence": "proprietary service",
@@ -488,6 +492,10 @@
       "url": "https://cloud.google.com/backup-disaster-recovery"
     },
     "google-cloud-bigtable": {
+      "aliases": [
+        "Bigtable",
+        "Google Bigtable"
+      ],
       "category": "databases",
       "licence": "proprietary cloud service",
       "name": "Google Cloud Bigtable",
@@ -517,7 +525,8 @@
     },
     "google-cloud-kms": {
       "aliases": [
-        "Google Cloud Key Management Service"
+        "Google Cloud Key Management Service",
+        "Google Cloud Key Management"
       ],
       "category": "key-management",
       "licence": "proprietary service",
@@ -536,6 +545,9 @@
       "url": "https://cloud.google.com/dataplex"
     },
     "google-cloud-spanner": {
+      "aliases": [
+        "Spanner"
+      ],
       "category": "databases",
       "licence": "proprietary cloud service",
       "name": "Google Cloud Spanner",
@@ -1024,7 +1036,9 @@
     },
     "search-gemini-enterprise-agent-platform": {
       "aliases": [
-        "Vertex AI Search"
+        "Vertex AI Search",
+        "Agent Search in Gemini Enterprise Agent Platform",
+        "Agent Search"
       ],
       "category": "retrieval-services",
       "licence": "proprietary cloud service",
@@ -3022,6 +3036,7 @@
         "data"
       ],
       "book_definitions": {
+        "DA": "Making data unreadable by destroying the key that encrypts it.",
         "DG": "Crypto-shredding is the deliberate destruction of the keys that protect a data set, so that every copy encrypted with them becomes unreadable.",
         "SA": "Making data unreadable by destroying the encryption key used only for that data, so deletion reaches every copy."
       },
@@ -3186,6 +3201,7 @@
         "data"
       ],
       "book_definitions": {
+        "DA": "An environment where parties combine data for agreed analyses without seeing each other's raw records.",
         "DG": "A data clean room is a controlled environment where two or more parties combine data for agreed analyses without seeing each other's raw records."
       },
       "definition": "An environment in which parties analyse combined data under agreed rules without seeing each other's records.",
@@ -3431,6 +3447,9 @@
       "areas": [
         "data"
       ],
+      "book_definitions": {
+        "DA": "Replacing values with altered values so that the original cannot be seen."
+      },
       "definition": "Data masking replaces sensitive values with realistic but fictitious values.",
       "note": "Used for test and training environments; masked values keep formats so that systems still work.",
       "reviewed": "2026-12-29",
@@ -3649,6 +3668,7 @@
         "data"
       ],
       "book_definitions": {
+        "DA": "A federation for sharing data between organizations under common rules, identities and usage policies.",
         "DG": "A data space is a federated arrangement for sharing data under common rules and standards, in which each participant keeps control."
       },
       "definition": "An arrangement in which independent organizations share data under common rules, identities and contracts, each keeping control of its own data.",
@@ -4390,6 +4410,7 @@
         "security"
       ],
       "book_definitions": {
+        "DA": "Hardware security module",
         "DG": "Hardware security module"
       },
       "definition": "Hardware security module: a tamper-resistant device that generates, stores and uses keys.",
@@ -4438,6 +4459,7 @@
         "cloud-infrastructure"
       ],
       "book_definitions": {
+        "DA": "A backup that cannot be changed or deleted before its retention ends.",
         "DG": "An immutable backup is a copy that cannot be modified or deleted by anyone, including administrators, until its retention period ends."
       },
       "definition": "A backup that cannot be changed or deleted before its retention ends, even by administrators.",
@@ -5076,6 +5098,9 @@
       "areas": [
         "data"
       ],
+      "book_definitions": {
+        "DA": "Retrieval that returns only passages the asking user may read."
+      },
       "definition": "Permission-aware retrieval returns to each user only the documents and passages that the user is entitled to see in the source.",
       "note": "Inherits source permissions, so broad grants in the source become broad answers.",
       "reviewed": "2026-12-29",
@@ -5145,6 +5170,7 @@
         "security"
       ],
       "book_definitions": {
+        "DA": "Algorithms designed to resist attacks by quantum computers, for key exchange and signatures.",
         "DG": "Post-quantum cryptography uses algorithms designed to resist attacks by future quantum computers, replacing algorithms such as RSA and elliptic curves."
       },
       "definition": "Public-key algorithms believed secure against quantum computers.",
@@ -5400,6 +5426,8 @@
       ],
       "book_definitions": {
         "AIS": "Retrieval-augmented generation",
+        "DA": "Retrieval-augmented generation",
+        "DE": "Retrieval-augmented generation",
         "DG": "Retrieval-augmented generation",
         "SEC": "Supplying an AI model with documents retrieved at query time, which makes retrieval a security boundary.",
         "SW": "Supplying a model with information retrieved at request time so that its answers are grounded in the system's own data."
@@ -5485,6 +5513,7 @@
         "data"
       ],
       "book_definitions": {
+        "DA": "The largest acceptable loss of data, measured in time.",
         "DG": "A recovery point objective is the maximum amount of data, measured in time, that may be lost when a data set is recovered."
       },
       "definition": "The maximum data loss, expressed as a time, that a service or data store may suffer in a disaster (RPO).",
@@ -5505,6 +5534,9 @@
       "areas": [
         "data"
       ],
+      "book_definitions": {
+        "DA": "A class of data sets with the same recovery objectives and tests."
+      },
       "definition": "A recovery tier is a class of data sets that share the same recovery objectives and the same backup and testing requirements.",
       "example": {
         "source": "book:DG:17.1.5",
@@ -5521,6 +5553,7 @@
         "data"
       ],
       "book_definitions": {
+        "DA": "The longest acceptable time to restore service.",
         "DG": "A recovery time objective is the maximum time within which a data set must be restored to a usable state after an incident."
       },
       "definition": "The maximum time allowed to restore a service or data store after a disaster (RTO).",
@@ -5800,6 +5833,8 @@
         "cloud-infrastructure"
       ],
       "book_definitions": {
+        "DA": "Recovery point objective",
+        "DE": "Recovery point objective",
         "DG": "Recovery point objective"
       },
       "definition": "Recovery point objective: the maximum acceptable data loss, expressed as time.",
@@ -5821,6 +5856,8 @@
         "cloud-infrastructure"
       ],
       "book_definitions": {
+        "DA": "Recovery time objective",
+        "DE": "Recovery time objective",
         "DG": "Recovery time objective"
       },
       "definition": "Recovery time objective: the maximum acceptable time to restore service.",
@@ -6026,6 +6063,7 @@
         "data"
       ],
       "book_definitions": {
+        "DE": "Generated data with the form and statistics of real data.",
         "DG": "Synthetic data is artificially generated data that reproduces statistical properties of real data without containing real records."
       },
       "definition": "Generated test data that respects schemas and rules without containing real personal data.",
@@ -6103,6 +6141,7 @@
         "security"
       ],
       "book_definitions": {
+        "DA": "Transport Layer Security",
         "DG": "Transport Layer Security"
       },
       "definition": "Transport Layer Security: the protocol that encrypts and authenticates network connections.",
@@ -6117,6 +6156,8 @@
         "data"
       ],
       "book_definitions": {
+        "DA": "Replacing a value with a token, with the original held in a vault.",
+        "DE": "Replacing a value with a token and keeping the mapping in a vault.",
         "DG": "Tokenization replaces a sensitive value with a token that has no meaning outside a protected mapping service.",
         "DIR": "Replacing payment card numbers with tokens so that systems outside the payment provider never hold card data."
       },
@@ -6293,6 +6334,9 @@
       "areas": [
         "data"
       ],
+      "book_definitions": {
+        "DA": "A store whose main function is to index and search vectors."
+      },
       "definition": "A vector database stores embeddings, numeric representations of content, and finds the nearest ones to a query.",
       "note": "Embeddings of personal data are personal data; deletion must reach the vector index.",
       "reviewed": "2026-12-29",
