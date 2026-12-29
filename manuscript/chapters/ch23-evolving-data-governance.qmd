@@ -94,8 +94,8 @@ of the Bitol project offers a common format for contracts.
 
 **Why it is needed.** Data products make governance part of delivery rather than a review at the
 end. A contract states the sensitivity and retention class at the source, so every consumer inherits
-them. The *Data Engineering Handbook*, Chapter 13 (Building Data Products), covers how products and
-contracts are built.
+them. The *Data Engineering Handbook*, [Chapter 13 (Building Data Products)]({DE:13}), covers how
+products and contracts are built.
 
 ### 23.1.4 Governance as a Platform Service
 
@@ -451,8 +451,8 @@ archive under its retention class.
 of the business process. A check of consumers through lineage and access logs. Notice to remaining
 consumers with a date. A decision to delete or archive, based on the retention schedule and legal
 holds. Deletion from copies, backups after their cycle, and search indexes. Removal from the
-catalog, with a record of the retirement. The *Data Architecture Handbook*, Chapter 23 (Evolving
-Data Architectures), describes retiring data stores.
+catalog, with a record of the retirement. The *Data Architecture Handbook*, [Chapter 23 (Evolving
+Data Architectures)]({DA:23}), describes retiring data stores.
 
 **Why it is needed.** Data sets rarely die by themselves. They keep running, costing storage and
 compute, and carrying risk for data nobody uses. A routine for retirement keeps the estate lean and

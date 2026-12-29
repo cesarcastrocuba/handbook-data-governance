@@ -462,8 +462,8 @@ deleted.
 Re-indexing that removes entries for sources no longer present. Embeddings treated as copies of the
 content they represent. Caches of answers with short lifetimes. Logs of prompts and answers, which
 may contain personal data, with their own retention. Chapter 19 sets the governance of indexes for
-AI. The *Data Architecture Handbook*, Chapter 21 (Retrieval over Enterprise Storage), describes the
-design of the retailer's index.
+AI. The *Data Architecture Handbook*, [Chapter 21 (Retrieval over Enterprise Storage)]({DA:21}),
+describes the design of the retailer's index.
 
 **Why it is needed.** An index built once and never pruned keeps deleted documents searchable for
 months. To the person who asked for erasure, a document found by the assistant is not deleted.
@@ -659,10 +659,10 @@ franchisee hold were skipped and reported as held.
 
 **Step 4 — Erasure rules.** The schedule gave each class a rule for erasure requests: delete,
 restrict or keep minimized. The privacy team's handling of about 1,100 erasure requests a year
-became a lookup instead of a debate. The *Data Engineering Handbook*, Chapter 16 (Privacy
-Engineering in Pipelines), describes how the pipeline erases customer data across 23 data sets. It
-also shows how the mean time to erase a customer across those data sets fell from 19 days to four.
-That is a different measure from the access request times of Chapter 10.
+became a lookup instead of a debate. The *Data Engineering Handbook*, [Chapter 16 (Privacy
+Engineering in Pipelines)]({DE:16}), describes how the pipeline erases customer data across 23 data
+sets. It also shows how the mean time to erase a customer across those data sets fell from 19 days
+to four. That is a different measure from the access request times of Chapter 10.
 
 **Results.** Within a year, 57 of 60 critical data sets were mapped and 54 had automated disposal.
 Monthly reports covered every mapped data set. Quarterly tests across copies found fewer stragglers

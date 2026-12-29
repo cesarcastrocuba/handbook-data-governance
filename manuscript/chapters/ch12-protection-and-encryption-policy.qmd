@@ -194,12 +194,13 @@ rest is therefore a baseline, not a substitute for access control.
 **Why it is needed.** Regulators and customers expect encryption at rest as hygiene. Article 32 of
 the General Data Protection Regulation names encryption as an example of an appropriate measure.
 Under Article 34, notifying the people affected by a breach may not be required if the data was
-unintelligible to the attacker. For card data, PCI DSS 4.0.1 is more specific. Requirement 3.5.1 asks
-that the primary account number be unreadable wherever it is stored, by strong cryptography with key
-management, truncation, index tokens or keyed hashes. Requirement 3.5.1.2 no longer accepts disk or
-partition encryption alone on non-removable media, which is the same limit stated above.
-Requirement 4.2.1 asks for strong cryptography whenever the number crosses open, public networks. The
-retailer avoids most of this by keeping card numbers out of its stores altogether (Section 20.3.1).
+unintelligible to the attacker. For card data, PCI DSS 4.0.1 is more specific. Requirement 3.5.1
+asks that the primary account number be unreadable wherever it is stored, by strong cryptography
+with key management, truncation, index tokens or keyed hashes. Requirement 3.5.1.2 no longer accepts
+disk or partition encryption alone on non-removable media, which is the same limit stated above.
+Requirement 4.2.1 asks for strong cryptography whenever the number crosses open, public networks.
+The retailer avoids most of this by keeping card numbers out of its stores altogether (Section
+20.3.1).
 
 ### 12.2.3 Encryption in Transit
 
@@ -534,15 +535,15 @@ out. The *Security Architecture Handbook* ({SEC:9.1}) describes workload identit
 
 **Why it is needed.** Service accounts outnumber people in most data platforms and are reviewed
 least. A scheduled extract under a broad service account can bypass every column rule designed for
-people. The *Data Architecture Handbook*, Chapter 16 (Data Security Architecture), describes such a
-case at the retailer.
+people. The *Data Architecture Handbook*, [Chapter 16 (Data Security Architecture)]({DA:16}),
+describes such a case at the retailer.
 
 **Example.** The retailer's first review of the customer table found about 410 people who could read
 every column. Most had inherited access through broad reporting groups. The commerce owner approved
 a rule: clear values for customer service and fraud roles only, masked values for analysts, and
-aggregates for everyone else. Thirty-eight people now see clear values. Chapter 16 (Data Security
-Architecture) of the *Data Architecture Handbook* describes the column and row security that
-implements the rule.
+aggregates for everyone else. Thirty-eight people now see clear values. [Chapter 16 (Data Security
+Architecture)]({DA:16}) of the *Data Architecture Handbook* describes the column and row security
+that implements the rule.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Reviewing access with lists that nobody can read. A manager receives a spreadsheet of 2,000 group
@@ -732,11 +733,11 @@ custodian role went to the central data platform team.
 **Step 4 — Migration.** The move to customer-managed keys ran in waves by engine. It started with
 cloud databases, where a setting and a re-encryption sufficed. The lakehouse followed. Its design,
 with one key-encryption key per domain and class, is described in the *Data Architecture Handbook*,
-Chapter 17 (Encryption and Key Management for Data). The connections without TLS were fixed by
-replacing two old reporting drivers. The last three Restricted instances could not move. Two were in
-a payroll package awaiting replacement, and one was the object database of the warehouse management
-system. Each received a dated exception with compensating controls: network isolation, restricted
-administrators and extra monitoring.
+[Chapter 17 (Encryption and Key Management for Data)]({DA:17}). The connections without TLS were
+fixed by replacing two old reporting drivers. The last three Restricted instances could not move.
+Two were in a payroll package awaiting replacement, and one was the object database of the warehouse
+management system. Each received a dated exception with compensating controls: network isolation,
+restricted administrators and extra monitoring.
 
 **Results after nine months.** Sixty-one of 64 Restricted instances used customer-managed keys.
 Every data store was encrypted at rest, and every internal connection used TLS. The escrow inventory

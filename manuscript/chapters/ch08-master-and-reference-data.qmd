@@ -127,7 +127,7 @@ enterprise.
 from the master data. Master identifiers as join keys for features in machine learning. Product
 attributes as context for search and assistants, for example to answer which products contain an
 allergen. Hierarchies for aggregation. Chapter 19 covers the governance of data used by AI, and the
-*Data Architecture Handbook*, Chapter 2 (Data Modeling), covers how dimensions are stored.
+*Data Architecture Handbook*, [Chapter 2 (Data Modeling)]({DA:2}), covers how dimensions are stored.
 
 **Why it is needed.** A model trained on duplicated customers learns wrong patterns. An assistant
 that reads two product records gives two answers. Master data is the foundation of trusted analytics
