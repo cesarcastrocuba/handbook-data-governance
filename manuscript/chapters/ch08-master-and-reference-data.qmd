@@ -681,7 +681,7 @@ organization with at least one account in any channel of either chain. A househo
 separately for marketing, without merging people.
 
 **Step 2 — Matching.** Matching across the two estates used verified e-mail, loyalty number, phone
-number and probabilistic name and address. About 310,000 of the acquired chain's 1.4 million
+number and probabilistic name, address and date of birth. About 310,000 of the acquired chain's 1.4 million
 accounts matched existing customers. Stewards reviewed 18,000 uncertain pairs over three months.
 
 | Step | Accounts | Result |
