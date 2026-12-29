@@ -41,6 +41,7 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Change Notification | Change notification informs owners and consumers of affected assets before a change goes live. | 9.4.3 |
 | Children's Data | Children's data is personal data about people below the age set by law for special protection. | 10.5.3 |
 | Classification Criteria | Classification criteria are the rules that decide which class a data set or document belongs to. | 6.1.3 |
+| Clean room (data) | A data clean room is a controlled environment where two or more parties combine data for agreed analyses without seeing each other's raw records. | 11.5.2 |
 | Collection Gates | A collection gate is a checkpoint in design or change processes where a new data collection is reviewed for purpose, necessity, retention and ownership. | 15.2.3 |
 | Communicating Policies | Communicating policies means making rules known, understood and easy to find for the people who must follow them. | 4.1.5 |
 | Communications Retention | Communications retention governs how long e-mail, chat and meeting recordings are kept and when they are deleted. | 15.5.4 |
@@ -70,7 +71,6 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Data Asset | A data asset is a body of data that the enterprise manages as a unit. Examples are a table, a file collection or a report. | 5.1.1 |
 | Data Catalog | A data catalog is a tool that holds metadata about the enterprise's data assets and lets people search, understand and request them. | 5.4.1 |
 | Data Classification | Data classification is the assignment of data to classes according to the harm its disclosure, change or loss could cause. | 6.1.1 |
-| Data Clean Rooms | A data clean room is a controlled environment where two or more parties combine data for agreed analyses without seeing each other's raw records. | 11.5.2 |
 | Data Cleansing | Data cleansing is the correction or removal of inaccurate, incomplete or duplicate data in bulk. | 7.4.4 |
 | Data Custodian | A data custodian is the person or team that runs the systems holding a data set and implements its technical controls. | 3.2.4 |
 | Data Debt | Data debt is the accumulated cost of past shortcuts in how data was defined, captured, integrated and kept. | 1.2.5 |

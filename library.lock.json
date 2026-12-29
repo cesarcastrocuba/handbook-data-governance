@@ -3180,15 +3180,26 @@
       "source": "book:DG:6.1.1",
       "term": "Data Classification"
     },
-    "data-clean-rooms": {
+    "data-clean-room": {
       "areas": [
+        "security",
         "data"
       ],
-      "definition": "A data clean room is a controlled environment where two or more parties combine data for agreed analyses without seeing each other's raw records.",
-      "note": "Output controls and approved templates keep results aggregate.",
+      "book_definitions": {
+        "DG": "A data clean room is a controlled environment where two or more parties combine data for agreed analyses without seeing each other's raw records."
+      },
+      "definition": "An environment in which parties analyse combined data under agreed rules without seeing each other's records.",
+      "example": {
+        "source": "book:SEC:13.4.1",
+        "text": "A joint analysis of loyalty data with a grocery partner ran in a confidential virtual machine; only aggregated results left."
+      },
+      "not_confused_with": [
+        "clean-recovery-room"
+      ],
+      "note": "A privacy-enhancing technique for partner analysis.",
       "reviewed": "2026-12-29",
-      "source": "book:DG:11.5.2",
-      "term": "Data Clean Rooms"
+      "source": "book:SEC:14.5.5",
+      "term": "Clean room (data)"
     },
     "data-cleansing": {
       "areas": [
@@ -3555,6 +3566,9 @@
     "data-risk-appetite": {
       "areas": [
         "data"
+      ],
+      "broader": [
+        "risk-appetite"
       ],
       "definition": "Data risk appetite is the amount and kind of data risk that the board is willing to accept in pursuit of its objectives.",
       "example": {

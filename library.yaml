@@ -190,6 +190,7 @@ glossary:
         change-notification: 9.4.3
         children-s-data: 10.5.3
         classification-criteria: 6.1.3
+        data-clean-room: 11.5.2
         collection-gates: 15.2.3
         communicating-policies: 4.1.5
         communications-retention: 15.5.4
@@ -219,7 +220,6 @@ glossary:
         data-asset: 5.1.1
         data-catalog: 5.4.1
         data-classification: 6.1.1
-        data-clean-rooms: 11.5.2
         data-cleansing: 7.4.4
         data-custodian: 3.2.4
         data-debt: 1.2.5
