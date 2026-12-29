@@ -6,7 +6,7 @@
 | Subtitle | Policy, Privacy and Lifecycle |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.1.2 |
+| Version | 1.1.3 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -21,6 +21,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.1.3 | December 2026 | Shared library refreshed after the review of 2026-12-29: corrected source records (titles, editions, years and citations) and glossary definitions are taken into the references, the further reading and the glossary. Section 8.6, Step 2, adds date of birth. |
 | 1.0.0 | December 2026 | First edition: front matter, Chapters 1–23 in five parts, Conclusions, Appendices A–H and References, written to the standard handbook profile with the omnichannel retailer reference scenario |
 | 1.1.2 | December 2026 | Review corrections: one DCAM maturity scale with named levels (Chapters 1 and 22), consistent retailer counts for systems, stores, copies of customer data, indicators and value register rows, a TLS 1.3 date and the 2026 NIST TLS revision, two new baseline rows and customer-supplied keys apart from bring-your-own keys (Chapter 12), retailer examples in 22.4.3 and 22.5.3, and four redrawn figures. |
 | 1.1.1 | December 2026 | Links to the companion cases point at the Data Governance case site; edition 1.1.0 sent them to the Solutions Architecture case site. Cross-book references relocked against the current editions. |
