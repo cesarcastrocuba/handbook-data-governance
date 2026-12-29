@@ -52,7 +52,7 @@ reviewer can check.
 identities". A scope: the class and the places it covers, including copies, backups, logs and
 indexes. A minimum strength, such as an approved algorithm or a review frequency. An owner who
 answers for the requirement, normally the data owner, with the security function as the author of
-the control. A test that shows whether the requirement holds. ISO/IEC 27002:2022 gives the control
+the control. A test that shows whether the requirement holds. [ISO/IEC 27002:2022]{source=iso-iec-27002} gives the control
 vocabulary: control 5.12 on classification, 5.15 on access control, 8.24 on cryptography and 8.11 on
 data masking. Chapter 6 defines the four classes that this chapter uses: Public, Internal,
 Confidential and Restricted.
@@ -169,7 +169,7 @@ algorithms and keys, and under whose accountability.
 referenced to a cryptographic standard. Rules for key types and ownership (Section 12.3). Rules for
 exceptions. Evidence requirements: configuration reports, key inventories and test results. Links to
 the key management standard of the security function, described in the *Security Architecture
-Handbook* ({SEC:15.2}). NIST SP 800-175B gives guidance on using approved algorithms, and NIST SP
+Handbook* ({SEC:15.2}). [NIST SP 800-175B]{source=nist-sp-800-175b-r1} gives guidance on using approved algorithms, and NIST SP
 800-57 Part 1 on key management.
 
 **Why it is needed.** Encryption is now cheap and often switched on by default. The difficult
@@ -186,7 +186,7 @@ disposal.
 
 **What it includes.** Storage-level encryption of disks, volumes and object stores. Database
 encryption, often called transparent data encryption. Encryption of backups and archives, with keys
-that survive as long as the data. Encryption of endpoints and removable media. NIST SP 800-111
+that survive as long as the data. Encryption of endpoints and removable media. [NIST SP 800-111]{source=nist-sp-800-111}
 describes storage encryption for end-user devices. The limit of encryption at rest must be stated
 plainly. Anyone who can query the database through the application sees clear data. Encryption at
 rest is therefore a baseline, not a substitute for access control.
@@ -194,7 +194,7 @@ rest is therefore a baseline, not a substitute for access control.
 **Why it is needed.** Regulators and customers expect encryption at rest as hygiene. Article 32 of
 the General Data Protection Regulation names encryption as an example of an appropriate measure.
 Under Article 34, notifying the people affected by a breach may not be required if the data was
-unintelligible to the attacker. For card data, PCI DSS 4.0.1 is more specific. Requirement 3.5.1
+unintelligible to the attacker. For card data, [PCI DSS 4.0.1]{source=pci-dss-4-0-1} is more specific. Requirement 3.5.1
 asks that the primary account number be unreadable wherever it is stored, by strong cryptography
 with key management, truncation, index tokens or keyed hashes. Requirement 3.5.1.2 no longer accepts
 disk or partition encryption alone on non-removable media, which is the same limit stated above.
@@ -307,7 +307,7 @@ business decisions and not only technical ones.
 **What it includes.** One owner per key or key group, normally the data owner of the protected data
 sets. A record of the owner in the key inventory and in the catalog. Approval by the owner for
 changes that affect availability, such as revocation or destruction. Separation between the owner,
-who decides, and the custodian, who operates. NIST SP 800-57 Part 2 describes key management roles
+who decides, and the custodian, who operates. [NIST SP 800-57 Part 2]{source=nist-sp-800-57p2} describes key management roles
 and policies for organizations.
 
 **Why it is needed.** Keys without owners are rotated by nobody, revoked by mistake or destroyed
@@ -393,7 +393,7 @@ suspending, revoking and destroying keys over their life.
 
 **Purpose.** It keeps keys strong and keeps their status consistent with the data they protect.
 
-**What it includes.** Crypto-periods per key type, as recommended in NIST SP 800-57 Part 1. Rotation
+**What it includes.** Crypto-periods per key type, as recommended in [NIST SP 800-57 Part 1]{source=nist-sp-800-57p1}. Rotation
 that re-wraps data keys without re-encrypting all data. Suspension when misuse is suspected.
 Destruction only with the owner's approval and after checking dependencies, such as backups still
 under retention. Logs of every key operation, reviewed by somebody who does not operate the keys.
@@ -408,10 +408,10 @@ Governance of the lifecycle prevents them.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Key service of a cloud platform | AWS Key Management Service, Azure Key Vault, Google Cloud Key Management Service | Integrated with the platform's storage and databases |
-| Hardware security modules as a service | AWS CloudHSM, Azure Managed HSM, Google Cloud HSM | Keys in dedicated hardware under the customer's control |
-| External key management | Entrust KeyControl, Fortanix Data Security Manager, Thales CipherTrust Manager | Keys held outside the cloud, for several providers |
-| Self-hosted | HashiCorp Vault (IBM; Business Source License), OpenBao (open source) | Run in house; secrets and keys for applications |
+| Key service of a cloud platform | [AWS Key Management Service]{product=aws-kms}, [Azure Key Vault]{product=azure-key-vault}, [Google Cloud Key Management Service]{product=google-cloud-kms} | Integrated with the platform's storage and databases |
+| Hardware security modules as a service | [AWS CloudHSM]{product=aws-cloudhsm}, [Azure Managed HSM]{product=azure-managed-hsm}, [Google Cloud HSM]{product=google-cloud-hsm} | Keys in dedicated hardware under the customer's control |
+| External key management | [Entrust KeyControl]{product=entrust-keycontrol}, [Fortanix Data Security Manager]{product=fortanix-dsm}, [Thales CipherTrust Manager]{product=thales-ciphertrust-manager} | Keys held outside the cloud, for several providers |
+| Self-hosted | [HashiCorp Vault]{product=hashicorp-vault} (IBM; Business Source License), [OpenBao]{product=openbao} (open source) | Run in house; secrets and keys for applications |
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -459,7 +459,7 @@ under what conditions and with whose approval.
 a stated purpose. Default access per class: Public to all, Internal to employees, Confidential and
 Restricted by approval. Conditions such as managed devices, location or time. Segregation of duties
 for sensitive combinations, such as creating and paying suppliers. Approval paths and review
-frequencies. ISO/IEC 27002:2022 controls 5.15 to 5.18 cover access control, identity management,
+frequencies. [ISO/IEC 27002:2022]{source=iso-iec-27002} controls 5.15 to 5.18 cover access control, identity management,
 authentication and access rights.
 
 **Why it is needed.** Access is where data protection fails most often in practice. Accumulated
@@ -478,7 +478,7 @@ and data sets.
 Attributes such as country, department, data class and device state. Purposes such as "customer
 service case" or "fraud investigation", recorded with each access. Row-level and column-level
 security that applies attributes inside a table. Policy engines that evaluate the rules in the data
-platform. NIST SP 800-162 defines attribute-based access control and its considerations. The
+platform. [NIST SP 800-162]{source=nist-sp-800-162} defines attribute-based access control and its considerations. The
 *Security Architecture Handbook* ({SEC:7.1}) describes authorization models in detail.
 
 **Why it is needed.** Roles alone explode in number when every combination of country, department
@@ -649,10 +649,10 @@ movement:
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Data security posture management | BigID, Cyera, Varonis | Discovery and exposure across many stores and services |
-| Suites of a platform provider | Amazon Macie, Google Sensitive Data Protection, Microsoft Purview | Deep integration with that provider's services |
-| Data loss prevention | Forcepoint, Netskope, Symantec (Broadcom) | Control of movement over e-mail, web, endpoints and cloud services |
-| Open source | Microsoft Presidio | Detection and anonymization of personal data in text, run in house |
+| Data security posture management | [BigID]{product=bigid}, [Cyera]{product=cyera}, [Varonis]{product=varonis} | Discovery and exposure across many stores and services |
+| Suites of a platform provider | [Amazon Macie]{product=amazon-macie}, [Google Sensitive Data Protection]{product=google-sensitive-data-protection}, [Microsoft Purview]{product=microsoft-purview} | Deep integration with that provider's services |
+| Data loss prevention | [Forcepoint]{product=forcepoint}, [Netskope]{product=netskope-one}, [Symantec]{product=symantec-dlp} (Broadcom) | Control of movement over e-mail, web, endpoints and cloud services |
+| Open source | [Microsoft Presidio]{product=microsoft-presidio} | Detection and anonymization of personal data in text, run in house |
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -792,19 +792,26 @@ dangerous when they are permanent.
 
 ## 12.8 Further Reading
 
-- ISO/IEC 27002:2022. *Information security, cybersecurity and privacy protection — Information
-  security controls*. ISO, 2022.
-- PCI Security Standards Council. *Payment Card Industry Data Security Standard*, version 4.0.1. PCI
-  SSC, 2024: Requirements 3 and 4 on stored and transmitted account data.
-- NIST. *Recommendation for Key Management: Part 1 — General*. SP 800-57 Part 1 Rev. 5, 2020.
+<!-- library:further-reading ch12 -->
+- ISO/IEC 27002:2022. *Information Security, Cybersecurity and Privacy Protection — Information
+  Security Controls*.
+- PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and
+  Testing Procedures, Version 4.0.1*. PCI SSC, 2024. Requirements 3 and 4 on stored and transmitted
+  account data.
+- Barker, E. *NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General*.
+  NIST, May 2020.
 - NIST. *Recommendation for Key Management: Part 2 — Best Practices for Key Management
   Organizations*. SP 800-57 Part 2 Rev. 1, 2019.
 - NIST. *Guideline for Using Cryptographic Standards in the Federal Government: Cryptographic
   Mechanisms*. SP 800-175B Rev. 1, 2020.
-- NIST. *Guide to Storage Encryption Technologies for End User Devices*. SP 800-111, 2007.
-- NIST. *Guide to Attribute Based Access Control (ABAC) Definition and Considerations*. SP 800-162,
-  2014.
+- Scarfone, K., Souppaya, M. and Sexton, M. *Guide to Storage Encryption Technologies for End User
+  Devices*. NIST Special Publication 800-111, 2007.
+- Hu, V. C., Ferraiolo, D., Kuhn, R., Schnitzer, A., Sandlin, K., Miller, R. and Scarfone, K. *Guide
+  to Attribute Based Access Control (ABAC) Definition and Considerations*. NIST Special Publication
+  800-162, 2014.
 - National Institute of Standards and Technology. *Transition to Post-Quantum Cryptography
-  Standards*. NIST IR 8547 (final), 2026.
+  Standards*. NIST IR 8547, 2026.
 - Confidential Computing Consortium. *A Technical Analysis of Confidential Computing*. Linux
   Foundation, 2022.
+
+<!-- /library -->

@@ -184,7 +184,7 @@ format.
 
 **Purpose.** It records what actually happened, not what code suggests.
 
-**What it includes.** Events for each run: inputs, outputs, job, start and end, status. OpenLineage,
+**What it includes.** Events for each run: inputs, outputs, job, start and end, status. [OpenLineage]{source=openlineage-specification},
 a project of the Linux Foundation AI and Data foundation, defines an open event format and
 integrations for common orchestrators and processing engines. Collection by a lineage service or the
 catalog. Versions of datasets and jobs. Facets for schema, quality results and ownership.
@@ -257,12 +257,12 @@ data was missing. Tracing chunks back to documents makes deletion and correction
 
 | Product | Type | Lineage capture | Licence |
 | :--- | :--- | :--- | :--- |
-| Atlan | Data catalog | Connectors, parsing, OpenLineage | Commercial |
-| Collibra | Data intelligence platform | Connectors, parsing | Commercial |
-| DataHub | Metadata platform | Connectors, OpenLineage | Open source (Apache 2.0) |
-| IBM Manta | Lineage platform | Code and query parsing | Commercial |
-| Marquez | Lineage service | OpenLineage reference implementation | Open source (Apache 2.0) |
-| Microsoft Purview | Data governance service | Connectors, scanning | Commercial |
+| [Atlan]{product=atlan} | Data catalog | Connectors, parsing, [OpenLineage]{source=openlineage-specification} | Commercial |
+| [Collibra]{product=collibra} | Data intelligence platform | Connectors, parsing | Commercial |
+| [DataHub]{product=datahub} | Metadata platform | Connectors, OpenLineage | Open source (Apache 2.0) |
+| [IBM Manta]{product=ibm-manta} | Lineage platform | Code and query parsing | Commercial |
+| [Marquez]{product=marquez} | Lineage service | OpenLineage reference implementation | Open source (Apache 2.0) |
+| [Microsoft Purview]{product=microsoft-purview} | Data governance service | Connectors, scanning | Commercial |
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -304,7 +304,7 @@ that created or changed it.
 **Purpose.** It establishes whether data can be trusted and how it may be used.
 
 **What it includes.** Original source and collector. Date of collection or acquisition. Terms and
-licence. Processing steps since then. Responsible parties. The W3C PROV family of specifications
+licence. Processing steps since then. Responsible parties. The [W3C PROV]{source=w3c-prov-dm} family of specifications
 provides a general model of provenance, with entities, activities and agents. Provenance overlaps
 with lineage but adds origin, rights and responsibility.
 
@@ -379,7 +379,7 @@ used to train, fine-tune or ground AI systems.
 
 **What it includes.** Data sets used, with versions and sources. Licences and permitted uses.
 Personal data and its lawful basis. Copyrighted content and opt-outs. Documentation formats, such as
-datasheets for datasets. Under the EU AI Act, providers of general-purpose AI models must publish a
+datasheets for datasets. Under the [EU AI Act]{source=eu-regulation-2024-1689}, providers of general-purpose AI models must publish a
 summary of training content. Chapter 19 covers the governance of data for AI.
 
 **Why it is needed.** A model cannot unlearn easily. Data used without rights or documentation
@@ -405,7 +405,7 @@ Choose how to record provenance.
 | Catalog fields per data set | Catalog in use | Visible to users; manual upkeep |
 | Provenance events with lineage | Runtime lineage in place | Automatic; needs integration |
 | Contract repository only | Few external sources | Simple; invisible to data users |
-| Standard model such as W3C PROV | Regulated or research settings | Rigorous; effort to adopt |
+| Standard model such as [W3C PROV]{source=w3c-prov-dm} | Regulated or research settings | Rigorous; effort to adopt |
 :::
 
 ## 9.4 Impact Analysis {#sec-impact-analysis}
@@ -549,9 +549,9 @@ show the accuracy and traceability of the data behind reports.
 
 **Purpose.** They illustrate the level of lineage that regulators can expect.
 
-**What it includes.** In banking, the Basel Committee's BCBS 239 principles for risk data
+**What it includes.** In banking, the Basel Committee's [BCBS 239]{source=bcbs-239} principles for risk data
 aggregation and reporting require accuracy, completeness, timeliness and traceability.
-Sustainability reporting under the EU Corporate Sustainability Reporting Directive requires
+Sustainability reporting under the EU [Corporate Sustainability Reporting Directive]{source=eu-directive-2022-2464} requires
 assurance of reported data. Financial reporting controls, such as those under the US Sarbanes-Oxley
 Act for listed companies, require documented controls over reported figures. Expectations differ by
 sector and country.
@@ -719,17 +719,22 @@ key measures with the ledger.
 
 ## 9.8 Further Reading
 
-- Basel Committee on Banking Supervision. *Principles for effective risk data aggregation and risk
-  reporting* (BCBS 239). Bank for International Settlements, 2013.
+<!-- library:further-reading ch09 -->
+- Basel Committee on Banking Supervision. *Principles for Effective Risk Data Aggregation and Risk
+  Reporting* (BCBS 239). Bank for International Settlements, 2013.
 - W3C. *PROV-DM: The PROV Data Model*. W3C Recommendation, 2013.
 - OpenLineage. *OpenLineage Specification*. LF AI and Data Foundation.
 - Gebru, T. et al. "Datasheets for Datasets". *Communications of the ACM*, 64(12), 2021.
-- European Union. Directive (EU) 2019/790 on copyright and related rights in the Digital Single
-  Market. 2019.
-- European Union. Directive (EU) 2022/2464, Corporate Sustainability Reporting Directive. 2022.
-- Atlan. *Atlan Documentation*.
-- Collibra. *Collibra Documentation*.
-- DataHub. *DataHub Documentation*.
-- IBM. *IBM Manta Data Lineage Documentation*.
-- Marquez. *Marquez Documentation*.
-- Microsoft. *Microsoft Purview Documentation*.
+- Directive (EU) 2019/790. *Directive on Copyright and Related Rights in the Digital Single Market*.
+  2019.
+- Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as
+  regards corporate sustainability reporting (CSRD).
+
+<!-- /library -->
+
+- [Atlan]{product=atlan}. *Atlan Documentation*.
+- [Collibra]{product=collibra}. *Collibra Documentation*.
+- [DataHub]{product=datahub}. *DataHub Documentation*.
+- IBM. *[IBM Manta Data Lineage]{product=ibm-manta} Documentation*.
+- [Marquez]{product=marquez}. *Marquez Documentation*.
+- Microsoft. *[Microsoft Purview]{product=microsoft-purview} Documentation*.

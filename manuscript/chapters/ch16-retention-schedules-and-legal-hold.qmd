@@ -101,7 +101,7 @@ enterprise must or may keep for another reason.
 **Purpose.** Resolving it by rule makes erasure requests fast and consistent instead of argued case
 by case.
 
-**What it includes.** Article 17 of the GDPR gives a right to erasure, with exceptions. Data needed
+**What it includes.** Article 17 of the [GDPR]{source=eu-regulation-2016-679} gives a right to erasure, with exceptions. Data needed
 for compliance with a legal obligation may be kept. So may data needed for the establishment,
 exercise or defence of legal claims. The rule per data class: delete what has no exception, restrict
 and keep what does, and record the reason. Restriction means the data is kept but not used for other
@@ -163,7 +163,7 @@ period, a trigger event and a disposal action.
 **What it includes.** Record classes described in business terms. A period and a trigger event per
 class, such as "ten years after the end of the financial year". A disposal action: delete,
 anonymize, archive or review. The legal source of each period. An owner of each class. Approval by
-legal, records management and the data governance forum. A version history. ISO 15489-1 sets out the
+legal, records management and the data governance forum. A version history. [ISO 15489-1]{source=iso-15489-1} sets out the
 concepts of records management that underpin schedules.
 
 **Why it is needed.** The schedule is the basis for every disposal decision and every defence of
@@ -301,7 +301,7 @@ which the schedule resumes. The Sedona Conference's *Commentary on Legal Holds* 
 and process in detail.
 
 **Why it is needed.** Courts can sanction parties that lose relevant evidence after the duty to
-preserve arose. In the United States, Rule 37(e) of the Federal Rules of Civil Procedure sets the
+preserve arose. In the United States, Rule 37(e) of the [Federal Rules of Civil Procedure]{source=frcp-rule-37e} sets the
 framework for lost electronically stored information. A working hold process is what allows the rest
 of the schedule to delete safely.
 
@@ -344,7 +344,7 @@ review and production of electronically stored information for legal matters.
 
 **Purpose.** It turns preserved data into evidence, within deadlines and budgets.
 
-**What it includes.** The Electronic Discovery Reference Model describes the stages: information
+**What it includes.** The [Electronic Discovery Reference Model]{source=edrm} describes the stages: information
 governance, identification, preservation, collection, processing, review, analysis, production and
 presentation. Search across mailboxes, chats, files and structured data. Review platforms with
 analytics and assisted review. Chain of custody for collected data. Protection of privileged and
@@ -359,9 +359,9 @@ reference model for this reason.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Discovery inside collaboration suites | Google Vault, Microsoft Purview eDiscovery | Holds and searches on the suite's own mail, chat and files |
-| Review and discovery platforms | Everlaw, Relativity, Reveal | Review, analytics and production for many sources |
-| Legal hold and governance suites | Exterro | Hold notices, custodian tracking and preservation workflows |
+| Discovery inside collaboration suites | [Google Vault]{product=google-vault}, [Microsoft Purview eDiscovery]{product=microsoft-purview} | Holds and searches on the suite's own mail, chat and files |
+| Review and discovery platforms | [Everlaw]{product=everlaw}, [Relativity]{product=relativity}, [Reveal]{product=reveal} | Review, analytics and production for many sources |
+| Legal hold and governance suites | [Exterro]{product=exterro} | Hold notices, custodian tracking and preservation workflows |
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -713,6 +713,7 @@ before deletion starts. Fewer classes delete more data than precise ones that no
 
 ## 16.8 Further Reading
 
+<!-- library:further-reading ch16 -->
 - ISO 15489-1:2016. *Information and documentation — Records management — Part 1: Concepts and
   principles*. ISO, 2016.
 - The Sedona Conference. "Commentary on Legal Holds, Second Edition: The Trigger & The Process".
@@ -722,7 +723,8 @@ before deletion starts. Fewer classes delete more data than precise ones that no
   2018.
 - EDRM. *Electronic Discovery Reference Model*. EDRM, Duke Law.
 - United States Courts. *Federal Rules of Civil Procedure*, Rule 37(e). 2015 amendment.
-- Regulation (EU) 2016/679 (General Data Protection Regulation). *Official Journal of the European
-  Union*, 2016.
+- Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
 - DLM Forum. *MoReq2010: Modular Requirements for Records Systems*. DLM Forum Foundation, 2011.
 - Franks, P. C. *Records and Information Management*, 3rd ed. ALA Neal-Schuman, 2025.
+
+<!-- /library -->

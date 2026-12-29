@@ -6,6 +6,7 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 
 ## H.1 Terms
 
+<!-- library:glossary terms -->
 | Term | Definition | Section |
 | :--- | :--- | :--- |
 | Access Reviews | An access review, or recertification, is the periodic confirmation by an accountable person that each access right to a data set is still needed. | 12.4.3 |
@@ -13,10 +14,10 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Accuracy | Accuracy is the degree to which data correctly represents the real-world object or event it describes. | 7.1.2 |
 | Adoption Indicators | Adoption indicators measure how much people actually use governance services, such as the catalog, the glossary and the request processes. | 22.1.5 |
 | Adoption Measures | Adoption measures track how many people use the catalog and for what. | 5.5.4 |
-| AI Literacy | AI literacy is the ability of staff to understand how AI systems use data, what they can do and which rules apply. | 3.5.5 |
+| AI literacy | AI literacy is the ability of staff to understand how AI systems use data, what they can do and which rules apply. | 3.5.5 |
 | Anonymization | Anonymization is the processing of personal data so that people can no longer be identified by any means reasonably likely to be used. | 11.1.3 |
-| Application Retirement Archives | An application retirement archive keeps the data of a decommissioned system, in readable form, for as long as retention requires. | 15.3.4 |
 | Application Retirement | Application retirement switches off a system after moving its required data to an archive or a successor, and ends its contracts and infrastructure. | 23.4.2 |
+| Application Retirement Archives | An application retirement archive keeps the data of a decommissioned system, in readable form, for as long as retention requires. | 15.3.4 |
 | Archive versus Backup | An archive keeps data for retention and retrieval. A backup keeps copies for recovery after loss. | 15.3.2 |
 | Archiving | Archiving moves data out of active use into a separate store, where it is kept for retention, legal or historical needs. | 15.3.1 |
 | Assessment Frameworks | Assessment frameworks are published models that define the capabilities and levels against which data management maturity is scored. | 22.5.2 |
@@ -36,10 +37,11 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Business Metadata | Business metadata describes data in business terms: meaning, owner, classification, purpose, quality expectations and rules. | 5.3.1 |
 | Catalog Capabilities | Catalog capabilities are the functions a catalog offers, which differ widely between products. | 5.4.2 |
 | Central Model | In a central model, one data office sets the rules, makes most decisions and performs much of the governance work. | 3.3.1 |
-| Certifications | A certification is an independent attestation by an accredited body that the enterprise's management system or controls meet a published standard. | 21.3.2 |
+| Certification | A certification is an independent attestation by an accredited body that the enterprise's management system or controls meet a published standard. | 21.3.2 |
 | Change Notification | Change notification informs owners and consumers of affected assets before a change goes live. | 9.4.3 |
 | Children's Data | Children's data is personal data about people below the age set by law for special protection. | 10.5.3 |
 | Classification Criteria | Classification criteria are the rules that decide which class a data set or document belongs to. | 6.1.3 |
+| Clean room (data) | A data clean room is a controlled environment where two or more parties combine data for agreed analyses without seeing each other's raw records. | 11.5.2 |
 | Collection Gates | A collection gate is a checkpoint in design or change processes where a new data collection is reviewed for purpose, necessity, retention and ownership. | 15.2.3 |
 | Communicating Policies | Communicating policies means making rules known, understood and easy to find for the people who must follow them. | 4.1.5 |
 | Communications Retention | Communications retention governs how long e-mail, chat and meeting recordings are kept and when they are deleted. | 15.5.4 |
@@ -50,14 +52,14 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Consent | Consent is a freely given, specific, informed and unambiguous indication of a person's agreement to the processing of their data. | 14.3.1 |
 | Consulting Stakeholders | Consulting stakeholders means seeking the views of the people affected and their representatives during an assessment. | 10.3.5 |
 | Content Classifiers | A content classifier is a rule or model that detects a type of sensitive information in data. | 6.3.1 |
-| Continuous Control Monitoring | Continuous control monitoring is the automated, frequent testing of controls through data from systems, rather than periodic manual samples. | 21.2.2 |
+| Continuous control monitoring | Continuous control monitoring is the automated, frequent testing of controls through data from systems, rather than periodic manual samples. | 21.2.2 |
 | Continuous Measurement | Continuous measurement checks data quality automatically each time data is loaded or changed. | 7.3.1 |
+| Control | A control is a measure that ensures a requirement is met, by preventing, detecting or correcting departures from it. | 4.1.4 |
 | Control Testing | Control testing is the evaluation of whether a control is designed correctly and operates effectively over a period. | 21.2.1 |
-| Controls | A control is a measure that ensures a requirement is met, by preventing, detecting or correcting departures from it. | 4.1.4 |
 | Coverage Indicators | Coverage indicators show what share of the data estate falls under governance rules, such as ownership, classification and retention. | 22.1.3 |
 | Criminal Offence Data | Criminal offence data is personal data about criminal convictions, offences or related security measures. | 10.5.6 |
-| Critical Data Elements | A critical data element is a data element whose quality or definition has a large impact on important decisions, processes or obligations. | 5.2.3 |
-| Crypto-Shredding | Crypto-shredding is the deliberate destruction of the keys that protect a data set, so that every copy encrypted with them becomes unreadable. | 12.3.4 |
+| Critical data element | A critical data element is a data element whose quality or definition has a large impact on important decisions, processes or obligations. | 5.2.3 |
+| Crypto-shredding | Crypto-shredding is the deliberate destruction of the keys that protect a data set, so that every copy encrypted with them becomes unreadable. | 12.3.4 |
 | Cryptographic Agility | Cryptographic agility is the ability to replace algorithms, key lengths and protocols without redesigning the systems that use them. | 12.2.5 |
 | Customer Master Data | Customer master data describes the people and organizations that buy from the enterprise. | 8.1.3 |
 | Dark Data | Dark data is data that an enterprise stores but does not use, does not know about or cannot interpret. | 18.5.2 |
@@ -69,7 +71,6 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Data Asset | A data asset is a body of data that the enterprise manages as a unit. Examples are a table, a file collection or a report. | 5.1.1 |
 | Data Catalog | A data catalog is a tool that holds metadata about the enterprise's data assets and lets people search, understand and request them. | 5.4.1 |
 | Data Classification | Data classification is the assignment of data to classes according to the harm its disclosure, change or loss could cause. | 6.1.1 |
-| Data Clean Rooms | A data clean room is a controlled environment where two or more parties combine data for agreed analyses without seeing each other's raw records. | 11.5.2 |
 | Data Cleansing | Data cleansing is the correction or removal of inaccurate, incomplete or duplicate data in bulk. | 7.4.4 |
 | Data Custodian | A data custodian is the person or team that runs the systems holding a data set and implements its technical controls. | 3.2.4 |
 | Data Debt | Data debt is the accumulated cost of past shortcuts in how data was defined, captured, integrated and kept. | 1.2.5 |
@@ -77,15 +78,15 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Data Duplication | Data duplication is the existence of multiple copies of the same data beyond those needed for availability, recovery or performance. | 18.5.1 |
 | Data Encryption Policy | A data encryption policy states which data is encrypted, in which states, with which algorithms and keys, and under whose accountability. | 12.2.1 |
 | Data Ethics | Data ethics is the evaluation of whether the collection, use and sharing of data respects the interests, rights and dignity of the people concerned. | 14.1.1 |
+| Data governance | Data governance is the exercise of authority, control and shared decision-making over the management of data assets. | 1.1.1 |
 | Data Governance Principles | A data governance principle is a general rule, agreed by the leadership, that guides decisions about data across the enterprise. | 1.4.1 |
-| Data Governance | Data governance is the exercise of authority, control and shared decision-making over the management of data assets. | 1.1.1 |
 | Data Lakes and Hadoop Platforms | A data lake stores raw and processed data as files on distributed or object storage, read by many engines. | 18.2.5 |
-| Data Lifecycle | The data lifecycle is the sequence of stages that data passes through, from creation or collection to final disposal. | 15.1.1 |
-| Data Lineage | Data lineage is a record of how data moves from its sources through transformations to its destinations. | 9.1.1 |
+| Data lifecycle | The data lifecycle is the sequence of stages that data passes through, from creation or collection to final disposal. | 15.1.1 |
+| Data lineage | Data lineage is a record of how data moves from its sources through transformations to its destinations. | 9.1.1 |
 | Data Literacy | Data literacy is the ability to read, work with, analyse and argue with data. | 3.5.1 |
 | Data Localization | Data localization is a legal or contractual requirement that certain data stay within a specified country or region. | 13.1.2 |
 | Data Loss Notification | Data loss notification is the duty to inform regulators, customers or partners when an incident makes data unavailable, lost or corrupted. | 17.5.4 |
-| Data Loss Prevention | Data loss prevention detects and blocks sensitive data leaving approved places through e-mail, web, endpoints, cloud services or AI prompts. | 12.5.3 |
+| Data loss prevention (DLP) | Data loss prevention detects and blocks sensitive data leaving approved places through e-mail, web, endpoints, cloud services or AI prompts. | 12.5.3 |
 | Data Management | Data management is the development, execution and supervision of plans, policies, programmes and practices that deliver, control, protect and enhance the value of data. | 1.3.1 |
 | Data Masking | Data masking replaces sensitive values with realistic but fictitious values. | 11.1.4 |
 | Data Monetization | Data monetization is the creation of measurable economic benefit from data, directly by selling or licensing it, or indirectly by improving products and operations. | 2.3.1 |
@@ -93,33 +94,33 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Data Policy | A data policy is a short, approved statement of the enterprise's intent and rules for managing data, and of who is accountable. | 4.1.1 |
 | Data Product Owner | A data product owner is the person accountable for a data product: its consumers, its interface, its quality promises and its roadmap. | 3.3.4 |
 | Data Provenance | Data provenance is a record of the origin of data and of the processes and parties that created or changed it. | 9.3.1 |
+| Data quality | Data quality is the degree to which data is fit for its intended uses in operations, decisions and planning. | 7.1.1 |
 | Data Quality Issues | A data quality issue is a recorded problem with data that breaches a rule, a threshold or a user's reasonable expectation. | 7.4.1 |
 | Data Quality Metrics | Data quality metrics measure how well data meets its agreed rules, along dimensions such as completeness, validity, accuracy, timeliness and consistency. | 22.2.1 |
-| Data Quality | Data quality is the degree to which data is fit for its intended uses in operations, decisions and planning. | 7.1.1 |
-| Data Residency | Data residency is the physical or geographic location where data is stored and processed. | 13.1.1 |
+| Data residency | Data residency is the physical or geographic location where data is stored and processed. | 13.1.1 |
+| Data Risk | A data risk is the possibility that an event involving data causes harm to the enterprise, to people or to third parties. | 21.1.1 |
 | Data Risk Appetite | Data risk appetite is the amount and kind of data risk that the board is willing to accept in pursuit of its objectives. | 21.1.3 |
 | Data Risk Indicators | A data risk indicator is a measure that signals a change in the likelihood or impact of a data risk before harm occurs. | 21.1.4 |
-| Data Risk | A data risk is the possibility that an event involving data causes harm to the enterprise, to people or to third parties. | 21.1.1 |
 | Data Roadmap | A data roadmap is a time-ordered plan of the use cases, foundations and obligations that implement the data strategy. | 2.5.1 |
-| Data Sharing Agreement | A data sharing agreement is a contract that sets the purpose, scope, conditions, duration and end of a data exchange between parties. | 13.3.2 |
 | Data Sharing | Data sharing is the provision of data by one organization to another for a defined use, under agreed terms. | 13.3.1 |
-| Data Sovereignty | Data sovereignty is the principle that data is subject to the laws and control of the jurisdictions that can reach it. | 13.1.3 |
-| Data Spaces | A data space is a federated arrangement for sharing data under common rules and standards, in which each participant keeps control. | 13.4.3 |
+| Data Sharing Agreement | A data sharing agreement is a contract that sets the purpose, scope, conditions, duration and end of a data exchange between parties. | 13.3.2 |
+| Data sovereignty | Data sovereignty is the principle that data is subject to the laws and control of the jurisdictions that can reach it. | 13.1.3 |
+| Data space | A data space is a federated arrangement for sharing data under common rules and standards, in which each participant keeps control. | 13.4.3 |
 | Data Steward | A data steward looks after a data set on behalf of its owner, through definitions, quality monitoring, issue resolution and user support. | 3.2.2 |
 | Data Strategy | A data strategy is a statement of how an enterprise will use, protect and develop its data to achieve its business strategy. | 2.1.1 |
-| Data Subject Rights | Data subject rights are the rights that privacy laws give people over their personal data. | 10.4.1 |
 | Data Use Case | A data use case is a specific business activity that would improve if certain data were available, trusted and used. | 2.2.1 |
 | Data Value | Data value is the economic benefit an enterprise gains from using data, through better operations, decisions, products or partnerships. | 22.3.1 |
+| Data-subject rights | Data subject rights are the rights that privacy laws give people over their personal data. | 10.4.1 |
 | Day-One Data Rules | Day-one data rules are the governance decisions that must hold from the first day of a merger, sale or new system, before full integration. | 23.3.5 |
 | De-identification | De-identification is the general term for techniques that remove or hide the link between data and the people it describes. | 11.1.1 |
 | Decision Indicators | Decision indicators measure how well governance makes its decisions, such as the time taken, the share escalated and the share reversed. | 22.1.4 |
-| Decision Rights Matrix | A decision rights matrix records which role or body may make each type of decision about data, and which must be consulted. | 3.4.1 |
+| Decision rights matrix | A decision rights matrix records which role or body may make each type of decision about data, and which must be consulted. | 3.4.1 |
 | Decisions about Data | A decision about data is a choice that changes how a data set is defined, captured, used, protected, kept or deleted. | 1.1.2 |
 | Defensible Deletion | Defensible deletion is disposal under a documented, consistently applied policy that the enterprise can justify to courts and regulators. | 15.4.2 |
 | Delegation Criteria | Delegation criteria define when a domain may take a governance decision alone and when the decision goes to the centre or the forum. | 23.1.2 |
 | Deletion Evidence | Deletion evidence is the record that shows which data was disposed of, when, under which rule, by whom and with what result. | 15.4.4 |
 | Deletion Reports | A deletion report records what each disposal run deleted, under which rule, with counts, exceptions and failures. | 16.5.1 |
-| Differential Privacy | Differential privacy is a mathematical guarantee that the output of an analysis reveals little about any single person in the data. | 11.5.3 |
+| Differential privacy | Differential privacy is a mathematical guarantee that the output of an analysis reveals little about any single person in the data. | 11.5.3 |
 | Dimensions beyond Sensitivity | Dimensions beyond sensitivity are additional attributes that, together with the class, determine how data is handled. | 6.1.4 |
 | Distributed and Multi-Region Databases | A distributed database stores one logical database across several nodes, zones or regions, with replication and partitioning. | 18.2.1 |
 | Document Exposure | Document exposure is the set of documents an AI assistant can retrieve and show, as determined by its indexes and permission checks. | 19.2.1 |
@@ -139,7 +140,7 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Federated Governance | Federated governance divides decision rights between a central function, which sets common rules, and domains, which decide within them. | 23.1.1 |
 | Federated Learning | Federated learning trains a model across several data holders without moving the raw data to one place. | 11.5.4 |
 | Federated Model | In a federated model, a central office sets enterprise rules and standards, and domains make and carry out decisions about their own data. | 3.3.2 |
-| Feedback Loops | A feedback loop occurs when decisions based on data change the behaviour that produces the next data, so that a bias reinforces itself. | 14.2.4 |
+| Feedback loop | A feedback loop occurs when decisions based on data change the behaviour that produces the next data, so that a bias reinforces itself. | 14.2.4 |
 | Field-Level Ownership | Field-level ownership assigns the right to create and change each attribute of a master entity to one system or role. | 8.3.4 |
 | Finding Hot Spots | Hot spots are folders or collections with a high concentration of sensitive data or with excessive access. | 6.5.3 |
 | Finding Personal Data | Finding personal data means locating every record about a person across systems, copies and archives. | 10.4.3 |
@@ -152,25 +153,24 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Handling Breaches | Handling breaches is the process followed when data fails its quality service level. | 7.5.4 |
 | Handling Rules | Handling rules are the requirements that apply to data of a given class during its creation, storage, use, transfer and disposal. | 6.4.1 |
 | Health Data Rules | Health data rules govern data concerning a person's physical or mental health, including data revealing it indirectly. | 20.3.2 |
-| Horizon Scanning | Horizon scanning watches law, technology and practice for changes that will affect data governance, and decides when to act on each. | 23.5.1 |
+| Horizon scanning | Horizon scanning watches law, technology and practice for changes that will affect data governance, and decides when to act on each. | 23.5.1 |
 | Identifier Governance | Identifier governance sets the rules for assigning, using, mapping and retiring identifiers. | 8.5.4 |
 | Identifier Resolution Services | An identifier resolution service translates between enterprise, system and external identifiers on request. | 8.5.6 |
 | Identifiers | An identifier is a value that distinguishes one entity from all others within a scope. | 8.5.1 |
-| Immutable Backup | An immutable backup is a copy that cannot be modified or deleted by anyone, including administrators, until its retention period ends. | 17.3.1 |
+| Immutable backup | An immutable backup is a copy that cannot be modified or deleted by anyone, including administrators, until its retention period ends. | 17.3.1 |
 | Impact Analysis | Impact analysis is the assessment of which downstream data, reports, products and processes a proposed change will affect. | 9.4.1 |
 | Independent Assessment | An independent assessment is a maturity or control assessment performed by people outside the governance programme, such as internal audit or an external assessor. | 22.5.5 |
 | Inferred Sensitive Data | Inferred sensitive data is special category information derived from other data, such as health conditions inferred from purchases. | 10.5.2 |
 | Integrating Acquired Data | Integrating acquired data brings the data of an acquired business under the enterprise's governance, systems and legal bases. | 23.3.2 |
 | Internal Code Lists | Internal code lists are reference data defined by the enterprise for its own classifications. | 8.4.3 |
-| International Data Transfer | An international data transfer is the disclosure of personal data to a recipient in a country outside the legal area of the sender. | 13.2.1 |
-| International Transfers | International transfers are movements of personal data to countries outside the legal area where it was collected. | 10.2.5 |
+| International transfer | International transfers are movements of personal data to countries outside the legal area where it was collected. | 10.2.5 |
 | Isolated Recovery Copies | An isolated recovery copy is a backup held in an environment separated from production by identity, network and administration. | 17.3.2 |
 | Keeping Records Current | Keeping records current means updating processing records when systems, purposes or processors change. | 10.2.3 |
 | Key Custody Models | A key custody model defines who generates, stores and controls the keys: the service provider, the customer through the provider's service or the customer outside the provider. | 12.3.2 |
 | Key Lifecycle Governance | Key lifecycle governance is the set of rules for creating, activating, rotating, suspending, revoking and destroying keys over their life. | 12.3.5 |
 | Key Ownership | Key ownership is the accountability for decisions about the cryptographic keys that protect a data set: their type, their location, who may use them, their rotation and their destruction. | 12.3.1 |
 | Labelling Structured Data | Labelling structured data means attaching classes and tags to databases, tables and columns. | 6.3.3 |
-| Legal Hold | A legal hold is an instruction to preserve data that may be relevant to litigation, an investigation or an audit, suspending normal deletion. | 16.3.1 |
+| Legal hold | A legal hold is an instruction to preserve data that may be relevant to litigation, an investigation or an audit, suspending normal deletion. | 16.3.1 |
 | Lifecycle Automation | Lifecycle automation is the use of storage rules that move or delete data automatically by age, access or tags. | 18.3.3 |
 | Lifecycle Metadata | Lifecycle metadata is the set of attributes that records where a data set or record stands in its lifecycle and which rules apply. | 15.1.4 |
 | Lifecycle Ownership | Lifecycle ownership assigns to the data owner the accountability for decisions at every stage of a data set's life, including its end. | 15.1.3 |
@@ -204,11 +204,11 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Payment Card Data | Payment card data is the cardholder data and sensitive authentication data protected by the Payment Card Industry Data Security Standard. | 6.2.3 |
 | Payment Data Rules | Payment data rules govern how payment card and account data is collected, stored, transmitted and shared. | 20.3.1 |
 | Permission-Aware Retrieval | Permission-aware retrieval returns to each user only the documents and passages that the user is entitled to see in the source. | 19.2.3 |
-| Personal Data Breach | A personal data breach is a security breach that leads to destruction, loss, alteration, disclosure of or access to personal data. | 21.4.1 |
 | Personal Data | Personal data is any information relating to an identified or identifiable natural person. | 6.2.1 |
-| Placement Policy | A placement policy is a set of rules that assigns data sets to tiers by their access pattern, recovery objectives, retention and classification. | 18.3.2 |
+| Personal Data Breach | A personal data breach is a security breach that leads to destruction, loss, alteration, disclosure of or access to personal data. | 21.4.1 |
+| Placement policy | A placement policy is a set of rules that assigns data sets to tiers by their access pattern, recovery objectives, retention and classification. | 18.3.2 |
 | Portfolio Review | A storage portfolio review is a periodic assessment of platforms, tiers, costs, copies and exit readiness, leading to decisions. | 18.6.4 |
-| Post-Quantum Cryptography | Post-quantum cryptography uses algorithms designed to resist attacks by future quantum computers, replacing algorithms such as RSA and elliptic curves. | 23.5.4 |
+| Post-quantum cryptography (PQC) | Post-quantum cryptography uses algorithms designed to resist attacks by future quantum computers, replacing algorithms such as RSA and elliptic curves. | 23.5.4 |
 | Prioritizing Use Cases | Prioritizing use cases means ranking them by value, feasibility and risk to decide which to fund first. | 2.2.3 |
 | Privacy Management Tools | Privacy management tools are software that supports records of processing, assessments, consent and data subject requests. | 10.2.6 |
 | Privacy Metrics | Privacy metrics measure how well the enterprise meets its duties for personal data, including rights, records, assessments and breaches. | 22.2.2 |
@@ -228,25 +228,25 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Quality Scores | A quality score summarizes how well data meets its rules, for a rule, an element, a data set or a domain. | 7.3.2 |
 | Quality Service Level | A quality service level is a producer's commitment to meet stated quality thresholds for a data set, with consequences if it fails. | 7.5.1 |
 | Quasi-identifiers | Quasi-identifiers are attributes that do not identify a person alone but do in combination. | 11.3.2 |
-| Re-identification Risk Assessment | A re-identification risk assessment estimates the likelihood that de-identified data can be linked to people in its release context. | 11.3.4 |
 | Re-identification | Re-identification is the process of linking de-identified data back to the people it describes. | 11.3.1 |
+| Re-identification Risk Assessment | A re-identification risk assessment estimates the likelihood that de-identified data can be linked to people in its release context. | 11.3.4 |
 | Recipient-Based Controls | Recipient-based controls adjust de-identification and safeguards to the trust and environment of the recipient. | 11.2.2 |
 | Reclassification | Reclassification is the change of a data set's class when its content, context or sensitivity changes. | 6.4.5 |
 | Recording Ethical Decisions | Recording ethical decisions means documenting each review's proposal, considerations, decision, conditions and review date. | 14.5.4 |
 | Recovery Exercises | A recovery exercise is a planned simulation of a major incident in which teams recover several data sets and services together under realistic conditions. | 17.4.3 |
 | Recovery Point Decisions | A recovery point decision chooses which copy to restore, weighing data loss against the risk of restoring corruption or an attacker. | 17.5.3 |
-| Recovery Point Objective | A recovery point objective is the maximum amount of data, measured in time, that may be lost when a data set is recovered. | 17.1.1 |
+| Recovery point objective | A recovery point objective is the maximum amount of data, measured in time, that may be lost when a data set is recovered. | 17.1.1 |
 | Recovery Priorities | Recovery priorities are the agreed order in which data sets and services are restored after a major incident. | 17.5.2 |
 | Recovery Tiers | A recovery tier is a class of data sets that share the same recovery objectives and the same backup and testing requirements. | 17.1.4 |
-| Recovery Time Objective | A recovery time objective is the maximum time within which a data set must be restored to a usable state after an incident. | 17.1.2 |
-| Reference Data Management | Reference data management is the set of processes and tools that maintain reference data and distribute it to systems. | 8.4.5 |
+| Recovery time objective | A recovery time objective is the maximum time within which a data set must be restored to a usable state after an incident. | 17.1.2 |
 | Reference Data | Reference data is a set of permissible values used to classify or categorize other data. | 8.4.1 |
+| Reference Data Management | Reference data management is the set of processes and tools that maintain reference data and distribute it to systems. | 8.4.5 |
 | Regulatory Horizon Scanning | Regulatory horizon scanning is the systematic watch of proposed and adopted laws, guidance and court decisions that may affect the enterprise's data. | 20.5.1 |
 | Regulatory Inspections | A regulatory inspection is an examination by a supervisory authority of the enterprise's compliance with data laws, on site or by written requests. | 21.3.3 |
 | Regulatory Relationships | Regulatory relationships are the enterprise's ongoing contacts with supervisory authorities and regulators about data. | 20.5.4 |
 | Release Review | A release review is the decision process that approves de-identified data for use or sharing. | 11.3.5 |
-| Remediation Options | Remediation options are the ways to deal with a quality issue, from correcting data to changing processes. | 7.4.3 |
 | Remediation | Remediation is the set of actions taken on hot spots to reduce risk. | 6.5.4 |
+| Remediation Options | Remediation options are the ways to deal with a quality issue, from correcting data to changing processes. | 7.4.3 |
 | Reporting Recovery Readiness | Recovery readiness reporting summarizes, for owners and leadership, whether critical data sets can be recovered within their objectives. | 17.4.4 |
 | Representativeness | Representativeness is the degree to which a data set reflects the population and conditions in which its results will be used. | 14.2.2 |
 | Restore Test Scope | Restore test scope defines what a test must cover to count as proof for a data set or service. | 17.4.2 |
@@ -255,7 +255,7 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Retention Exceptions | A retention exception is an approved, dated departure from the schedule for a specific data set, such as a system that cannot yet delete. | 16.4.4 |
 | Retention Metrics | Retention metrics measure whether data is kept for as long as rules require and deleted when they end. | 22.2.3 |
 | Retention Requirement | A retention requirement is a duty or need to keep a record for a minimum period, or to dispose of it after a maximum. | 16.1.1 |
-| Retention Schedule | A retention schedule is an approved list of record classes, each with a retention period, a trigger event and a disposal action. | 16.2.1 |
+| Retention schedule | A retention schedule is an approved list of record classes, each with a retention period, a trigger event and a disposal action. | 16.2.1 |
 | Retention Testing | Retention testing checks, on samples, that records beyond their retention period no longer exist in any copy. | 16.5.2 |
 | Review Cadence | Review cadence sets how often each audience reviews governance indicators and what decisions it takes at each review. | 22.4.3 |
 | Risk-Based Approval Levels | Risk-based approval levels assign the authority to approve an exception according to the size of the risk it creates. | 4.5.2 |
@@ -278,7 +278,7 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 | Survivorship Rules | Survivorship rules decide which value of an attribute survives into the golden record when sources disagree. | 8.2.3 |
 | Sustainability Data Lineage | Sustainability data lineage traces the data behind sustainability reports, such as energy use and emissions. | 9.5.5 |
 | Sustainability Reporting Data | Sustainability reporting data is the data an enterprise collects to report on environmental, social and governance matters under law. | 20.3.4 |
-| Synthetic Data | Synthetic data is artificially generated data that reproduces statistical properties of real data without containing real records. | 11.4.1 |
+| Synthetic data | Synthetic data is artificially generated data that reproduces statistical properties of real data without containing real records. | 11.4.1 |
 | Technical Lineage | Technical lineage is lineage at the level of physical objects: tables, columns, files, jobs and queries. | 9.1.2 |
 | Technical Metadata | Technical metadata describes the structure and location of data: schemas, tables, columns, data types, keys, formats and storage locations. | 5.3.2 |
 | Technical Steward | A technical steward is an engineer or analyst who maintains the technical side of a data set: models, pipelines, metadata and quality rules in code. | 3.2.3 |
@@ -307,35 +307,40 @@ purpose, contents and reasons. Acronyms used in the book follow the terms.
 
 : Terms used in the handbook
 
+<!-- /library -->
+
 ## H.2 Acronyms
 
-| Acronym | Meaning |
-| :--- | :--- |
-| ABAC | Attribute-based access control |
-| BCBS | Basel Committee on Banking Supervision |
-| DAMA | Data Management Association International |
-| DCAM | Data Management Capability Assessment Model |
-| DCAT | Data Catalog Vocabulary |
-| DMBOK | Data Management Body of Knowledge |
-| DORA | Digital Operational Resilience Act |
-| DPO | Data protection officer |
-| EDPB | European Data Protection Board |
-| EEA | European Economic Area |
-| ERP | Enterprise resource planning |
-| FADP | Swiss Federal Act on Data Protection |
-| GDPR | General Data Protection Regulation |
-| HSM | Hardware security module |
-| LEI | Legal Entity Identifier |
-| MDM | Master data management |
-| NIS2 | Directive (EU) 2022/2555 on network and information security |
-| NIST | National Institute of Standards and Technology |
-| OAIS | Open Archival Information System |
-| PCI DSS | Payment Card Industry Data Security Standard |
-| PII | Personally identifiable information |
-| RAG | Retrieval-augmented generation |
-| RPO | Recovery point objective |
-| RTO | Recovery time objective |
-| TLS | Transport Layer Security |
-| TSA | Transitional service agreement |
+<!-- library:glossary acronyms -->
+| Acronym | Meaning | See |
+| :--- | :--- | :--- |
+| ABAC | Attribute-based access control | 4.8 |
+| BCBS | Basel Committee on Banking Supervision | 9.5.2 |
+| DAMA | Data Management Association International | 1.1.1 |
+| DCAM | Data Management Capability Assessment Model | 1.5.1 |
+| DCAT | Data Catalog Vocabulary | 5.3.5 |
+| DMBOK | Data Management Body of Knowledge | 1.8 |
+| DORA | Digital Operational Resilience Act | 20.2.4 |
+| DPO | Data protection officer | 22.2.5 |
+| EDPB | European Data Protection Board | 10.1.3 |
+| EEA | European Economic Area | 13.1.4 |
+| ERP | Enterprise resource planning | 8.1.6 |
+| FADP | Swiss Federal Act on Data Protection | 10.8 |
+| GDPR | General Data Protection Regulation | 4.3.5 |
+| HSM | Hardware security module | 12.3.5 |
+| LEI | Legal Entity Identifier | 8.8 |
+| MDM | Master data management | 8.1.6 |
+| NIS2 | Directive (EU) 2022/2555 on network and information security | 17.5.4 |
+| NIST | National Institute of Standards and Technology | 4.3.2 |
+| OAIS | Open Archival Information System | 23.4.3 |
+| PCI DSS | Payment Card Industry Data Security Standard | 1.2.2 |
+| PII | Personally identifiable information | 6.8 |
+| RAG | Retrieval-augmented generation | 19.5.4 |
+| RPO | Recovery point objective | 17.1.4 |
+| RTO | Recovery time objective | 17.1.4 |
+| TLS | Transport Layer Security | 12.1.2 |
+| TSA | Transitional service agreement | 23.3.3 |
 
 : Acronyms used in the handbook
+
+<!-- /library -->

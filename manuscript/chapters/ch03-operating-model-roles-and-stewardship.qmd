@@ -47,7 +47,7 @@ for the enterprise, including its data.
 
 **What it includes.** Approval of the data strategy and the data risk appetite. Oversight of major
 data risks, such as breaches and regulatory exposure. Regular reports on data governance, usually
-through the risk or audit committee. ISO/IEC 38505-1 describes its tasks as evaluate, direct and
+through the risk or audit committee. [ISO/IEC 38505-1]{source=iso-iec-38505-1} describes its tasks as evaluate, direct and
 monitor. In regulated industries, supervisors expect board members to understand data risk.
 
 **Why it is needed.** When the board never hears about data, data risk is managed below the level
@@ -615,8 +615,9 @@ act on data.
 
 **What it includes.** How models learn from data and why data quality shapes results. What happens
 to data entered into assistants. Which documents an assistant may search. How to recognize errors
-and report them. Article 4 of the European Union's AI Act requires providers and deployers to ensure
-sufficient AI literacy among their staff. The obligation applies since February 2025. Chapter 19
+and report them. Article 4 of the European Union's [AI Act]{source=eu-regulation-2024-1689} has applied since February 2025. As amended
+by Regulation (EU) 2026/1744, it requires providers and deployers to take measures that support AI
+literacy among their staff, rather than to ensure a sufficient level. Chapter 19
 covers the data rules for AI.
 
 **Why it is needed.** Staff paste customer data into public assistants and trust answers built from
@@ -745,16 +746,19 @@ resolves most of the rest. Add rules for the cases the default does not cover, a
 
 ## 3.8 Further Reading
 
+<!-- library:further-reading ch03 -->
 - Plotkin, D. *Data Stewardship: An Actionable Guide to Effective Data Management and Data
   Governance*, 2nd ed. Academic Press, 2020.
 - Seiner, R. S. *Non-Invasive Data Governance: The Path of Least Resistance and Greatest Success*.
   Technics Publications, 2014.
 - Dehghani, Z. *Data Mesh: Delivering Data-Driven Value at Scale*. O'Reilly Media, 2022.
 - Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast
-  Flow*. IT Revolution, 2019.
+  Flow*, 2nd ed. IT Revolution, 2025.
 - Morrow, J. *Be Data Literate: The Data Literacy Skills Everyone Needs to Succeed*. Kogan Page,
   2021.
 - ISO/IEC 38505-1:2026. *Information technology — Governance of data — Part 1: Application of
   ISO/IEC 38500 to the governance of data*. ISO, 2026.
 - DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*, 2nd ed., revised. Technics
   Publications, 2024.
+
+<!-- /library -->

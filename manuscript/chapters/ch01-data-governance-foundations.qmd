@@ -205,7 +205,7 @@ lead to future losses.
 
 **What it includes.** Breach risk: every record of personal data can be stolen. Regulatory risk:
 fines and orders for unlawful processing or over-retention. Contractual risk: card data brings the
-obligations of PCI DSS, set by the card brands, to every system that stores or sees it (Section 20.3.1). Legal risk: data kept is data that can
+obligations of [PCI DSS]{source=pci-dss-4-0-1}, set by the card brands, to every system that stores or sees it (Section 20.3.1). Legal risk: data kept is data that can
 be requested in litigation. Cost: storage, backup copies, licences and staff. Reputational risk when
 data is used in ways customers do not expect. The liability grows with volume, sensitivity and age,
 while the value of most operational data falls with age.
@@ -333,7 +333,7 @@ what should happen and making it happen.
 everything, and stops data teams from setting their own rules.
 
 **What it includes.** Governance sets direction, approves policies, assigns accountability and
-checks compliance. Management plans, builds and operates. ISO/IEC 38505-1 uses the model of
+checks compliance. Management plans, builds and operates. [ISO/IEC 38505-1]{source=iso-iec-38505-1} uses the model of
 evaluate, direct and monitor for the governing body. Some activities sit at the border, such as data
 quality monitoring, where management measures and governance decides what to do with the results.
 
@@ -485,7 +485,7 @@ needs of its uses and not by an abstract ideal.
 **What it includes.** Quality dimensions chosen per use, such as completeness, accuracy, timeliness
 and consistency (Chapter 7). Thresholds agreed between the owner and the main consumers. Measures
 published with the data. A process for uses whose needs exceed the threshold. The quality model of
-ISO/IEC 25012 gives a vocabulary for the dimensions.
+[ISO/IEC 25012]{source=iso-iec-25012} gives a vocabulary for the dimensions.
 
 **Why it is needed.** Data that is "perfect" is too expensive, and data that is merely "good" is
 undefined. A measured threshold for a named use is something both sides can agree on.
@@ -559,7 +559,7 @@ data management, from ad hoc to optimized.
 
 **Purpose.** It gives a common language for the current state, the target and the gap.
 
-**What it includes.** The EDM Council's Data Management Capability Assessment Model (DCAM)
+**What it includes.** The EDM Council's Data Management Capability Assessment Model ([DCAM]{source=dcam-3})
 structures capabilities into components. Examples are strategy, business case, data architecture,
 data quality and the control environment. The DAMA framework is used for assessments as well. The
 former CMMI Data Management Maturity model influenced both. Most models use five levels: initial,
@@ -677,7 +677,7 @@ chief operating officer asked for a plan within six weeks.
 
 **Step 1 — Assessment.** A new chief data officer and two analysts interviewed 34 people in four
 weeks. They reviewed incidents, audit findings and the data inventory of the privacy team. They
-scored the retailer at level 1 to 2 on the DCAM components. They listed eleven pain points with
+scored the retailer at level 1 to 2 on the [DCAM]{source=dcam-3} components. They listed eleven pain points with
 rough costs. The top five were disputed loyalty figures and unknown retention for order data.
 Unowned product data caused returns. Personal data lay in file shares, and no rules covered data
 used by AI.
@@ -764,6 +764,7 @@ need a tie-breaking rule from the top.
 
 ## 1.8 Further Reading
 
+<!-- library:further-reading ch01 -->
 - DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*, 2nd ed., revised. Technics
   Publications, 2024.
 - ISO/IEC 38505-1:2026. *Information technology — Governance of data — Part 1: Application of
@@ -777,3 +778,5 @@ need a tie-breaking rule from the top.
   Competitive Advantage*. Routledge, 2018.
 - Strengholt, P. *Data Management at Scale*, 2nd ed. O'Reilly Media, 2023.
 - Dehghani, Z. *Data Mesh: Delivering Data-Driven Value at Scale*. O'Reilly Media, 2022.
+
+<!-- /library -->

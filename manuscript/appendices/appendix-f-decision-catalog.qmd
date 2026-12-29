@@ -115,7 +115,7 @@ its data change.
 | :--- | :--- | :--- |
 | Choose the first scope of lineage. | Critical measures end to end; Whole lakehouse automatically; Systems level for the landscape; Per incident, built when needed | 9.1 |
 | Choose the main capture method. | Runtime events in an open format; Parsing code and logs; Vendor tool connectors; Manual curation | 9.2 |
-| Choose how to record provenance. | Catalog fields per data set; Provenance events with lineage; Contract repository only; Standard model such as W3C PROV | 9.3 |
+| Choose how to record provenance. | Catalog fields per data set; Provenance events with lineage; Contract repository only; Standard model such as [W3C PROV]{source=w3c-prov-dm} | 9.3 |
 | Choose how impact analysis is triggered. | Automatically on every change; On request for major changes; Through data contracts; After incidents only | 9.4 |
 | Choose the depth of evidence for critical measures. | Business lineage with controls; Row-level lineage; Recalculation packages; Documentation only | 9.5 |
 
@@ -164,7 +164,7 @@ its data change.
 | Choose how to meet sovereignty demands for sensitive data. | Standard regions with contracts and keys; Sovereign offering of a global provider; Cloud operated by a European partner; European or own infrastructure | 13.1 |
 | Choose how to handle a transfer that the assessment finds risky. | Accept with supplementary measures; Redesign the processing; Keep processing in the EU or EEA; Stop the processing | 13.2 |
 | Choose the default form of data for sharing with partners. | Aggregates; Pseudonymized records; Anonymized or synthetic data; Raw records under contract | 13.3 |
-| Choose how to take part in sector data sharing. | Bilateral agreements; Industry data platform run by one party; Federated data space; Data intermediary under the Data Governance Act | 13.4 |
+| Choose how to take part in sector data sharing. | Bilateral agreements; Industry data platform run by one party; Federated data space; Data intermediary under the [Data Governance Act]{source=eu-regulation-2022-868} | 13.4 |
 | Choose how to govern sub-processor changes. | Accept the provider's notice process; Review each change against the transfer register; Require approval before any change; Limit to named sub-processors only | 13.5 |
 
 : Decisions from Chapter 13

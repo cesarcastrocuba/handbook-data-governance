@@ -46,7 +46,7 @@ between data and the people it describes.
 
 **What it includes.** Removing direct identifiers, such as names and e-mail addresses. Replacing
 identifiers with pseudonyms. Reducing the detail of indirect identifiers, such as postcodes and
-dates. Aggregating records. Adding noise. Generating synthetic data. ISO/IEC 20889 describes
+dates. Aggregating records. Adding noise. Generating synthetic data. [ISO/IEC 20889]{source=iso-iec-20889} describes
 privacy-enhancing data de-identification techniques and their properties.
 
 **Why it is needed.** De-identification lets more people use data for more purposes with less risk.
@@ -61,7 +61,7 @@ attributed to a person without additional information kept separately.
 
 **What it includes.** Replacing identifiers with tokens, hashes with secret keys or random values.
 Keeping the key or mapping table separately, under strict access. Consistent pseudonyms across data
-sets when linking is needed, or different pseudonyms per use to prevent linking. Under the GDPR,
+sets when linking is needed, or different pseudonyms per use to prevent linking. Under the [GDPR]{source=eu-regulation-2016-679},
 pseudonymized data remains personal data for the controller and anyone else with reasonable means to
 re-identify it. The Court of Justice ruled on this in *EDPS v SRB* (C-413/23 P, 4 September 2025).
 Such data may not be personal for a recipient who cannot reasonably re-identify it. The transmitting
@@ -79,7 +79,7 @@ identified by any means reasonably likely to be used.
 
 **Purpose.** Anonymous data falls outside privacy law, which allows wider use.
 
-**What it includes.** A high standard: the GDPR's recital 26 considers all means reasonably likely
+**What it includes.** A high standard: the [GDPR]{source=eu-regulation-2016-679}'s recital 26 considers all means reasonably likely
 to be used, by the controller or anyone else. Assessment of singling out, linkability and inference,
 as described by the Article 29 Working Party's opinion on anonymization techniques. Aggregation,
 generalization and noise rather than simple removal of names. Periodic reassessment, because new
@@ -114,7 +114,7 @@ protected mapping service.
 
 **What it includes.** A token vault or a cryptographic method without a vault. Format-preserving
 tokens for systems that expect a certain format. Detokenization restricted to specific services and
-roles. Common for payment card numbers under the PCI DSS standard. Chapter 14 of the *Security
+roles. Common for payment card numbers under the [PCI DSS]{source=pci-dss-4-0-1} standard. Chapter 14 of the *Security
 Architecture Handbook* ({SEC:14}) covers the cryptography.
 
 **Why it is needed.** A system that holds only tokens cannot leak the real values. Tokenization
@@ -127,7 +127,7 @@ applies to it.
 
 **Purpose.** It decides which rules govern the data after de-identification.
 
-**What it includes.** Pseudonymized data: personal data under the GDPR for the controller and anyone
+**What it includes.** Pseudonymized data: personal data under the [GDPR]{source=eu-regulation-2016-679} for the controller and anyone
 able to re-identify it, with reduced risk. For a recipient without reasonable means of
 re-identification, the 2025 *EDPS v SRB* judgment allows a different conclusion, which must be
 assessed and recorded. Anonymous data: outside the GDPR. Other laws use other terms, such as
@@ -515,11 +515,11 @@ yet. It also removes the need for exceptions to the test data rule.
 
 | Product | Focus | Licence |
 | :--- | :--- | :--- |
-| ARX | Anonymization of tabular data with privacy models | Open source (Apache 2.0) |
-| Microsoft Presidio | Detection and anonymization of personal data in text | Open source (MIT) |
-| MOSTLY AI | Synthetic data generation | Commercial, with open-source SDK |
-| Perforce Delphix | Test data management and masking | Commercial |
-| Tonic.ai | Test data masking and synthesis | Commercial |
+| [ARX]{product=arx} | Anonymization of tabular data with privacy models | Open source (Apache 2.0) |
+| [Microsoft Presidio]{product=microsoft-presidio} | Detection and anonymization of personal data in text | Open source (MIT) |
+| [MOSTLY AI]{product=mostly-ai} | Synthetic data generation | Commercial, with open-source SDK |
+| [Perforce Delphix]{product=perforce-delphix} | Test data management and masking | Commercial |
+| [Tonic.ai]{product=tonic-ai} | Test data masking and synthesis | Commercial |
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -734,7 +734,7 @@ considering record-level sharing. Set output controls in clean rooms and review 
 
 ### 11.7.2 Review Questions
 
-1. For whom is pseudonymized data personal data under the GDPR, and for whom might it not be?
+1. For whom is pseudonymized data personal data under the [GDPR]{source=eu-regulation-2016-679}, and for whom might it not be?
 2. Which quasi-identifiers in a basket history make it identifiable?
 3. When would you choose a clean room over aggregated reports?
 4. How would you check whether a synthetic data set reveals real customers?
@@ -742,6 +742,7 @@ considering record-level sharing. Set output controls in clean rooms and review 
 
 ## 11.8 Further Reading
 
+<!-- library:further-reading ch11 -->
 - Article 29 Working Party. *Opinion 05/2014 on Anonymisation Techniques*. WP216, 2014.
 - European Data Protection Board. *Guidelines 01/2025 on Pseudonymisation*. EDPB, 2025.
 - Court of Justice of the European Union. Judgment of 4 September 2025, *EDPS v SRB*, C-413/23 P.
@@ -751,12 +752,15 @@ considering record-level sharing. Set output controls in clean rooms and review 
   Fuzziness and Knowledge-Based Systems*, 10(5), 2002.
 - Narayanan, A. and Shmatikov, V. "Robust De-anonymization of Large Sparse Datasets". *IEEE
   Symposium on Security and Privacy*, 2008.
-- Dwork, C. and Roth, A. *The Algorithmic Foundations of Differential Privacy*. Now Publishers,
-  2014.
+- Dwork, C. and Roth, A. *The Algorithmic Foundations of Differential Privacy*. Foundations and
+  Trends in Theoretical Computer Science, 2014.
 - Information Commissioner's Office. *Anonymisation, pseudonymisation and privacy enhancing
   technologies guidance*. ICO.
-- ARX. *ARX Data Anonymization Tool Documentation*.
-- Microsoft. *Presidio Documentation*.
-- MOSTLY AI. *MOSTLY AI Documentation*.
-- Perforce. *Delphix Documentation*.
-- Tonic.ai. *Tonic Documentation*.
+
+<!-- /library -->
+
+- [ARX]{product=arx}. *ARX Data Anonymization Tool Documentation*.
+- Microsoft. *[Presidio]{product=microsoft-presidio} Documentation*.
+- [MOSTLY AI]{product=mostly-ai}. *MOSTLY AI Documentation*.
+- Perforce. *[Delphix]{product=perforce-delphix} Documentation*.
+- [Tonic.ai]{product=tonic-ai}. *Tonic Documentation*.

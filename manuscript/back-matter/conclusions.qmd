@@ -106,7 +106,7 @@ standards to check.
 
 ## Looking Ahead
 
-Several forces will change data governance in the coming years. The Data Act gives users of
+Several forces will change data governance in the coming years. The [Data Act]{source=eu-regulation-2023-2854} gives users of
 connected products rights to their data and makes switching cloud providers easier. Data spaces
 create shared rules for sharing across organizations. AI regulation adds requirements for training
 data and documentation. AI also changes the work of governance itself: classifiers label documents,

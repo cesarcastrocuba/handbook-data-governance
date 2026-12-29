@@ -59,9 +59,9 @@ privacy laws.
 
 **Purpose.** They guide every decision about personal data.
 
-**What it includes.** The GDPR lists lawfulness, fairness and transparency; purpose limitation; data
+**What it includes.** The [GDPR]{source=eu-regulation-2016-679} lists lawfulness, fairness and transparency; purpose limitation; data
 minimization; accuracy; storage limitation; integrity and confidentiality; and accountability.
-Similar principles appear in the OECD Privacy Guidelines, the Swiss Federal Act on Data Protection
+Similar principles appear in the [OECD Privacy Guidelines]{source=oecd-privacy-guidelines}, the Swiss [Federal Act on Data Protection]{source=ch-fadp}
 and many other laws. Accountability means the organization must be able to show that it complies.
 
 **Why it is needed.** Laws differ in detail, but the principles are stable. Policies built on
@@ -74,7 +74,7 @@ personal data.
 
 **Purpose.** It makes each processing activity legally permissible.
 
-**What it includes.** Under the GDPR: consent, contract, legal obligation, vital interests, public
+**What it includes.** Under the [GDPR]{source=eu-regulation-2016-679}: consent, contract, legal obligation, vital interests, public
 task and legitimate interests. A lawful basis chosen per purpose before processing starts. A
 legitimate interests assessment, balancing the organization's interests against the person's rights,
 when that basis is used. The EDPB's Guidelines 1/2024 describe the test. Records of the basis
@@ -120,7 +120,7 @@ misleads. Both expose the enterprise to complaints.
 
 **Purpose.** They give privacy a clear home in the operating model (Chapter 3).
 
-**What it includes.** Data protection officer, required under the GDPR for some organizations,
+**What it includes.** Data protection officer, required under the [GDPR]{source=eu-regulation-2016-679} for some organizations,
 independent and reporting to the highest management level. Privacy office for policies, assessments
 and requests. Data owners accountable for processing in their domains. Privacy champions in teams.
 Controllers and processors, with contracts between them. Representatives in countries where
@@ -165,7 +165,7 @@ personal data that an organization performs.
 
 **Purpose.** They are the foundation of accountability and of most privacy processes.
 
-**What it includes.** Under GDPR Article 30: the purposes of processing, categories of data subjects
+**What it includes.** Under [GDPR]{source=eu-regulation-2016-679} Article 30: the purposes of processing, categories of data subjects
 and personal data, categories of recipients, transfers to third countries, retention periods and
 security measures. Separate records for activities performed as a processor. Owners for each
 activity. Links to systems in the catalog (Chapter 5).
@@ -211,7 +211,7 @@ sub-processors are their own providers.
 
 **Purpose.** Governing them keeps processing outsourced to providers under control.
 
-**What it includes.** Contracts with the clauses required by GDPR Article 28. Lists of
+**What it includes.** Contracts with the clauses required by [GDPR]{source=eu-regulation-2016-679} Article 28. Lists of
 sub-processors and notice of changes. Security and audit rights. Data location and transfers.
 Deletion or return at the end of the contract. A register of processors linked to records of
 processing. Supplier reviews with procurement and security.
@@ -227,7 +227,7 @@ legal area where it was collected.
 **Purpose.** Governing them ensures that protection travels with the data.
 
 **What it includes.** Adequacy decisions, such as the European Commission's decisions for certain
-countries. Standard contractual clauses and transfer impact assessments. Binding corporate rules for
+countries. [Standard contractual clauses]{source=eu-decision-2021-914} and transfer impact assessments. Binding corporate rules for
 groups. Remote access from another country, which counts as a transfer. Records of transfers in the
 processing records. Chapter 13 covers sovereignty and residency in depth.
 
@@ -253,12 +253,12 @@ hundreds of systems, tools save time and leave evidence.
 
 | Product | Focus | Licence |
 | :--- | :--- | :--- |
-| BigID | Data discovery, privacy and security | Commercial |
-| DataGrail | Data subject requests and data mapping | Commercial |
-| Ethyca Fides | Privacy engineering platform | Open source (Apache 2.0) with commercial edition |
-| OneTrust | Privacy, consent and governance suite | Commercial |
-| Securiti | Data security and privacy platform | Commercial |
-| TrustArc | Privacy management suite | Commercial |
+| [BigID]{product=bigid} | Data discovery, privacy and security | Commercial |
+| [DataGrail]{product=datagrail} | Data subject requests and data mapping | Commercial |
+| [Ethyca Fides]{product=ethyca-fides} | Privacy engineering platform | Open source (Apache 2.0) with commercial edition |
+| [OneTrust]{product=onetrust} | Privacy, consent and governance suite | Commercial |
+| [Securiti]{product=securiti} | Data security and privacy platform | Commercial |
+| [TrustArc]{product=trustarc} | Privacy management suite | Commercial |
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -297,7 +297,7 @@ processing activity to people's rights. It also sets the measures to reduce them
 
 **Purpose.** It ensures that high-risk processing is designed with privacy in mind.
 
-**What it includes.** Under GDPR Article 35: a description of the processing and its purposes. An
+**What it includes.** Under [GDPR]{source=eu-regulation-2016-679} Article 35: a description of the processing and its purposes. An
 assessment of necessity and proportionality. An assessment of risks to people, and the measures to
 address them. Advice of the data protection officer. Prior consultation with the authority when high
 risk remains. Lists of processing that requires assessments, published by authorities.
@@ -327,7 +327,7 @@ from the start and setting the most protective options as defaults.
 
 **Purpose.** It makes privacy a property of systems, not a later control.
 
-**What it includes.** GDPR Article 25 requires both. Minimal data collection. Pseudonymization where
+**What it includes.** [GDPR]{source=eu-regulation-2016-679} Article 25 requires both. Minimal data collection. Pseudonymization where
 identity is not needed (Chapter 11). Short retention by default (Chapter 16). Access limited to
 need. Privacy-friendly default settings for users. Requirements in design reviews and architecture
 standards. Ann Cavoukian's seven foundational principles of privacy by design are a common
@@ -344,10 +344,10 @@ profile people or make decisions about them.
 **Purpose.** It addresses the specific privacy risks of AI.
 
 **What it includes.** Profiling and automated decisions with legal or similarly significant effects,
-which GDPR Article 22 restricts. In C-203/22, *Dun & Bradstreet Austria*, of 27 February 2025, the
+which [GDPR]{source=eu-regulation-2016-679} Article 22 restricts. In C-203/22, *Dun & Bradstreet Austria*, of 27 February 2025, the
 Court of Justice required an explanation of the procedure and principles actually applied. Training
 data with personal data. Inferences that reveal sensitive traits. Transparency about logic and
-effects. Human review of decisions. Coordination with AI impact assessments under the AI Act and the
+effects. Human review of decisions. Coordination with AI impact assessments under the [AI Act]{source=eu-regulation-2024-1689} and the
 *Enterprise AI Governance Handbook*.
 
 **Why it is needed.** AI systems can infer sensitive facts from innocent data. Assessments catch
@@ -418,7 +418,7 @@ data.
 
 **Purpose.** They let people see, correct and control the use of their data.
 
-**What it includes.** Under the GDPR: the right to be informed, of access, to rectification and to
+**What it includes.** Under the [GDPR]{source=eu-regulation-2016-679}: the right to be informed, of access, to rectification and to
 erasure. The rights to restriction of processing, to data portability and to object. Rights related
 to automated decision-making. A deadline of one month, extendable by two further months for complex
 or numerous requests. Free of charge in most cases. Similar rights exist under the Swiss law and
@@ -537,7 +537,7 @@ sensitive.
 
 **Purpose.** It requires stronger justification and protection.
 
-**What it includes.** Under GDPR Article 9: racial or ethnic origin, political opinions, religious
+**What it includes.** Under [GDPR]{source=eu-regulation-2016-679} Article 9: racial or ethnic origin, political opinions, religious
 or philosophical beliefs and trade union membership. Genetic data, biometric data used for
 identification and health data. Data about sex life or sexual orientation. Processing is prohibited
 unless an exception applies, such as explicit consent or employment law obligations. Classified as
@@ -571,8 +571,8 @@ protection.
 **Purpose.** It requires extra care because children are less aware of risks and rights.
 
 **What it includes.** Age thresholds for consent to online services, from 13 to 16 depending on the
-country under GDPR Article 8. Parental consent where required. Age assurance proportionate to risk.
-Notices children can understand. Limits on profiling and marketing. The EU Digital Services Act
+country under [GDPR]{source=eu-regulation-2016-679} Article 8. Parental consent where required. Age assurance proportionate to risk.
+Notices children can understand. Limits on profiling and marketing. The EU [Digital Services Act]{source=eu-regulation-2022-2065}
 prohibits targeted advertising based on profiling to minors on online platforms. The UK Age
 Appropriate Design Code is a widely cited reference.
 
@@ -603,7 +603,7 @@ as faces, fingerprints or voices.
 
 **What it includes.** Biometric data used for unique identification is special category data. Uses
 in retail: staff time clocks, face recognition in stores, voice authentication. Strict necessity and
-proportionality tests. The EU AI Act restricts certain biometric systems, including real-time remote
+proportionality tests. The [EU AI Act]{source=eu-regulation-2024-1689} restricts certain biometric systems, including real-time remote
 biometric identification in public spaces for law enforcement. Alternatives without biometrics
 considered first.
 
@@ -617,7 +617,7 @@ related security measures.
 
 **Purpose.** It is restricted by law and needs a specific legal basis.
 
-**What it includes.** Under GDPR Article 10, processing is allowed only under the control of
+**What it includes.** Under [GDPR]{source=eu-regulation-2016-679} Article 10, processing is allowed only under the control of
 official authority or when authorized by law. Uses in retail: incident reports about shoplifting,
 background checks for some roles. Strict access and retention. Sharing with police under defined
 procedures.
@@ -724,8 +724,8 @@ the systems with most requests. Always review exports for data about others.
 
 ## 10.8 Further Reading
 
-- Regulation (EU) 2016/679 (General Data Protection Regulation). *Official Journal of the European
-  Union*, 2016.
+<!-- library:further-reading ch10 -->
+- Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
 - Swiss Confederation. Federal Act on Data Protection (FADP). 2020, in force 2023.
 - OECD. *Recommendation of the Council concerning Guidelines Governing the Protection of Privacy and
   Transborder Flows of Personal Data*. OECD, 2013.
@@ -740,11 +740,14 @@ the systems with most requests. Always review exports for data about others.
   6(1)(f) GDPR*. EDPB, 2024.
 - Court of Justice of the European Union. Judgment of 1 August 2022, *OT v Vyriausioji tarnybinės
   etikos komisija*, C-184/20.
-- Court of Justice of the European Union. Judgment of 27 February 2025, *CK v Dun & Bradstreet
-  Austria*, C-203/22.
-- BigID. *BigID Documentation*.
-- DataGrail. *DataGrail Documentation*.
-- Ethyca. *Fides Documentation*.
-- OneTrust. *OneTrust Documentation*.
-- Securiti. *Securiti Documentation*.
-- TrustArc. *TrustArc Documentation*.
+- Court of Justice of the European Union. *Case C-203/22, Dun & Bradstreet Austria*. Judgment of 27
+  February 2025.
+
+<!-- /library -->
+
+- [BigID]{product=bigid}. *BigID Documentation*.
+- [DataGrail]{product=datagrail}. *DataGrail Documentation*.
+- Ethyca. *[Fides]{product=ethyca-fides} Documentation*.
+- [OneTrust]{product=onetrust}. *OneTrust Documentation*.
+- [Securiti]{product=securiti}. *Securiti Documentation*.
+- [TrustArc]{product=trustarc}. *TrustArc Documentation*.

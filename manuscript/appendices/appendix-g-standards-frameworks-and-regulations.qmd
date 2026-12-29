@@ -18,15 +18,15 @@ detail. Check the current edition before you rely on a clause or a date.
 | Reference | Issuer and edition | Use for data governance | See |
 | :--- | :--- | :--- | :--- |
 | DAMA-DMBOK | DAMA International, 2nd edition revised, 2024 | Body of knowledge for data management | 1, 2, 3, 22, 23 |
-| DCAM | EDM Council, version 3 | Capability assessment model for data management | 1, 22, 23 |
-| ISO/IEC 38505-1 | ISO/IEC, 2026 | Governance of data by the governing body | 1, 3, 21, 22 |
-| ISO/IEC 11179-1 | ISO/IEC, 2023 | Metadata registries | 5 |
-| W3C DCAT | W3C Recommendation, version 3, 2024 | Vocabulary for data catalogs | 5 |
-| OpenLineage | LF AI and Data Foundation | Open format for runtime lineage events | 5, 9 |
-| W3C PROV | W3C Recommendation, 2013 | Model of provenance | 9 |
-| COSO Internal Control | COSO, 2013 | Framework for internal control | 21 |
+| [DCAM]{source=dcam-3} | EDM Council, version 3 | Capability assessment model for data management | 1, 22, 23 |
+| [ISO/IEC 38505-1]{source=iso-iec-38505-1} | ISO/IEC, 2026 | Governance of data by the governing body | 1, 3, 21, 22 |
+| [ISO/IEC 11179-1]{source=iso-iec-11179-1} | ISO/IEC, 2023 | Metadata registries | 5 |
+| W3C [DCAT]{source=w3c-dcat-3} | W3C Recommendation, version 3, 2024 | Vocabulary for data catalogs | 5 |
+| [OpenLineage]{source=openlineage-specification} | LF AI and Data Foundation | Open format for runtime lineage events | 5, 9 |
+| [W3C PROV]{source=w3c-prov-dm} | W3C Recommendation, 2013 | Model of provenance | 9 |
+| [COSO]{source=coso-2013-internal-control} Internal Control | COSO, 2013 | Framework for internal control | 21 |
 | Three Lines Model | Institute of Internal Auditors, 2020 | Roles of management, challenge and assurance | 21 |
-| Global Internal Audit Standards | Institute of Internal Auditors, 2024 | Standards for internal audit | 21 |
+| [Global Internal Audit Standards]{source=iia-2024-global-internal-audit-standards} | Institute of Internal Auditors, 2024 | Standards for internal audit | 21 |
 
 : Data Governance and Management references
 
@@ -35,11 +35,11 @@ detail. Check the current edition before you rely on a clause or a date.
 | Reference | Issuer and edition | Use for data governance | See |
 | :--- | :--- | :--- | :--- |
 | ISO 8000 | ISO, several parts | Data quality and master data quality | 4, 7, 22 |
-| ISO/IEC 25012 | ISO/IEC, 2008 | Data quality model | 1, 4, 7 |
+| [ISO/IEC 25012]{source=iso-iec-25012} | ISO/IEC, 2008 | Data quality model | 1, 4, 7 |
 | ISO/IEC 5259 | ISO/IEC, 2024 | Data quality for analytics and machine learning | 14, 19 |
-| ISO 3166 and ISO 4217 | ISO, 2020 and 2015 | Country and currency codes | 8 |
+| ISO 3166 and [ISO 4217]{source=iso-4217} | ISO, 2020 and 2015 | Country and currency codes | 8 |
 | ISO 17442 | ISO, 2020 | Legal entity identifier | 8 |
-| GS1 General Specifications | GS1 | Trade item, location and shipment identifiers | 7, 8 |
+| [GS1 General Specifications]{source=gs1-general-specifications} | GS1 | Trade item, location and shipment identifiers | 7, 8 |
 
 : Quality, Master Data and Identifiers references
 
@@ -47,15 +47,15 @@ detail. Check the current edition before you rely on a clause or a date.
 
 | Reference | Issuer and edition | Use for data governance | See |
 | :--- | :--- | :--- | :--- |
-| GDPR | Regulation (EU) 2016/679 | Lawful basis, rights, records, assessments, transfers, breaches | 4, 10, 11, 13, 14, 15, 16, 19, 20, 21, 23 |
-| Swiss FADP | Swiss Confederation, in force 2023 | Data protection in Switzerland | 10 |
-| OECD Privacy Guidelines | OECD, 2013 | International privacy principles | 10 |
+| GDPR | [Regulation (EU) 2016/679]{source=eu-regulation-2016-679} | Lawful basis, rights, records, assessments, transfers, breaches | 4, 10, 11, 13, 14, 15, 16, 19, 20, 21, 23 |
+| Swiss [FADP]{source=ch-fadp} | Swiss Confederation, in force 2023 | Data protection in Switzerland | 10 |
+| [OECD Privacy Guidelines]{source=oecd-privacy-guidelines} | OECD, 2013 | International privacy principles | 10 |
 | EDPB guidelines | European Data Protection Board, 2020–2025 | Consent, access, deceptive design, transfers, breaches, pseudonymization | 10, 11, 13, 14, 19, 21 |
-| Standard contractual clauses | Commission Implementing Decision (EU) 2021/914 | Safeguards for transfers | 13 |
+| Standard contractual clauses | Commission [Implementing Decision (EU) 2021/914]{source=eu-decision-2021-914} | Safeguards for transfers | 13 |
 | ISO/IEC 27701 | ISO/IEC, 2025 | Privacy information management system | 4, 21 |
-| ISO/IEC 20889 | ISO/IEC, 2018 | De-identification techniques | 11 |
-| NIST SP 800-122 | NIST, 2010 | Protecting personally identifiable information | 6 |
-| Age Appropriate Design Code | UK Information Commissioner, 2020 | Design rules for services used by children | 10 |
+| [ISO/IEC 20889]{source=iso-iec-20889} | ISO/IEC, 2018 | De-identification techniques | 11 |
+| [NIST SP 800-122]{source=nist-sp-800-122} | NIST, 2010 | Protecting personally identifiable information | 6 |
+| [Age Appropriate Design Code]{source=ico-2020-age-appropriate-design-code} | UK Information Commissioner, 2020 | Design rules for services used by children | 10 |
 
 : Privacy and Data Protection references
 
@@ -63,16 +63,16 @@ detail. Check the current edition before you rely on a clause or a date.
 
 | Reference | Issuer and edition | Use for data governance | See |
 | :--- | :--- | :--- | :--- |
-| Data Act | Regulation (EU) 2023/2854 | Access to product data, switching cloud providers | 2, 13, 18, 20, 23 |
-| Data Governance Act | Regulation (EU) 2022/868 | Data intermediaries and re-use of public data | 13, 20 |
-| European Health Data Space | Regulation (EU) 2025/327 | Health data access and re-use | 13, 20 |
-| AI Act | Regulation (EU) 2024/1689, as amended in 2026 | Data and documentation requirements for AI | 3, 7, 9, 10, 14, 19, 20 |
-| Digital Services Act | Regulation (EU) 2022/2065 | Platform duties, minors and advertising | 10, 14, 20 |
-| Copyright directive | Directive (EU) 2019/790 | Text and data mining exceptions and opt-outs | 9, 19 |
-| Trade secrets directive | Directive (EU) 2016/943 | Protection of business information | 6 |
-| Platform work directive | Directive (EU) 2024/2831 | Algorithmic management and workers' data | 14 |
-| Croissant | MLCommons, version 1.0, 2024 | Metadata for machine learning data sets | 19 |
-| ISO/IEC 8183 | ISO/IEC, 2023 | Data life cycle for AI | 15 |
+| Data Act | [Regulation (EU) 2023/2854]{source=eu-regulation-2023-2854} | Access to product data, switching cloud providers | 2, 13, 18, 20, 23 |
+| Data Governance Act | [Regulation (EU) 2022/868]{source=eu-regulation-2022-868} | Data intermediaries and re-use of public data | 13, 20 |
+| European Health Data Space | [Regulation (EU) 2025/327]{source=eu-regulation-2025-327} | Health data access and re-use | 13, 20 |
+| AI Act | [Regulation (EU) 2024/1689]{source=eu-regulation-2024-1689}, as amended in 2026 | Data and documentation requirements for AI | 3, 7, 9, 10, 14, 19, 20 |
+| Digital Services Act | [Regulation (EU) 2022/2065]{source=eu-regulation-2022-2065} | Platform duties, minors and advertising | 10, 14, 20 |
+| Copyright directive | [Directive (EU) 2019/790]{source=eu-directive-2019-790} | Text and data mining exceptions and opt-outs | 9, 19 |
+| Trade secrets directive | [Directive (EU) 2016/943]{source=eu-directive-2016-943} | Protection of business information | 6 |
+| Platform work directive | [Directive (EU) 2024/2831]{source=eu-directive-2024-2831} | Algorithmic management and workers' data | 14 |
+| [Croissant]{source=mlcommons-2024-croissant} | MLCommons, version 1.0, 2024 | Metadata for machine learning data sets | 19 |
+| [ISO/IEC 8183]{source=iso-iec-8183} | ISO/IEC, 2023 | Data life cycle for AI | 15 |
 
 : Data Sharing, Platforms and AI references
 
@@ -80,22 +80,22 @@ detail. Check the current edition before you rely on a clause or a date.
 
 | Reference | Issuer and edition | Use for data governance | See |
 | :--- | :--- | :--- | :--- |
-| ISO/IEC 27001 and 27002 | ISO/IEC, 2022 | Information security management and controls | 4, 5, 6, 12, 13, 21 |
+| [ISO/IEC 27001]{source=iso-iec-27001} and 27002 | ISO/IEC, 2022 | Information security management and controls | 4, 5, 6, 12, 13, 21 |
 | ISO/IEC 27005 | ISO/IEC, 2022 | Information security risk | 21 |
-| ISO/IEC 27040 | ISO/IEC, 2024 | Storage security | 17 |
-| ISO/IEC 27031 | ISO/IEC, 2025 | ICT readiness for business continuity | 17 |
-| ISO 22301 | ISO, 2019 | Business continuity management | 17 |
+| [ISO/IEC 27040]{source=iso-iec-27040} | ISO/IEC, 2024 | Storage security | 17 |
+| [ISO/IEC 27031]{source=iso-iec-27031} | ISO/IEC, 2025 | ICT readiness for business continuity | 17 |
+| [ISO 22301]{source=iso-22301} | ISO, 2019 | Business continuity management | 17 |
 | NIST SP 800-57 | NIST, 2019–2020 | Key management | 12 |
-| NIST SP 800-88 | NIST, Rev. 2, 2025 | Media sanitization | 15 |
-| IEEE 2883 | IEEE, 2022 | Sanitizing storage | 15 |
-| NIST SP 800-209 and SP 1800-11 | NIST, 2020 | Storage security and recovery from ransomware | 17 |
+| [NIST SP 800-88]{source=nist-sp-800-88r2} | NIST, Rev. 2, 2025 | Media sanitization | 15 |
+| [IEEE 2883]{source=ieee-2883} | IEEE, 2022 | Sanitizing storage | 15 |
+| [NIST SP 800-209]{source=nist-sp-800-209} and SP 1800-11 | NIST, 2020 | Storage security and recovery from ransomware | 17 |
 | NIST SP 800-34 | NIST, 2010 | Contingency planning | 17 |
-| NIST SP 800-162 | NIST, 2014 | Attribute-based access control | 4, 12 |
+| [NIST SP 800-162]{source=nist-sp-800-162} | NIST, 2014 | Attribute-based access control | 4, 12 |
 | NIST IR 8547 | NIST, 2026 | Transition to post-quantum cryptography | 12, 23 |
-| PCI DSS | PCI Security Standards Council, version 4.0.1, 2024 | Protection of payment card data | 1, 4, 6, 11, 12, 20 |
-| NIS2 | Directive (EU) 2022/2555 | Cybersecurity duties for essential and important entities | 17, 20, 21 |
-| DORA | Regulation (EU) 2022/2554 | Operational resilience in finance | 13, 17, 20 |
-| Cyber Resilience Act | Regulation (EU) 2024/2847 | Security of products with digital elements | 20 |
+| [PCI DSS]{source=pci-dss-4-0-1} | PCI Security Standards Council, version 4.0.1, 2024 | Protection of payment card data | 1, 4, 6, 11, 12, 20 |
+| NIS2 | [Directive (EU) 2022/2555]{source=eu-directive-2022-2555} | Cybersecurity duties for essential and important entities | 17, 20, 21 |
+| DORA | [Regulation (EU) 2022/2554]{source=eu-regulation-2022-2554} | Operational resilience in finance | 13, 17, 20 |
+| Cyber Resilience Act | [Regulation (EU) 2024/2847]{source=eu-regulation-2024-2847} | Security of products with digital elements | 20 |
 
 : Security, Encryption and Resilience references
 
@@ -103,16 +103,16 @@ detail. Check the current edition before you rely on a clause or a date.
 
 | Reference | Issuer and edition | Use for data governance | See |
 | :--- | :--- | :--- | :--- |
-| ISO 15489-1 | ISO, 2016 | Records management concepts and principles | 4, 15, 16 |
-| ISO 14721 (OAIS) | ISO, 2025 | Reference model for long-term archives | 15, 23 |
+| [ISO 15489-1]{source=iso-15489-1} | ISO, 2016 | Records management concepts and principles | 4, 15, 16 |
+| [ISO 14721]{source=iso-14721} (OAIS) | ISO, 2025 | Reference model for long-term archives | 15, 23 |
 | PDF/A | ISO 19005 | File format for long-term preservation | 15, 23 |
 | Sedona Principles | The Sedona Conference, 3rd edition, 2018 | Electronic document production in litigation | 15, 16 |
 | ISO 31000 | ISO, 2018 | Risk management | 21 |
-| BCBS 239 | Basel Committee, 2013 | Risk data aggregation and reporting | 5, 9, 20 |
-| CSRD | Directive (EU) 2022/2464 | Sustainability reporting and assurance | 9, 20 |
-| Energy Efficiency Directive | Directive (EU) 2023/1791 and Delegated Regulation (EU) 2024/1364 | Reporting by data centres | 18 |
-| FinOps Framework and FOCUS | FinOps Foundation; FOCUS 1.3, 2025 | Cloud cost management and billing data | 18 |
-| ISO/IEC 21031 | ISO/IEC, 2024 | Software carbon intensity | 18 |
+| [BCBS 239]{source=bcbs-239} | Basel Committee, 2013 | Risk data aggregation and reporting | 5, 9, 20 |
+| CSRD | [Directive (EU) 2022/2464]{source=eu-directive-2022-2464} | Sustainability reporting and assurance | 9, 20 |
+| [Energy Efficiency Directive]{source=eu-directive-2023-1791} | Directive (EU) 2023/1791 and [Delegated Regulation (EU) 2024/1364]{source=eu-regulation-2024-1364} | Reporting by data centres | 18 |
+| [FinOps Framework]{source=finops-framework} and [FOCUS]{source=focus-specification} | FinOps Foundation; FOCUS 1.3, 2025 | Cloud cost management and billing data | 18 |
+| [ISO/IEC 21031]{source=iso-iec-21031} | ISO/IEC, 2024 | Software carbon intensity | 18 |
 
 : Records, Retention, Cost and Reporting references
 

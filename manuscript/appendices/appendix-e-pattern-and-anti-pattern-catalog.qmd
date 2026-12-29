@@ -105,7 +105,7 @@ and the better course.
 | Equating a European region with sovereignty | Ask about operation, keys and legal reach as well as location. | 13.1 |
 | Signing standard clauses and filing them | Treat the clauses as the start of the work, not the end, and keep the assessment with the register entry. | 13.2 |
 | Sharing raw data because filtering is hard | Chapter 11 shows the retailer's basket data shared with a supplier in an anonymized form. | 13.3 |
-| Treating the Data Act as a law only for manufacturers | Map where the enterprise is a data holder, a user and a customer of data processing services. | 13.4 |
+| Treating the [Data Act]{source=eu-regulation-2023-2854} as a law only for manufacturers | Map where the enterprise is a data holder, a user and a customer of data processing services. | 13.4 |
 | Accepting provider terms as final | Read the list, map the locations and negotiate before signing, when leverage is highest. | 13.5 |
 | Treating ethics as a soft topic for later | Ask the ethical questions at the idea stage, when saying no costs nothing. | 14.1 |
 | Assuming that data without protected attributes is neutral | Test outcomes across groups where possible, and look for proxies before the data is used to decide about people. | 14.2 |

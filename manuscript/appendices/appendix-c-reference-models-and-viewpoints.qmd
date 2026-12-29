@@ -134,17 +134,17 @@ A viewpoint is a way of looking at the data estate for one kind of reader.
 
 | Book area | DAMA-DMBOK knowledge areas | Other references |
 | :--- | :--- | :--- |
-| Strategy and operating model | Data Governance | ISO/IEC 38505-1 governance of data |
-| Policies and controls | Data Governance; Data Security | ISO/IEC 27001 and 27002 |
-| Catalog and metadata | Metadata Management | W3C DCAT for catalog vocabularies |
+| Strategy and operating model | Data Governance | [ISO/IEC 38505-1]{source=iso-iec-38505-1} governance of data |
+| Policies and controls | Data Governance; Data Security | [ISO/IEC 27001]{source=iso-iec-27001} and 27002 |
+| Catalog and metadata | Metadata Management | W3C [DCAT]{source=w3c-dcat-3} for catalog vocabularies |
 | Classification | Data Security | ISO/IEC 27002 control on classification |
-| Quality | Data Quality | ISO 8000; ISO/IEC 25012 |
-| Master and reference data | Reference and Master Data | GS1 standards; ISO 3166, ISO 4217 |
-| Lineage | Metadata Management | OpenLineage; W3C PROV |
-| Privacy and de-identification | Data Security | GDPR; ISO/IEC 27701; ISO/IEC 20889 |
+| Quality | Data Quality | ISO 8000; [ISO/IEC 25012]{source=iso-iec-25012} |
+| Master and reference data | Reference and Master Data | GS1 standards; ISO 3166, [ISO 4217]{source=iso-4217} |
+| Lineage | Metadata Management | [OpenLineage]{source=openlineage-specification}; [W3C PROV]{source=w3c-prov-dm} |
+| Privacy and de-identification | Data Security | [GDPR]{source=eu-regulation-2016-679}; ISO/IEC 27701; [ISO/IEC 20889]{source=iso-iec-20889} |
 | Lifecycle and retention | Document and Content Management; Data Storage and Operations | ISO 15489 records management |
-| Backup and recovery | Data Storage and Operations | ISO 22301 business continuity |
-| Data for AI | Data Governance | AI Act; ISO/IEC 42001 |
-| Assurance and measures | Data Governance | Three Lines Model; COSO Internal Control |
+| Backup and recovery | Data Storage and Operations | [ISO 22301]{source=iso-22301} business continuity |
+| Data for AI | Data Governance | [AI Act]{source=eu-regulation-2024-1689}; ISO/IEC 42001 |
+| Assurance and measures | Data Governance | Three Lines Model; [COSO]{source=coso-2013-internal-control} Internal Control |
 
 : Crosswalk to published frameworks
