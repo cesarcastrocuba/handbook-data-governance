@@ -112,9 +112,9 @@ so that owners see what their choice means.
 **Why it is needed.** Without tiers, every owner asks for the best protection, and nobody can pay
 for it. With tiers and their costs, owners choose deliberately.
 
-| Tier | Infrastructure failure: RPO / RTO | Corruption: restore from backup | Cyber recovery | Restore test |
+| Tier | Infrastructure failure: RPO / RTO | Corruption: point-in-time restore | Cyber recovery | Restore test |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | 5 minutes / 1 hour | Within 4 hours | Within 24 hours from the vault | Quarterly, full data set |
+| 1 | 5 minutes / 4 hours for loss of a region; minutes for a zone | Within 1 hour | Within 24 hours from the vault | Quarterly, full data set |
 | 2 | 4 hours / 24 hours | Within 24 hours | Within 72 hours | Half-yearly |
 | 3 | 24 hours / 72 hours | Within 72 hours | Within one week | Yearly |
 | 4 | 7 days / 2 weeks | Within 2 weeks | Best effort | Sample every two years |
@@ -141,14 +141,15 @@ costs.
 
 **Example.** The retailer's online ordering service has a tolerance of four hours. Its order
 database holds about 2.3 terabytes. The commerce owner placed it in tier 1: at most five minutes of
-lost orders and one hour to recover from an infrastructure failure, by failover to a replica.
-Failover does not help against corruption, which replicates. A point-in-time restore from backup was
-set at four hours, inside the six-hour tolerance for corruption with time to restart. Cyber recovery
-from the vault was set at 24 hours, the board's tolerance for that scenario. The *Data Architecture
-Handbook*, [Chapter 18 (Backup, Restore and Disaster Recovery)]({DA:18}), shows the replica failover
-that meets the first objective. The *Data Engineering Handbook*, [Chapter 18 (Backup, Restore and
-Recovery Drills)]({DE:18}), reports a restore drill of the whole database in three hours and ten
-minutes.
+lost orders in every scenario. A zone failure is covered by automatic failover to a replica in two
+to four minutes. After the loss of its region, recovery has four hours, the service's tolerance.
+Failover does not help against corruption, which replicates. A point-in-time restore was set at one
+hour, well inside the six-hour tolerance for corruption. Cyber recovery from the vault was set at 24
+hours, the board's tolerance for that scenario. The *Data Architecture Handbook*, [Chapter 18
+(Backup, Restore and Disaster Recovery)]({DA:18}), shows the point-in-time restore behind the
+corruption objective. The *Data Engineering Handbook*, [Chapter 18 (Backup, Restore and Recovery
+Drills)]({DE:18}), reports a restore drill of the whole database from backup copies. It took three
+hours and ten minutes, within the four-hour objective for the loss of a region.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Setting recovery objectives per server instead of per data set. Operations assigns each server a
@@ -612,7 +613,7 @@ catalog.
 
 | Data set | Owner | Tier | Notes |
 | :--- | :--- | :--- | :--- |
-| Order database | Commerce director | 1 | Loss 5 minutes; 1 hour by replica failover; 4 hours by restore; 24 hours from the vault; key escrowed after the first exercise |
+| Order database | Commerce director | 1 | Loss 5 minutes; 2 to 4 minutes by replica failover in a zone failure; 1 hour by point-in-time restore after corruption; 4 hours after loss of a region; 24 hours from the vault; key escrowed after the first exercise |
 | Available stock | Supply chain director | 1 | Rebuilt from events and store systems; 60-second freshness after recovery |
 | Payments reconciliation | Finance director | 1 | Assigned to Finance by the executive committee (Section 3.6) |
 | Customer data product | Commerce director | 1 | Keys escrowed after the first vault exercise |
