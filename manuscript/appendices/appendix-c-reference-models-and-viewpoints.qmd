@@ -85,7 +85,7 @@ properties.
 
 | Tier | Share of the 40 data sets | Examples | Recovery point and time for operational recovery |
 | :--- | :--- | :--- | :--- |
-| 1 | 6 | Orders, available stock, payments reconciliation, customer data product, product and price, payroll export | 5 minutes, 1 hour |
+| 1 | 6 | Orders, available stock, payments reconciliation, customer data product, product and price, payroll export | 5 minutes; 1 hour after corruption, 4 hours after loss of a region |
 | 2 | 12 | Supplier data, loyalty transactions | Set per data set in Chapter 17 |
 | 3 | 14 | Analytical marts | Set per data set in Chapter 17 |
 | 4 | 8 | Archives | Set per data set in Chapter 17 |
