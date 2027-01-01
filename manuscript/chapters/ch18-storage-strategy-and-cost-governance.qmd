@@ -298,7 +298,7 @@ of everything.
 | Kind | Examples | What differs for governance |
 | :--- | :--- | :--- |
 | Dedicated vector databases | [Milvus]{product=milvus}, [Pinecone]{product=pinecone}, [Qdrant]{product=qdrant}, [Weaviate]{product=weaviate} | Metadata filters for permissions; deletion and segment purge per engine |
-| Vector features of general databases | [MongoDB Atlas Vector Search]{product=mongodb-atlas-vector-search}, Oracle Database (AI Vector Search), [pgvector for PostgreSQL]{product=pgvector} | Vectors inherit the host database's keys, backup and access control |
+| Vector features of general databases | [MongoDB Vector Search]{product=mongodb-atlas-vector-search}, Oracle Database (AI Vector Search), [pgvector for PostgreSQL]{product=pgvector} | Vectors inherit the host database's keys, backup and access control |
 | Libraries | [Facebook AI Similarity Search]{product=faiss} (FAISS) | No access control or deletion log; the application must provide them |
 
 : Market examples of vector databases and vector features of general engines (December 2026)

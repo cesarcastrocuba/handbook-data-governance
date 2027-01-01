@@ -1,5 +1,5 @@
 {
-  "commit": "18f5d49acda3db245f57651306a7c695be8876e4",
+  "commit": "8d87b4635364fc69ff97be3785d0147cb9741888",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "actian-nosql": {
@@ -736,6 +736,7 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
       "name": "IONOS Cloud",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.ionos.com/"
     },
@@ -751,6 +752,8 @@
       "category": "consent-management",
       "licence": "open source and commercial service",
       "name": "Klaro",
+      "notes": "Latest open-source release 0.7.21 (npm, March 2024); the hosted service is still offered.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://klaro.org/"
     },
@@ -758,6 +761,7 @@
       "category": "bi-analytics",
       "licence": "proprietary",
       "name": "Looker",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.google.com/looker"
     },
@@ -765,6 +769,8 @@
       "category": "data-lineage",
       "licence": "Apache-2.0",
       "name": "Marquez",
+      "notes": "Latest release 0.51.1 (Docker Hub, March 2025); no release since, the site is still online.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://marquezproject.ai/"
     },
@@ -772,6 +778,7 @@
       "category": "bi-analytics",
       "licence": "open source edition and commercial editions",
       "name": "Metabase",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.metabase.com/"
     },
@@ -779,6 +786,7 @@
       "category": "grc-platforms",
       "licence": "proprietary",
       "name": "MetricStream",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.metricstream.com/"
     },
@@ -786,6 +794,7 @@
       "category": "document-assistants",
       "licence": "proprietary cloud service",
       "name": "Microsoft 365 Copilot",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.microsoft.com/microsoft-365/copilot"
     },
@@ -793,6 +802,7 @@
       "category": "cost-management",
       "licence": "proprietary service",
       "name": "Microsoft Cost Management",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/cost-management-billing/"
     },
@@ -800,6 +810,7 @@
       "category": "data-processing",
       "licence": "proprietary service",
       "name": "Microsoft Fabric",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.microsoft.com/en-us/microsoft-fabric"
     },
@@ -810,6 +821,7 @@
       "category": "bi-analytics",
       "licence": "proprietary",
       "name": "Microsoft Power BI",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.microsoft.com/power-platform/products/power-bi"
     },
@@ -833,6 +845,7 @@
       "category": "data-catalogs",
       "licence": "proprietary cloud service",
       "name": "Microsoft Purview",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.microsoft.com/security/business/microsoft-purview"
     },
@@ -840,6 +853,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service",
       "name": "Microsoft Sovereign Cloud",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.microsoft.com/en-us/industry/sovereignty/cloud"
     },
@@ -855,6 +869,8 @@
       "category": "archiving-and-records",
       "licence": "proprietary",
       "name": "Mimecast",
+      "notes": "Communications archiving is sold as the Data Governance product (capture, retain, search, investigate) in 2026.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.mimecast.com/"
     },
@@ -862,13 +878,19 @@
       "category": "databases",
       "licence": "SSPL community server and commercial",
       "name": "MongoDB",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.mongodb.com/"
     },
     "mongodb-atlas-vector-search": {
+      "aliases": [
+        "MongoDB Atlas Vector Search"
+      ],
       "category": "vector-search",
       "licence": "commercial service",
-      "name": "MongoDB Atlas Vector Search",
+      "name": "MongoDB Vector Search",
+      "notes": "Generally available in Atlas, Enterprise Advanced and Community Edition by 2026.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.mongodb.com/products/platform/atlas-vector-search"
     },
@@ -876,13 +898,17 @@
       "category": "data-quality",
       "licence": "proprietary",
       "name": "Monte Carlo",
+      "notes": "Site moved to montecarlo.ai in 2026; positioned as data and AI agent observability.",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://www.montecarlodata.com/"
+      "url": "https://montecarlo.ai/"
     },
     "mostly-ai": {
       "category": "de-identification",
       "licence": "open-source SDK and commercial platform",
       "name": "MOSTLY AI",
+      "notes": "Site says \"powered by Syntho\"; open-source Synthetic Data SDK (Apache-2.0, pypi mostlyai 6.3.2, December 2026).",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://mostly.ai/"
     },
@@ -909,15 +935,21 @@
       "category": "data-discovery",
       "licence": "proprietary",
       "name": "Netwrix",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.netwrix.com/"
     },
     "notebooklm-enterprise": {
+      "aliases": [
+        "NotebookLM Enterprise"
+      ],
       "category": "document-assistants",
       "licence": "commercial service",
-      "name": "NotebookLM Enterprise",
+      "name": "Gemini Notebook for business",
+      "notes": "NotebookLM Enterprise was renamed Gemini Notebook Enterprise, then Gemini Notebook for business (Google docs, December 2026); sold alone or within Gemini Enterprise.",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://cloud.google.com/agentspace/notebooklm-enterprise/docs/overview"
+      "url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview"
     },
     "nwipe": {
       "category": "media-sanitization",
@@ -930,6 +962,7 @@
       "category": "databases",
       "licence": "proprietary",
       "name": "ObjectDB",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.objectdb.com/"
     },
@@ -937,6 +970,7 @@
       "category": "privacy-management",
       "licence": "proprietary",
       "name": "OneTrust",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.onetrust.com/"
     },

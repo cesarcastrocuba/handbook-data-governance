@@ -386,14 +386,14 @@ of market examples, which are examples and not recommendations.
 - Microsoft. *[Presidio]{product=microsoft-presidio} Documentation*.
 - [Milvus]{product=milvus}. *Product documentation*.
 - [Mimecast]{product=mimecast}. *Product documentation*.
-- [MongoDB Atlas Vector Search]{product=mongodb-atlas-vector-search}. *Product documentation*.
+- [MongoDB Vector Search]{product=mongodb-atlas-vector-search}. *Product documentation*.
 - [MongoDB]{product=mongodb}. *Product documentation*.
 - [Monte Carlo]{product=monte-carlo}. *Monte Carlo Documentation*.
 - [MOSTLY AI]{product=mostly-ai}. *MOSTLY AI Documentation*.
 - [Neo4j]{product=neo4j}. *Product documentation*.
 - [Netskope]{product=netskope-one}. *Product documentation*.
 - [Netwrix]{product=netwrix}. *Product documentation*.
-- [NotebookLM Enterprise]{product=notebooklm-enterprise}. *Product documentation*.
+- [Gemini Notebook for business]{product=notebooklm-enterprise}. *Product documentation*.
 - [nwipe]{product=nwipe}. *Product documentation*.
 - [ObjectDB]{product=objectdb}. *Product documentation*.
 - [OneTrust]{product=onetrust}. *OneTrust Documentation*.
