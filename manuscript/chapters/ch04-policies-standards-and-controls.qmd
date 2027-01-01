@@ -493,8 +493,6 @@ continued monitoring.
 **Why it is needed.** Immediate enforcement of a new rule breaks work and creates resentment.
 Warnings with a date build compliance.
 
-**Market examples (as of December 2026).** Data policy enforcement products:
-
 | Product | Type | Typical use | Licence |
 | :--- | :--- | :--- | :--- |
 | [Apache Ranger]{product=apache-ranger} | Access policy framework | Policies for Hadoop and open data platforms | Open source |
@@ -502,6 +500,8 @@ Warnings with a date build compliance.
 | [Microsoft Purview]{product=microsoft-purview} | Data governance and protection suite | Classification, access and compliance policies | Commercial |
 | [Open Policy Agent]{product=open-policy-agent} | General-purpose policy engine | Policy decisions for platforms, pipelines and services | Open source |
 | [Unity Catalog]{product=unity-catalog} | Catalog with governance | Access, lineage and tagging for lakehouse data | Open source and commercial |
+
+: Market examples of data policy enforcement products (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 

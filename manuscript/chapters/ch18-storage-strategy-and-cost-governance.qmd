@@ -99,6 +99,8 @@ Architecture Handbook* explains the engines in Chapters 5 to 10.
 | Graph and object databases | Links to deleted nodes must also go | Engine-specific tools; restore tests rare | Few catalog connectors; record lineage by hand |
 | Time series | Retention by time window | Restore of recent windows first | Often holds personal data from devices |
 
+: Governance differences across database kinds
+
 **Why it is needed.** A policy written for relational databases is silently ignored elsewhere.
 Time-to-live replaces retention, compaction delays deletion and nobody harvests the document store
 into the catalog.
@@ -233,14 +235,14 @@ lineage recorded where the engine exposes none. The *Data Architecture Handbook*
 that waits weeks for compaction is not yet a deletion. Without a schema, personal data hides in
 fields that nobody listed.
 
-**Market examples (as of December 2026).** Distributed SQL and non-relational databases, by kind:
-
 | Kind | Examples | What differs for governance |
 | :--- | :--- | :--- |
 | Distributed SQL | [Amazon Aurora DSQL]{product=amazon-aurora-dsql}, [CockroachDB]{product=cockroachdb}, [Google Cloud Spanner]{product=google-cloud-spanner}, [TiDB]{product=tidb}, [YugabyteDB]{product=yugabytedb} | Placement of data by region; consistent point-in-time restore across nodes |
 | Document | [Azure Cosmos DB]{product=azure-cosmos-db}, [Couchbase]{product=couchbase}, [MongoDB]{product=mongodb} | Time-to-live per item or collection; schema inferred for the catalog |
 | Key-value | [Amazon DynamoDB]{product=amazon-dynamodb}, [Redis]{product=redis}, [Valkey]{product=valkey} | Expiry as the usual retention; caches often left out of the inventory |
 | Wide-column | [Apache Cassandra]{product=apache-cassandra}, [Google Cloud Bigtable]{product=google-cloud-bigtable}, [ScyllaDB]{product=scylladb} | Tombstones until compaction; snapshots per node |
+
+: Market examples of distributed SQL and non-relational databases, by kind (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -263,12 +265,12 @@ because object databases tie data to one application. The *Data Architecture Han
 object database can hold critical data that no tool sees, under no customer-managed key, with one
 vendor and no export.
 
-**Market examples (as of December 2026).** Graph and object databases:
-
 | Kind | Examples | What differs for governance |
 | :--- | :--- | :--- |
 | Graph | [Amazon Neptune]{product=amazon-neptune}, [Neo4j]{product=neo4j}, [TigerGraph]{product=tigergraph}; [JanusGraph]{product=janusgraph} (open source) | Deletion of nodes and their links; few catalog connectors |
 | Object and multi-model | [Actian NoSQL]{product=actian-nosql} (formerly Versant Object Database), [InterSystems IRIS]{product=intersystems-iris}, [ObjectDB]{product=objectdb} | Data tied to application classes; export and exit need planning |
+
+: Market examples of graph and object databases (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -293,13 +295,13 @@ stores.
 links to its sources cannot honour an erasure request. After a model change, it may keep two copies
 of everything.
 
-**Market examples (as of December 2026).** Vector databases and vector features of general engines:
-
 | Kind | Examples | What differs for governance |
 | :--- | :--- | :--- |
 | Dedicated vector databases | [Milvus]{product=milvus}, [Pinecone]{product=pinecone}, [Qdrant]{product=qdrant}, [Weaviate]{product=weaviate} | Metadata filters for permissions; deletion and segment purge per engine |
 | Vector features of general databases | [MongoDB Atlas Vector Search]{product=mongodb-atlas-vector-search}, Oracle Database (AI Vector Search), [pgvector for PostgreSQL]{product=pgvector} | Vectors inherit the host database's keys, backup and access control |
 | Libraries | [Facebook AI Similarity Search]{product=faiss} (FAISS) | No access control or deletion log; the application must provide them |
+
+: Market examples of vector databases and vector features of general engines (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -324,13 +326,13 @@ covers the lakehouse.
 can keep erased records for months. Triple replication on Hadoop triples every copy that nobody
 uses.
 
-**Market examples (as of December 2026).** Lake and lakehouse platforms and open table formats:
-
 | Kind | Examples | What differs for governance |
 | :--- | :--- | :--- |
 | Managed Spark and Hadoop services | [Amazon EMR]{product=amazon-emr}, [Cloudera Data Platform]{product=cloudera-data-platform}, [Google Cloud Dataproc]{product=google-cloud-dataproc} | Cluster or serverless; catalog and policy engine chosen separately |
 | Lakehouse platforms | [Databricks]{product=databricks}, [Microsoft Fabric]{product=microsoft-fabric}, [Snowflake]{product=snowflake} | Built-in catalog, tags and access policies; exit depends on open formats |
 | Open table formats | [Apache Hudi]{product=apache-hudi}, [Apache Iceberg]{product=apache-iceberg}, [Delta Lake]{product=delta-lake} | Snapshot expiry and time travel set how long deleted rows survive |
+
+: Market examples of lake and lakehouse platforms and open table formats (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -433,9 +435,6 @@ of retrieval from cold tiers. Placement decisions record the expected retrieval 
 restoring them takes a day and costs a month of savings. The placement policy must account for how
 data will come back.
 
-**Market examples (as of December 2026).** Object storage tiers of the main cloud platforms and
-on-premises options:
-
 | Tier | Amazon Web Services | Google Cloud | Microsoft Azure | On premises |
 | :--- | :--- | :--- | :--- | :--- |
 | Frequent access | S3 Standard | Cloud Storage Standard | Blob Storage Hot | Ceph; storage arrays |
@@ -443,6 +442,8 @@ on-premises options:
 | Cold | S3 Glacier Instant Retrieval | Cloud Storage Coldline | Blob Storage Cold | Object storage on dense disks |
 | Archive | S3 Glacier Deep Archive | Cloud Storage Archive | Blob Storage Archive | LTO tape libraries |
 | Automatic tiering | S3 Intelligent-Tiering | Cloud Storage Autoclass | Blob lifecycle management | Tiering in storage software |
+
+: Market examples of object storage tiers of the main cloud platforms and on-premises options (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -774,13 +775,13 @@ governance dashboard.
 **Why it is needed.** Storage prices and services change every year. A strategy set once drifts into
 waste and lock-in within a few years.
 
-**Market examples (as of December 2026).** Tools for cloud cost visibility and allocation:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Cost tools of cloud platforms | [AWS Cost Explorer]{product=aws-cost-explorer}, [Google Cloud Billing reports]{product=google-cloud-billing}, [Microsoft Cost Management]{product=microsoft-cost-management} | Native to each provider; no cost data for other clouds |
 | Multi-cloud cost platforms | [Apptio Cloudability]{product=apptio-cloudability} (IBM), [CloudZero]{product=cloudzero}, [Flexera One]{product=flexera-one} | Several clouds, allocation rules and budgets in one view |
 | Open source | [OpenCost]{product=opencost} | Cost allocation for Kubernetes workloads, run in house |
+
+: Market examples of tools for cloud cost visibility and allocation (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 

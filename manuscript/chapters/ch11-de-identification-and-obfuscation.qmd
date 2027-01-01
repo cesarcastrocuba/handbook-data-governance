@@ -511,8 +511,6 @@ with masked data where realism matters most.
 **Why it is needed.** Synthetic test data can be created for systems that have no production data
 yet. It also removes the need for exceptions to the test data rule.
 
-**Market examples (as of December 2026).** De-identification and synthetic data tools:
-
 | Product | Focus | Licence |
 | :--- | :--- | :--- |
 | [ARX]{product=arx} | Anonymization of tabular data with privacy models | Open source (Apache 2.0) |
@@ -520,6 +518,8 @@ yet. It also removes the need for exceptions to the test data rule.
 | [MOSTLY AI]{product=mostly-ai} | Synthetic data generation | Commercial, with open-source SDK |
 | [Perforce Delphix]{product=perforce-delphix} | Test data management and masking | Commercial |
 | [Tonic.ai]{product=tonic-ai} | Test data masking and synthesis | Commercial |
+
+: Market examples of de-identification and synthetic data tools (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 

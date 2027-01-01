@@ -348,8 +348,6 @@ classifiers. Audit trails of who changed which label and why.
 invisible without review. A small review effort, focused on low confidence and high impact, keeps
 quality acceptable.
 
-**Market examples (as of December 2026).** Sensitive data discovery and classification products:
-
 | Product | Type | Typical scope | Licence |
 | :--- | :--- | :--- | :--- |
 | [Amazon Macie]{product=amazon-macie} | Cloud discovery service | Object storage in one cloud | Commercial |
@@ -358,6 +356,8 @@ quality acceptable.
 | [Microsoft Presidio]{product=microsoft-presidio} | Open-source detection library | Text and images, embedded in pipelines | Open source |
 | [Microsoft Purview]{product=microsoft-purview} | Classification and labelling suite | Files, mail, databases, Microsoft ecosystem | Commercial |
 | [Varonis]{product=varonis} | Data security platform | File shares, collaboration suites, permissions | Commercial |
+
+: Market examples of sensitive data discovery and classification products (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 

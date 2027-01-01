@@ -318,14 +318,13 @@ governance.
 risk, because nobody planned what to do with their data. A retirement archive costs a fraction of
 that.
 
-**Market examples (as of December 2026).** Platforms for archiving data from retired applications
-and communications:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Application archiving platforms | [Archive360]{product=archive360}, [OpenText InfoArchive]{product=opentext-infoarchive} | Structured data of retired systems, with search and retention |
 | Archiving of communications | [Mimecast]{product=mimecast}, [Proofpoint Archive]{product=proofpoint-archive}, [Smarsh]{product=smarsh} | E-mail, chat and messaging kept for retention and discovery |
 | Archive tiers of cloud object storage | Amazon S3 Glacier Deep Archive, Azure Blob Storage archive tier, Google Cloud Storage Archive class | Low-cost storage with slow retrieval |
+
+: Market examples of platforms for archiving data from retired applications and communications (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -465,13 +464,13 @@ breach.
 
 : Media sanitization methods
 
-**Market examples (as of December 2026).** Tools for sanitizing storage media:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Commercial erasure software | [Blancco Drive Eraser]{product=blancco-drive-eraser}, [WhiteCanyon WipeDrive]{product=whitecanyon-wipedrive} | Certificates and reports for audits; many device types |
 | Erasure by device makers | Secure erase and sanitize commands of drive vendors | Built into drives; varies by model |
 | Open source | [nwipe]{product=nwipe} | Free overwrite tool for disks, without certified reporting |
+
+: Market examples of tools for sanitizing storage media (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -571,13 +570,13 @@ meeting summaries are new records and need their own rule.
 increases discovery costs and exposure. Deleting too soon may destroy records the enterprise needed.
 A clear rule protects both sides.
 
-**Market examples (as of December 2026).** Tools for analysing and managing the lifecycle of files:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Lifecycle features of collaboration suites | [Google Vault]{product=google-vault}, [Microsoft Purview Data Lifecycle Management]{product=microsoft-purview} | Retention labels and policies inside the suite |
 | File analysis and data access governance | [Netwrix]{product=netwrix}, [Varonis]{product=varonis} | Ownership, permissions and stale data across file shares |
 | Records management for documents | [Gimmal]{product=gimmal}, [OpenText Content Management]{product=opentext-content-management} | Retention schedules applied to document repositories |
+
+: Market examples of tools for analysing and managing the lifecycle of files (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 

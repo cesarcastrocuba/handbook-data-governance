@@ -399,8 +399,6 @@ Reporting to the data governance forum (Chapter 3).
 **Why it is needed.** Many MDM programmes deliver a first domain and then stall when the project
 team leaves. Master data needs permanent owners and stewards, because the data keeps changing.
 
-**Market examples (as of December 2026).** Master data management products:
-
 | Product | Focus | Typical styles | Licence |
 | :--- | :--- | :--- | :--- |
 | [Informatica MDM]{product=informatica-mdm} | Multi-domain MDM | All styles | Commercial |
@@ -408,6 +406,8 @@ team leaves. Master data needs permanent owners and stewards, because the data k
 | [Reltio]{product=reltio} | Cloud multi-domain MDM | Consolidation, coexistence, real time | Commercial |
 | [Semarchy]{product=semarchy} | Multi-domain data hub | All styles | Commercial |
 | [Stibo Systems]{product=stibo-systems-step} | Product and multi-domain MDM | Centralized product authoring | Commercial |
+
+: Market examples of master data management products (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 

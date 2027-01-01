@@ -249,8 +249,6 @@ officer.
 **Why it is needed.** A spreadsheet works for a small organization. At thousands of requests and
 hundreds of systems, tools save time and leave evidence.
 
-**Market examples (as of December 2026).** Privacy management tools:
-
 | Product | Focus | Licence |
 | :--- | :--- | :--- |
 | [BigID]{product=bigid} | Data discovery, privacy and security | Commercial |
@@ -259,6 +257,8 @@ hundreds of systems, tools save time and leave evidence.
 | [OneTrust]{product=onetrust} | Privacy, consent and governance suite | Commercial |
 | [Securiti]{product=securiti} | Data security and privacy platform | Commercial |
 | [TrustArc]{product=trustarc} | Privacy management suite | Commercial |
+
+: Market examples of privacy management tools (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 

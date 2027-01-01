@@ -352,14 +352,14 @@ control within a day?
 **Why it is needed.** Evidence collected for each audit separately costs the same effort every time.
 Evidence collected continuously costs little and is always ready.
 
-**Market examples (as of December 2026).** Platforms for governance, risk and compliance:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Integrated risk management suites | [Archer]{product=archer}, [MetricStream]{product=metricstream}, [ServiceNow Integrated Risk Management]{product=servicenow-irm} | Risks, controls, tests and evidence across the enterprise |
 | Privacy and data governance suites | [OneTrust]{product=onetrust}, [Securiti]{product=securiti}, [TrustArc]{product=trustarc} | Records of processing, assessments, rights requests, data controls |
 | Compliance automation | [Drata]{product=drata}, [Vanta]{product=vanta} | Continuous evidence collection for certifications such as [ISO/IEC 27001]{source=iso-iec-27001} and SOC 2 |
 | Open source | [CISO Assistant]{product=ciso-assistant}, [Eramba Community]{product=eramba} | Registers of risks, controls and audits, run in house |
+
+: Market examples of platforms for governance, risk and compliance (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 

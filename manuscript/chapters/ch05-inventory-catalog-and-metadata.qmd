@@ -451,8 +451,6 @@ users, judged on search quality and adoption, not on demos.
 **Why it is needed.** Catalog failures are rarely technical. A proof of concept with real users
 shows whether people will use it.
 
-**Market examples (as of December 2026).** Data catalogs:
-
 | Product | Type | Typical strengths | Licence |
 | :--- | :--- | :--- | :--- |
 | [Alation]{product=alation} | Independent catalog | Search, glossary, stewardship workflows | Commercial |
@@ -464,6 +462,8 @@ shows whether people will use it.
 | [Google Cloud Knowledge Catalog]{product=google-cloud-knowledge-catalog} | Platform catalog | Discovery and metadata within one cloud | Commercial |
 | [Microsoft Purview]{product=microsoft-purview} | Platform suite | Scanning, classification, Microsoft ecosystem | Commercial |
 | [OpenMetadata]{product=openmetadata} | Independent catalog | Unified metadata model, quality, lineage | Open source and commercial |
+
+: Market examples of data catalogs (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 

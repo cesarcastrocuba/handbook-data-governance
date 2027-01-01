@@ -355,13 +355,13 @@ discovery cost, because there is less to search.
 searched, reviewed and paid for in each matter. Information governance appears at the left of the
 reference model for this reason.
 
-**Market examples (as of December 2026).** Tools for legal hold and electronic discovery:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Discovery inside collaboration suites | [Google Vault]{product=google-vault}, [Microsoft Purview eDiscovery]{product=microsoft-purview} | Holds and searches on the suite's own mail, chat and files |
 | Review and discovery platforms | [Everlaw]{product=everlaw}, [Relativity]{product=relativity}, [Reveal]{product=reveal} | Review, analytics and production for many sources |
 | Legal hold and governance suites | [Exterro]{product=exterro} | Hold notices, custodian tracking and preservation workflows |
+
+: Market examples of tools for legal hold and electronic discovery (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 

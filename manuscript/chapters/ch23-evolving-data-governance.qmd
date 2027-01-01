@@ -267,15 +267,14 @@ context is unclear. Responsibility for the outcome in all cases.
 governance model that lets tools decide hides who is responsible when something goes wrong. Clear
 limits keep automation useful and accountability intact.
 
-**Market examples (as of December 2026).** Catalog and governance platforms with AI assistance for
-descriptions, search and classification:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Independent catalogs and governance platforms | [Alation]{product=alation}, [Atlan]{product=atlan}, [Collibra]{product=collibra}, [Informatica]{product=informatica-idmc} (Salesforce) | Work across many platforms and clouds |
 | Platform suites | [Microsoft Purview]{product=microsoft-purview} | Governance, classification and protection across one provider's estate |
 | Cloud and data platform catalogs | [Amazon SageMaker Catalog]{product=amazon-sagemaker-catalog}, [Databricks Unity Catalog]{product=unity-catalog}, [Google Cloud Knowledge Catalog]{product=google-cloud-knowledge-catalog}, [Snowflake Horizon Catalog]{product=snowflake-horizon-catalog} | Built into one cloud or data platform |
 | Open source | [DataHub]{product=datahub}, [OpenMetadata]{product=openmetadata}, Unity Catalog | Run in house, with commercial editions available |
+
+: Market examples of catalog and governance platforms with AI assistance for descriptions, search and classification (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 

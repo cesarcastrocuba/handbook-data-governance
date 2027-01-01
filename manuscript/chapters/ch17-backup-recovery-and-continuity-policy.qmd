@@ -248,13 +248,13 @@ year.
 than the time to detection means that every copy is already infected. A retention of years turns
 backups into an unmanageable archive.
 
-**Market examples (as of December 2026).** Backup and recovery software and services:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Enterprise backup platforms | [Cohesity]{product=cohesity} (including NetBackup), [Commvault]{product=commvault}, [Rubrik]{product=rubrik}, [Veeam]{product=veeam} | Many sources, immutable storage options, recovery orchestration |
 | Backup services of cloud platforms | [AWS Backup]{product=aws-backup}, [Azure Backup]{product=azure-backup}, [Google Cloud Backup and DR Service]{product=google-backup-and-dr} | Native to the platform; policies across its services |
 | Open source | [Bacula]{product=bacula}, [restic]{product=restic}, [Velero]{product=velero} | Run in house; Velero for Kubernetes workloads |
+
+: Market examples of backup and recovery software and services (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 

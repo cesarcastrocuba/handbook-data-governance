@@ -502,13 +502,13 @@ Architecture Handbook* ({EA:21.5}) discusses the same problem for architecture m
 good measure. Owners named without knowing their duties, or data sets classified by a default value,
 raise coverage and lower trust. Checks and samples keep figures meaningful.
 
-**Market examples (as of December 2026).** Tools for governance dashboards and indicators:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Business intelligence platforms | [Looker]{product=looker}, [Microsoft Power BI]{product=microsoft-power-bi}, [Qlik Sense]{product=qlik-sense}, [Tableau]{product=tableau} | General dashboards built on a metrics data product |
 | Catalogs and governance platforms with health views | [Alation]{product=alation}, [Atlan]{product=atlan}, [Collibra]{product=collibra}, [Microsoft Purview]{product=microsoft-purview} | Coverage, ownership and quality read from the catalog itself |
 | Open source | [Apache Superset]{product=apache-superset}, [DataHub]{product=datahub}, [Metabase]{product=metabase}, [OpenMetadata]{product=openmetadata} | Dashboards or catalog metrics run in house |
+
+: Market examples of tools for governance dashboards and indicators (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 

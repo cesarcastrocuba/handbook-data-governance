@@ -411,14 +411,14 @@ before a key is gone.
 certificates, keys deleted by an automated clean-up and rotations that broke a forgotten job.
 Governance of the lifecycle prevents them.
 
-**Market examples (as of December 2026).** Services and products for key management:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Key service of a cloud platform | [AWS Key Management Service]{product=aws-kms}, [Azure Key Vault]{product=azure-key-vault}, [Google Cloud Key Management Service]{product=google-cloud-kms} | Integrated with the platform's storage and databases |
 | Hardware security modules as a service | [AWS CloudHSM]{product=aws-cloudhsm}, [Azure Managed HSM]{product=azure-managed-hsm}, [Google Cloud HSM]{product=google-cloud-hsm} | Keys in dedicated hardware under the customer's control |
 | External key management | [Entrust KeyControl]{product=entrust-keycontrol}, [Fortanix Data Security Manager]{product=fortanix-dsm}, [Thales CipherTrust Manager]{product=thales-ciphertrust-manager} | Keys held outside the cloud, for several providers |
 | Self-hosted | [HashiCorp Vault]{product=hashicorp-vault} (IBM; Business Source License), [OpenBao]{product=openbao} (open source) | Run in house; secrets and keys for applications |
+
+: Market examples of services and products for key management (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -651,15 +651,14 @@ decision.
 exfiltration that nobody acted on, the enterprise knew and did nothing. Governance must size
 monitoring to what the organization can handle.
 
-**Market examples (as of December 2026).** Tools for discovering sensitive data and controlling its
-movement:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Data security posture management | [BigID]{product=bigid}, [Cyera]{product=cyera}, [Varonis]{product=varonis} | Discovery and exposure across many stores and services |
 | Suites of a platform provider | [Amazon Macie]{product=amazon-macie}, [Google Sensitive Data Protection]{product=google-sensitive-data-protection}, [Microsoft Purview]{product=microsoft-purview} | Deep integration with that provider's services |
 | Data loss prevention | [Forcepoint]{product=forcepoint}, [Netskope]{product=netskope-one}, [Symantec]{product=symantec-dlp} (Broadcom) | Control of movement over e-mail, web, endpoints and cloud services |
 | Open source | [Microsoft Presidio]{product=microsoft-presidio} | Detection and anonymization of personal data in text, run in house |
+
+: Market examples of tools for discovering sensitive data and controlling its movement (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 

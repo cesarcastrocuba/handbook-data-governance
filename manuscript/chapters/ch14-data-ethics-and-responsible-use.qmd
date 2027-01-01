@@ -350,13 +350,13 @@ clicks. Tests that a withdrawal actually stops the use in every system.
 **Why it is needed.** A consent rate of 98 percent rarely means that people want tracking. It
 usually means that refusing is hard. An ethics review reads the numbers before it trusts them.
 
-**Market examples (as of December 2026).** Consent and preference management platforms:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Consent management platforms | [Didomi]{product=didomi}, [OneTrust]{product=onetrust}, [Usercentrics]{product=usercentrics} | Banners, consent records and preference centres for web and apps |
 | Suites for privacy programmes | OneTrust, [Securiti]{product=securiti}, [TrustArc]{product=trustarc} | Consent together with records of processing, assessments and rights requests |
 | Open source | [Klaro]{product=klaro} | Consent banner and manager run on the enterprise's own site |
+
+: Market examples of consent and preference management platforms (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 

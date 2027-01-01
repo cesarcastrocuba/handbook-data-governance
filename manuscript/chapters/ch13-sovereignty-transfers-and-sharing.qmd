@@ -476,15 +476,14 @@ remain the main protection.
 **Why it is needed.** Without usage control, sharing is all or nothing. With it, data holders can
 offer data for narrow uses that they would not allow in full. More data can then be shared safely.
 
-**Market examples (as of December 2026).** Cloud offerings that address sovereignty demands, and
-open components for data spaces:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Sovereign offerings of global providers | [AWS European Sovereign Cloud]{product=aws-european-sovereign-cloud}, Google Cloud sovereign offerings, [Microsoft Sovereign Cloud]{product=microsoft-sovereign-cloud} | Most services of the provider, with EU operation and controls |
 | Clouds run by European partners | [Bleu]{product=bleu}, [Delos Cloud]{product=delos-cloud}, [S3NS]{product=s3ns} | Provider technology operated by a European company |
 | European cloud providers | [IONOS]{product=ionos-cloud}, [OVHcloud]{product=ovhcloud}, [Scaleway]{product=scaleway}, [STACKIT]{product=stackit} | European ownership and law; narrower service range |
 | Open source for data spaces | [Eclipse Dataspace Components]{product=eclipse-dataspace-components} | Connectors that implement the [Dataspace Protocol]{source=eclipse-dataspace-protocol-1-0} |
+
+: Market examples of cloud offerings that address sovereignty demands, and open components for data spaces (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 

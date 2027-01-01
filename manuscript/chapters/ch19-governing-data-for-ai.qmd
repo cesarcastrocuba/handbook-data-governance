@@ -600,15 +600,14 @@ answers for it.
 
 : AI data duties and the controls that meet them
 
-**Market examples (as of December 2026).** Services that index files in storage for search and
-assistants:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Search services with indexers over cloud storage | [Amazon Kendra]{product=amazon-kendra}, [Azure AI Search]{product=azure-ai-search}, [Search in Gemini Enterprise Agent Platform]{product=search-gemini-enterprise-agent-platform} (formerly Vertex AI Search) | Connectors to storage and business applications; permission trimming |
 | Managed retrieval for agents | [Amazon Bedrock Knowledge Bases]{product=amazon-bedrock-knowledge-bases}, [RAG Engine in Gemini Enterprise Agent Platform]{product=rag-engine-gemini-enterprise-agent-platform} | Ingestion, chunking and vector storage handled by the platform |
 | Search engines with vectors, run or bought | [Elasticsearch]{product=elasticsearch}, [OpenSearch]{product=opensearch}, [Vespa]{product=vespa} | Full control of indexing, ranking and deletion |
 | Assistants over workplace content | [Glean]{product=glean}, [Microsoft 365 Copilot]{product=microsoft-365-copilot}, [NotebookLM Enterprise]{product=notebooklm-enterprise} | Ready-made assistants over mail, files and sites |
+
+: Market examples of services that index files in storage for search and assistants (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
