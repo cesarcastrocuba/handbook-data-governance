@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- b [label="Business lineage:\nterms and reports"]; l [label="Logical lineage:\ndata sets and products"]; t [label="Technical lineage:\ntables, columns, jobs"]; r [class="focal", label="One connected view\nfor different readers"]; b -> l -> t; b -> r; l -> r; t -> r;
+digraph G { rankdir=TB;
+ b [class="titled", label="Business lineage\nterms and reports"];
+ l [class="titled", label="Logical lineage\ndata sets and products"];
+ t [class="titled", label="Technical lineage\ntables, columns, jobs"];
+ a [class="focal titled", label="Automated from the lakehouse\nabout 70 percent of flows\ninto board reports"];
+ s [class="titled", label="Spreadsheets and\nmanual uploads\nthe rest"];
+ b -> l -> t; t -> a; t -> s;
 }

@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- p [label="Parsing code\nand queries"]; r [label="Runtime events\nfrom pipelines"]; t [label="Tool metadata\nand connectors"]; m [label="Manual curation"]; g [class="focal", label="Lineage graph"]; p -> g; r -> g; t -> g; m -> g;
+digraph G { rankdir=TB;
+ r [class="titled", label="Runtime events\nOpenLineage from every new\nlakehouse pipeline (month 3)"];
+ p [class="titled", label="Parsing code\nand queries"];
+ t [class="titled", label="Tool metadata\nand connectors"];
+ m [class="titled", label="Manual curation\nstewards: the 30 percent of board\nflows through spreadsheets"];
+ g [class="focal titled", label="Lineage graph\nafter a year: 52 of 60 critical data sets\nend to end; 8 with listed gaps and owners"];
+ r -> g; p -> g; t -> g; m -> g;
 }

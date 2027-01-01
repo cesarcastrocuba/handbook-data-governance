@@ -1,3 +1,8 @@
 digraph G { rankdir=LR;
- s [label="External source:\nsupplier, broker,\npublic, web"]; t [label="Terms: licence,\npurpose, retention"]; r [label="Provenance record"]; u [class="focal", label="Permitted uses\nchecked before use"]; s -> r; t -> r; r -> u;
+ s [class="titled", label="Data broker\ndemographics per\npostal area"];
+ t [class="titled", label="Contract\ninternal store location\nplanning only"];
+ r [class="focal titled", label="Provenance record\nin the catalog"];
+ q [class="titled", label="Two years later\nmarketing proposes\ncustomer targeting"];
+ u [class="titled", label="Restriction shown\nextended licence\nasked from the broker"];
+ s -> r; t -> r; q -> r [label=" checks"]; r -> u;
 }

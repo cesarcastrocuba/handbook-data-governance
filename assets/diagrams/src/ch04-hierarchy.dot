@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- p [class="focal", label="Data policy:\nintent, scope,\naccountability"]; s [label="Standards:\nmeasurable\nrequirements"]; g [label="Guidelines:\nhow to comply"]; c [label="Controls:\nchecks and\nenforcement"]; e [label="Evidence"]; p -> s -> g; s -> c -> e;
+digraph G { rankdir=TB;
+ old [class="titled", label="Before\n46 pages in 5 documents\nfrom 4 functions; 3 definitions\nof classification"];
+ p [class="focal titled", label="Data policy\n3 pages: intent, scope,\naccountability"];
+ s [class="titled", label="8 standards\nmeasurable requirements"];
+ g [class="titled", label="Guidelines\nhow to comply"];
+ c [class="titled", label="Controls\nchecks and enforcement"];
+ e [label="Evidence"];
+ old -> p [style=dashed, label=" replaced by"]; p -> s -> g; s -> c -> e;
 }

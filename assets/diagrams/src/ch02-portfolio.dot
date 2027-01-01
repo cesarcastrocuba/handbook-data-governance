@@ -1,3 +1,7 @@
-digraph G { rankdir=LR;
- p [class="focal", label="Data investment\nportfolio"]; u [label="Use cases\n(value)"]; f [label="Foundations\n(enablers)"]; c [label="Obligations\n(compliance)"]; r [label="Quarterly review:\nscale, adjust, stop"]; u -> p; f -> p; c -> p; p -> r;
+digraph G { rankdir=TB;
+ u [class="titled", label="Use cases\nvalue"]; f [class="titled", label="Foundations\nenablers"]; c [class="titled", label="Obligations\ncompliance"];
+ p [class="focal titled", label="Data investment portfolio\n31 initiatives after\nthe first review"];
+ r [class="titled", label="Quarterly review\nscale, adjust, stop"];
+ s [class="titled", label="6 stopped within a year\nsentiment project: 14 TB of\nposts with personal data deleted"];
+ u -> p; f -> p; c -> p; p -> r -> s;
 }

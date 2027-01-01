@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- i [label="Intake through\nall channels"]; v [label="Identity\nverification"]; f [label="Find data in\nall systems"]; a [label="Act: copy, correct,\nerase, restrict"]; r [class="focal", label="Respond within\nthe deadline"]; i -> v -> f -> a -> r;
+digraph G { rankdir=TB;
+ v [class="titled", label="Volume per year\nabout 4,000 access and\n1,100 erasure requests"];
+ i [class="titled", label="Intake\nall channels"];
+ id [class="titled", label="Identity\nverification"];
+ f [class="focal titled", label="Find the data\n43 systems; about five hours\nper access request before"];
+ a [class="titled", label="Act\ncopy, correct, erase, restrict"];
+ r [class="titled", label="Respond within one month\nbefore: median 19 days,\n7 percent late"];
+ v -> i -> id -> f -> a -> r;
 }

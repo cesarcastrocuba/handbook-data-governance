@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- d [label="Discovery:\nwhere sensitive\ndata lives"]; a [label="Activity:\nwho reads\nand exports"]; l [label="Movement:\ncopies and\nexfiltration"]; m [class="focal", label="Alerts, owner\nreview, response"]; d -> m; a -> m; l -> m;
+digraph G { rankdir=TB;
+ d [class="titled", label="Posture scans\ncloud accounts and file shares"];
+ f [class="titled", label="17 copies of customer data\n3 governed copies (Chapter 18);\n14 outside the catalog: 8 full\ncopies, 6 extracts"];
+ o [class="focal titled", label="Owner of the source data\ndelete, mask or register"];
+ x [class="titled", label="All 14 deleted\nwithin a month"];
+ a [class="titled", label="Alert rules\n8 rules for Restricted data,\ngrown as the SOC copes"];
+ d -> f -> o -> x; d -> a [style=dashed];
 }

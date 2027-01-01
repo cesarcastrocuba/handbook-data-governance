@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- r [label="Residency:\nwhere data\nis stored"]; l [label="Localization:\ndata must stay\nin a country"]; s [class="focal", label="Sovereignty:\nwhose law and\ncontrol apply"]; o [label="Operational control:\nwho operates,\nsupports, holds keys"]; r -> l -> s; o -> s;
+digraph G { rankdir=TB;
+ r [class="titled", label="Residency\nwhere data is stored"];
+ l [class="titled", label="Localization\ndata must stay in a country"];
+ s [class="focal titled", label="Sovereignty\nwhose law and control apply"];
+ o [class="titled", label="Operational control\nwho operates, supports,\nholds keys"];
+ c [class="titled", label="60 critical data sets\n41 at level 2, 19 at level 3,\nnone at level 4; 3 payroll\nsets: dated exception"];
+ r -> l -> s; o -> s; s -> c [style=dashed, arrowhead=none];
 }

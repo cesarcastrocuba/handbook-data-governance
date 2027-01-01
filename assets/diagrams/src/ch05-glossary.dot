@@ -1,3 +1,10 @@
 digraph G { rankdir=LR;
- t [class="focal", label="Business term:\nActive loyalty member"]; d [label="Definition and\ncalculation rule"]; o [label="Owner and steward"]; c [label="Columns and reports\nthat implement it"]; r [label="Quality rules\nand class"]; t -> d; t -> o; t -> c; t -> r;
+ t [class="focal titled", label="Business term\nNet sales"];
+ f [class="titled", label="Finance\nby posting date"];
+ m [class="titled", label="Commerce\nby order date"];
+ r [class="titled", label="Published\nreconciliation"];
+ o [class="titled", label="Owner and steward"];
+ c [class="titled", label="Columns and reports\nthat implement it"];
+ y [class="titled", label="After a year\n40 disputed terms became 310\napproved; 85 critical data\nelements linked to columns"];
+ t -> f; t -> m; f -> r; m -> r; t -> o; t -> c; c -> y [style=dashed, arrowhead=none];
 }

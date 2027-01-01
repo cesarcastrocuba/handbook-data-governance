@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- s [label="Standard:\nDS-CLS-02"]; r [class="focal", label="Rule as code:\nversioned, tested"]; e [label="Policy engine\nor pipeline check"]; d [label="Decision:\nallow, deny,\nwarn"]; l [label="Evidence log"]; s -> r -> e -> d; e -> l;
+digraph G { rankdir=TB;
+ s [class="titled", label="Five rules\nowner, class, retention tag, restricted\ncolumns masked, no personal data in sandboxes"];
+ r [class="titled", label="Rules as code\nversioned, tested"];
+ e [class="focal titled", label="Lakehouse publication\nworkflow check"];
+ l [label="Evidence log"];
+ w [class="titled", label="Warning month\n412 tables failed a rule"];
+ f [class="titled", label="Enforced\na few new failures a week;\nbacklog fixed in 3 months"];
+ s -> r -> e -> w -> f; e -> l;
+ {rank=same; w; l}
 }

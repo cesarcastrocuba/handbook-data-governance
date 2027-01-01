@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Symptom:\nwrong data in report"]; t [label="Trace through\nlineage"]; c [class="focal", label="Root cause:\nprocess, system,\nsupplier, rule"]; f [label="Fix at source"]; p [label="Prevent:\nentry checks,\ncontracts"]; s -> t -> c -> f -> p;
+digraph G { rankdir=TB;
+ r [class="titled", label="Issue register\n340 issues after a year"];
+ a [class="focal titled", label="Root cause analysis\nof the 50 most costly"];
+ c1 [class="titled", label="Supplier product data\nwithout validation"];
+ c2 [class="titled", label="Manual stock adjustment\nin stores"];
+ c3 [class="titled", label="Mapping error\nin the warehouse interface"];
+ f [class="titled", label="Three causes fixed at source\n31 of the 50 issues closed"];
+ r -> a; a -> c1; a -> c2; a -> c3; c1 -> f; c2 -> f; c3 -> f;
 }

@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- q [label="Request:\npurpose and\nvalue"]; d [class="focal", label="Decision by\nthe data owner"]; a [label="Agreement:\nterms, controls,\nduration"]; s [label="Sharing with\nmonitoring"]; x [label="End: deletion\nor return,\nevidence"]; q -> d -> a -> s -> x;
+digraph G { rankdir=TB;
+ i [class="titled", label="First inventory\n58 active exchanges; 11 without\nagreement, 9 without end date"];
+ q [class="titled", label="Request\npurpose and value;\ninventory entry first"];
+ d [class="focal titled", label="Decision\nby the data owner"];
+ a [class="titled", label="Agreement\nterms, controls, duration"];
+ s [class="titled", label="Sharing\nwith monitoring"];
+ x [class="titled", label="End\ndeletion or return, evidence"];
+ k [class="titled", label="4 still sending after\ncontracts expired:\nstopped within a week"];
+ q -> d -> a -> s -> x; i -> k; k -> x [style=dashed];
 }

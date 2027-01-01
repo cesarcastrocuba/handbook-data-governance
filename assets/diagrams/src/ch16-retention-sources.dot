@@ -1,3 +1,8 @@
 digraph G { rankdir=LR;
- l [label="Laws and\nregulations:\nminimum periods"]; p [label="Privacy law:\nno longer than\nnecessary"]; c [label="Contracts and\nlitigation risk"]; b [label="Business\nneed"]; s [class="focal", label="Retention\nperiod per class"]; l -> s; p -> s; c -> s; b -> s;
+ l [class="titled", label="Minimums\n214 requirements in laws,\nregulations and contracts\nacross nine countries"];
+ p [class="titled", label="Maximums from privacy law\ncamera recordings, rejected\ncandidates, closed accounts"];
+ b [class="titled", label="Business need"];
+ r [class="titled", label="Source register"];
+ s [class="focal titled", label="Retention period\nper class"];
+ l -> r; p -> r; b -> r; r -> s;
 }

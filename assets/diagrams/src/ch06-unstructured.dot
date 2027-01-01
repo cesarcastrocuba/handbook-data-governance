@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- c [label="Collections:\nshares, sites,\nmailboxes"]; o [label="Owner and\ndefault class"]; s [class="focal", label="Content scan:\nhot spots"]; a [label="Act: move,\nrestrict, delete"]; m [label="Monitor\nnew content"]; c -> o -> s -> a -> m;
+digraph G { rankdir=TB;
+ c [class="titled", label="Collections classified by default\nin four weeks"];
+ l [class="titled", label="Procedures library\nInternal"]; hr [class="titled", label="Human resources shares\nConfidential"]; lg [class="titled", label="Legal share\nRestricted"];
+ s [class="focal titled", label="Content scan of the rest\nhot spots"];
+ a [class="titled", label="Act\nmove, restrict, delete"];
+ m [class="titled", label="Monitor\nnew content"];
+ c -> l; c -> hr; c -> lg; c -> s -> a -> m;
 }

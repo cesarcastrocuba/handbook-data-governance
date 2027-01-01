@@ -1,3 +1,8 @@
 digraph G { rankdir=LR;
- u [label="Users:\nsearch, request,\nask"]; c [class="focal", label="Data catalog:\ninventory, glossary,\nmetadata, lineage"]; s [label="Sources:\ndatabases, lakes,\nreports, files"]; g [label="Governance:\npolicies, access,\nquality"]; u -> c; s -> c; c -> g;
+ u [class="titled", label="Users\nsearch, request, ask"];
+ s [class="titled", label="Sources\ndatabases, lakes,\nreports, files"];
+ c [class="focal titled", label="Enterprise data catalog\nproof: 30 users, 4 domains, 6 weeks;\nright table for 24 of 30 questions\n(old catalog: 11)"];
+ p [class="titled", label="Lakehouse platform catalog\nenforcement; synchronized\neach night"];
+ g [class="titled", label="Governance\npolicies, access, quality"];
+ u -> c; s -> c; c -> g; c -> p [dir=both, style=dashed];
 }

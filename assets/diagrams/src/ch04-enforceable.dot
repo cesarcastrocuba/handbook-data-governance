@@ -1,3 +1,8 @@
 digraph G { rankdir=LR;
- r [class="focal", label="Requirement"]; s [label="Scope:\nwhich data"]; c [label="Condition:\nwhat must hold"]; m [label="Measure:\nhow checked"]; e [label="Evidence:\nwhat proves it"]; s -> r; c -> r; r -> m -> e;
+ s [class="titled", label="Scope\nwhich data"]; c [class="titled", label="Condition\nwhat must hold"];
+ r [class="focal titled", label="Requirement\nDS-RET-01 to DS-RET-09,\neach with a role and a check"];
+ m6 [class="titled", label="6 tested automatically\nfrom catalog data"];
+ m3 [class="titled", label="3 tested by sampling\ndeletion logs"];
+ e [class="titled", label="Evidence\nwhat proves it"];
+ s -> r; c -> r; r -> m6; r -> m3; m6 -> e; m3 -> e;
 }

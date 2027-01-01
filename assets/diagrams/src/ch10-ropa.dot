@@ -1,3 +1,9 @@
 digraph G { rankdir=LR;
- p [label="Processing activity:\npurpose, basis"]; d [label="Data categories\nand subjects"]; s [label="Systems and\nprocessors"]; r [label="Retention and\ntransfers"]; c [class="focal", label="Record of\nprocessing"]; p -> c; d -> c; s -> c; r -> c;
+ p [class="titled", label="Processing activity\npurpose, basis"];
+ d [class="titled", label="Data categories\nand subjects"];
+ s [class="titled", label="Systems and\nprocessors"];
+ r [class="titled", label="Retention and\ntransfers"];
+ c [class="focal titled", label="Records of processing\n74 activities in a spreadsheet;\n112 after linking to the catalog,\neach with owner and review date"];
+ g [class="titled", label="Discovery\n19 systems with personal data\nno record mentioned; 2 marketing\ntools of a regional team"];
+ p -> c; d -> c; s -> c; r -> c; g -> c [style=dashed];
 }

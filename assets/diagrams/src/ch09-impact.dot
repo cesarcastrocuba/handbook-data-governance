@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- c [label="Proposed change\nto a source"]; d1 [label="Downstream\ntables"]; d2 [label="Reports and\ndata products"]; d3 [label="Models and\nassistants"]; o [class="focal", label="Owners notified\nbefore the change"]; c -> d1 -> d2; d1 -> d3; d2 -> o; d3 -> o;
+digraph G { rankdir=TB;
+ c [class="titled", label="Retiring the Hadoop cluster\nabout 1,900 tables"];
+ u [class="titled", label="About 760 unread\nfor 18 months"];
+ f [class="focal titled", label="23 tables feeding reports\noutside the lakehouse"];
+ o [class="titled", label="Other tables in use"];
+ a [class="titled", label="Archived or deleted"];
+ m1 [class="titled", label="Migrated first\nowners notified"];
+ m2 [class="titled", label="Migrated next"];
+ c -> u [label=" usage data"]; c -> f [label=" lineage"]; c -> o; u -> a; f -> m1; o -> m2;
 }

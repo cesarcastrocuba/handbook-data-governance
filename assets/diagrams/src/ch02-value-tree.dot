@@ -1,3 +1,9 @@
 digraph G { rankdir=LR;
- o [label="Business outcome:\nless waste"]; u1 [label="Use case:\nfresh food forecast"]; u2 [label="Use case:\nmarkdown timing"]; d [class="focal", label="Data needed:\nsales, stock,\nshelf life, weather"]; m [label="Measure:\nwaste in euros"]; o -> u1; o -> u2; u1 -> d; u2 -> d; o -> m;
+ o [class="titled", label="Business outcome\nless waste"];
+ u1 [class="focal titled", label="Fresh food forecast\nranked first of 26 use cases"];
+ u2 [class="titled", label="Single stock view\nranked first with it"];
+ d1 [class="titled", label="Product master data\nfunded with the use cases"];
+ d2 [class="titled", label="Store sales events\nfunded with the use cases"];
+ m [class="titled", label="Measure\nwaste in euros"];
+ o -> u1; o -> u2; u1 -> d1; u1 -> d2; u2 -> d1; u2 -> d2; o -> m;
 }

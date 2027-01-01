@@ -1,3 +1,8 @@
 digraph G { rankdir=LR;
- a [class="focal", label="Data asset"]; b [label="Business metadata:\nterms, owners,\nclass, purpose"]; t [label="Technical metadata:\nschemas, types,\nlocations"]; o [label="Operational metadata:\nruns, freshness,\nvolumes, quality"]; u [label="Usage metadata:\nqueries, users,\npopularity"]; b -> a; t -> a; o -> a; u -> a;
+ b [class="titled", label="Business metadata\nterms, owners, class;\ndescribed: 70 % of critical\ntables, 20 % of the rest"];
+ t [class="titled", label="Technical metadata\nharvested from 22\nsources each night"];
+ o [class="titled", label="Operational metadata\nfrom the orchestrator"];
+ u [class="titled", label="Usage metadata\nlakehouse query logs"];
+ a [class="focal titled", label="Data asset\nin the catalog"];
+ b -> a; t -> a; o -> a; u -> a;
 }

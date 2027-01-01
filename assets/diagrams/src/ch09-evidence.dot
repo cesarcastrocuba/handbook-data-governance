@@ -1,3 +1,8 @@
 digraph G { rankdir=LR;
- l [label="Business lineage\nof the measure"]; c [label="Controls at\neach step"]; r [label="Reconciliations\nand results"]; e [class="focal", label="Evidence for\nauditors and regulators"]; l -> e; c -> e; r -> e;
+ y1 [class="titled", label="Year one\nthree weeks of finance time\nexplaining gross margin"];
+ l [class="titled", label="Business lineage\nof the measure"];
+ r [class="titled", label="Reconciliation\nresults"];
+ k [class="titled", label="Recalculation\npackage"];
+ y2 [class="focal titled", label="Year two\naudit testing took\nfour days"];
+ y1 -> l [style=dashed, arrowhead=none]; y1 -> r [style=dashed, arrowhead=none]; y1 -> k [style=dashed, arrowhead=none]; l -> y2; r -> y2; k -> y2;
 }

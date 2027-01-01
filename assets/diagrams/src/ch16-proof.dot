@@ -1,3 +1,9 @@
 digraph G { rankdir=LR;
- j [label="Disposal job\nreports"]; t [label="Tests across\ncopies"]; a [label="Owner\nattestation"]; p [class="focal", label="Evidence for\nauditors and\nregulators"]; j -> p; t -> p; a -> p;
+ j [class="focal titled", label="Monthly deletion report\n41 data sets at first;\n57 a year later"];
+ z [class="titled", label="Returns database\nno deletions: a job had failed\nsilently after a schema change"];
+ a [class="titled", label="Alert added\neligible records and zero\ndeletions raise a ticket"];
+ t [class="titled", label="Tests across\ncopies"];
+ o [class="titled", label="Owner\nattestation"];
+ p [class="titled", label="Evidence for auditors\nand regulators"];
+ j -> z -> a; j -> p; t -> p; o -> p;
 }

@@ -1,3 +1,7 @@
 digraph G { rankdir=LR;
- i [label="Informed:\nclear purpose"]; f [label="Freely given:\nreal choice"]; s [label="Specific:\nper purpose"]; w [label="Withdrawable:\nas easy as\ngiving"]; c [class="focal", label="Valid consent"]; i -> c; f -> c; s -> c; w -> c;
+ i [class="titled", label="Informed\nclear purpose"]; f [class="titled", label="Freely given\nreal choice"]; s [class="titled", label="Specific\nper purpose"]; w [class="titled", label="Withdrawable\nas easy as giving"];
+ c [class="focal titled", label="Valid consent"];
+ b [class="titled", label="Banner before\nbright Accept all; refusing\ntook four clicks: 81 %"];
+ a [class="titled", label="Banner after\nequal buttons on the first\nlayer: 58 %, conversion\nunchanged"];
+ i -> c; f -> c; s -> c; w -> c; b -> a [label=" forum rule"]; a -> c [style=dashed, arrowhead=none];
 }

@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- e [class="focal", label="Enterprise:\ncontroller"]; p [label="Processor:\nSaaS or\ncloud provider"]; s1 [label="Sub-processor:\nhosting"]; s2 [label="Sub-processor:\nsupport"]; s3 [label="Sub-processor:\nanalytics"]; e -> p; p -> s1; p -> s2; p -> s3;
+digraph G { rankdir=TB;
+ e [class="titled", label="Enterprise\ncontroller"];
+ r [class="focal titled", label="Processor register\n212 providers with personal data;\n91 with customer or employee data\nin volume: yearly review"];
+ p [class="titled", label="Processor\nSaaS or cloud provider"];
+ s1 [class="titled", label="Sub-processor\nhosting"]; s2 [class="titled", label="Sub-processor\nsupport"]; s3 [class="titled", label="Sub-processor\nanalytics"];
+ n [class="titled", label="First review\n18 providers had changed\nsub-processors unnoticed;\nnotices now to a shared mailbox"];
+ e -> r -> p; p -> s1; p -> s2; p -> s3; r -> n [style=dashed];
 }

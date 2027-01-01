@@ -1,3 +1,9 @@
 digraph G { rankdir=LR;
- a [label="System and\napplication inventory"]; b [label="Automated scans of\ndatabases and storage"]; c [label="Records of processing\n(privacy)"]; d [label="Interviews with\nowners and engineers"]; i [class="focal", label="Data inventory"]; a -> i; b -> i; c -> i; d -> i;
+ a [class="titled", label="Application inventory\n150 applications"];
+ b [class="titled", label="Automated scans\ndatabases and cloud storage"];
+ c [class="titled", label="Records of processing\nprivacy team"];
+ d [class="titled", label="Interviews\nin each domain"];
+ i [class="focal titled", label="Data inventory\n1,240 assets at level 2: 310 database\ninstances, 61 unknown storage\naccounts, 14 shared drives"];
+ p [class="titled", label="Personal data in 23 assets\nthat the privacy records\ndid not list"];
+ a -> i; b -> i; c -> i; d -> i; i -> p;
 }

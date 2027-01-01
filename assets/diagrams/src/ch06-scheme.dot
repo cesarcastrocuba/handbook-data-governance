@@ -1,3 +1,6 @@
 digraph G { rankdir=LR;
- p [label="Public"]; i [label="Internal"]; c [label="Confidential"]; r [class="focal", label="Restricted"]; h [label="Handling rules:\naccess, encryption,\nsharing, retention"]; p -> i -> c -> r; r -> h; c -> h;
+ subgraph cluster_l { label="Four levels"; p [label="Public"]; i [label="Internal"]; c [label="Confidential"]; r [class="focal", label="Restricted"]; p -> i -> c -> r; }
+ subgraph cluster_t { label="Three extra tags"; t1 [class="titled", label="Personal data category\nincludes special category"]; t2 [label="Regulatory scope"]; t3 [label="Residency"]; }
+ h [class="titled", label="Handling rules\naccess, encryption,\nsharing, retention"];
+ r -> h; c -> h; t1 -> h; t2 -> h; t3 -> h;
 }
