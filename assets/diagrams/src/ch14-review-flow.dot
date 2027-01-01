@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- p [label="Proposal with\nshort questionnaire"]; t [class="focal", label="Triage"]; f [label="Fast path:\nowner decides"]; r [label="Full review:\nethics forum"]; d [label="Decision with\nconditions, recorded"]; p -> t; t -> f [label="low risk"]; t -> r [label="high risk"]; f -> d; r -> d;
+ p [label="Proposal with\nshort questionnaire"]; t [class="focal", label="Triage"]; f [class="titled", label="Fast path\nowner decides"]; r [class="titled", label="Full review\nethics forum"]; d [label="Decision with\nconditions, recorded"]; p -> t; t -> f [label="low risk"]; t -> r [label="high risk"]; f -> d; r -> d;
 }

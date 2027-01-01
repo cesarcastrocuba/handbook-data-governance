@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- g [label="Governed data:\nowned, trusted,\navailable"]; u [label="Use cases and\ndecisions"]; e [class="focal", label="Measured effects:\nrevenue, cost,\nrisk"]; v [label="Value register\nwith owners"]; g -> u -> e -> v;
+digraph G { rankdir=TB;
+ v [class="focal titled", label="Value register\n19 rows after year one;\nreviewed by the finance\ncontroller twice a year"];
+ u [class="titled", label="Six use cases\nfresh food forecast,\nstock view"];
+ c [class="titled", label="Four cost savings\nstorage work\n(Chapter 18)"];
+ p [class="titled", label="Three compliance"];
+ r [class="titled", label="The rest\nrisk reduction"];
+ u -> v; c -> v; p -> v; r -> v;
 }

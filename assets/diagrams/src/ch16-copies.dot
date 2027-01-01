@@ -1,6 +1,6 @@
 digraph G { rankdir=TB;
  t [class="titled", label="Test: 50 closed accounts\nsearched everywhere after\nthe disposal run"];
- s [class="titled", label="Customer database\n0 of 50 left"];
+ s [class="titled", label="Customer database\nall 50 gone"];
  l [class="focal titled", label="Lakehouse\n31 of 50 left: no\ndisposal job yet"];
  i [class="titled", label="Call centre search index\n12 of 50 left"];
  b [class="titled", label="Backups\n50 of 50, as expected;\nexpire within 35 days"];

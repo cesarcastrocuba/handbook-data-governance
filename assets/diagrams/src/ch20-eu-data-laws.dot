@@ -1,3 +1,8 @@
 digraph G { rankdir=LR;
- da [label="Data Act:\nconnected products,\nB2B terms, switching"]; dga [label="Data Governance Act:\npublic data, intermediaries,\naltruism"]; sp [label="Sector data spaces:\nhealth first"]; e [class="focal", label="Enterprise duties\nand rights"]; da -> e; dga -> e; sp -> e;
+ da [class="titled", label="Data Act\nconnected products, B2B\nterms, switching"];
+ dga [class="titled", label="Data Governance Act\npublic data, intermediaries,\naltruism"];
+ sp [class="titled", label="Sector data spaces\nhealth first"];
+ e [class="focal titled", label="The retailer's position\nuser of refrigeration equipment:\naccess rights; no manufacturer;\ncloud customer: switching rights"];
+ m [class="titled", label="Marketplace\nterms for smaller sellers'\ndata examined: 2 clauses\nrevised"];
+ da -> e; dga -> e; sp -> e; e -> m;
 }

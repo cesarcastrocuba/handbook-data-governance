@@ -1,3 +1,6 @@
 digraph G { rankdir=LR;
- a [label="Acquisition:\ndata comes in"]; d [label="Divestment:\ndata goes out"]; m [label="Migration:\ndata moves\nbetween systems"]; g [class="focal", label="Data plan:\ninventory, legal basis,\nseparation, evidence"]; a -> g; d -> g; m -> g;
+ a [class="titled", label="Acquisition\ndata comes in"]; d [class="titled", label="Divestment\ndata goes out"]; m [class="titled", label="Migration\ndata moves between systems"];
+ g [class="focal titled", label="Data plan\ninventory, legal basis,\nseparation, evidence"];
+ c [class="titled", label="Acquired consents checked\nabout a third covered only the\nold brand's newsletters: new\nconsent campaign"];
+ a -> g; d -> g; m -> g; a -> c [style=dashed];
 }

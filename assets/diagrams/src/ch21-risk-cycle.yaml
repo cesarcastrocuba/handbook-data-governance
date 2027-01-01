@@ -1,0 +1,8 @@
+type: cycle
+title: "Data risks are identified, assessed, treated and monitored against appetite"
+alt: "A loop of identify, assess, treat and monitor; the retailer's first register had 38 risks from workshops, ten above appetite; the top ten go to the audit committee each quarter and two were accepted for a year, among them the payroll package without customer-managed keys."
+items:
+  - {label: Identify, text: "38 risks from workshops with owners, security, privacy, audit"}
+  - {label: Assess, text: "10 above appetite"}
+  - {label: Treat, text: "controls, transfer, accept: 2 accepted for a year"}
+  - {label: Monitor, text: "top ten with indicators to the audit committee each quarter"}

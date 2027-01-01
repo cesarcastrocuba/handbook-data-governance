@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; r [shape=diamond, label="Still within its\nretention class?"]; x [label="Disposal with hold\ncheck"]; d [shape=diamond, label="Recovery tier 1?"]; hot [label="Hot: stays on fast\nstorage whatever\nthe access"]; ac [shape=diamond, label="Last read? (for\nexample 30, 90 or\n365 days)"]; h [label="Hot"]; w [label="Warm"]; c [label="Cold"]; a [class="focal", label="Archive: retention\nonly, retrieval in\nhours"]; d -> hot [label="yes"]; d -> ac [label="no"]; ac -> h [label="within 30"]; ac -> w [label="within 90"]; ac -> c [label="within 365"]; ac -> a [label="older"]; r -> d [label="yes"]; r -> x [label="no"];
+digraph G { rankdir=TB;
+ r [shape=diamond, label="Within its\nretention\nclass?"]; x [label="Disposal with\nhold check"];
+ d [shape=diamond, label="Recovery tier 1?"]; hot [class="titled", label="Hot\nwhatever the access"];
+ ac [shape=diamond, label="How often read?\nthree months\nmeasured"];
+ h [class="titled", label="Hot\nweekly: about 12 %"]; w [class="titled", label="Warm or cool\noccasionally: 30 %"]; a [class="focal titled", label="Cold or archive\nrarely or never: 58 %"];
+ s [class="titled", label="Lifecycle rules\nabout 420,000 euros a year saved"];
+ r -> d [label="yes"]; r -> x [label="no"]; d -> hot [label="yes"]; d -> ac [label="no"]; ac -> h; ac -> w; ac -> a; a -> s [style=dashed, arrowhead=none];
 }

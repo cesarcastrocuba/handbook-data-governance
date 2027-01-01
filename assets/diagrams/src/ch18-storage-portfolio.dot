@@ -1,3 +1,6 @@
 digraph G { rankdir=LR;
- b [label="Block storage:\ndatabases, VMs"]; f [label="File storage:\nshares, drives"]; o [label="Object storage:\nlakehouse, archives"]; a [label="Archive and tape"]; p [class="focal", label="Storage portfolio:\nowners, tiers,\ncost, copies"]; b -> p; f -> p; o -> p; a -> p;
+ o [class="titled", label="Lakehouse, object storage\nabout 0.9 PB"]; b [class="titled", label="Backups and vault\nabout 0.7 PB"]; f [class="titled", label="File shares and collaboration\nabout 0.3 PB"]; db [class="titled", label="Databases\nabout 0.2 PB"];
+ p [class="focal titled", label="Storage portfolio\nabout 2.1 PB; about 1.9 million\neuros a year"];
+ m [class="titled", label="Order database: multiplier of seven\nreplicas, snapshots, backups, vault copy,\nthree full copies in test environments"];
+ o -> p; b -> p; f -> p; db -> p; db -> m [style=dashed, arrowhead=none];
 }

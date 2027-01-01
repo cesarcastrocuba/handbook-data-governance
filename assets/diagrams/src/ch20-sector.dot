@@ -1,3 +1,10 @@
 digraph G { rankdir=LR;
- g [label="General data law:\nGDPR, Data Act"]; p [label="Payments:\nPSD2, PCI DSS"]; h [label="Health:\nEHDS, national law"]; f [label="Finance and AML:\nDORA, AMLR"]; m [label="Marketplaces:\nDSA"]; d [class="focal", label="Data controls\nper data set"]; g -> d; p -> d; h -> d; f -> d; m -> d;
+ g [class="titled", label="General data law\nGDPR, Data Act"];
+ p [class="titled", label="Payments\nPayment Card Industry Data\nSecurity Standard 4.0.1"];
+ h [class="titled", label="Health\nGDPR Article 9; European\nHealth Data Space"];
+ f [class="titled", label="Finance and anti-money\nlaundering\nDigital Operational\nResilience Act"];
+ s [class="titled", label="Sustainability reporting\nCorporate Sustainability\nReporting Directive"];
+ m [class="focal titled", label="Marketplaces\nDigital Services Act: trader data of\nabout 1,100 sellers kept six months\nafter the relationship ends"];
+ d [class="titled", label="Data controls\nper data set"];
+ g -> d; p -> d; h -> d; f -> d; s -> d; m -> d;
 }

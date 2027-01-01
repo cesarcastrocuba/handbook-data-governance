@@ -1,3 +1,7 @@
-digraph G { rankdir=LR;
- s [label="Signals:\nschemas, samples,\nlogs, lineage"]; m [label="Machines:\ndraft descriptions,\nsuggest classes,\ncheck rules"]; h [class="focal", label="People:\nconfirm, decide,\nown"]; r [label="Catalog and\npolicy engines"]; s -> m -> h -> r;
+digraph G { rankdir=TB;
+ s [class="titled", label="Signals\nschemas, samples,\nlogs, lineage"];
+ m [class="titled", label="Catalog suggestions\nclasses and descriptions in\ncommerce and supply chain"];
+ h [class="focal titled", label="Stewards confirm or change\nabout four of five classes\naccepted in the first quarter"];
+ x [class="titled", label="Changed\nsupplier contact data\ntaken for customer data"];
+ s -> m -> h; h -> x [style=dashed];
 }

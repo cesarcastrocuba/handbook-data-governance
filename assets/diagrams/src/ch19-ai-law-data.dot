@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- l [label="AI Act, privacy law,\ncopyright rules"]; d [class="focal", label="Data duties:\nquality, bias, logs,\nsummaries, rights"]; c [label="Data governance\ncontrols and owners"]; e [label="Evidence"]; l -> d -> c -> e;
+digraph G { rankdir=TB;
+ l [class="titled", label="AI Act, privacy law, copyright rules"];
+ s [class="titled", label="47 AI systems mapped"];
+ h [class="focal titled", label="2 high-risk\ncandidate screening, shift\nallocation: full data documentation\nby December 2027"];
+ e [class="titled", label="21 with elevated risk\ncollection records and log\nretention classes; the store\nassistant first"];
+ c [class="titled", label="Data governance\ncontrols, owners, evidence"];
+ l -> s; s -> h; s -> e; h -> c; e -> c;
 }

@@ -1,3 +1,6 @@
-digraph G { rankdir=LR;
- i [label="Inputs:\npeople, budget,\ntools"]; a [label="Activities:\nreviews, decisions,\ntraining"]; o [label="Outputs:\nowners, schedules,\ncontrols"]; c [class="focal", label="Outcomes:\ntrusted data,\nlower risk, value"]; i -> a -> o -> c;
+digraph G { rankdir=TB;
+ y1 [class="titled", label="Year one\n34 indicators a month;\nthe forum read page one"];
+ y2 [class="focal titled", label="Year two: 14 indicators\neach with an owner who explains\nany change over ten percent"];
+ c [class="titled", label="4 coverage"]; d [class="titled", label="3 decision"]; a [class="titled", label="3 adoption"]; o [class="titled", label="4 outcome\ntrusted data, lower\nrisk, value"];
+ y1 -> y2 [label=" cut to"]; y2 -> c; y2 -> d; y2 -> a; y2 -> o;
 }

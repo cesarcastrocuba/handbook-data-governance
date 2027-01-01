@@ -1,3 +1,7 @@
-digraph G { rankdir=LR;
- c [class="focal", label="Central:\npolicies, standards,\nplatform, metrics"]; d1 [label="Domain:\ncommerce"]; d2 [label="Domain:\nsupply chain"]; d3 [label="Domain:\nfinance"]; d4 [label="Domain:\nstores"]; c -> d1; c -> d2; c -> d3; c -> d4;
+digraph G { rankdir=TB;
+ c [class="focal titled", label="Central\npolicies, standards, platform,\nmetrics; new uses of customer\ndata stay with the forum"];
+ d2 [class="titled", label="Supply chain\naccess to Internal and\nConfidential delegated"];
+ d3 [class="titled", label="Finance\naccess to Internal and\nConfidential delegated"];
+ d1 [class="titled", label="Commerce\ncentral approval for Confidential:\nsupplier product data still\nfails its quality targets"];
+ c -> d2; c -> d3; c -> d1;
 }

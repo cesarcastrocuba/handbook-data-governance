@@ -1,3 +1,7 @@
-digraph G { rankdir=LR;
- d [label="Enterprise and\nexternal data"]; t [label="Training and tuning:\ndata shapes\nthe model"]; g [class="focal", label="Grounding:\ndata retrieved\nat question time"]; m [label="Model"]; a [label="Answer with\ncitations"]; d -> t -> m; d -> g -> a; m -> a;
+digraph G { rankdir=TB;
+ p [class="titled", label="Proposal: tune a language model\non four years of service transcripts\nnames, addresses, health details,\npayment disputes; customers not told"];
+ t [class="titled", label="Training on raw transcripts\nrejected by the forum"];
+ g [class="focal titled", label="Grounding approved\nanswer templates and\ncustomer policies"];
+ d [class="titled", label="De-identified transcripts\nsent to the ethics\nreview (Chapter 14)"];
+ p -> t; p -> g; t -> d [style=dashed, label=" later proposal"];
 }

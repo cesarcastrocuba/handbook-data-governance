@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- p [label="Purpose:\nwhat is needed?"]; r [label="Recipient:\ninternal, partner,\npublic"]; k [label="Risk:\nsensitivity,\nlinkable data"]; t [class="focal", label="Technique and\ncontrols"]; p -> t; r -> t; k -> t;
+ p [class="titled", label="Purpose\nwhat is needed?"]; r [class="titled", label="Recipient\ninternal, partner,\npublic"]; k [class="titled", label="Risk\nsensitivity,\nlinkable data"]; t [class="focal", label="Technique and\ncontrols"]; p -> t; r -> t; k -> t;
 }
