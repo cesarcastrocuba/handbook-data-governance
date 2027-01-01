@@ -34,7 +34,7 @@ maintain it.
 ## 5.1 Discovering Data Assets {#sec-discovering-data-assets}
 
 Before data can be described, it must be found. This section covers what to inventory, how to
-discover it and how deep to go.
+discover it and how deep to go (Figure 5.1).
 
 ![Figure 5.1 — Data assets are found from several sources and merged into one inventory](../../assets/diagrams/rendered/ch05-discovery.png){#fig-5-1 width="100%"}
 
@@ -164,7 +164,7 @@ Choose how to build the first inventory.
 ## 5.2 The Business Glossary {#sec-business-glossary}
 
 Data is only useful when people agree on what it means. This section describes the business
-glossary, how terms are defined and how they connect to data.
+glossary, how terms are defined and how they connect to data (Figure 5.2).
 
 ![Figure 5.2 — A glossary term connects meaning to data and rules](../../assets/diagrams/rendered/ch05-glossary.png){#fig-5-2 width="100%"}
 
@@ -280,7 +280,7 @@ Choose how to handle a term that differs between domains.
 ## 5.3 Technical and Operational Metadata {#sec-technical-operational-metadata}
 
 Metadata describes data. This section distinguishes the kinds of metadata, their sources and the
-standards that make them exchangeable.
+standards that make them exchangeable (Figure 5.3).
 
 ![Figure 5.3 — Four kinds of metadata describe one data asset](../../assets/diagrams/rendered/ch05-metadata-kinds.png){#fig-5-3 width="100%"}
 
@@ -385,7 +385,7 @@ Choose the source of truth for business metadata.
 ## 5.4 Data Catalogs {#sec-data-catalogs}
 
 A data catalog brings inventory, glossary and metadata together in one searchable place. This
-section describes what catalogs do, how to choose one and how they relate to other tools.
+section describes what catalogs do, how to choose one and how they relate to other tools (Figure 5.4).
 
 ![Figure 5.4 — A data catalog connects people to data, meaning and rules](../../assets/diagrams/rendered/ch05-catalog.png){#fig-5-4 width="100%"}
 
@@ -525,7 +525,7 @@ Choose the catalog approach.
 ## 5.5 Keeping the Catalog Alive {#sec-keeping-catalog-alive}
 
 Most catalogs are filled at launch and decay within a year. This section describes the practices
-that keep a catalog current and used.
+that keep a catalog current and used (Figure 5.5).
 
 ![Figure 5.5 — A catalog stays alive when it is part of daily work](../../assets/diagrams/rendered/ch05-alive.png){#fig-5-5 width="100%"}
 
@@ -651,7 +651,7 @@ Technical metadata was harvested from 22 sources. The 180,000 old entries were n
 
 **Step 4 — Workflows.** Access requests moved into the catalog in month four. Publication rules in
 the lakehouse required owner, class and description in month six. Board reports linked to glossary
-terms in month eight.
+terms in month eight (Figure 5.6).
 
 ![Figure 5.6 — Real questions chose the catalog, and three workflow changes made people use it](../../assets/diagrams/rendered/ch05-catalog-adoption.png){#fig-5-6 width="100%"}
 

@@ -36,7 +36,7 @@ providers through contracts, keys and exit plans.
 ## 13.1 Residency and Sovereignty {#sec-residency-and-sovereignty}
 
 Residency, localization and sovereignty are often used as synonyms. They are different demands with
-different answers. This section separates them so that the enterprise asks for what it really needs.
+different answers. This section separates them so that the enterprise asks for what it really needs (Figure 13.1).
 
 ![Figure 13.1 — Residency, localization and sovereignty are three levels of control over data](../../assets/diagrams/rendered/ch13-sovereignty-layers.png){#fig-13-1 width="100%"}
 
@@ -149,7 +149,7 @@ Choose how to meet sovereignty demands for sensitive data.
 ## 13.2 International Transfers {#sec-international-transfers}
 
 Privacy law does not forbid sending personal data abroad. It requires that the protection travels
-with it. This section explains the mechanisms and the assessment that governance must own.
+with it. This section explains the mechanisms and the assessment that governance must own (Figure 13.2).
 
 ![Figure 13.2 — A transfer is lawful when a mechanism exists and the assessment shows it works in practice](../../assets/diagrams/rendered/ch13-transfer-steps.png){#fig-13-2 width="100%"}
 
@@ -283,7 +283,7 @@ Choose how to handle a transfer that the assessment finds risky.
 ## 13.3 Data Sharing Agreements {#sec-data-sharing-agreements}
 
 Sharing data with partners creates value and obligations at once. This section sets out what a data
-sharing agreement must contain and how governance decides whether to share.
+sharing agreement must contain and how governance decides whether to share (Figure 13.3).
 
 ![Figure 13.3 — A data sharing agreement governs sharing from request to deletion](../../assets/diagrams/rendered/ch13-sharing-lifecycle.png){#fig-13-3 width="100%"}
 
@@ -394,7 +394,7 @@ Choose the default form of data for sharing with partners.
 
 The European Union is building rules for sharing data across companies and sectors. This section
 explains what the [Data Act]{source=eu-regulation-2023-2854}, the [Data Governance Act]{source=eu-regulation-2022-868} and data spaces mean for a data governance
-programme.
+programme (Figure 13.4).
 
 ![Figure 13.4 — A data space lets participants share data under common rules while each keeps control](../../assets/diagrams/rendered/ch13-data-space.png){#fig-13-4 width="100%"}
 
@@ -515,7 +515,7 @@ Choose how to take part in sector data sharing.
 ## 13.5 Processors and Cloud Providers {#sec-processors-and-cloud-providers}
 
 Most data that leaves the enterprise goes to its own providers. This section treats processors and
-cloud services as part of data governance, with registers, contracts, reviews and exit plans.
+cloud services as part of data governance, with registers, contracts, reviews and exit plans (Figure 13.5).
 
 ![Figure 13.5 — Each processor and sub-processor extends the reach of the enterprise's data](../../assets/diagrams/rendered/ch13-processor-chain.png){#fig-13-5 width="100%"}
 
@@ -652,7 +652,7 @@ flags, without name, address or e-mail.
 keep the retailer's analytics in its European region, at a modest surcharge, for the rest of the
 contract. It built the pseudonymized support view within two months. One of its sub-processors, a
 ticketing service, refused to commit to the retailer's terms for breach notice. The provider
-replaced it for European customers.
+replaced it for European customers (Figure 13.6).
 
 **Step 4 — Records and notice.** The transfer register received two updated entries, each with its
 assessment. The records of processing were updated. The privacy notice for members was revised to
@@ -722,7 +722,8 @@ effect, so notice processes must actually reach the owner.
 - Regulation (EU) 2023/2854. *Data Act*. 2023.
 - European Parliament and Council. *Regulation (EU) 2022/868 (Data Governance Act)*. Official
   Journal of the EU, 2022.
-- International Data Spaces Association. *IDS Reference Architecture Model*, version 4. IDSA.
+- International Data Spaces Association. *IDS Reference Architecture Model (IDS-RAM)*, Release
+  2026-3. IDSA, October 2026.
 - Eclipse Foundation. *Eclipse Dataspace Protocol*, version 1.0. 2025.
 
 <!-- /library -->

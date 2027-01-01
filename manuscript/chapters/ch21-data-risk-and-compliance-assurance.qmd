@@ -36,7 +36,7 @@ report data risk to the board against an appetite it has approved.
 ## 21.1 The Data Risk Register {#sec-data-risk-register}
 
 A risk register turns worries about data into decisions about risk. This section defines data risk,
-the register and the appetite that tells owners how much risk is acceptable.
+the register and the appetite that tells owners how much risk is acceptable (Figure 21.1).
 
 ![Figure 21.1 — Data risks are identified, assessed, treated and monitored against appetite](../../assets/diagrams/rendered/ch21-risk-cycle.png){#fig-21-1 width="100%"}
 
@@ -163,7 +163,7 @@ Choose where data risks are recorded.
 ## 21.2 Testing Data Controls {#sec-testing-data-controls}
 
 A control that is not tested may not work. This section sets out how data controls are tested, from
-automated checks to sample-based reviews.
+automated checks to sample-based reviews (Figure 21.2).
 
 ![Figure 21.2 — Controls are tested by automated checks, owner reviews and independent tests](../../assets/diagrams/rendered/ch21-control-testing.png){#fig-21-2 width="100%"}
 
@@ -260,7 +260,7 @@ Choose the main method for testing data controls.
 ## 21.3 Audits and Certifications {#sec-audits-and-certifications}
 
 Audits and certifications give outsiders confidence in the enterprise's data practices. This section
-explains what they cover and how to prepare without turning governance into audit theatre.
+explains what they cover and how to prepare without turning governance into audit theatre (Figure 21.3).
 
 ![Figure 21.3 — Internal audit, external audit and certification look at the same controls from different angles](../../assets/diagrams/rendered/ch21-audits.png){#fig-21-3 width="100%"}
 
@@ -390,7 +390,7 @@ Choose whether to certify data practices.
 ## 21.4 Breach Readiness and Notification {#sec-breach-readiness}
 
 When a data breach happens, the first hours decide its cost. This section sets out what governance
-must have ready before a breach, and how notification decisions are made.
+must have ready before a breach, and how notification decisions are made (Figure 21.4).
 
 ![Figure 21.4 — Breach response runs on prepared roles, facts and clocks](../../assets/diagrams/rendered/ch21-breach-flow.png){#fig-21-4 width="100%"}
 
@@ -507,7 +507,7 @@ Choose who decides on breach notification.
 ## 21.5 Reporting to the Board {#sec-reporting-to-the-board}
 
 The board sets the appetite for data risk and must know whether the enterprise stays within it. This
-section describes what to report and how.
+section describes what to report and how (Figure 21.5).
 
 ![Figure 21.5 — The board receives data risk against appetite, with trends and decisions needed](../../assets/diagrams/rendered/ch21-board-report.png){#fig-21-5 width="100%"}
 
@@ -636,7 +636,7 @@ visit. Both were also disclosed openly in the submission, with the dates of corr
 officer, the commerce director as owner of customer data and two customer service agents. They asked
 to see a live access request being handled. They also chose a closed account at random and asked to
 see that its data had been deleted across systems. The team showed the deletion report entries and
-the result of the latest test across copies.
+the result of the latest test across copies (Figure 21.6).
 
 **Results.** The authority closed the inspection with two minor findings, both already corrected. It
 noted the improvement in access request times. The median had fallen from 19 days before the

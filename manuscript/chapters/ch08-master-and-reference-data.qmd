@@ -34,7 +34,7 @@ approves, and adopt external identifiers and code lists wherever they exist.
 ## 8.1 Master Data Domains {#sec-master-data-domains}
 
 Master data is organized in domains. This section describes the main domains, their owners and what
-makes them hard.
+makes them hard (Figure 8.1).
 
 ![Figure 8.1 — Master data domains are shared by many processes](../../assets/diagrams/rendered/ch08-md-domains.png){#fig-8-1 width="100%"}
 
@@ -169,7 +169,7 @@ Choose the first master data domain.
 ## 8.2 Golden Records and Survivorship {#sec-golden-records}
 
 When the same entity exists in several systems, the enterprise must decide which values to trust.
-This section describes matching, golden records and survivorship rules.
+This section describes matching, golden records and survivorship rules (Figure 8.2).
 
 ![Figure 8.2 — Matching groups records; survivorship builds the golden record](../../assets/diagrams/rendered/ch08-golden.png){#fig-8-2 width="100%"}
 
@@ -300,7 +300,7 @@ Choose the matching approach.
 ## 8.3 Implementation Styles and Their Governance {#sec-mdm-styles}
 
 Master data can be managed in several architectural styles. This section describes them and the
-governance each needs.
+governance each needs (Figure 8.3).
 
 ![Figure 8.3 — Four MDM implementation styles](../../assets/diagrams/rendered/ch08-styles.png){#fig-8-3 width="100%"}
 
@@ -435,7 +435,7 @@ Choose the style for customer master data.
 
 ## 8.4 Reference Data and Code Lists {#sec-reference-data}
 
-Reference data is small in volume and large in impact. This section describes how to govern it.
+Reference data is small in volume and large in impact. This section describes how to govern it (Figure 8.4).
 
 ![Figure 8.4 — Reference data gives values their meaning across systems](../../assets/diagrams/rendered/ch08-reference.png){#fig-8-4 width="100%"}
 
@@ -552,7 +552,7 @@ Choose how reference data is distributed.
 
 ## 8.5 Identifiers Across the Enterprise {#sec-identifiers}
 
-Identifiers connect records across systems. This section describes how to govern them.
+Identifiers connect records across systems. This section describes how to govern them (Figure 8.5).
 
 ![Figure 8.5 — One enterprise identifier per entity, mapped to system identifiers](../../assets/diagrams/rendered/ch08-identifiers.png){#fig-8-5 width="100%"}
 
@@ -699,7 +699,7 @@ the hardest attribute. The acquired chain's consents had been collected under di
 About a third of the acquired consents covered only the old brand's newsletters. The privacy officer
 ruled that those did not transfer. Matched customers kept their existing consent with the retailer.
 The others were asked again at their next login, checkout or store visit (Section 23.3). Nobody was
-asked by e-mail, because a request for marketing consent sent by e-mail is itself marketing.
+asked by e-mail, because a request for marketing consent sent by e-mail is itself marketing (Figure 8.6).
 
 ![Figure 8.6 — Matching the acquired chain's customers: definitions first, stewards for doubtful pairs, consent decided per brand](../../assets/diagrams/rendered/ch08-acquisition-match.png){#fig-8-6 width="100%"}
 

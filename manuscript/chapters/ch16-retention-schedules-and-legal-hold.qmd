@@ -37,7 +37,7 @@ regular reports.
 
 Retention periods are not chosen freely. They come from laws, regulators, contracts and business
 needs, which sometimes point in opposite directions. This section maps the sources and the rule for
-resolving conflicts.
+resolving conflicts (Figure 16.1).
 
 ![Figure 16.1 — Retention periods come from several sources, with minimums and maximums](../../assets/diagrams/rendered/ch16-retention-sources.png){#fig-16-1 width="100%"}
 
@@ -149,7 +149,7 @@ Choose how to handle different national retention periods.
 ## 16.2 Building a Retention Schedule {#sec-building-a-retention-schedule}
 
 A retention schedule turns requirements into rules that people and systems can apply. This section
-explains how to design classes, triggers and actions so that the schedule is short enough to use.
+explains how to design classes, triggers and actions so that the schedule is short enough to use (Figure 16.2).
 
 ![Figure 16.2 — A schedule maps requirements to classes, triggers and actions](../../assets/diagrams/rendered/ch16-schedule.png){#fig-16-2 width="100%"}
 
@@ -281,7 +281,7 @@ Choose the granularity of the retention schedule.
 
 When litigation or an investigation is reasonably expected, the duty to preserve evidence overrides
 the retention schedule. This section describes how to suspend deletion precisely and how to find the
-preserved data.
+preserved data (Figure 16.3).
 
 ![Figure 16.3 — A legal hold suspends deletion for the data in scope until it is released](../../assets/diagrams/rendered/ch16-legal-hold.png){#fig-16-3 width="100%"}
 
@@ -409,7 +409,7 @@ Choose how legal holds are applied in systems.
 ## 16.4 Retention in Backups, Logs and Indexes {#sec-retention-in-backups-logs-indexes}
 
 Retention rules are usually written for the system of record. Copies in backups, logs and indexes
-follow their own technical defaults. This section brings them under the schedule.
+follow their own technical defaults. This section brings them under the schedule (Figure 16.4).
 
 ![Figure 16.4 — Data deleted at the source survives in backups, logs and indexes unless rules reach them](../../assets/diagrams/rendered/ch16-copies.png){#fig-16-4 width="100%"}
 
@@ -527,7 +527,7 @@ Choose how to handle deleted data in backups.
 ## 16.5 Proving Deletion {#sec-proving-deletion}
 
 A deletion that cannot be shown did not happen, as far as a regulator is concerned. This section
-sets out the evidence that proves retention rules are applied.
+sets out the evidence that proves retention rules are applied (Figure 16.5).
 
 ![Figure 16.5 — Proof of deletion combines job reports, tests across copies and periodic attestation](../../assets/diagrams/rendered/ch16-proof.png){#fig-16-5 width="100%"}
 
@@ -662,7 +662,7 @@ restrict or keep minimized. The privacy team's handling of about 1,100 erasure r
 became a lookup instead of a debate. The *Data Engineering Handbook*, [Chapter 16 (Privacy
 Engineering in Pipelines)]({DE:16}), describes how the pipeline erases customer data across 23 data
 sets. It also shows how the mean time to erase a customer across those data sets fell from 19 days
-to four. That is a different measure from the access request times of Chapter 10.
+to four. That is a different measure from the access request times of Chapter 10 (Figure 16.6).
 
 **Results.** Within a year, 57 of 60 critical data sets were mapped and 54 had automated disposal.
 Monthly reports covered every mapped data set. At the end of the first year, they measured about 410
@@ -723,7 +723,7 @@ before deletion starts. Fewer classes delete more data than precise ones that no
 - The Sedona Conference. "The Sedona Principles, Third Edition: Best Practices, Recommendations &
   Principles for Addressing Electronic Document Production". *The Sedona Conference Journal* 19,
   2018.
-- EDRM. *Electronic Discovery Reference Model*. EDRM, Duke Law.
+- EDRM. *Electronic Discovery Reference Model (EDRM 2.0)*. EDRM, September 2026.
 - United States Courts. *Federal Rules of Civil Procedure*, Rule 37(e). 2015 amendment.
 - Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
 - DLM Forum. *MoReq2010: Modular Requirements for Records Systems*. DLM Forum Foundation, 2011.

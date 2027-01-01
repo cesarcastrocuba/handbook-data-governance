@@ -71,7 +71,7 @@ detail. Check the current edition before you rely on a clause or a date.
 | Copyright directive | [Directive (EU) 2019/790]{source=eu-directive-2019-790} | Text and data mining exceptions and opt-outs | 9, 19 |
 | Trade secrets directive | [Directive (EU) 2016/943]{source=eu-directive-2016-943} | Protection of business information | 6 |
 | Platform work directive | [Directive (EU) 2024/2831]{source=eu-directive-2024-2831} | Algorithmic management and workers' data | 14 |
-| [Croissant]{source=mlcommons-2024-croissant} | MLCommons, version 1.0, 2024 | Metadata for machine learning data sets | 19 |
+| [Croissant]{source=mlcommons-2026-croissant-1-1} | MLCommons, version 1.1, 2026 | Metadata for machine learning data sets | 19 |
 | [ISO/IEC 8183]{source=iso-iec-8183} | ISO/IEC, 2023 | Data life cycle for AI | 15 |
 
 : Data Sharing, Platforms and AI references

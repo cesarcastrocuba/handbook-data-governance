@@ -33,7 +33,7 @@ the tests where possible, and handle exceptions quickly, visibly and with an end
 ## 4.1 The Policy Hierarchy {#sec-policy-hierarchy}
 
 Rules about data come at several levels of detail and stability. This section describes the levels
-and how they relate.
+and how they relate (Figure 4.1).
 
 ![Figure 4.1 — From stable policy to automated controls](../../assets/diagrams/rendered/ch04-hierarchy.png){#fig-4-1 width="100%"}
 
@@ -167,7 +167,7 @@ Choose who approves data standards.
 ## 4.2 Writing Enforceable Data Policies {#sec-writing-enforceable}
 
 Most data policies fail not for lack of authority but for lack of precision. This section shows how
-to write requirements that can be enforced and tested.
+to write requirements that can be enforced and tested (Figure 4.2).
 
 ![Figure 4.2 — An enforceable requirement has scope, condition, measure and evidence](../../assets/diagrams/rendered/ch04-enforceable.png){#fig-4-2 width="100%"}
 
@@ -278,7 +278,7 @@ Choose how strict new standards are for existing systems.
 ## 4.3 Standards and Guidelines {#sec-standards-guidelines}
 
 A data policy is implemented through a set of standards. This section proposes a core set and shows
-how external standards feed them.
+how external standards feed them (Figure 4.3).
 
 ![Figure 4.3 — A core set of data standards under one policy](../../assets/diagrams/rendered/ch04-standards-set.png){#fig-4-3 width="100%"}
 
@@ -396,7 +396,7 @@ Choose how to handle overlapping external frameworks.
 ## 4.4 Policy as Code {#sec-policy-as-code}
 
 Rules that can be expressed precisely can be checked and enforced by software. This section explains
-policy as code for data and its limits.
+policy as code for data and its limits (Figure 4.4).
 
 ![Figure 4.4 — Policy as code turns requirements into checks that run in the platform](../../assets/diagrams/rendered/ch04-pac.png){#fig-4-4 width="100%"}
 
@@ -531,7 +531,7 @@ Choose where data policies are enforced in code.
 ## 4.5 Exceptions and Waivers {#sec-exceptions-waivers}
 
 No set of rules fits every case. This section describes a process for exceptions that keeps rules
-credible and risks visible.
+credible and risks visible (Figure 4.5).
 
 ![Figure 4.5 — An exception is requested, assessed, approved with an end date and reviewed](../../assets/diagrams/rendered/ch04-exceptions.png){#fig-4-5 width="100%"}
 
@@ -673,7 +673,7 @@ classes. The retention standard adopted a schedule format, completed later in Ch
 
 **Step 4 — Controls and code.** Each requirement was linked to a control. 41 of 76 requirements had
 automated controls by the end of year one, mostly in the lakehouse publication workflow and in
-storage scans.
+storage scans (Figure 4.6).
 
 ![Figure 4.6 — The retailer's policy set: from 46 pages of conflicting rules to one policy, eight standards and a transition rule](../../assets/diagrams/rendered/ch04-policy-set.png){#fig-4-6 width="100%"}
 

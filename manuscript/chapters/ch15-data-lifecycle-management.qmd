@@ -37,7 +37,7 @@ default expiry.
 ## 15.1 Lifecycle Stages {#sec-lifecycle-stages}
 
 A lifecycle model gives everyone the same names for the states that data passes through. This
-section defines the stages and the decisions that move data from one to the next.
+section defines the stages and the decisions that move data from one to the next (Figure 15.1).
 
 ![Figure 15.1 — Data moves through stages; each transition is a governed decision](../../assets/diagrams/rendered/ch15-lifecycle.png){#fig-15-1 width="100%"}
 
@@ -137,7 +137,7 @@ Choose how lifecycle rules are executed.
 ## 15.2 Rules for Collection and Creation {#sec-rules-for-collection}
 
 The cheapest data to govern is data never collected. This section sets rules that limit what enters
-the enterprise and record why it entered.
+the enterprise and record why it entered (Figure 15.2).
 
 ![Figure 15.2 — A collection gate checks purpose, necessity and lifecycle before data enters](../../assets/diagrams/rendered/ch15-collection-gate.png){#fig-15-2 width="100%"}
 
@@ -233,7 +233,7 @@ Choose where collection is reviewed.
 ## 15.3 Archiving {#sec-archiving}
 
 Archiving moves data out of active use while keeping it available for retention, legal or historical
-needs. This section treats an archive as a governed state, not as a place to forget data.
+needs. This section treats an archive as a governed state, not as a place to forget data (Figure 15.3).
 
 ![Figure 15.3 — An archive keeps data that is no longer active, with its context and its own rules](../../assets/diagrams/rendered/ch15-archive.png){#fig-15-3 width="100%"}
 
@@ -356,7 +356,7 @@ Choose how to keep data from a retired application.
 ## 15.4 Disposal and Defensible Deletion {#sec-disposal-and-defensible-deletion}
 
 Deleting data is a governed act. It must happen when rules require, must not happen when holds apply
-and must leave evidence. This section sets out how.
+and must leave evidence. This section sets out how (Figure 15.4).
 
 ![Figure 15.4 — Defensible deletion follows a rule, checks holds, executes and keeps evidence](../../assets/diagrams/rendered/ch15-disposal.png){#fig-15-4 width="100%"}
 
@@ -501,7 +501,7 @@ Choose the default disposal method at the end of retention.
 ## 15.5 Lifecycle of Unstructured Data {#sec-lifecycle-of-unstructured-data}
 
 Documents, e-mail, chat, images and recordings hold most of the personal and confidential data in
-many enterprises. This section applies lifecycle rules to them, starting with ownership.
+many enterprises. This section applies lifecycle rules to them, starting with ownership (Figure 15.5).
 
 ![Figure 15.5 — Unstructured data needs owners, labels and default expiry like any data set](../../assets/diagrams/rendered/ch15-unstructured.png){#fig-15-5 width="100%"}
 
@@ -641,7 +641,7 @@ findings from Chapter 6.
 **Step 3 — Disposal runs.** The platform team built disposal jobs for the lakehouse and the main
 databases. Each job checks the legal hold register before deleting. The collaboration suite applied
 retention labels and default policies. Each run produced a report by owner and by rule. The first
-runs were small and supervised. Later runs became routine monthly jobs.
+runs were small and supervised. Later runs became routine monthly jobs (Figure 15.6).
 
 **Results after two years.** All 60 critical data sets had a retention class. The 54 with automated
 disposal since the first year still ran without manual steps. About 2.9 million old files were

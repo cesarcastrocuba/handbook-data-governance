@@ -31,7 +31,7 @@ auditors and regulators.
 
 ## 9.1 Business and Technical Lineage {#sec-business-technical-lineage}
 
-Lineage exists at different levels of detail for different readers. This section describes them.
+Lineage exists at different levels of detail for different readers. This section describes them (Figure 9.1).
 
 ![Figure 9.1 — Lineage at business and technical levels](../../assets/diagrams/rendered/ch09-lineage-levels.png){#fig-9-1 width="100%"}
 
@@ -157,7 +157,7 @@ Choose the first scope of lineage.
 
 ## 9.2 Capturing Lineage {#sec-capturing-lineage}
 
-Lineage is only useful if it is complete and current. This section describes how to capture it.
+Lineage is only useful if it is complete and current. This section describes how to capture it (Figure 9.2).
 
 ![Figure 9.2 — Ways of capturing lineage](../../assets/diagrams/rendered/ch09-capture.png){#fig-9-2 width="100%"}
 
@@ -292,7 +292,7 @@ Choose the main capture method.
 ## 9.3 Provenance of External and Purchased Data {#sec-provenance-external}
 
 Much data comes from outside: from suppliers, partners, data brokers, public sources and the web.
-This section describes how to govern its provenance.
+This section describes how to govern its provenance (Figure 9.3).
 
 ![Figure 9.3 — Provenance records origin, terms and handling](../../assets/diagrams/rendered/ch09-provenance.png){#fig-9-3 width="100%"}
 
@@ -410,7 +410,7 @@ Choose how to record provenance.
 
 ## 9.4 Impact Analysis {#sec-impact-analysis}
 
-Lineage pays back most when it is used before changes. This section describes impact analysis.
+Lineage pays back most when it is used before changes. This section describes impact analysis (Figure 9.4).
 
 ![Figure 9.4 — Impact analysis follows lineage downstream](../../assets/diagrams/rendered/ch09-impact.png){#fig-9-4 width="100%"}
 
@@ -523,7 +523,7 @@ Choose how impact analysis is triggered.
 ## 9.5 Lineage as Evidence {#sec-lineage-evidence}
 
 Auditors and regulators increasingly ask how numbers are produced. This section describes lineage as
-evidence.
+evidence (Figure 9.5).
 
 ![Figure 9.5 — Lineage, controls and reconciliations provide evidence](../../assets/diagrams/rendered/ch09-evidence.png){#fig-9-5 width="100%"}
 
@@ -667,7 +667,7 @@ were subtracted, so franchise margin came out too high.
 
 **Step 3 — Fixing the flow.** The rebate calculation moved from the spreadsheet into a lakehouse
 pipeline with runtime lineage. A data contract with the billing provider defined the file format and
-a notice period for changes. A daily reconciliation compared franchise margin with the ledger.
+a notice period for changes. A daily reconciliation compared franchise margin with the ledger (Figure 9.6).
 
 ![Figure 9.6 — The wrong franchise margin came through a spreadsheet that automated lineage did not show](../../assets/diagrams/rendered/ch09-margin-trace.png){#fig-9-6 width="100%"}
 

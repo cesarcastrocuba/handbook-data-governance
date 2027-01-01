@@ -37,7 +37,7 @@ and record each decision with its conditions.
 
 Ethics becomes useful in an enterprise when it is written as principles that guide real decisions.
 This section proposes such principles and shows how they relate to law and to the governance
-principles of Chapter 1.
+principles of Chapter 1 (Figure 14.1).
 
 ![Figure 14.1 — Data ethics covers the space between what is lawful and what is acceptable](../../assets/diagrams/rendered/ch14-ethics-scope.png){#fig-14-1 width="100%"}
 
@@ -53,7 +53,7 @@ unexpected.
 fairness across groups. Questions about autonomy: whether people can understand and choose.
 Questions about power: whether the enterprise uses its position against weaker parties. Questions
 about transparency: whether the use could be explained in public. Frameworks such as the United
-Kingdom government's *[Data Ethics Framework]{source=cddo-2020-data-ethics-framework}* and the Open Data Institute's *[Data Ethics Canvas]{source=odi-2021-data-ethics-canvas}* turn
+Kingdom government's *[Data and AI Ethics Framework]{source=cddo-2020-data-ethics-framework}* and the Open Data Institute's *[Data Ethics Canvas]{source=odi-2021-data-ethics-canvas}* turn
 these questions into structured checklists.
 
 **Why it is needed.** Laws lag behind technology. Many harmful practices were lawful before they
@@ -149,7 +149,7 @@ Choose where ethical questions are decided.
 ## 14.2 Fairness and Bias in Data {#sec-fairness-and-bias}
 
 Decisions built on data inherit its gaps and distortions. This section explains the main kinds of
-bias in data and what governance should require before data is used to decide about people.
+bias in data and what governance should require before data is used to decide about people (Figure 14.2).
 
 ![Figure 14.2 — Bias enters at collection, labelling, selection and use](../../assets/diagrams/rendered/ch14-bias-sources.png){#fig-14-2 width="100%"}
 
@@ -276,7 +276,7 @@ Choose how to handle a data set with known representativeness gaps.
 ## 14.3 Consent, Transparency and Dark Patterns {#sec-consent-and-transparency}
 
 Consent and transparency are the means by which people understand and steer the use of their data.
-This section sets governance rules for both and names the design practices that defeat them.
+This section sets governance rules for both and names the design practices that defeat them (Figure 14.3).
 
 ![Figure 14.3 — Valid consent is informed, free, specific and as easy to withdraw as to give](../../assets/diagrams/rendered/ch14-consent-quality.png){#fig-14-3 width="100%"}
 
@@ -387,7 +387,7 @@ Choose the lawful basis for a new marketing use of customer data.
 
 Two kinds of data need extra care: data about employees, because the employer holds power over them,
 and location data, because it reveals patterns of life. This section sets the governance rules for
-both.
+both (Figure 14.4).
 
 ![Figure 14.4 — Monitoring ranges from aggregate counts to continuous tracking of individuals](../../assets/diagrams/rendered/ch14-monitoring-scale.png){#fig-14-4 width="100%"}
 
@@ -489,7 +489,7 @@ Choose the form of data for monitoring staff or locations.
 ## 14.5 Ethics Review in Practice {#sec-ethics-review-in-practice}
 
 Principles help only when someone applies them to real proposals. This section describes a review
-process that is light for most cases, thorough for the hard ones and quick enough that teams use it.
+process that is light for most cases, thorough for the hard ones and quick enough that teams use it (Figure 14.5).
 
 ![Figure 14.5 — An ethics review triages proposals and spends time only on the hard ones](../../assets/diagrams/rendered/ch14-review-flow.png){#fig-14-5 width="100%"}
 
@@ -638,7 +638,7 @@ The forum approved this design with conditions. Counts are kept per 15 minutes p
 are stored. Signs at entrances explain the counting. The data is not linked to loyalty or payment
 data. Staff are counted like everyone else, without separation. Because the sensors still process
 images for a moment, the privacy officer recorded a legitimate-interest assessment, with the
-vendor's evidence that no frame is kept. The works council reviewed the design and agreed.
+vendor's evidence that no frame is kept. The works council reviewed the design and agreed (Figure 14.6).
 
 **Results.** The review took five weeks from questionnaire to decision. The pilot in 12 stores
 delivered staffing improvements within a quarter: queues at peak hours fell, and cleaning rounds
@@ -692,7 +692,8 @@ must back them.
 ## 14.8 Further Reading
 
 <!-- library:further-reading ch14 -->
-- Central Digital and Data Office. *Data Ethics Framework*. UK Government, updated 2020.
+- UK Government. *Data and AI Ethics Framework* (formerly the Data Ethics Framework). GOV.UK,
+  updated 18 December 2025.
 - Open Data Institute. *Data Ethics Canvas*. ODI, 2021.
 - European Data Protection Board. *Guidelines 05/2020 on Consent under Regulation 2016/679*. 2020.
 - European Data Protection Board. *Guidelines 03/2022 on deceptive design patterns in social media

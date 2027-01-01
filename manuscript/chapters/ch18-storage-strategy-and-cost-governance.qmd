@@ -35,7 +35,7 @@ copies, count the energy behind storage and keep an exit route open for every ma
 ## 18.1 The Storage Portfolio {#sec-storage-portfolio}
 
 An enterprise holds data on many kinds of storage, bought at different times for different reasons.
-This section describes the portfolio and the governance questions it raises.
+This section describes the portfolio and the governance questions it raises (Figure 18.1).
 
 ![Figure 18.1 — The storage portfolio spans kinds of storage, locations and copies](../../assets/diagrams/rendered/ch18-storage-portfolio.png){#fig-18-1 width="100%"}
 
@@ -187,7 +187,7 @@ The policy set is written once, but data lives in many engines. Each engine keep
 and protects data in its own way. This section applies classification, retention, deletion, backup,
 keys and residency to distributed, non-relational, object and vector databases and to data lakes. It
 sets what the policy requires of each kind. The design and the choice of each engine belong to the
-*Data Architecture Handbook*, Chapters 5 to 13.
+*Data Architecture Handbook*, Chapters 5 to 13 (Figure 18.2).
 
 ![Figure 18.2 — An engine review asks the same five policy questions of every database kind; a "no" becomes a dated exception, not silence](../../assets/diagrams/rendered/ch18-engine-review.png){#fig-18-2 width="100%"}
 
@@ -363,7 +363,7 @@ Choose how to apply the policy set to non-relational engines.
 ## 18.3 Tiering and Placement Policy {#sec-tiering-and-placement}
 
 Placement policy decides on which tier each data set lives, and when it moves. This section sets the
-rules that make placement follow access and retention.
+rules that make placement follow access and retention (Figure 18.3).
 
 ![Figure 18.3 — Retention is checked first; within it, recovery tier and access decide the tier](../../assets/diagrams/rendered/ch18-tiers.png){#fig-18-3 width="100%"}
 
@@ -474,7 +474,7 @@ Choose how data moves between tiers.
 ## 18.4 Ownership of Storage Cost {#sec-ownership-of-storage-cost}
 
 Cost that nobody sees is cost that nobody controls. This section assigns storage cost to the owners
-whose retention and copy decisions create it.
+whose retention and copy decisions create it (Figure 18.4).
 
 ![Figure 18.4 — Storage cost flows from data sets to owners through tags, showback and budgets](../../assets/diagrams/rendered/ch18-cost-flow.png){#fig-18-4 width="100%"}
 
@@ -588,7 +588,7 @@ Choose how storage cost reaches owners.
 ## 18.5 Footprint, Duplication and Sustainability {#sec-footprint-duplication-sustainability}
 
 Every unnecessary copy costs money, adds risk and consumes energy. This section treats duplication
-and environmental impact as governance concerns.
+and environmental impact as governance concerns (Figure 18.5).
 
 ![Figure 18.5 — Reducing copies cuts cost, risk and energy together](../../assets/diagrams/rendered/ch18-footprint.png){#fig-18-5 width="100%"}
 
@@ -705,7 +705,7 @@ Choose the first target for reducing storage footprint.
 ## 18.6 Consolidation and Exit {#sec-consolidation-and-exit}
 
 Storage strategies end with platforms that are hard to leave. This section governs the consolidation
-of storage platforms and the ability to exit them.
+of storage platforms and the ability to exit them (Figure 18.6).
 
 ![Figure 18.6 — Consolidation reduces platforms; exit planning keeps the remaining ones replaceable](../../assets/diagrams/rendered/ch18-exit.png){#fig-18-6 width="100%"}
 
@@ -850,7 +850,7 @@ runs under the retention schedule removed data beyond its period.
 
 **Step 4 — Governance.** The storage measures entered the governance dashboard: cost per domain,
 cost per terabyte per tier, share of data on each tier, multipliers of critical data sets and tag
-coverage. The yearly portfolio review became a standing item of the forum.
+coverage. The yearly portfolio review became a standing item of the forum (Figure 18.7).
 
 **Results.** The saving reached about 29 % in year two, about 550,000 euros a year, against a target
 of a third. Storage growth slowed from about 12 % to about 4 % a year, despite new data products.

@@ -1,5 +1,5 @@
 {
-  "commit": "c559c6c0650e3314fd97f66ce1edd0bf01c5715b",
+  "commit": "e54d6b0ac52759d16f3f7b7918e48002a0b17493",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "actian-nosql": {
@@ -1287,6 +1287,7 @@
       "citation": "Basel Committee on Banking Supervision. *Principles for Effective Risk Data Aggregation and Risk Reporting* (BCBS 239). Bank for International Settlements, 2013.",
       "kind": "guideline",
       "label": "BCBS 239",
+      "reviewed": "2027-01-01",
       "title": "Principles for Effective Risk Data Aggregation and Risk Reporting",
       "year": 2013
     },
@@ -1307,11 +1308,16 @@
       "year": 2022
     },
     "cddo-2020-data-ethics-framework": {
-      "citation": "Central Digital and Data Office. *Data Ethics Framework*. UK Government, updated 2020.",
+      "aliases": [
+        "Data Ethics Framework"
+      ],
+      "citation": "UK Government. *Data and AI Ethics Framework* (formerly the Data Ethics Framework). GOV.UK, updated 18 December 2025.",
       "kind": "framework",
-      "label": "Data Ethics Framework",
-      "title": "Data Ethics Framework",
-      "year": 2020
+      "label": "Data and AI Ethics Framework",
+      "reviewed": "2027-01-01",
+      "title": "Data and AI Ethics Framework",
+      "url": "https://www.gov.uk/government/publications/data-ethics-framework",
+      "year": 2025
     },
     "ch-fadp": {
       "aliases": [
@@ -1331,6 +1337,7 @@
     "cjeu-2022-case-c-184": {
       "citation": "Court of Justice of the European Union. Judgment of 1 August 2022, *OT v Vyriausioji tarnybinės etikos komisija*, C-184/20.",
       "kind": "law",
+      "reviewed": "2027-01-01",
       "title": "OT v Vyriausioji tarnybinės etikos komisija",
       "year": 2022
     },
@@ -1343,6 +1350,7 @@
     "cjeu-2025-case-c-413": {
       "citation": "Court of Justice of the European Union. Judgment of 4 September 2025, *EDPS v SRB*, C-413/23 P.",
       "kind": "law",
+      "reviewed": "2027-01-01",
       "title": "EDPS v SRB",
       "year": 2025
     },
@@ -1353,6 +1361,7 @@
       "citation": "COSO. *Internal Control — Integrated Framework*. Committee of Sponsoring Organizations of the Treadway Commission, 2013.",
       "kind": "framework",
       "label": "COSO Internal Control — Integrated Framework",
+      "reviewed": "2027-01-01",
       "title": "Internal Control — Integrated Framework",
       "year": 2013
     },
@@ -1384,6 +1393,7 @@
       "citation": "EDM Council. *Data Management Capability Assessment Model (DCAM)*, version 3. EDM Council.",
       "kind": "framework",
       "label": "DCAM",
+      "reviewed": "2027-01-01",
       "title": "Data Management Capability Assessment Model (DCAM)"
     },
     "dehghani-2022-data-mesh-delivering": {
@@ -1435,14 +1445,17 @@
       "year": 2023
     },
     "edpb-guidelines-01-2024": {
-      "citation": "European Data Protection Board. *Guidelines 1/2024 on processing of personal data based on Article 6(1)(f) GDPR*. EDPB, 2024.",
+      "citation": "European Data Protection Board. *Guidelines 1/2024 on processing of personal data based on Article 6(1)(f) GDPR*, version 2.0. EDPB, November 2026.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "Guidelines 1/2024 on processing of personal data based on Article 6(1)(f) GDPR",
-      "year": 2024
+      "url": "https://www.edpb.europa.eu/documents/guidelines/guidelines-12024-on-processing-of-personal-data-based-on-article-61f-gdpr_en",
+      "year": 2026
     },
     "edpb-guidelines-01-2025": {
       "citation": "European Data Protection Board. *Guidelines 01/2025 on Pseudonymisation*. EDPB, 2025.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "Guidelines 01/2025 on Pseudonymisation",
       "year": 2025
     },
@@ -1475,15 +1488,19 @@
       "aliases": [
         "Electronic Discovery Reference Model"
       ],
-      "citation": "EDRM. *Electronic Discovery Reference Model*. EDRM, Duke Law.",
+      "citation": "EDRM. *Electronic Discovery Reference Model (EDRM 2.0)*. EDRM, September 2026.",
       "kind": "framework",
       "label": "EDRM",
-      "title": "Electronic Discovery Reference Model"
+      "reviewed": "2027-01-01",
+      "title": "Electronic Discovery Reference Model",
+      "url": "https://edrm.net/resources/frameworks-and-standards/edrm-model/",
+      "year": 2026
     },
     "eu-com-2025-837-digital-omnibus": {
       "citation": "European Commission. *Digital Omnibus: proposal for a regulation amending the GDPR, the Data Act and other acts*. COM(2025) 837, November 2025.",
       "kind": "guideline",
       "label": "Digital Omnibus proposal",
+      "reviewed": "2027-01-01",
       "title": "Digital Omnibus: proposal for a regulation amending the GDPR, the Data Act and other acts",
       "year": 2025
     },
@@ -1556,6 +1573,7 @@
       "citation": "European Parliament and Council. *Directive (EU) 2024/2831 on improving working conditions in platform work*. Official Journal of the EU, 2024.",
       "kind": "law",
       "label": "Platform Work Directive",
+      "reviewed": "2027-01-01",
       "title": "Directive (EU) 2024/2831 on improving working conditions in platform work",
       "year": 2024
     },
@@ -1611,6 +1629,7 @@
       "citation": "European Parliament and Council. *Regulation (EU) 2022/868 (Data Governance Act)*. Official Journal of the EU, 2022.",
       "kind": "law",
       "label": "Data Governance Act",
+      "reviewed": "2027-01-01",
       "title": "Regulation (EU) 2022/868 (Data Governance Act)",
       "year": 2022
     },
@@ -1676,6 +1695,7 @@
       "citation": "European Parliament and Council. *Regulation (EU) 2025/327 on the European Health Data Space*. Official Journal of the EU, 2025.",
       "kind": "law",
       "label": "European Health Data Space Regulation",
+      "reviewed": "2027-01-01",
       "title": "Regulation (EU) 2025/327 on the European Health Data Space",
       "year": 2025
     },
@@ -1711,6 +1731,7 @@
       "citation": "United States Courts. *Federal Rules of Civil Procedure*, Rule 37(e). 2015 amendment.",
       "kind": "law",
       "label": "Federal Rules of Civil Procedure",
+      "reviewed": "2027-01-01",
       "title": "Federal Rules of Civil Procedure",
       "year": 2015
     },
@@ -1750,21 +1771,24 @@
     "ico-anonymisation-guidance": {
       "citation": "Information Commissioner's Office. *Anonymisation, pseudonymisation and privacy enhancing technologies guidance*. ICO.",
       "kind": "guideline",
-      "title": "Anonymisation, pseudonymisation and privacy enhancing technologies guidance"
+      "reviewed": "2027-01-01",
+      "title": "Anonymisation, pseudonymisation and privacy enhancing technologies guidance",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/anonymisation/"
     },
-    "idsa-ram-4": {
-      "aliases": [
-        "IDS-RAM"
-      ],
-      "citation": "International Data Spaces Association. *IDS Reference Architecture Model*, version 4. IDSA.",
+    "idsa-ram-2026-3": {
+      "citation": "International Data Spaces Association. *IDS Reference Architecture Model (IDS-RAM)*, Release 2026-3. IDSA, October 2026.",
       "kind": "framework",
       "label": "IDS Reference Architecture Model",
-      "title": "IDS Reference Architecture Model"
+      "reviewed": "2027-01-01",
+      "title": "IDS Reference Architecture Model",
+      "url": "https://internationaldataspaces.org/offers/reference-architecture/",
+      "year": 2026
     },
     "ieee-2883": {
       "citation": "IEEE. *IEEE Standard for Sanitizing Storage*. IEEE 2883-2022, 2022.",
       "kind": "standard",
       "label": "IEEE 2883",
+      "reviewed": "2027-01-01",
       "title": "IEEE Standard for Sanitizing Storage",
       "year": 2022
     },
@@ -1778,6 +1802,7 @@
       "citation": "The Institute of Internal Auditors. *Global Internal Audit Standards*. IIA, 2024.",
       "kind": "standard",
       "label": "Global Internal Audit Standards",
+      "reviewed": "2027-01-01",
       "title": "Global Internal Audit Standards",
       "year": 2024
     },
@@ -1789,6 +1814,7 @@
       "edition": "2025",
       "kind": "standard",
       "label": "ISO 14721",
+      "reviewed": "2027-01-01",
       "title": "Space data and information transfer systems — Open archival information system (OAIS) — Reference model",
       "year": 2025
     },
@@ -1797,6 +1823,7 @@
       "edition": "2016",
       "kind": "standard",
       "label": "ISO 15489-1",
+      "reviewed": "2027-01-01",
       "title": "Information and documentation — Records management — Part 1: Concepts and principles",
       "year": 2016
     },
@@ -1808,6 +1835,7 @@
       "edition": "2020",
       "kind": "standard",
       "label": "ISO 17442-1",
+      "reviewed": "2027-01-01",
       "title": "Financial services — Legal entity identifier (LEI) — Part 1: Assignment",
       "year": 2020
     },
@@ -1819,6 +1847,7 @@
       "edition": "2020",
       "kind": "standard",
       "label": "ISO 19005-4",
+      "reviewed": "2027-01-01",
       "title": "Document management — Electronic document file format for long-term preservation — Part 4: Use of ISO 32000-2 (PDF/A-4)",
       "year": 2020
     },
@@ -1849,6 +1878,7 @@
       "edition": "2020",
       "kind": "standard",
       "label": "ISO 3166-1",
+      "reviewed": "2027-01-01",
       "title": "Codes for the representation of names of countries and their subdivisions — Part 1: Country code",
       "year": 2020
     },
@@ -1862,6 +1892,7 @@
       "citation": "ISO 8000. *Data quality*, several parts.",
       "kind": "standard",
       "label": "ISO 8000",
+      "reviewed": "2027-01-01",
       "title": "Data quality"
     },
     "iso-8000-8": {
@@ -1869,6 +1900,7 @@
       "edition": "2015",
       "kind": "standard",
       "label": "ISO 8000-8",
+      "reviewed": "2027-01-01",
       "title": "Data quality — Part 8: Information and data quality: Concepts and measuring",
       "year": 2015
     },
@@ -1877,6 +1909,7 @@
       "edition": "2023",
       "kind": "standard",
       "label": "ISO/IEC 11179-1",
+      "reviewed": "2027-01-01",
       "title": "Information technology — Metadata registries (MDR) — Part 1: Framework",
       "year": 2023
     },
@@ -1885,6 +1918,7 @@
       "edition": "2018",
       "kind": "standard",
       "label": "ISO/IEC 20889",
+      "reviewed": "2027-01-01",
       "title": "Privacy enhancing data de-identification terminology and classification of techniques",
       "year": 2018
     },
@@ -1904,6 +1938,7 @@
       "edition": "2008",
       "kind": "standard",
       "label": "ISO/IEC 25012",
+      "reviewed": "2027-01-01",
       "title": "Software engineering — Software product Quality Requirements and Evaluation (SQuaRE) — Data quality model",
       "year": 2008
     },
@@ -1951,6 +1986,7 @@
       "edition": "2025",
       "kind": "standard",
       "label": "ISO/IEC 27031",
+      "reviewed": "2027-01-01",
       "title": "Cybersecurity — Information and communication technology readiness for business continuity",
       "year": 2025
     },
@@ -1959,6 +1995,7 @@
       "edition": "2024",
       "kind": "standard",
       "label": "ISO/IEC 27040",
+      "reviewed": "2027-01-01",
       "title": "Information technology — Security techniques — Storage security",
       "year": 2024
     },
@@ -1979,6 +2016,7 @@
       "edition": "2026",
       "kind": "standard",
       "label": "ISO/IEC 38505-1",
+      "reviewed": "2027-01-01",
       "title": "Information technology — Governance of data — Part 1: Application of ISO/IEC 38500 to the governance of data",
       "year": 2026
     },
@@ -1987,6 +2025,7 @@
       "edition": "2024",
       "kind": "standard",
       "label": "ISO/IEC 5259-2",
+      "reviewed": "2027-01-01",
       "title": "Artificial intelligence — Data quality for analytics and machine learning — Part 2: Data quality measures",
       "year": 2024
     },
@@ -2002,6 +2041,7 @@
       "edition": "2023",
       "kind": "standard",
       "label": "ISO/IEC 8183",
+      "reviewed": "2027-01-01",
       "title": "Information technology — Artificial intelligence — Data life cycle framework",
       "year": 2023
     },
@@ -2061,8 +2101,18 @@
       "citation": "MLCommons. *Croissant Format Specification*, version 1.0. 2024.",
       "kind": "standard",
       "label": "Croissant",
+      "reviewed": "2027-01-01",
       "title": "Croissant Format Specification",
       "year": 2024
+    },
+    "mlcommons-2026-croissant-1-1": {
+      "citation": "MLCommons. *Croissant Format Specification*, version 1.1. mlcommons.org, February 2026.",
+      "kind": "standard",
+      "label": "Croissant 1.1",
+      "reviewed": "2027-01-01",
+      "title": "Croissant Format Specification",
+      "url": "https://mlcommons.org/2026/02/croissant-1-1-standard/",
+      "year": 2026
     },
     "moreq2010": {
       "citation": "DLM Forum. *MoReq2010: Modular Requirements for Records Systems*. DLM Forum Foundation, 2011.",
@@ -2101,6 +2151,7 @@
       "citation": "NIST. *Data Integrity: Recovering from Ransomware and Other Destructive Events*. SP 1800-11, 2020.",
       "kind": "standard",
       "label": "NIST SP 1800-11",
+      "reviewed": "2027-01-01",
       "title": "Data Integrity: Recovering from Ransomware and Other Destructive Events",
       "year": 2020
     },
@@ -2119,6 +2170,7 @@
       "citation": "NIST SP 800-122. *Guide to Protecting the Confidentiality of Personally Identifiable Information (PII)*. National Institute of Standards and Technology, 2010.",
       "kind": "standard",
       "label": "NIST SP 800-122",
+      "reviewed": "2027-01-01",
       "title": "Guide to Protecting the Confidentiality of Personally Identifiable Information (PII)",
       "year": 2010
     },
@@ -2137,6 +2189,7 @@
       "citation": "NIST. *Guideline for Using Cryptographic Standards in the Federal Government: Cryptographic Mechanisms*. SP 800-175B Rev. 1, 2020.",
       "kind": "standard",
       "label": "NIST SP 800-175B",
+      "reviewed": "2027-01-01",
       "title": "Guideline for Using Cryptographic Standards in the Federal Government: Cryptographic Mechanisms",
       "year": 2020
     },
@@ -2144,6 +2197,7 @@
       "citation": "NIST. *Security Guidelines for Storage Infrastructure*. SP 800-209, 2020.",
       "kind": "standard",
       "label": "NIST SP 800-209",
+      "reviewed": "2027-01-01",
       "title": "Security Guidelines for Storage Infrastructure",
       "year": 2020
     },
@@ -2168,6 +2222,7 @@
       "citation": "NIST. *Recommendation for Key Management: Part 2 — Best Practices for Key Management Organizations*. SP 800-57 Part 2 Rev. 1, 2019.",
       "kind": "standard",
       "label": "NIST SP 800-57 Part 2",
+      "reviewed": "2027-01-01",
       "title": "Recommendation for Key Management: Part 2 — Best Practices for Key Management Organizations",
       "year": 2019
     },
@@ -2175,6 +2230,7 @@
       "citation": "NIST SP 800-60 Vol. 1 Rev. 1. *Guide for Mapping Types of Information and Information Systems to Security Categories*. National Institute of Standards and Technology, 2008.",
       "kind": "standard",
       "label": "NIST SP 800-60",
+      "reviewed": "2027-01-01",
       "title": "Guide for Mapping Types of Information and Information Systems to Security Categories",
       "year": 2008
     },
@@ -2193,6 +2249,7 @@
       "citation": "Open Data Institute. *Data Ethics Canvas*. ODI, 2021.",
       "kind": "framework",
       "label": "Data Ethics Canvas",
+      "reviewed": "2027-01-01",
       "title": "Data Ethics Canvas",
       "year": 2021
     },
@@ -2229,6 +2286,7 @@
       "citation": "OpenLineage. *OpenLineage Specification*. LF AI and Data Foundation.",
       "kind": "standard",
       "label": "OpenLineage",
+      "reviewed": "2027-01-01",
       "title": "OpenLineage Specification"
     },
     "pci-dss-4-0-1": {
@@ -2344,6 +2402,7 @@
       "citation": "W3C. *Data Catalog Vocabulary (DCAT) — Version 3*. W3C Recommendation, 2024.",
       "kind": "standard",
       "label": "DCAT",
+      "reviewed": "2027-01-01",
       "title": "Data Catalog Vocabulary (DCAT) — Version 3",
       "year": 2024
     },
@@ -2354,6 +2413,7 @@
       "citation": "W3C. *PROV-DM: The PROV Data Model*. W3C Recommendation, 2013.",
       "kind": "standard",
       "label": "PROV-DM",
+      "reviewed": "2027-01-01",
       "title": "PROV-DM: The PROV Data Model",
       "year": 2013
     },
@@ -2491,6 +2551,7 @@
         "DG": "AI literacy is the ability of staff to understand how AI systems use data, what they can do and which rules apply."
       },
       "definition": "The ability of people to use, question and limit AI in their own tasks.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:8.2",
       "term": "AI literacy"
     },
@@ -2650,6 +2711,7 @@
       ],
       "definition": "Basel Committee on Banking Supervision",
       "full_name": "Basel Committee on Banking Supervision",
+      "reviewed": "2027-01-01",
       "term": "BCBS"
     },
     "benefit-tracking": {
@@ -3124,6 +3186,7 @@
       ],
       "definition": "Data Management Association International",
       "full_name": "Data Management Association International",
+      "reviewed": "2027-01-01",
       "term": "DAMA"
     },
     "dark-data": {
@@ -3709,6 +3772,7 @@
         "DG": "Data sovereignty is the principle that data is subject to the laws and control of the jurisdictions that can reach it."
       },
       "definition": "Control over where data is stored and processed, and who may access it.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:17.1.1",
       "term": "Data sovereignty"
     },
@@ -3839,6 +3903,7 @@
       ],
       "definition": "Data Management Capability Assessment Model",
       "full_name": "Data Management Capability Assessment Model",
+      "reviewed": "2027-01-01",
       "term": "DCAM"
     },
     "dcat-acronym": {
@@ -3847,6 +3912,7 @@
       ],
       "definition": "Data Catalog Vocabulary",
       "full_name": "Data Catalog Vocabulary",
+      "reviewed": "2027-01-01",
       "term": "DCAT"
     },
     "de-identification": {
@@ -4004,6 +4070,7 @@
       ],
       "definition": "Data Management Body of Knowledge",
       "full_name": "Data Management Body of Knowledge",
+      "reviewed": "2027-01-01",
       "term": "DMBOK"
     },
     "document-exposure": {
@@ -4056,6 +4123,7 @@
         "SA": "Digital Operational Resilience Act (EU Regulation 2022/2554): ICT risk and resilience obligations for financial entities."
       },
       "definition": "DevOps Research and Assessment; also the Digital Operational Resilience Act of the European Union",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:3.1.5",
       "term": "DORA"
     },
@@ -4065,6 +4133,7 @@
       ],
       "definition": "Data protection officer",
       "full_name": "Data protection officer",
+      "reviewed": "2027-01-01",
       "term": "DPO"
     },
     "edpb-acronym": {
@@ -4074,6 +4143,7 @@
       ],
       "definition": "European Data Protection Board",
       "full_name": "European Data Protection Board",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:11.3",
       "term": "EDPB"
     },
@@ -4083,6 +4153,7 @@
       ],
       "definition": "European Economic Area",
       "full_name": "European Economic Area",
+      "reviewed": "2027-01-01",
       "term": "EEA"
     },
     "electronic-discovery": {
@@ -4125,6 +4196,7 @@
       ],
       "definition": "Enterprise resource planning",
       "full_name": "Enterprise resource planning",
+      "reviewed": "2027-01-01",
       "term": "ERP"
     },
     "escalation-paths": {
@@ -4223,6 +4295,7 @@
       ],
       "definition": "Swiss Federal Act on Data Protection",
       "full_name": "Swiss Federal Act on Data Protection",
+      "reviewed": "2027-01-01",
       "term": "FADP"
     },
     "fairness-requirements": {
@@ -4330,6 +4403,7 @@
       },
       "definition": "General Data Protection Regulation",
       "full_name": "General Data Protection Regulation",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:11.3",
       "term": "GDPR"
     },
@@ -4451,6 +4525,7 @@
         "DG": "Horizon scanning watches law, technology and practice for changes that will affect data governance, and decides when to act on each."
       },
       "definition": "Regular observation of technology, regulation and research, with a filter and a link to decisions.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:23.1",
       "term": "Horizon scanning"
     },
@@ -4698,6 +4773,7 @@
       ],
       "definition": "Legal Entity Identifier",
       "full_name": "Legal Entity Identifier",
+      "reviewed": "2027-01-01",
       "term": "LEI"
     },
     "lifecycle-automation": {
@@ -5041,6 +5117,7 @@
       },
       "definition": "National Institute of Standards and Technology, United States",
       "full_name": "National Institute of Standards and Technology",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:13.2.1",
       "term": "NIST"
     },
@@ -5074,6 +5151,7 @@
       ],
       "definition": "Open Archival Information System",
       "full_name": "Open Archival Information System",
+      "reviewed": "2027-01-01",
       "term": "OAIS"
     },
     "online-marketplace-rules": {
@@ -5186,6 +5264,7 @@
       ],
       "definition": "Personally identifiable information",
       "full_name": "Personally identifiable information",
+      "reviewed": "2027-01-01",
       "term": "PII"
     },
     "placement-policy": {
@@ -5197,6 +5276,7 @@
         "DG": "A placement policy is a set of rules that assigns data sets to tiers by their access pattern, recovery objectives, retention and classification."
       },
       "definition": "The rules that decide where each type of workload runs: defaults, tests, exceptions and records.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:5.5.1",
       "term": "Placement policy"
     },
@@ -5569,6 +5649,7 @@
         "DG": "A recovery point objective is the maximum amount of data, measured in time, that may be lost when a data set is recovered."
       },
       "definition": "The maximum data loss, expressed as a time, that a service or data store may suffer in a disaster (RPO).",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:2.1.3",
       "term": "Recovery point objective"
     },
@@ -5609,6 +5690,7 @@
         "DG": "A recovery time objective is the maximum time within which a data set must be restored to a usable state after an incident."
       },
       "definition": "The maximum time allowed to restore a service or data store after a disaster (RTO).",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:2.1.3",
       "term": "Recovery time objective"
     },

@@ -118,7 +118,8 @@ of market examples, which are examples and not recommendations.
 - Article 29 Working Party. *Opinion 05/2014 on Anonymisation Techniques*. WP216, 2014.
 - Cavoukian, A. *Privacy by Design: The 7 Foundational Principles*. Information and Privacy
   Commissioner of Ontario, 2009.
-- Central Digital and Data Office. *Data Ethics Framework*. UK Government, updated 2020.
+- UK Government. *Data and AI Ethics Framework* (formerly the Data Ethics Framework). GOV.UK,
+  updated 18 December 2025.
 - Confidential Computing Consortium. *A Technical Analysis of Confidential Computing*. Linux
   Foundation, 2022.
 - Court of Justice of the European Union. Judgment of 1 August 2022, *OT v Vyriausioji tarnybinės
@@ -140,7 +141,7 @@ of market examples, which are examples and not recommendations.
 - European Data Protection Board. *Guidelines 05/2021 on the interplay between Article 3 and Chapter
   V of the GDPR*, version 2.0. 2023.
 - European Data Protection Board. *Guidelines 1/2024 on processing of personal data based on Article
-  6(1)(f) GDPR*. EDPB, 2024.
+  6(1)(f) GDPR*, version 2.0. EDPB, November 2026.
 - European Data Protection Board. *Recommendations 01/2020 on measures that supplement transfer
   tools*, version 2.0. 2021.
 - European Parliament and Council. *Directive (EU) 2024/2831 on improving working conditions in
@@ -150,7 +151,8 @@ of market examples, which are examples and not recommendations.
 - Information Commissioner's Office. *Age Appropriate Design Code*. ICO, 2020.
 - Information Commissioner's Office. *Anonymisation, pseudonymisation and privacy enhancing
   technologies guidance*. ICO.
-- International Data Spaces Association. *IDS Reference Architecture Model*, version 4. IDSA.
+- International Data Spaces Association. *IDS Reference Architecture Model (IDS-RAM)*, Release
+  2026-3. IDSA, October 2026.
 - ISO/IEC 20889:2018. *Privacy enhancing data de-identification terminology and classification of
   techniques*. ISO, 2018.
 - ISO/IEC 5259-2:2024. *Artificial intelligence — Data quality for analytics and machine learning —
@@ -185,7 +187,7 @@ of market examples, which are examples and not recommendations.
 - Cybersecurity and Infrastructure Security Agency and Multi-State Information Sharing and Analysis
   Center. *#StopRansomware Guide*. 2023.
 - DLM Forum. *MoReq2010: Modular Requirements for Records Systems*. DLM Forum Foundation, 2011.
-- EDRM. *Electronic Discovery Reference Model*. EDRM, Duke Law.
+- EDRM. *Electronic Discovery Reference Model (EDRM 2.0)*. EDRM, September 2026.
 - Commission Delegated Regulation (EU) 2024/1364 of 14 March 2024 on the first phase of the
   establishment of a common Union rating scheme for data centres.
 - European Data Protection Board. *Opinion 28/2024 on Certain Data Protection Aspects Related to the
@@ -214,6 +216,7 @@ of market examples, which are examples and not recommendations.
 - Longpre, S. et al. "Consent in Crisis: The Rapid Decline of the AI Data Commons". *NeurIPS
   Datasets and Benchmarks Track*, 2024.
 - MLCommons. *Croissant Format Specification*, version 1.0. 2024.
+- MLCommons. *Croissant Format Specification*, version 1.1. mlcommons.org, February 2026.
 - Swanson, M. et al. *NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information
   Systems*. NIST, May 2010.
 - NIST. *Data Integrity: Recovering from Ransomware and Other Destructive Events*. SP 1800-11, 2020.

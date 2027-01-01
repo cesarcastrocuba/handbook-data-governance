@@ -83,7 +83,7 @@ references:
     - eu-regulation-2022-868
     - ico-2020-age-appropriate-design-code
     - ico-anonymisation-guidance
-    - idsa-ram-4
+    - idsa-ram-2026-3
     - iso-iec-20889
     - iso-iec-5259-2
     - mehrabi-2021-survey-bias-fairness
@@ -120,6 +120,7 @@ references:
     - iso-iec-8183
     - longpre-2024-consent-crisis-rapid
     - mlcommons-2024-croissant
+    - mlcommons-2026-croissant-1-1
     - nist-sp-800-34r1
     - nist-sp-1800-11
     - nist-sp-800-88r2
@@ -599,7 +600,7 @@ further_reading:
     - edpb-guidelines-05-2021
     - eu-regulation-2023-2854
     - eu-regulation-2022-868
-    - idsa-ram-4
+    - idsa-ram-2026-3
     - eclipse-dataspace-protocol-1-0
     ch14:
     - cddo-2020-data-ethics-framework
@@ -653,6 +654,7 @@ further_reading:
     - gebru-2021-datasheets-datasets
     - pushkarna-2022-data-cards-purposeful
     - mlcommons-2024-croissant
+    - mlcommons-2026-croissant-1-1
     - longpre-2024-consent-crisis-rapid
     - ogsp-2026-owasp-top-10
     ch20:

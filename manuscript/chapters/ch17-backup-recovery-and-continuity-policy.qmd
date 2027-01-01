@@ -37,7 +37,7 @@ recovery priorities before the crisis.
 ## 17.1 Recovery Objectives per Data Set {#sec-recovery-objectives}
 
 Recovery objectives turn a vague wish for safety into two numbers that systems can be designed for.
-This section explains the objectives, who sets them and how data sets are grouped into tiers.
+This section explains the objectives, who sets them and how data sets are grouped into tiers (Figure 17.1).
 
 ![Figure 17.1 — RPO looks back to the last good copy; RTO looks forward to restored service](../../assets/diagrams/rendered/ch17-rpo-rto.png){#fig-17-1 width="100%"}
 
@@ -172,7 +172,7 @@ Choose how recovery objectives are set.
 ## 17.2 Backup Policy and the 3-2-1-1-0 Rule {#sec-backup-policy}
 
 A backup policy states which copies must exist, where, for how long and under whose control. This
-section sets out the 3-2-1-1-0 rule and the decisions a policy must make.
+section sets out the 3-2-1-1-0 rule and the decisions a policy must make (Figure 17.2).
 
 ![Figure 17.2 — The 3-2-1-1-0 rule: copies, media, location, isolation and verified restores](../../assets/diagrams/rendered/ch17-rule-32110.png){#fig-17-2 width="100%"}
 
@@ -284,7 +284,7 @@ Choose how long operational backups are kept.
 ## 17.3 Immutable and Isolated Copies {#sec-immutable-and-isolated-copies}
 
 Backups are now a primary target of attackers. This section sets the governance requirements for
-copies that an attacker cannot change, delete or reach.
+copies that an attacker cannot change, delete or reach (Figure 17.3).
 
 ![Figure 17.3 — The recovery vault: pulled, immutable copies in a separate organization, with escrowed keys and a clean room](../../assets/diagrams/rendered/ch17-isolation.png){#fig-17-3 width="100%"}
 
@@ -386,7 +386,7 @@ Choose the level of isolation for recovery copies.
 ## 17.4 Restore Testing Requirements {#sec-restore-testing}
 
 A backup is worth only what it restores. This section sets the requirements for testing restores,
-from single files to whole services, and for reporting the results.
+from single files to whole services, and for reporting the results (Figure 17.4).
 
 ![Figure 17.4 — Restore tests grow from files to data sets to whole services under attack scenarios](../../assets/diagrams/rendered/ch17-restore-tests.png){#fig-17-4 width="100%"}
 
@@ -489,7 +489,7 @@ Choose the depth of restore testing for tier 1 data.
 ## 17.5 Data in Business Continuity and Crisis {#sec-data-in-continuity-and-crisis}
 
 Business continuity plans often list applications and people, but not the data that both depend on.
-This section places data in continuity planning and in the decisions taken during a crisis.
+This section places data in continuity planning and in the decisions taken during a crisis (Figure 17.5).
 
 ![Figure 17.5 — In a crisis, data decisions follow priorities agreed beforehand](../../assets/diagrams/rendered/ch17-crisis-data.png){#fig-17-5 width="100%"}
 
@@ -627,7 +627,7 @@ catalog.
 **Step 3 — Policy and vault scope.** The backup policy applied the 3-2-1-1-0 rule to tiers 1 to 3.
 Tier 4 received a simpler rule. The vault scope was set to tiers 1 and 2, with configuration,
 identity data and escrowed keys. Fourteen software-as-a-service applications were reviewed, and six
-received third-party backup.
+received third-party backup (Figure 17.6).
 
 **Step 4 — Testing.** The first round of restore tests covered all 40 data sets. Staff who had not
 built the systems used written procedures and escrowed keys. Thirty-one passed. Nine failed for

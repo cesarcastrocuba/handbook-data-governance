@@ -35,7 +35,7 @@ committees.
 ## 1.1 What Data Governance Is For {#sec-what-data-governance-is-for}
 
 Data governance is often explained by its bodies and roles. This section starts from its purpose:
-the decisions that have to be made about data, and the trust that follows when they are made well.
+the decisions that have to be made about data, and the trust that follows when they are made well (Figure 1.1).
 
 ![Figure 1.1 — Data governance turns decisions about data into accountable, checked rules](../../assets/diagrams/rendered/ch01-purpose.png){#fig-1-1 width="100%"}
 
@@ -174,7 +174,7 @@ Choose the first focus of data governance.
 ## 1.2 Data as Asset and Liability {#sec-asset-and-liability}
 
 Data creates value and risk at the same time. This section shows why governance must weigh both, and
-why keeping data is never free.
+why keeping data is never free (Figure 1.2).
 
 ![Figure 1.2 — Every data set has a value side and a liability side](../../assets/diagrams/rendered/ch01-asset-liability.png){#fig-1-2 width="100%"}
 
@@ -303,7 +303,7 @@ Choose how to express the value of data.
 ## 1.3 Governance, Management and Architecture {#sec-governance-management-architecture}
 
 Governance is often confused with data management or with data architecture. This section separates
-them and shows how they work together.
+them and shows how they work together (Figure 1.3).
 
 ![Figure 1.3 — Governance directs management and coordinates security, privacy and records; architecture designs](../../assets/diagrams/rendered/ch01-disciplines.png){#fig-1-3 width="100%"}
 
@@ -431,7 +431,7 @@ Choose where data governance sits in the organization.
 ## 1.4 Principles of Data Governance {#sec-principles}
 
 Principles are short, durable statements that guide decisions when no specific rule exists. This
-section proposes principles that have held across many programmes and explains each one.
+section proposes principles that have held across many programmes and explains each one (Figure 1.4).
 
 ![Figure 1.4 — Six principles guide decisions where no rule exists](../../assets/diagrams/rendered/ch01-principles.png){#fig-1-4 width="100%"}
 
@@ -549,7 +549,7 @@ Choose how principles are enforced.
 ## 1.5 Maturity and Starting Points {#sec-maturity-and-starting}
 
 No enterprise starts from zero, and none can do everything at once. This section shows how to assess
-where governance stands and how to start with a minimum that grows.
+where governance stands and how to start with a minimum that grows (Figure 1.5).
 
 ![Figure 1.5 — Start from pain, build minimum viable governance, then grow](../../assets/diagrams/rendered/ch01-starting.png){#fig-1-5 width="100%"}
 
@@ -709,7 +709,7 @@ four-level classification scheme and a glossary of 40 disputed terms. Until a sc
 dated interim rule kept the existing periods and barred new indefinite stores; Chapter 16 explains
 why a blanket period is a trap. A forum brought together the four domain owners, the chief data
 officer, the privacy officer and the security chief. The forum would meet monthly for six months and
-then only when decisions were pending.
+then only when decisions were pending (Figure 1.6).
 
 ![Figure 1.6 — From pain points to decisions: the retailer's minimum viable governance and the owners it could not assign](../../assets/diagrams/rendered/ch01-retailer-scope.png){#fig-1-6 width="100%"}
 

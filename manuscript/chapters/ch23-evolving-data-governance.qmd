@@ -37,7 +37,7 @@ Scan the horizon yearly, and change policies before the change arrives.
 ## 23.1 Scaling Governance with Domains {#sec-scaling-governance-with-domains}
 
 As data use grows, central governance cannot review every decision. This section explains how to
-move decisions to domains while keeping common rules.
+move decisions to domains while keeping common rules (Figure 23.1).
 
 ![Figure 23.1 — Common rules stay central while domains decide within them](../../assets/diagrams/rendered/ch23-federated-scale.png){#fig-23-1 width="100%"}
 
@@ -171,7 +171,7 @@ Choose how to move governance decisions to domains.
 
 Much governance work is repetitive: describing data, classifying it, checking rules and answering
 questions. This section explains what can be automated, where AI helps and where people must stay in
-charge.
+charge (Figure 23.2).
 
 ![Figure 23.2 — Machines draft, classify and check; people confirm and decide](../../assets/diagrams/rendered/ch23-governance-automation.png){#fig-23-2 width="100%"}
 
@@ -304,7 +304,7 @@ Choose how AI suggestions enter the catalog.
 ## 23.3 Mergers, Divestments and Migrations {#sec-mergers-divestments-migrations}
 
 When businesses are bought or sold and systems are moved, data crosses boundaries in bulk. This
-section explains the governance of data in these events.
+section explains the governance of data in these events (Figure 23.3).
 
 ![Figure 23.3 — Acquisitions, divestments and migrations move data across boundaries](../../assets/diagrams/rendered/ch23-boundary-events.png){#fig-23-3 width="100%"}
 
@@ -435,7 +435,7 @@ Choose how shared data is handled in a divestment.
 ## 23.4 Retiring Data and Systems {#sec-retiring-data-and-systems}
 
 Every system and data set reaches its end. This section explains how to retire them so that records
-survive, copies disappear and costs stop.
+survive, copies disappear and costs stop (Figure 23.4).
 
 ![Figure 23.4 — Retirement keeps what is required, deletes the rest and proves both](../../assets/diagrams/rendered/ch23-retirement.png){#fig-23-4 width="100%"}
 
@@ -565,7 +565,7 @@ Choose how to keep data from a retired system.
 ## 23.5 Emerging Directions {#sec-emerging-directions}
 
 Data governance changes with law, technology and use. This section describes directions that are
-likely to matter in the coming years, and how to prepare without chasing every trend.
+likely to matter in the coming years, and how to prepare without chasing every trend (Figure 23.5).
 
 ![Figure 23.5 — Several directions will shape data governance in the coming years](../../assets/diagrams/rendered/ch23-emerging.png){#fig-23-5 width="100%"}
 
@@ -727,7 +727,7 @@ for the statutory period.
 **Step 3 — Legal basis and notices.** The privacy officer confirmed the basis for transferring
 contact data of business customers under the sale contract. Contacts were informed by a notice from
 both companies. Legal holds affecting the unit were listed, and the related records stayed with the
-retailer.
+retailer (Figure 23.6).
 
 ![Figure 23.6 — Separating the wholesale unit: a rule for each shared data set, checked extracts and deletion with evidence](../../assets/diagrams/rendered/ch23-divestment-flow.png){#fig-23-6 width="100%"}
 
