@@ -11,8 +11,7 @@ protection requirements that every store and every team can follow. It sets the 
 encryption at rest, in transit and in use, and it decides who owns keys and who holds them. It
 treats access as a governed decision with reviews, not as a ticket that is granted once and
 forgotten. It ends with monitoring, because a rule nobody watches is a wish. The design of controls
-belongs to security architecture. Chapters 14 and 15 of the *Security Architecture Handbook*
-({SEC:14.3}, {SEC:15.2}) describe how encryption and key management are built. This chapter is about
+belongs to security architecture. Chapters 14 and 15 of the *Security Architecture Handbook* ({SEC:14.3}, {SEC:15.2}) describe how encryption and key management are built. This chapter is about
 the decisions behind them: what is required, for which data, owned by whom, and proved how. The
 chapter closes with the retailer as it writes one encryption standard for about 310 database
 instances, its object storage and its file shares.
@@ -170,8 +169,7 @@ algorithms and keys, and under whose accountability.
 **What it includes.** Scope by class and state. Approved algorithms and minimum key lengths,
 referenced to a cryptographic standard. Rules for key types and ownership (Section 12.3). Rules for
 exceptions. Evidence requirements: configuration reports, key inventories and test results. Links to
-the key management standard of the security function, described in the *Security Architecture
-Handbook* ({SEC:15.2}). [NIST SP 800-175B]{source=nist-sp-800-175b-r1} gives guidance on using approved algorithms, and NIST SP
+the key management standard of the security function, described in the *Security Architecture Handbook* ({SEC:15.2}). [NIST SP 800-175B]{source=nist-sp-800-175b-r1} gives guidance on using approved algorithms, and NIST SP
 800-57 Part 1 on key management.
 
 **Why it is needed.** Encryption is now cheap and often switched on by default. The difficult
@@ -255,8 +253,7 @@ protocols without redesigning the systems that use them.
 **Purpose.** It keeps protection valid as algorithms weaken and as quantum computing threatens
 today's public-key cryptography.
 
-**What it includes.** An inventory of where cryptography is used, which Chapter 15 of the *Security
-Architecture Handbook* ({SEC:15.1}) calls a cryptographic inventory. Central key and certificate
+**What it includes.** An inventory of where cryptography is used, which Chapter 15 of the *Security Architecture Handbook* ({SEC:15.1}) calls a cryptographic inventory. Central key and certificate
 services instead of keys embedded in code. Configuration rather than hard-coded algorithms. A plan
 for post-quantum migration. NIST published its first post-quantum standards, FIPS 203, 204 and 205,
 in August 2024. NIST IR 8547, finalized in 2026, sets the timeline: quantum-vulnerable public-key
@@ -738,8 +735,7 @@ custodian role went to the central data platform team (Figure 12.6).
 
 **Step 4 — Migration.** The move to customer-managed keys ran in waves by engine. It started with
 cloud databases, where a setting and a re-encryption sufficed. The lakehouse followed. Its design,
-with one key-encryption key per domain and class, is described in the *Data Architecture Handbook*,
-[Chapter 17 (Encryption and Key Management for Data)]({DA:17}). The connections without TLS were
+with one key-encryption key per domain and class, is described in the *Data Architecture Handbook*, [Chapter 17 (Encryption and Key Management for Data)]({DA:17}). The connections without TLS were
 fixed by replacing two old reporting drivers. The last three Restricted instances could not move.
 Two were in a payroll package awaiting replacement, and one was the object database of the warehouse
 management system. Each received a dated exception with compensating controls: network isolation,

@@ -15,8 +15,7 @@ governance during mergers, divestments and migrations, when data crosses boundar
 explains how to retire data and systems without losing records or leaving copies behind. It ends
 with directions that are likely to shape data governance in the coming years. Chapter 19 of the
 *Enterprise Architecture Handbook* ({EA:19.3}) covers mergers and divestitures from the architecture
-side. The *Security Architecture Handbook* ({SEC:23.5}) and the *Enterprise AI Governance Handbook*
-({AIG:23.1}) look ahead in their own fields. The chapter closes with the retailer's separation of
+side. The *Security Architecture Handbook* ({SEC:23.5}) and the *Enterprise AI Governance Handbook* ({AIG:23.1}) look ahead in their own fields. The chapter closes with the retailer's separation of
 data after selling a business unit.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
@@ -324,8 +323,7 @@ capability for critical data. Clean team rules for sharing data before completio
 
 **Why it is needed.** Data liabilities move with the business. An acquired company with unlawful
 marketing lists or unreported breaches brings its fines with it. Poor master data drives up
-integration cost. Both should be known before signature. The *Enterprise Architecture Handbook*
-({EA:19.3}) covers due diligence from the architecture side.
+integration cost. Both should be known before signature. The *Enterprise Architecture Handbook* ({EA:19.3}) covers due diligence from the architecture side.
 
 ### 23.3.2 Integrating Acquired Data
 
@@ -581,8 +579,7 @@ trends that fade.
 **What it includes.** Sources: official journals, regulators, standards bodies, industry groups and
 technology releases. A watch list with an owner per item. A rating of likely effect and timing. A
 rule for action: monitor, prepare or implement. A yearly review with the forum. A link to the
-register of obligations for legal items (Chapter 20). The *Enterprise AI Governance Handbook*
-({AIG:23.1}) applies the same method to AI.
+register of obligations for legal items (Chapter 20). The *Enterprise AI Governance Handbook* ({AIG:23.1}) applies the same method to AI.
 
 **Why it is needed.** Governance that reacts only when a law applies has months instead of years.
 Governance that reacts to every trend wastes effort. A watch list with owners and rules for action
@@ -639,8 +636,7 @@ Requirements in contracts with providers. The protection standard of Chapter 12 
 algorithms change.
 
 **Why it is needed.** Data kept for ten years or more may outlive the algorithms that protect it
-today. The migration of cryptography takes years in a large estate. The *Security Architecture
-Handbook* ({SEC:15.2}) covers the cryptographic side; governance decides which data goes first.
+today. The migration of cryptography takes years in a large estate. The *Security Architecture Handbook* ({SEC:15.2}) covers the cryptographic side; governance decides which data goes first.
 
 ### 23.5.5 Data Spaces and Digital Passports
 

@@ -13,8 +13,7 @@ starts with a register of data risks that the business owns. It describes how da
 tested, continuously where possible and by people where necessary. It covers audits and
 certifications, and what they can and cannot prove. It sets out breach readiness, because the first
 hours after a breach decide most of its cost. It ends with reporting to the board, which must
-understand data risk well enough to set its appetite. Chapter 22 of the *Security Architecture
-Handbook* ({SEC:22.3}) treats compliance as code and continuous control monitoring. The *Detection
+understand data risk well enough to set its appetite. Chapter 22 of the *Security Architecture Handbook* ({SEC:22.3}) treats compliance as code and continuous control monitoring. The *Detection
 and Incident Response Handbook* covers incident handling in depth. The chapter closes with the
 retailer preparing for an inspection by its data protection authority.
 
@@ -70,8 +69,7 @@ board.
 **What it includes.** One entry per risk: description, scenario, data sets affected, owner, inherent
 and residual rating, treatment, controls, indicators and review date. Links to obligations in the
 register of Chapter 20 and to controls in the policy set (Chapter 4). Integration with the
-enterprise risk register, so that data risks appear among other risks. Chapter 15 of the *Enterprise
-Architecture Handbook* ({EA:15.2}) describes enterprise risk management. A manageable size: thirty
+enterprise risk register, so that data risks appear among other risks. Chapter 15 of the *Enterprise Architecture Handbook* ({EA:15.2}) describes enterprise risk management. A manageable size: thirty
 to fifty risks, not hundreds.
 
 **Why it is needed.** Risk registers with hundreds of entries are never read. A register of a few
@@ -193,8 +191,7 @@ data from systems, rather than periodic manual samples.
 **What it includes.** Checks that read configuration and activity: encryption settings, public
 access, tag coverage, access review completion, deletion reports, freshness monitors. Thresholds and
 alerts. Dashboards per control and owner. Exceptions routed to owners. Evidence stored for audits.
-Controls written as code, so that the same rule enforces and tests (Chapter 4). The *Security
-Architecture Handbook* ({SEC:22.3}) describes the approach for security controls.
+Controls written as code, so that the same rule enforces and tests (Chapter 4). The *Security Architecture Handbook* ({SEC:22.3}) describes the approach for security controls.
 
 **Why it is needed.** A quarterly sample shows that a control worked on twenty cases in the past. A
 continuous check shows that it works on all cases today. Regulators increasingly expect the second.

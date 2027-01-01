@@ -290,8 +290,7 @@ changed.
 **What it includes.** Checks embedded in pipelines and data platforms. Scheduled checks for data
 that changes without pipelines. Results stored with timestamps. Alerts when thresholds are breached.
 Data observability tools that also detect unexpected changes in volume, schema or distribution. The
-*Data Architecture Handbook* describes them in [Chapter 22 (Data Operations and
-Observability)]({DA:22}).
+*Data Architecture Handbook* describes them in [Chapter 22 (Data Operations and Observability)]({DA:22}).
 
 **Why it is needed.** Annual quality assessments describe last year's data. Continuous measurement
 describes today's.

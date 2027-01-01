@@ -14,8 +14,7 @@ principles that make ethics practical. It treats fairness and bias in data, whic
 decision built on it. It covers consent and transparency and the design tricks that undermine them.
 It gives special attention to employee and location data, where power is unequal and tracking is
 easy. It ends with a review process that decides quickly and leaves a record. The governance of
-privacy and ethics at enterprise level is introduced in Chapter 10 of the *Enterprise Architecture
-Handbook* ({EA:10.6}). The chapter closes with the retailer's review of a project to count shoppers
+privacy and ethics at enterprise level is introduced in Chapter 10 of the *Enterprise Architecture Handbook* ({EA:10.6}). The chapter closes with the retailer's review of a project to count shoppers
 in its stores.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
@@ -204,8 +203,7 @@ gaps for parental leave, shopping patterns for health. Tests that compare outcom
 where the law permits processing the protected attribute for this purpose. Article 10(5) of the AI
 Act allows special category data to be processed to detect and correct bias in high-risk systems.
 The 2026 amendment extended this to other AI systems and models, under strict conditions. Decisions
-to remove, constrain or keep a proxy with justification. The *Enterprise AI Governance Handbook*
-({AIG:13.1}) treats bias in AI systems.
+to remove, constrain or keep a proxy with justification. The *Enterprise AI Governance Handbook* ({AIG:13.1}) treats bias in AI systems.
 
 **Why it is needed.** Removing protected attributes from a data set is not enough. Models find the
 same information in proxies, and the discrimination becomes harder to see.

@@ -364,9 +364,7 @@ its interface, its quality promises and its roadmap.
 **What it includes.** Understanding of consumers and their needs. A published contract with schema,
 quality and service levels. A backlog and a roadmap. Funding for the product's life, not only its
 build. Cooperation with the data owner, who keeps accountability for the underlying data. In small
-domains, one person holds both roles. The *Data Architecture Handbook* treats data products in
-[Chapter 15 (Data Mesh, Fabric and Data Products)]({DA:15}). The *Data Engineering Handbook* builds
-them in [Chapter 13 (Building Data Products)]({DE:13}).
+domains, one person holds both roles. The *Data Architecture Handbook* treats data products in [Chapter 15 (Data Mesh, Fabric and Data Products)]({DA:15}). The *Data Engineering Handbook* builds them in [Chapter 13 (Building Data Products)]({DE:13}).
 
 **Why it is needed.** Without a product owner, shared data sets are maintained for their first
 consumer and neglected for later ones. A product owner treats every consumer as a customer.

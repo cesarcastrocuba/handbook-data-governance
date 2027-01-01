@@ -13,8 +13,7 @@ decisions with owners and evidence. It separates residency, which is about where
 sovereignty, which is about whose law and control apply. It sets out how personal data may leave the
 European Union and what a transfer impact assessment must show. It covers agreements for sharing
 data with partners and the new European rules for data spaces and connected products. It ends with
-processors and cloud providers, where most transfers actually happen. Chapter 16 of the *Security
-Architecture Handbook* ({SEC:16.5}) describes the technical side of transfers and residency. The
+processors and cloud providers, where most transfers actually happen. Chapter 16 of the *Security Architecture Handbook* ({SEC:16.5}) describes the technical side of transfers and residency. The
 chapter closes with the retailer, when the provider of its loyalty platform announced a move of
 processing to another region.
 

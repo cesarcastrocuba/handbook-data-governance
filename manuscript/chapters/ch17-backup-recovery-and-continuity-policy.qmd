@@ -15,8 +15,7 @@ policy around the 3-2-1-1-0 rule, and explains why immutable and isolated copies
 requirement. It sets the rules for testing restores, because an untested backup is a hope. It places
 data in business continuity and crisis management, where decisions about which data to restore first
 are made under pressure. The *Security Architecture Handbook* ({SEC:21.2}) describes the cyber
-recovery vault and clean rooms. The *Data Architecture Handbook*, [Chapter 18 (Backup, Restore and
-Disaster Recovery)]({DA:18}), designs the backup and disaster recovery of each store. The chapter
+recovery vault and clean rooms. The *Data Architecture Handbook*, [Chapter 18 (Backup, Restore and Disaster Recovery)]({DA:18}), designs the backup and disaster recovery of each store. The chapter
 closes with the retailer setting recovery objectives for forty critical data sets.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
@@ -69,8 +68,7 @@ restored to a usable state after an incident.
 usable: restored, consistent with related data, checked for integrity and available to applications.
 Dependencies on other data sets and services, which may lengthen the real time. Different objectives
 for different events. The objective must fit inside the maximum tolerable downtime of the business
-service, which business continuity sets. Chapter 15 of the *Enterprise Architecture Handbook*
-({EA:15.6}) describes impact tolerances for important business services.
+service, which business continuity sets. Chapter 15 of the *Enterprise Architecture Handbook* ({EA:15.6}) describes impact tolerances for important business services.
 
 **Why it is needed.** Recovery time is often estimated from the speed of copying data back. Real
 recoveries take longer: data must be checked, related systems aligned and applications restarted. An
@@ -145,10 +143,8 @@ lost orders in every scenario. A zone failure is covered by automatic failover t
 to four minutes. After the loss of its region, recovery has four hours, the service's tolerance.
 Failover does not help against corruption, which replicates. A point-in-time restore was set at one
 hour, well inside the six-hour tolerance for corruption. Cyber recovery from the vault was set at 24
-hours, the board's tolerance for that scenario. The *Data Architecture Handbook*, [Chapter 18
-(Backup, Restore and Disaster Recovery)]({DA:18}), shows the point-in-time restore behind the
-corruption objective. The *Data Engineering Handbook*, [Chapter 18 (Backup, Restore and Recovery
-Drills)]({DE:18}), reports a restore drill of the whole database from backup copies. It took three
+hours, the board's tolerance for that scenario. The *Data Architecture Handbook*, [Chapter 18 (Backup, Restore and Disaster Recovery)]({DA:18}), shows the point-in-time restore behind the
+corruption objective. The *Data Engineering Handbook*, [Chapter 18 (Backup, Restore and Recovery Drills)]({DE:18}), reports a restore drill of the whole database from backup copies. It took three
 hours and ten minutes, within the four-hour objective for the loss of a region.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -316,8 +312,7 @@ production by identity, network and administration.
 **What it includes.** A separate cloud organization or account, with its own identities and no trust
 to production. Copies pulled by the vault, not pushed by production. Administration by a small,
 separate team with strong authentication. Network isolation or tightly controlled transfer paths.
-Physical isolation for tape or offline media where used. The *Security Architecture Handbook*
-({SEC:21.2}) describes cyber recovery vaults and clean rooms in detail.
+Physical isolation for tape or offline media where used. The *Security Architecture Handbook* ({SEC:21.2}) describes cyber recovery vaults and clean rooms in detail.
 
 **Why it is needed.** Immutability protects against deletion, but not against an attacker who
 controls the backup system's administration and simply stops new copies. Isolation adds a second
@@ -360,8 +355,7 @@ by checking first.
 **Example.** The acquired chain's head-office file servers were outside the vault scope, because
 they were due for migration. Ransomware encrypted about 9 terabytes and about 4.2 million files on
 them. Immutable snapshots allowed recovery with at most 24 hours of loss. The restore took about 31
-hours instead of the planned six, because of small files and metadata. The *Data Architecture
-Handbook*, [Chapter 18 (Backup, Restore and Disaster Recovery)]({DA:18}), tells the story. The
+hours instead of the planned six, because of small files and metadata. The *Data Architecture Handbook*, [Chapter 18 (Backup, Restore and Disaster Recovery)]({DA:18}), tells the story. The
 governance forum added all file servers of the acquired chain to the vault scope the following
 month.
 

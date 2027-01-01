@@ -13,9 +13,7 @@ fewer copies of sensitive data, lower storage bills and decisions that rely on t
 chapter explains how to choose and collect such measures. It starts with indicators for governance
 itself, then covers metrics for quality, privacy, retention, protection and AI data. It shows how to
 realize and report value without claiming more than the data supports. It describes dashboards and
-review cycles, and ends with the re-assessment of maturity. Chapter 21 of the *Enterprise
-Architecture Handbook* ({EA:21.1}) measures architecture practice, and the *Security Architecture
-Handbook* ({SEC:23.1}) does the same for security. The chapter closes with the retailer's review
+review cycles, and ends with the re-assessment of maturity. Chapter 21 of the *Enterprise Architecture Handbook* ({EA:21.1}) measures architecture practice, and the *Security Architecture Handbook* ({SEC:23.1}) does the same for security. The chapter closes with the retailer's review
 after two years of governance.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
@@ -236,8 +234,7 @@ Data sets whose backups are outside the isolated vault. Age of open exceptions t
 standard.
 
 **Why it is needed.** These metrics belong to security and resilience as much as to data. Sharing
-them avoids two teams measuring the same thing in different ways. The *Security Architecture
-Handbook* ({SEC:23.1}) covers security metrics in general; this unit keeps to data.
+them avoids two teams measuring the same thing in different ways. The *Security Architecture Handbook* ({SEC:23.1}) covers security metrics in general; this unit keeps to data.
 
 ### 22.2.5 Metrics for AI Data
 
@@ -459,8 +456,7 @@ disposal runs. A small data product that joins these sources and keeps history.
 
 **Why it is needed.** Manual surveys are slow, costly and optimistic. Owners report what they
 believe, not what systems show. Metadata measurement shows the real state every day and frees
-stewards for work that needs judgement. The *Data Architecture Handbook*, [Chapter 22 (Data
-Operations and Observability)]({DA:22}), describes the data observability that supplies many of
+stewards for work that needs judgement. The *Data Architecture Handbook*, [Chapter 22 (Data Operations and Observability)]({DA:22}), describes the data observability that supplies many of
 these signals.
 
 ### 22.4.3 Review Cadence
@@ -495,8 +491,7 @@ outcome rather than the number.
 **What it includes.** Pair each output measure with a quality check, such as owners who passed a
 short test, not just owners named. Sample the data behind good figures. Avoid single targets tied to
 pay. Rotate or retire indicators that have stopped telling the truth. Report the method beside the
-figure. Celebrate honest bad news, such as a newly found ungoverned store. The *Enterprise
-Architecture Handbook* ({EA:21.5}) discusses the same problem for architecture measures.
+figure. Celebrate honest bad news, such as a newly found ungoverned store. The *Enterprise Architecture Handbook* ({EA:21.5}) discusses the same problem for architecture measures.
 
 **Why it is needed.** Goodhart's observation applies: a measure that becomes a target stops being a
 good measure. Owners named without knowing their duties, or data sets classified by a default value,

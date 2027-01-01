@@ -178,8 +178,7 @@ definitions, owners and relationships.
 **What it includes.** Terms such as customer, order, net sales, available stock, active member. A
 definition in plain language. A calculation rule where the term is a measure. Synonyms and related
 terms. Owner and steward. Status: draft, approved, deprecated. Links to the data assets and reports
-that implement the term. The glossary of Chapter 10 of the *Enterprise Architecture Handbook*
-({EA:10}) provides the enterprise information model behind it.
+that implement the term. The glossary of Chapter 10 of the *Enterprise Architecture Handbook* ({EA:10}) provides the enterprise information model behind it.
 
 **Why it is needed.** Without a glossary, disputes about numbers are disputes about definitions in
 disguise. With one, a disagreement can be traced to a term and resolved by its owner.
@@ -353,8 +352,7 @@ that metadata can be exchanged between tools and organizations.
 **What it includes.** DCAT, the [Data Catalog Vocabulary]{source=w3c-dcat-3} of the World Wide Web Consortium, describes
 data sets and services; its version 3 became a recommendation in 2024. Dublin Core for general
 resource description. ISO/IEC 11179 for metadata registries. [OpenLineage]{source=openlineage-specification} for lineage events (Chapter
-9). The Open Data Contract Standard for data contracts, treated in the *Data Engineering Handbook*,
-[Chapter 12 (Data Contracts in Code)]({DE:12}). Schema registries for event formats.
+9). The Open Data Contract Standard for data contracts, treated in the *Data Engineering Handbook*, [Chapter 12 (Data Contracts in Code)]({DE:12}). Schema registries for event formats.
 
 **Why it is needed.** Catalogs change every few years. Metadata in a standard form can move with the
 enterprise. Partners and data spaces (Chapter 13) increasingly expect DCAT descriptions.

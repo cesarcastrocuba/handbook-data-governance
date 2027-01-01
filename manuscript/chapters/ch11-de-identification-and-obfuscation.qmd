@@ -11,8 +11,7 @@ need loyalty numbers. De-identification removes or hides identity so that data c
 risk. It is not one technique but a family: pseudonymization, masking, generalization, aggregation,
 noise, synthetic data and privacy-enhancing technologies. Each protects against some risks and not
 others. Chapter 14 of the *Security Architecture Handbook* ({SEC:14}) covers the cryptography behind
-tokenization and encryption. The *Data Engineering Handbook*, [Chapter 16 (Privacy Engineering in
-Pipelines)]({DE:16}), covers how masking runs in pipelines. This chapter covers the governance: the
+tokenization and encryption. The *Data Engineering Handbook*, [Chapter 16 (Privacy Engineering in Pipelines)]({DE:16}), covers how masking runs in pipelines. This chapter covers the governance: the
 techniques and their legal status, choosing a technique by purpose, re-identification risk,
 synthetic data and privacy-enhancing technologies. It closes with the retailer sharing basket data
 with a large supplier.
@@ -114,8 +113,7 @@ protected mapping service.
 
 **What it includes.** A token vault or a cryptographic method without a vault. Format-preserving
 tokens for systems that expect a certain format. Detokenization restricted to specific services and
-roles. Common for payment card numbers under the [PCI DSS]{source=pci-dss-4-0-1} standard. Chapter 14 of the *Security
-Architecture Handbook* ({SEC:14}) covers the cryptography.
+roles. Common for payment card numbers under the [PCI DSS]{source=pci-dss-4-0-1} standard. Chapter 14 of the *Security Architecture Handbook* ({SEC:14}) covers the cryptography.
 
 **Why it is needed.** A system that holds only tokens cannot leak the real values. Tokenization
 shrinks the scope of protection to the vault and the few services that detokenize.

@@ -14,11 +14,8 @@ chapter sets out the data decisions that AI raises. It starts with the right to 
 training and for grounding answers. It then governs which documents assistants may expose, and
 treats indexes and embeddings as copies that follow the rules of their sources. It covers
 documentation of data for models and the data requirements of AI regulation. The governance of AI
-systems as a whole is the subject of the *Enterprise AI Governance Handbook* ({AIG:17.1}). The *AI
-Systems Architecture Handbook* ({AIS:6.5}) designs retrieval with permissions, freshness and
-citations. The *Data Architecture Handbook* designs the retailer's index in [Chapter 21 (Retrieval
-over Enterprise Storage)]({DA:21}). The *Data Engineering Handbook* builds it in [Chapter 21
-(Building Ingestion for Retrieval)]({DE:21}). The chapter closes with the retailer opening its
+systems as a whole is the subject of the *Enterprise AI Governance Handbook* ({AIG:17.1}). The *AI Systems Architecture Handbook* ({AIS:6.5}) designs retrieval with permissions, freshness and
+citations. The *Data Architecture Handbook* designs the retailer's index in [Chapter 21 (Retrieval over Enterprise Storage)]({DA:21}). The *Data Engineering Handbook* builds it in [Chapter 21 (Building Ingestion for Retrieval)]({DE:21}). The chapter closes with the retailer opening its
 procedures library to the store assistant.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
@@ -351,8 +348,7 @@ index, including deletions and permission changes.
 set as a guaranteed upper bound that a reconciliation run enforces, even when most deletions arrive
 faster. A target for permission changes, which affect exposure immediately. Monitoring of the delay.
 Full re-indexing runs that remove entries whose sources no longer exist. Tests that delete a sample
-document and confirm that it disappears from answers. The *Data Architecture Handbook*, [Chapter 21
-(Retrieval over Enterprise Storage)]({DA:21}), sets the retailer's freshness target at 15 minutes.
+document and confirm that it disappears from answers. The *Data Architecture Handbook*, [Chapter 21 (Retrieval over Enterprise Storage)]({DA:21}), sets the retailer's freshness target at 15 minutes.
 
 **Why it is needed.** A person who exercises the right to erasure, or a manager who withdraws a
 document, expects it gone. If the index keeps serving it for weeks, the enterprise has not deleted
@@ -678,9 +674,7 @@ set at 15 minutes for changes. Deletions usually reached the index with the 15-m
 The guaranteed limit was 24 hours, enforced by a nightly reconciliation that caught deletions the
 feed missed, and verified by a monthly test. Prompts and answers were kept 30 days for operations.
 De-identified samples were kept for a year for evaluation. The index holds about 410,000 passages.
-The *Data Architecture Handbook* designs it in [Chapter 21 (Retrieval over Enterprise
-Storage)]({DA:21}). The *Data Engineering Handbook* builds it in [Chapter 21 (Building Ingestion for
-Retrieval)]({DE:21}). See Figure 19.6.
+The *Data Architecture Handbook* designs it in [Chapter 21 (Retrieval over Enterprise Storage)]({DA:21}). The *Data Engineering Handbook* builds it in [Chapter 21 (Building Ingestion for Retrieval)]({DE:21}). See Figure 19.6.
 
 **Step 4 — Feedback to owners.** Employees could flag an answer as outdated. Each flag went to the
 steward of the cited document. The flags became a quality signal for the library, and stewards fixed
@@ -694,8 +688,7 @@ answers in the monthly sample.
 **What went wrong.** Six weeks after the pilot started, the assistant cited draft HR procedures. A
 "temporary" group, added months earlier to share one approved document during a migration, gave all
 staff read access to the HR drive. That drive was one of the four library drives. The drive held
-about 230 drafts. The *Data Architecture Handbook*, [Chapter 21 (Retrieval over Enterprise
-Storage)]({DA:21}), records the technical side. The drafts were removed within a day. The forum
+about 230 drafts. The *Data Architecture Handbook*, [Chapter 21 (Retrieval over Enterprise Storage)]({DA:21}), records the technical side. The drafts were removed within a day. The forum
 added a monthly permission review of all 14 drives, because grants change and drives join the
 library. It also added an alert on any new group that grants access to all staff.
 

@@ -248,8 +248,7 @@ copies, extractions and indexes.
 **What it includes.** Source repositories, such as shared drives and document libraries. Extraction
 of text and metadata. Chunking and embedding for search indexes. Copies in data lakes and caches.
 Links from index entries back to source documents, so that deletion in the source can be propagated
-(Chapter 19). The *Data Architecture Handbook*, [Chapter 21 (Retrieval over Enterprise
-Storage)]({DA:21}), describes indexers that read files from storage for retrieval.
+(Chapter 19). The *Data Architecture Handbook*, [Chapter 21 (Retrieval over Enterprise Storage)]({DA:21}), describes indexers that read files from storage for retrieval.
 
 **Why it is needed.** An assistant that quotes a deleted document shows that lineage of unstructured
 data was missing. Tracing chunks back to documents makes deletion and correction possible.

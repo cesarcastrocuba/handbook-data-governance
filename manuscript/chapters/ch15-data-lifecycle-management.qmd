@@ -332,8 +332,7 @@ Examples, not recommendations; check the provider's current documentation.
 of data. About 40 % had not been read in 18 months. When the cluster was retired into the lakehouse,
 the owners applied the lifecycle rules. About 150 terabytes moved to the lakehouse as active data.
 About 70 terabytes went to an archive in open formats, with definitions. The rest was deleted with
-the owners' approval. The *Data Architecture Handbook*, [Chapter 12 (Data Lakes and the Hadoop
-Ecosystem)]({DA:12}), describes the migration.
+the owners' approval. The *Data Architecture Handbook*, [Chapter 12 (Data Lakes and the Hadoop Ecosystem)]({DA:12}), describes the migration.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Using backups as the archive. Backups of the order database are kept for ten years "because tax law

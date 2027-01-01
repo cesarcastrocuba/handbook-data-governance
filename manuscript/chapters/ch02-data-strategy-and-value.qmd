@@ -141,8 +141,7 @@ that executives read and remember.
 **What it includes.** Purpose and ambition in two sentences. Three to five focus areas linked to
 business outcomes. Six to ten principles. Red lines that the enterprise will not cross. A *Not now*
 list. The main capabilities and their order. Owners and measures. Detail goes into supporting
-documents. The same format is used for the AI strategy in Chapter 2 of the *Enterprise AI Governance
-Handbook* ({AIG:2}), so that both read alike.
+documents. The same format is used for the AI strategy in Chapter 2 of the *Enterprise AI Governance Handbook* ({AIG:2}), so that both read alike.
 
 **Why it is needed.** Long strategy documents are approved and forgotten. A short one can be put on
 the wall of every project room and quoted in every funding request.

@@ -14,9 +14,7 @@ most for data, with a European focus and pointers to other regions. It does not 
 advice. Its aim is to show which kinds of duty each law creates, so that governance can turn them
 into controls with owners. The chapter starts with data protection law and the European data laws.
 It then covers sector rules for payments, health and finance, and resilience laws with their duties
-for data. It ends with a method for tracking regulatory change. Chapter 22 of the *Security
-Architecture Handbook* ({SEC:22.2}) maps the security regulations, and the *Enterprise AI Governance
-Handbook* ({AIG:11.1}) maps AI law. The chapter closes with the retailer's single map of data
+for data. It ends with a method for tracking regulatory change. Chapter 22 of the *Security Architecture Handbook* ({SEC:22.2}) maps the security regulations, and the *Enterprise AI Governance Handbook* ({AIG:11.1}) maps AI law. The chapter closes with the retailer's single map of data
 obligations across nine countries.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
