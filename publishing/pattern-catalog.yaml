@@ -1,0 +1,49 @@
+# Patterns of Appendix E (HF-DEC-008). `section` lists where each pattern is discussed;
+# handbookforge checks that one of them names it (`match` overrides the name to look for).
+Patterns:
+- name: Owner in the business
+  problem: Gives each critical data set an owner who controls the process that creates it
+  section: 3.2, 3.6
+  match: business owner
+- name: Decide once, reuse
+  problem: Records definitions, classes and retention classes once and links to them
+  section: 4.3, 5.2, 16.2
+  match: retention class
+- name: Compliant path is the easy path
+  problem: 'Turns rules into platform defaults: tags drive masking, expiry follows retention'
+  section: 4.4, 12.1, 15.4
+  match: by default
+- name: Catalog in the workflow
+  problem: Starts access requests, publication and changes from the catalog
+  section: '5.5'
+  match: access requests
+- name: Fix at the source
+  problem: Corrects quality where data is created, not in reports
+  section: 7.4, 7.6
+- name: One identifier per entity
+  problem: Links records across systems for service, analytics and privacy
+  section: 8.5, 10.4
+  match: across systems
+- name: Lineage as the deletion map
+  problem: Follows lineage to every copy that deletion and retention must reach
+  section: 9.4, 16.5
+  match: follows lineage
+- name: Purpose before technique
+  problem: Chooses de-identification by what the recipient needs
+  section: 11.2, 11.6
+  match: technique by purpose
+- name: Big buckets
+  problem: Groups record series into few retention classes that systems can apply
+  section: '16.2'
+- name: Prove the restore
+  problem: Treats a backup as real only when a restore test has passed
+  section: 17.4, 17.6
+  match: restore test
+- name: Cost shown to owners
+  problem: Shows storage cost per domain so owners decide what to keep
+  section: '18.4'
+  match: showback
+- name: Index follows the source
+  problem: Deletes index entries and embeddings when the source document goes
+  section: '19.3'
+  match: follows its source

@@ -1,0 +1,78 @@
+# The catalog appendices generated from the chapters by `handbookforge catalogs` (HF-DEC-008).
+chapters: manuscript/chapters/ch*.qmd
+appendices:
+- output: manuscript/appendices/appendix-e-pattern-and-anti-pattern-catalog.qmd
+  heading: Appendix E — Pattern and Anti-Pattern Catalog
+  prefix: E
+  intro: |
+    This catalogue gathers the patterns that recur across the book and the anti-patterns of every
+    section. A pattern is a solution that works in many settings. An anti-pattern is a common response
+    that looks reasonable and makes things worse. Each anti-pattern names the section that explains it
+    and the better course.
+  blocks:
+  - patterns: publishing/pattern-catalog.yaml
+    columns:
+    - Pattern
+    - What it does
+    - Sections
+    caption: '{category}'
+  - callout: Common Pitfall
+    entry: name-rest
+    group: part
+    title: Anti-Patterns in {part}
+    columns:
+    - Anti-pattern
+    - What goes wrong
+    - Section
+    caption: Anti-patterns from Chapters {first}–{last}
+    parts:
+    - title: Part I — Strategy and Operating Model
+      chapters:
+      - 1
+      - 4
+    - title: Part II — Knowing the Data
+      chapters:
+      - 5
+      - 9
+    - title: Part III — Privacy and Protection
+      chapters:
+      - 10
+      - 14
+    - title: Part IV — Lifecycle, Retention and Resilience
+      chapters:
+      - 15
+      - 19
+    - title: Part V — Regulation, Assurance and Evolution
+      chapters:
+      - 20
+      - 23
+  outro: |
+    ## {next} Using the Catalogue in Practice
+
+    Read one part per governance forum meeting and ask which anti-patterns the enterprise shows today.
+    Most organizations recognize several at once, and they reinforce each other: a policy library with
+    no controls, owners by org chart and keep-everything usually appear together. Pick one, name an owner
+    for the better course, and review it after a quarter.
+- output: manuscript/appendices/appendix-f-decision-catalog.qmd
+  heading: Appendix F — Decision Catalog
+  prefix: F
+  intro: |
+    This catalogue lists the recurring decisions from the Decision & Trade-off callouts of each chapter,
+    with the options that the chapter compares. It is a starting point for a decision record. Find the
+    decision and read the options and their consequences in the cited section. Then record the choice
+    with its reasons and the event that would reopen it.
+
+    **Which decisions are hard to reverse.** Most choices here can be changed within months. A few
+    cannot: deleting data, releasing data outside the enterprise, merging customer records, and
+    promises made to customers in notices. Spend the time on these.
+
+    **Which decisions expire.** Choices of tools and platforms are valid for a few years. Decisions on
+    ownership, classes and retention are valid longer but must be reviewed when laws, the enterprise or
+    its data change.
+  callout: Decision & Trade-off
+  entry: decision
+  columns:
+  - Decision
+  - Options compared
+  - Section
+  caption: Decisions from Chapter {number}
