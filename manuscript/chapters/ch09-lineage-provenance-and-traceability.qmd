@@ -258,7 +258,7 @@ data was missing. Tracing chunks back to documents makes deletion and correction
 | [Atlan]{product=atlan} | Data catalog | Connectors, parsing, [OpenLineage]{source=openlineage-specification} | Commercial |
 | [Collibra]{product=collibra} | Data intelligence platform | Connectors, parsing | Commercial |
 | [DataHub]{product=datahub} | Metadata platform | Connectors, OpenLineage | Open source (Apache 2.0) |
-| [IBM Manta]{product=ibm-manta} | Lineage platform | Code and query parsing | Commercial |
+| [IBM watsonx.data intelligence Data Lineage]{product=ibm-manta} | Lineage platform | Code and query parsing | Commercial |
 | [Marquez]{product=marquez} | Lineage service | OpenLineage reference implementation | Open source (Apache 2.0) |
 | [Microsoft Purview]{product=microsoft-purview} | Data governance service | Connectors, scanning | Commercial |
 
@@ -735,6 +735,6 @@ key measures with the ledger.
 - [Atlan]{product=atlan}. *Atlan Documentation*.
 - [Collibra]{product=collibra}. *Collibra Documentation*.
 - [DataHub]{product=datahub}. *DataHub Documentation*.
-- IBM. *[IBM Manta Data Lineage]{product=ibm-manta} Documentation*.
+- IBM. *[IBM watsonx.data intelligence Data Lineage]{product=ibm-manta} Documentation*.
 - [Marquez]{product=marquez}. *Marquez Documentation*.
 - Microsoft. *[Microsoft Purview]{product=microsoft-purview} Documentation*.

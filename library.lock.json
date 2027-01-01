@@ -1,5 +1,5 @@
 {
-  "commit": "b45fd1e7a94f1621a096d5c1c14390ee804f8d7d",
+  "commit": "18f5d49acda3db245f57651306a7c695be8876e4",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "actian-nosql": {
@@ -262,6 +262,7 @@
       "category": "backup-and-recovery",
       "licence": "open source community edition and commercial enterprise edition",
       "name": "Bacula",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.bacula.org/"
     },
@@ -269,6 +270,7 @@
       "category": "data-discovery",
       "licence": "proprietary",
       "name": "BigID",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://bigid.com/"
     },
@@ -284,6 +286,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service",
       "name": "Bleu",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.bleucloud.fr/"
     },
@@ -298,6 +301,7 @@
       "category": "grc-platforms",
       "licence": "open source community edition and commercial edition",
       "name": "CISO Assistant",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://intuitem.com/"
     },
@@ -305,6 +309,7 @@
       "category": "data-processing",
       "licence": "proprietary",
       "name": "Cloudera Data Platform",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cloudera.com/"
     },
@@ -312,6 +317,7 @@
       "category": "cost-management",
       "licence": "proprietary",
       "name": "CloudZero",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cloudzero.com/"
     },
@@ -319,6 +325,7 @@
       "category": "databases",
       "licence": "source-available and commercial",
       "name": "CockroachDB",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cockroachlabs.com/"
     },
@@ -329,6 +336,7 @@
       "category": "backup-and-recovery",
       "licence": "proprietary",
       "name": "Cohesity",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cohesity.com/"
     },
@@ -336,6 +344,7 @@
       "category": "data-catalogs",
       "licence": "proprietary",
       "name": "Collibra",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.collibra.com/"
     },
@@ -343,6 +352,7 @@
       "category": "backup-and-recovery",
       "licence": "proprietary",
       "name": "Commvault",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.commvault.com/"
     },
@@ -350,6 +360,7 @@
       "category": "databases",
       "licence": "source-available and commercial",
       "name": "Couchbase",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.couchbase.com/"
     },
@@ -357,6 +368,7 @@
       "category": "data-discovery",
       "licence": "proprietary",
       "name": "Cyera",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cyera.com/"
     },
@@ -371,6 +383,7 @@
       "category": "privacy-management",
       "licence": "proprietary",
       "name": "DataGrail",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.datagrail.io/"
     },
@@ -378,6 +391,7 @@
       "category": "data-catalogs",
       "licence": "Apache-2.0 open source and commercial cloud",
       "name": "DataHub",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://datahub.com/"
     },
@@ -385,6 +399,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service",
       "name": "Delos Cloud",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.deloscloud.de/"
     },
@@ -392,6 +407,7 @@
       "category": "table-format",
       "licence": "Apache-2.0",
       "name": "Delta Lake",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://delta.io/"
     },
@@ -399,6 +415,7 @@
       "category": "consent-management",
       "licence": "proprietary",
       "name": "Didomi",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.didomi.io/"
     },
@@ -406,6 +423,7 @@
       "category": "grc-platforms",
       "licence": "proprietary",
       "name": "Drata",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://drata.com/"
     },
@@ -413,6 +431,7 @@
       "category": "data-sharing",
       "licence": "Apache-2.0",
       "name": "Eclipse Dataspace Components",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://projects.eclipse.org/projects/technology.edc"
     },
@@ -422,6 +441,7 @@
       "category": "search-engine",
       "licence": "AGPL-3.0",
       "name": "Elasticsearch",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.elastic.co/elasticsearch"
     },
@@ -429,8 +449,9 @@
       "category": "key-management",
       "licence": "proprietary",
       "name": "Entrust KeyControl",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://www.entrust.com/"
+      "url": "https://www.entrust.com/products/key-management/keycontrol"
     },
     "eramba": {
       "aliases": [
@@ -439,6 +460,7 @@
       "category": "grc-platforms",
       "licence": "no-cost community edition and commercial edition",
       "name": "Eramba",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.eramba.org/"
     },
@@ -449,6 +471,7 @@
       "category": "privacy-management",
       "licence": "open source core and commercial",
       "name": "Ethyca Fides",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://ethyca.com/"
     },
@@ -456,6 +479,7 @@
       "category": "ediscovery",
       "licence": "proprietary",
       "name": "Everlaw",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.everlaw.com/"
     },
@@ -463,6 +487,7 @@
       "category": "ediscovery",
       "licence": "proprietary",
       "name": "Exterro",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.exterro.com/"
     },
@@ -473,6 +498,7 @@
       "category": "vector-search",
       "licence": "MIT",
       "name": "FAISS",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/facebookresearch/faiss"
     },
@@ -480,6 +506,7 @@
       "category": "it-asset-and-discovery-suites",
       "licence": "proprietary",
       "name": "Flexera One",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.flexera.com/flexera-one"
     },
@@ -487,6 +514,7 @@
       "category": "data-loss-prevention",
       "licence": "proprietary",
       "name": "Forcepoint",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.forcepoint.com/"
     },
@@ -494,6 +522,7 @@
       "category": "key-management",
       "licence": "proprietary",
       "name": "Fortanix Data Security Manager",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.fortanix.com/"
     },
@@ -501,13 +530,16 @@
       "category": "archiving-and-records",
       "licence": "proprietary",
       "name": "Gimmal",
+      "notes": "Acquired by Morae in 2025; gimmal.com redirects to morae.com (Information Governance).",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://www.gimmal.com/"
+      "url": "https://www.morae.com/"
     },
     "glean": {
       "category": "document-assistants",
       "licence": "commercial service",
       "name": "Glean",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.glean.com/"
     },
@@ -519,6 +551,7 @@
       "category": "disaster-recovery",
       "licence": "proprietary service",
       "name": "Backup and DR Service",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.google.com/backup-disaster-recovery"
     },
@@ -530,6 +563,7 @@
       "category": "databases",
       "licence": "proprietary cloud service",
       "name": "Google Cloud Bigtable",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.google.com/bigtable"
     },
@@ -537,13 +571,19 @@
       "category": "cost-management",
       "licence": "proprietary service",
       "name": "Google Cloud Billing reports",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://cloud.google.com/billing/docs/reports"
+      "url": "https://docs.cloud.google.com/billing/docs/reports"
     },
     "google-cloud-dataproc": {
+      "aliases": [
+        "Google Cloud Dataproc"
+      ],
       "category": "data-processing",
       "licence": "proprietary service",
-      "name": "Google Cloud Dataproc",
+      "name": "Google Cloud Managed Service for Apache Spark",
+      "notes": "Dataproc and Serverless for Apache Spark were unified as Managed Service for Apache Spark (formerly Dataproc) by 2026.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.google.com/dataproc"
     },
@@ -551,8 +591,9 @@
       "category": "key-management",
       "licence": "proprietary cloud service",
       "name": "Google Cloud HSM",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://cloud.google.com/kms/docs/hsm"
+      "url": "https://docs.cloud.google.com/kms/docs/hsm"
     },
     "google-cloud-kms": {
       "aliases": [
@@ -562,8 +603,9 @@
       "category": "key-management",
       "licence": "proprietary service",
       "name": "Cloud KMS",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://cloud.google.com/kms/docs"
+      "url": "https://docs.cloud.google.com/kms/docs"
     },
     "google-cloud-knowledge-catalog": {
       "aliases": [
@@ -572,6 +614,7 @@
       "category": "data-catalogs",
       "licence": "proprietary cloud service",
       "name": "Google Cloud Knowledge Catalog",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.google.com/dataplex"
     },
@@ -582,6 +625,7 @@
       "category": "databases",
       "licence": "proprietary cloud service",
       "name": "Google Cloud Spanner",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.google.com/spanner"
     },
@@ -592,6 +636,7 @@
       "category": "data-discovery",
       "licence": "proprietary cloud service",
       "name": "Google Sensitive Data Protection",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.google.com/security/products/sensitive-data-protection"
     },
@@ -599,6 +644,7 @@
       "category": "archiving-and-records",
       "licence": "proprietary cloud service",
       "name": "Google Vault",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://workspace.google.com/products/vault/"
     },
@@ -609,6 +655,7 @@
       "category": "data-quality",
       "licence": "Apache-2.0 open source and commercial cloud",
       "name": "Great Expectations",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://greatexpectations.io/"
     },
@@ -622,11 +669,14 @@
     },
     "ibm-manta": {
       "aliases": [
-        "IBM Manta Data Lineage"
+        "IBM Manta Data Lineage",
+        "IBM Manta"
       ],
       "category": "data-lineage",
       "licence": "proprietary",
-      "name": "IBM Manta",
+      "name": "IBM watsonx.data intelligence Data Lineage",
+      "notes": "IBM sells the former Manta lineage as the Data Lineage capability of watsonx.data intelligence.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.ibm.com/products/manta-data-lineage"
     },
@@ -634,6 +684,7 @@
       "category": "data-access-governance",
       "licence": "proprietary",
       "name": "Immuta",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.immuta.com/"
     },
@@ -644,6 +695,8 @@
       "category": "data-quality",
       "licence": "proprietary",
       "name": "Informatica Cloud Data Quality",
+      "notes": "Informatica is part of Salesforce (\"Informatica from Salesforce\") since 2025.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.informatica.com/"
     },
@@ -654,6 +707,8 @@
       "category": "integration-platforms",
       "licence": "proprietary service",
       "name": "Informatica Intelligent Data Management Cloud",
+      "notes": "Informatica is part of Salesforce (\"Informatica from Salesforce\") since 2025.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.informatica.com/platform.html"
     },
@@ -661,6 +716,8 @@
       "category": "master-data-management",
       "licence": "proprietary",
       "name": "Informatica MDM",
+      "notes": "Informatica is part of Salesforce (\"Informatica from Salesforce\") since 2025.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.informatica.com/"
     },
@@ -668,6 +725,7 @@
       "category": "databases",
       "licence": "proprietary",
       "name": "InterSystems IRIS",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.intersystems.com/"
     },
@@ -685,6 +743,7 @@
       "category": "databases",
       "licence": "Apache-2.0",
       "name": "JanusGraph",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://janusgraph.org/"
     },
@@ -761,6 +820,7 @@
       "category": "de-identification",
       "licence": "MIT",
       "name": "Microsoft Presidio",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://microsoft.github.io/presidio/"
     },
@@ -787,6 +847,7 @@
       "category": "vector-search",
       "licence": "Apache-2.0",
       "name": "Milvus",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://milvus.io/"
     },
@@ -829,6 +890,7 @@
       "category": "databases",
       "licence": "GPL-3.0 community edition and commercial",
       "name": "Neo4j",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://neo4j.com/"
     },
@@ -897,6 +959,7 @@
       "category": "cost-management",
       "licence": "Apache-2.0",
       "name": "OpenCost",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://opencost.io/"
     },
@@ -904,6 +967,7 @@
       "category": "data-catalogs",
       "licence": "Apache-2.0",
       "name": "OpenMetadata",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://open-metadata.org/"
     },
@@ -987,6 +1051,7 @@
       "category": "vector-search",
       "licence": "Apache-2.0",
       "name": "Qdrant",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://qdrant.tech/"
     },
@@ -1030,6 +1095,7 @@
       "category": "backup-and-recovery",
       "licence": "BSD-2-Clause",
       "name": "restic",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://restic.net/"
     },
@@ -1205,6 +1271,7 @@
       "category": "data-catalogs",
       "licence": "Apache-2.0 open source core; commercial in Databricks",
       "name": "Unity Catalog",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.unitycatalog.io/"
     },
@@ -1247,6 +1314,7 @@
       "category": "kubernetes-backup",
       "licence": "Apache-2.0",
       "name": "Velero",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://velero.io/"
     },
@@ -1254,6 +1322,7 @@
       "category": "search-engine",
       "licence": "Apache-2.0",
       "name": "Vespa",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://vespa.ai/"
     },
@@ -1261,6 +1330,7 @@
       "category": "vector-search",
       "licence": "BSD-3-Clause",
       "name": "Weaviate",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://weaviate.io/"
     },
@@ -1275,6 +1345,7 @@
       "category": "databases",
       "licence": "Apache-2.0 and commercial",
       "name": "YugabyteDB",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.yugabyte.com/"
     },

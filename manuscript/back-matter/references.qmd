@@ -348,7 +348,7 @@ of market examples, which are examples and not recommendations.
 - [Google Cloud Backup and DR Service]{product=google-backup-and-dr}. *Product documentation*.
 - [Google Cloud Bigtable]{product=google-cloud-bigtable}. *Product documentation*.
 - [Google Cloud Billing reports]{product=google-cloud-billing}. *Product documentation*.
-- [Google Cloud Dataproc]{product=google-cloud-dataproc}. *Product documentation*.
+- [Google Cloud Managed Service for Apache Spark]{product=google-cloud-dataproc}. *Product documentation*.
 - [Google Cloud HSM]{product=google-cloud-hsm}. *Product documentation*.
 - [Google Cloud Key Management Service]{product=google-cloud-kms}. *Product documentation*.
 - [Google Cloud Knowledge Catalog]{product=google-cloud-knowledge-catalog} (formerly Dataplex Universal Catalog). *Product documentation*.
@@ -361,7 +361,7 @@ of market examples, which are examples and not recommendations.
 - [Google Vault]{product=google-vault}. *Product documentation*.
 - [Great Expectations]{product=great-expectations}. *GX Documentation*.
 - [HashiCorp Vault]{product=hashicorp-vault}. *Product documentation*.
-- IBM. *[IBM Manta Data Lineage]{product=ibm-manta} Documentation*.
+- IBM. *[IBM watsonx.data intelligence Data Lineage]{product=ibm-manta} Documentation*.
 - [Immuta]{product=immuta}. *Immuta Documentation*.
 - [Informatica]{product=informatica-idmc} (Salesforce). *Product documentation*.
 - Informatica. *[Cloud Data Quality]{product=informatica-cloud-data-quality} Documentation*.

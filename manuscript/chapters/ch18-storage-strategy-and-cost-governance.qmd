@@ -328,7 +328,7 @@ uses.
 
 | Kind | Examples | What differs for governance |
 | :--- | :--- | :--- |
-| Managed Spark and Hadoop services | [Amazon EMR]{product=amazon-emr}, [Cloudera Data Platform]{product=cloudera-data-platform}, [Google Cloud Dataproc]{product=google-cloud-dataproc} | Cluster or serverless; catalog and policy engine chosen separately |
+| Managed Spark and Hadoop services | [Amazon EMR]{product=amazon-emr}, [Cloudera Data Platform]{product=cloudera-data-platform}, [Google Cloud Managed Service for Apache Spark]{product=google-cloud-dataproc} | Cluster or serverless; catalog and policy engine chosen separately |
 | Lakehouse platforms | [Databricks]{product=databricks}, [Microsoft Fabric]{product=microsoft-fabric}, [Snowflake]{product=snowflake} | Built-in catalog, tags and access policies; exit depends on open formats |
 | Open table formats | [Apache Hudi]{product=apache-hudi}, [Apache Iceberg]{product=apache-iceberg}, [Delta Lake]{product=delta-lake} | Snapshot expiry and time travel set how long deleted rows survive |
 
