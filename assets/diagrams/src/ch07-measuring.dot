@@ -1,6 +1,6 @@
 digraph G { rankdir=TB;
  c [class="titled", label="Checks\nin pipelines and platforms"];
- s [class="focal titled", label="Scores per rule,\nelement and data set"];
+ s [class="focal", label="Scores per rule,\nelement and data set"];
  v1 [class="titled", label="First dashboard\ndata set scores only: owners saw\ngreen; shelf life at 72 percent"];
  v2 [class="titled", label="Second dashboard\nfailing critical elements first;\nmonthly review by domain councils"];
  g [class="titled", label="Catalog\nscores beside each data set"];

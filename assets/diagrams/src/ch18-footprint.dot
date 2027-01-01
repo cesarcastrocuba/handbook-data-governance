@@ -2,6 +2,6 @@ digraph G { rankdir=TB;
  d [class="titled", label="Eleven copies\nof customer data"];
  k [class="focal titled", label="Three kept\ncustomer data product,\nits backup, the vault copy"];
  x [class="titled", label="Eight deleted\nanalytics uses governed access;\ntests use masked subsets"];
- e [class="titled", label="Less cost, breach and\ncompliance risk, energy"];
+ e [label="Less cost, breach and\ncompliance risk, energy"];
  d -> k; d -> x; x -> e;
 }

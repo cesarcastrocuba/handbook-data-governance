@@ -1,6 +1,6 @@
 digraph G { rankdir=LR;
  b [class="titled", label="Baseline, year one\nDCAM levels 1 to 2"];
- w [class="titled", label="Work on\npriority gaps"];
+ w [label="Work on\npriority gaps"];
  r [class="focal titled", label="Re-assessment after two years\nsame model, two of the same\nassessors; audit lowered 2 scores"];
  p [class="titled", label="Peer comparison\nthree peers; targets,\nnot scores"];
  t [class="titled", label="Next targets\nper component"];

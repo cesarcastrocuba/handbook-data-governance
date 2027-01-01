@@ -38,7 +38,7 @@ every one or two years, and set the next targets from the gaps that hurt most.
 Governance needs a few indicators that show whether its decisions are made and its rules hold. This
 section explains the kinds of indicator and how to choose them (Figure 22.1).
 
-![Figure 22.1 — Indicators run from inputs and activities to outputs and outcomes](../../assets/diagrams/rendered/ch22-indicator-chain.png){#fig-22-1 width="100%"}
+![Figure 22.1 — The retailer cut 34 monthly indicators to 14, each with an owner](../../assets/diagrams/rendered/ch22-indicator-chain.png){#fig-22-1 width="100%"}
 
 ### 22.1.1 Measuring Data Governance
 
@@ -162,7 +162,7 @@ Choose how many indicators the enterprise-level report carries.
 | None until the programme is mature | Never | Saves effort now; no baseline and no defence of the budget |
 :::
 
-## 22.2 Quality, Privacy and Retention Metrics {#sec-quality-privacy-retention-metrics}
+## 22.2 Metrics per Governance Area {#sec-quality-privacy-retention-metrics}
 
 Each governance area has its own metrics. This section describes those for quality, privacy,
 retention, protection, recovery and AI data, and how they roll up (Figure 22.2).
@@ -295,7 +295,7 @@ Choose who owns each area metric.
 Governance costs money and must show what it returns. This section explains how to track value from
 data and governance without claiming more than the evidence supports (Figure 22.3).
 
-![Figure 22.3 — Value flows from governed data through decisions to measured effects](../../assets/diagrams/rendered/ch22-value-chain.png){#fig-22-3 width="100%"}
+![Figure 22.3 — The retailer's value register after year one: 19 rows by kind, reviewed by finance](../../assets/diagrams/rendered/ch22-value-chain.png){#fig-22-3 width="100%"}
 
 ### 22.3.1 Data Value
 

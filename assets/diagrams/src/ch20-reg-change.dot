@@ -4,6 +4,6 @@ digraph G { rankdir=TB;
  c [class="titled", label="11 control changes\nmarketplace trader data,\nAI log retention, one national\nemployee data change"];
  p [class="titled", label="12 pending\nDigital Omnibus,\npayments package"];
  n [class="titled", label="8 not applicable"];
- e [class="titled", label="Controls with owners,\nevidence updated"];
+ e [label="Controls with owners,\nevidence updated"];
  s -> a; a -> c; a -> p; a -> n; c -> e;
 }

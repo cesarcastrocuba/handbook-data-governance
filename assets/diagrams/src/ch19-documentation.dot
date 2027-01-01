@@ -2,7 +2,7 @@ digraph G { rankdir=LR;
  s [class="titled", label="Procedures library\nfour topic areas\nwith owners"];
  c [class="focal titled", label="Collection record\nreadiness checks, exclusions,\nfreshness target, review date\nper document"];
  q [class="titled", label="Datasheet\nevaluation set of\n300 test questions"];
- m [class="titled", label="Index of the\nstore assistant"];
+ m [label="Index of the\nstore assistant"];
  e [class="titled", label="AI governance board\napproval for all stores"];
  s -> c -> m; q -> m [style=dashed, arrowhead=none]; c -> e; q -> e;
 }

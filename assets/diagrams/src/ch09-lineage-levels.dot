@@ -3,6 +3,6 @@ digraph G { rankdir=TB;
  l [class="titled", label="Logical lineage\ndata sets and products"];
  t [class="titled", label="Technical lineage\ntables, columns, jobs"];
  a [class="focal titled", label="Automated from the lakehouse\nabout 70 percent of flows\ninto board reports"];
- s [class="titled", label="Spreadsheets and\nmanual uploads\nthe rest"];
+ s [label="Spreadsheets and\nmanual uploads\nthe rest"];
  b -> l -> t; t -> a; t -> s;
 }

@@ -268,10 +268,8 @@ dates. Attackers can harvest encrypted data today and decrypt it later.
 later". Health records, contracts and personal data kept for decades fall in this group. Governance
 must name those data sets, so that migration starts with them.
 
-**Example.** The retailer's first encryption review found three gaps. Nine database instances were
-not encrypted at rest, among them the object database of the warehouse management system.
-Twenty-three internal connections ran without TLS, most of them from reporting tools. No data set
-had been assessed for long-term confidentiality. Payroll archives and contracts were the only data
+**Example.** The first encryption review, described in Section 12.6, also assessed long-term
+confidentiality. No data set had been assessed for it before. Payroll archives and contracts were the only data
 sets that needed protection beyond 2035. They were placed first on the post-quantum migration list
 of the security team. The test was retention plus confidentiality need beyond 2035; customer data
 failed it because its retention ends earlier.
@@ -348,6 +346,7 @@ the data is unreadable.
 | Customer-managed in provider service | Customer, in provider's service | Restricted data, regulated workloads | Accidental disabling or deletion |
 | Bring your own key | Customer generates, provider stores | Contracts that require origin of keys | Import and rotation processes |
 | Hold your own key | Customer, outside the provider | Strict sovereignty demands | Outage when the external service fails |
+| Customer-supplied | Customer, sent with each request | Batch processing with strict control | Key loss means data loss |
 
 : Key custody models and their trade-offs
 
@@ -501,7 +500,7 @@ person that each access right to a data set is still needed.
 
 **What it includes.** A list of who can access each sensitive data set, including through groups and
 service accounts. A reviewer: the data owner or a delegate who knows the users. A frequency by
-class, as in the baseline table of Section 12.1. Default removal of rights that are not confirmed.
+class, as in Table 12.1. Default removal of rights that are not confirmed.
 Evidence of the review for auditors. Event-driven reviews when people move or leave, fed by the
 human resources system. Identity governance tools automate the campaigns.
 
@@ -588,7 +587,7 @@ did not stop.
 **What it includes.** Logs of access to Restricted and Confidential data in databases, the lakehouse
 and file platforms. Baselines of normal volume and timing per user and service. Alerts for large
 exports, access outside working patterns and access to many customers by one person. Retention of
-the logs as set by the baseline table. Routing of alerts to the security operations centre, with
+the logs as set by Table 12.1. Routing of alerts to the security operations centre, with
 owners informed for decisions. Chapter 14 of the *Security Architecture Handbook* ({SEC:14.2})
 describes data-centric controls, and the *Detection and Incident Response Handbook* covers the
 detection side.
@@ -663,8 +662,9 @@ monitoring to what the organization can handle.
 Examples, not recommendations; check the provider's current documentation.
 
 **Example.** The retailer started posture scans in its cloud accounts and file shares in the second
-quarter of the standard. The first scan found 17 copies of customer data. Three were the governed
-copies that Chapter 18 keeps. Fourteen lay outside the catalog: eight full copies and six extracts,
+quarter of the standard. The first scan found 17 copies of customer data: the eleven full copies that
+Chapter 18 counts and six extracts. Three were the governed copies that Chapter 18 keeps. Fourteen
+lay outside the catalog: the other eight full copies and the six extracts,
 in test databases, object storage and a shared drive. Each finding went to the owner of the source
 data, who chose deletion, masking or registration. All fourteen were deleted within a month. The alert rules started small, with eight rules for Restricted data, and grew only as the
 security operations centre showed it could handle them.

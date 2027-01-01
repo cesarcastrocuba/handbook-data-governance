@@ -1,5 +1,5 @@
 digraph G { rankdir=LR;
- p [class="titled", label="Principles\nlawful, fair, minimal, limited"]; r [class="titled", label="Rights of people"]; s [class="titled", label="Security and\nbreach notice"]; t [class="titled", label="Transfers"];
+ p [class="titled", label="Principles\nlawful, fair, minimal, limited"]; r [class="titled", label="Rights of people"]; s [label="Security and\nbreach notice"]; t [class="titled", label="Transfers"];
  a [class="focal titled", label="Accountability\nrecords, assessments, evidence"];
  c [class="titled", label="Nine countries, eight in the EEA\nover 90 % of duties common\n(GDPR); differences: employee data,\nretention, marketing, children's\nage of consent"];
  p -> a; r -> a; s -> a; t -> a; a -> c [style=dashed, arrowhead=none];

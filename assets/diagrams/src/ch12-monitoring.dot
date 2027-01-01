@@ -1,8 +1,9 @@
 digraph G { rankdir=TB;
  d [class="titled", label="Posture scans\ncloud accounts and file shares"];
- f [class="titled", label="17 copies of customer data\n3 governed copies (Chapter 18);\n14 outside the catalog: 8 full\ncopies, 6 extracts"];
+ f [class="titled", label="17 copies of customer data\n11 full copies + 6 extracts;\n3 governed (Chapter 18), 14 outside\nthe catalog"];
  o [class="focal titled", label="Owner of the source data\ndelete, mask or register"];
  x [class="titled", label="All 14 deleted\nwithin a month"];
  a [class="titled", label="Alert rules\n8 rules for Restricted data,\ngrown as the SOC copes"];
- d -> f -> o -> x; d -> a [style=dashed];
+ am [class="titled", label="Access monitoring\nbaselines, alerts to the SOC"]; dl [class="titled", label="Data loss prevention\ne-mail, web, AI prompts"];
+ d -> f -> o -> x; d -> a [style=dashed]; am -> a; dl -> a;
 }

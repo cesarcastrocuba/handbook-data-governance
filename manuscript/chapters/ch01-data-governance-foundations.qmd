@@ -405,7 +405,7 @@ Governance Handbook*. This book covers the data side in Chapter 19.
 now read in seconds. A document that was hard to find is exposed to everyone once it is indexed.
 
 **Example.** The retailer had a security policy, a privacy policy and a records policy, each with
-its own inventory. The privacy inventory listed 140 systems with personal data, the security
+its own inventory. The privacy inventory listed 140 systems with personal data (not the 140 data sets of Section 1.2), the security
 inventory 96 and the records inventory 51. One shared inventory in the catalog replaced all three.
 It found 173 systems and data stores, counting applications, file shares and cloud storage accounts,
 because each list had missed some that another had found.
@@ -460,6 +460,9 @@ reviews and funding decisions shape thousands of small choices that no committee
 | Transparent and traceable | Users can see meaning, quality and origin | Lineage and glossary entries are published |
 
 : Six principles of data governance
+
+The units below develop four of the principles. Chapter 6 develops protection by classification, and
+Chapter 9 develops transparency and traceability.
 
 ### 1.4.2 Accountability per Data Set
 
@@ -517,8 +520,8 @@ checked by software, continuously.
 **What it includes.** Policies written with a testable condition. Checks for classification,
 retention, access and quality in pipelines and platforms. Policy as code (Chapter 4). Dashboards fed
 by checks instead of questionnaires. Human review reserved for decisions that need judgement. The
-idea is often called computational governance in data mesh writing, which Zhamak Dehghani describes
-as one of its four principles.
+idea is called federated computational governance in data mesh writing, one of Zhamak Dehghani's
+four principles.
 
 **Why it is needed.** Manual approvals do not scale. A governance team that reviews every access
 request becomes the bottleneck and is bypassed. Automated checks are faster and leave better
@@ -582,7 +585,7 @@ the next step.
 
 [DCAM]{source=dcam-3} uses its own six-level scale, from Not Initiated through Conceptual,
 Developmental, Defined and Achieved to Enhanced. The retailer's scores in this book use the DCAM
-scale, not the table above.
+scale, not Table 1.5.
 
 ### 1.5.2 Assessing the Current State
 

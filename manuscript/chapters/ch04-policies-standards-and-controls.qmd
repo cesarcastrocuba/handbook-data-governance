@@ -169,7 +169,7 @@ Choose who approves data standards.
 Most data policies fail not for lack of authority but for lack of precision. This section shows how
 to write requirements that can be enforced and tested (Figure 4.2).
 
-![Figure 4.2 — An enforceable requirement has scope, condition, measure and evidence](../../assets/diagrams/rendered/ch04-enforceable.png){#fig-4-2 width="100%"}
+![Figure 4.2 — An enforceable requirement has scope, condition, a check and evidence](../../assets/diagrams/rendered/ch04-enforceable.png){#fig-4-2 width="100%"}
 
 ### 4.2.1 Testable Requirements
 

@@ -546,7 +546,7 @@ Choose the default owner for shared data.
 Roles only work when people have the skills to fill them. This section treats data literacy, role
 training, communities and incentives (Figure 3.5).
 
-![Figure 3.5 — Skills grow from general literacy to specialist roles](../../assets/diagrams/rendered/ch03-literacy.png){#fig-3-5 width="100%"}
+![Figure 3.5 — Skills rest on general literacy at the base (4) and reach specialist roles at the top (1)](../../assets/diagrams/rendered/ch03-literacy.png){#fig-3-5 width="100%"}
 
 ### 3.5.1 Data Literacy
 

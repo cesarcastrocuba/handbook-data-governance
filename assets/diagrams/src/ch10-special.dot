@@ -2,8 +2,8 @@ digraph G { rankdir=TB;
  s [class="titled", label="Special category\nhealth, beliefs, biometrics"];
  c [class="titled", label="Children's data"];
  k [class="titled", label="Criminal\noffence data"];
- e [class="focal titled", label="Stronger basis,\nassessment and controls"];
- x [class="titled", label="Segment of gluten-free and\nlactose-free buyers\ninferred health data: stopped"];
+ e [class="focal", label="Stronger basis,\nassessment and controls"];
+ x [label="Segment of gluten-free and\nlactose-free buyers\ninferred health data: stopped"];
  o [class="titled", label="Opt-in preference\nfor dietary offers\n310,000 customers in six months"];
  s -> e; c -> e; k -> e; e -> x; x -> o [label=" replaced by"];
 }

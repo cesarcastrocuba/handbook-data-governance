@@ -1,0 +1,4 @@
+# Figures that draw on sections other than the one they sit in (HandbookForge `check`, step `figures`).
+# Figure 12.2 sits in 12.2 and shows the gaps that the first encryption review of 12.6 found.
+ch12-encryption-states:
+  sections: ["12.2", "12.6"]

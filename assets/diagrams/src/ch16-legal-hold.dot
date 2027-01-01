@@ -4,7 +4,7 @@ digraph G { rankdir=TB;
  g [class="focal titled", label="Hold register\nabout twelve active holds;\nfeeds every disposal job"];
  p [class="titled", label="Preservation\ndeletion suspended"];
  e [class="titled", label="Collection and review\neDiscovery"];
- r [class="titled", label="Release and\nresume schedule"];
+ r [label="Release and\nresume schedule"];
  o [class="titled", label="Before the register\nholds by e-mail; a job deleted\ndelivery records under hold:\nrebuilt from supplier copies"];
  t -> s -> g -> p -> e -> r; o -> g [style=dashed, label=" replaced by"];
 }
