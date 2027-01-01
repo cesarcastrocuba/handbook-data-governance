@@ -282,7 +282,6 @@ of market examples, which are examples and not recommendations.
 - [Amazon Bedrock Knowledge Bases]{product=amazon-bedrock-knowledge-bases}. *Product documentation*.
 - [Amazon DynamoDB]{product=amazon-dynamodb}. *Product documentation*.
 - [Amazon EMR]{product=amazon-emr}. *Product documentation*.
-- [Amazon Kendra]{product=amazon-kendra}. *Product documentation*.
 - [Amazon Macie]{product=amazon-macie}. *Product documentation*.
 - [Amazon Neptune]{product=amazon-neptune}. *Product documentation*.
 - Amazon S3 Glacier Deep Archive. *Product documentation*.
