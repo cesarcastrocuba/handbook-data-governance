@@ -203,7 +203,8 @@ of market examples, which are examples and not recommendations.
   (OAIS) — Reference model*. ISO, 2025.
 - ISO 19005-4:2020. *Document management — Electronic document file format for long-term
   preservation — Part 4: Use of ISO 32000-2 (PDF/A-4)*. ISO, 2020.
-- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*,
+  with Amendment 1:2024 (climate action changes).
 - ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.
 - ISO/IEC 27031:2025. *Cybersecurity — Information and communication technology readiness for
   business continuity*. ISO, 2025.
