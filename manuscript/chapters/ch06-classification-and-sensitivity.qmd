@@ -296,9 +296,9 @@ about each result.
 **Purpose.** They decide which results can be applied automatically and which need review.
 
 **What it includes.** Precision: the share of detections that are correct. Recall: the share of real
-cases found. Confidence scores per result. Thresholds: high confidence applied automatically, medium
-reviewed, low ignored. Testing on samples of the enterprise's own data. Tuning by adding rules for
-local formats, such as loyalty card numbers.
+cases found. Confidence scores per result. Thresholds: results above the threshold applied
+automatically, all others queued for review by stewards. Testing on samples of the enterprise's own
+data. Tuning by adding rules for local formats, such as loyalty card numbers.
 
 **Why it is needed.** A classifier with low precision floods stewards with false alarms. One with
 low recall leaves sensitive data unlabelled. Both must be measured on real data.

@@ -5,6 +5,6 @@ digraph G { rankdir=LR;
  r [class="titled", label="Published\nreconciliation"];
  o [class="titled", label="Owner and steward"];
  c [class="titled", label="Columns and reports\nthat implement it"];
- y [class="titled", label="After a year\n40 disputed terms became 310\napproved; 85 critical data\nelements linked to columns"];
+ y [class="titled", label="After a year: 310 approved\nterms (the first glossary\nheld 40 disputed); 85 critical data\nelements linked to columns"];
  t -> f; t -> m; f -> r; m -> r; t -> o; t -> c; c -> y [style=dashed, arrowhead=none];
 }

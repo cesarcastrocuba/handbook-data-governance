@@ -13,7 +13,8 @@ where data came from and on what terms, which matters most for external and purc
 data used to train models. Section 9.3 of the *Solutions Architecture Handbook* ({SA:9.3}) treats
 lineage as part of solution design. This chapter covers its governance: business and technical
 lineage, how to capture it, provenance of external data, impact analysis and lineage as evidence. It
-closes with the retailer tracing a margin figure that was wrong in the board pack for three months.
+closes with the retailer tracing a margin figure that was wrong in the board pack in two of three
+months.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Nobody can say where a figure in a key report comes from.
@@ -641,10 +642,10 @@ Choose the depth of evidence for critical measures.
 
 ## 9.6 Worked Example — Tracing a Wrong Margin Figure {#sec-worked-example-margin}
 
-**Context.** For three months, the board pack showed gross margin for the franchise channel about
-1.8 percentage points higher than the finance ledger. Nobody could say which figure was right. The
-chief financial officer asked the data governance office to find the cause and to make sure it could
-not happen again.
+**Context.** In two of the last three months, the board pack showed gross margin for the franchise
+channel about 1.8 percentage points higher than the finance ledger. Nobody could say which figure
+was right. The chief financial officer asked the data governance office to find the cause and to
+make sure it could not happen again.
 
 **Step 1 — Upstream analysis.** Stewards followed the lineage of the board measure. Automated
 lineage covered the path from the ledger and the sales data product to the board pack. One step was
@@ -660,7 +661,7 @@ were subtracted, so franchise margin came out too high.
 | Upstream lineage | Spreadsheet step not in automated lineage | Curated edge added |
 | Source of the spreadsheet | Billing provider's rebate file | Provenance and contact recorded |
 | Change in the file | Monthly to quarterly reporting | No data contract existed |
-| Effect on the measure | About 1.8 points too high | Three months restated |
+| Effect on the measure | About 1.8 points too high | Two months restated |
 | Missing control | No reconciliation with the ledger | Daily reconciliation added |
 
 : Tracing the franchise margin error
@@ -671,7 +672,7 @@ a notice period for changes. A daily reconciliation compared franchise margin wi
 
 ![Figure 9.6 — The wrong franchise margin came through a spreadsheet that automated lineage did not show](../../assets/diagrams/rendered/ch09-margin-trace.png){#fig-9-6 width="100%"}
 
-**Step 4 — Restatement.** Finance restated the three months in the next board pack, with a note
+**Step 4 — Restatement.** Finance restated the two affected months in the next board pack, with a note
 explaining the cause and the fix.
 
 **Results.** The reconciliation has flagged two smaller differences since, each fixed within a day.

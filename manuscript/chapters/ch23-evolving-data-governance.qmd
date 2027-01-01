@@ -187,7 +187,8 @@ column.
 national identifiers. Machine learning and language models that suggest classes from column names,
 samples and context. Descriptions drafted from schemas, lineage and usage. Suggested glossary links.
 A confidence score and the evidence for each suggestion. Confirmation by the owner or steward before
-the class takes effect. Measurement of the suggestions' precision on a sample (Chapter 6).
+the class takes effect, unless a threshold measured on a sample allows automatic application.
+Measurement of the suggestions' precision on a sample (Chapter 6).
 
 **Why it is needed.** Manual classification cannot keep pace with thousands of new tables. Automated
 suggestions cover the volume, while confirmation keeps accountability with owners. Without

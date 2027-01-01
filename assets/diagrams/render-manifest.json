@@ -141,9 +141,9 @@
       "styled_source_sha256": "76e2810cf53f6cbc3fbcb19264bcd446dd7630a034dc65492ccd25757b134b82"
     },
     "ch05-glossary": {
-      "png_sha256": "518ba3a66cd83f5e4b62e7914eeea3ec29dc5820145aa4a63fdc6e1e47764261",
-      "source_sha256": "e213b9c511b75b77a8388efdaf46894567244220caa17fda194cdd75aa09ab21",
-      "styled_source_sha256": "ef2bf78448b4c04d08f9d7e7aa223c9eb0bd0d08aed2e4cf1bf964ee2c5853d5"
+      "png_sha256": "23c61b87952a4be8291d251455080e9b80506420686089488b58229463b44949",
+      "source_sha256": "04904a5b4d5223143c7e002d2d8c9526fb05cc87af61975643d46f9c87147641",
+      "styled_source_sha256": "634f48303a878a1d8c6f3957579e0dc07ea47b9ba76aa5cf1e1cba50fe63f757"
     },
     "ch05-metadata-kinds": {
       "png_sha256": "ec8be82389ddd67f7f51ad1480acda1bec32b0a1ae26515ea860b830e24a917c",
@@ -151,9 +151,9 @@
       "styled_source_sha256": "f739ea60d439eb30cdcab7d29e1584ce36855b1550b4c8a4aca16f1d78b12841"
     },
     "ch06-autolabel": {
-      "png_sha256": "8426d778bf35a94b88807f4342eaebb1464951ed45198a7930e6a29d957c51f0",
-      "source_sha256": "15bde6711511be47c33431362f0da1fd9d2e828f65ce6bb1a12636ea6129a006",
-      "styled_source_sha256": "465f6a46a0195c2d57e10835acb67de10fad4f8cb11bc1f743225132ebbe8008"
+      "png_sha256": "ced74464275dd809b82ce348736c4d7b9d738d8cbe58827df08820f677fda19a",
+      "source_sha256": "c2de6282f4b7e003000b21bfd9ebb381698ae77cb37dda0642b5e341f4263741",
+      "styled_source_sha256": "821bc0b81df846ea813f688354ce70c43913b857a73fce795287008cf3f9879c"
     },
     "ch06-categories": {
       "png_sha256": "44a964b592347174a4fb34fcba38dc83b766b32fc6ade94faa7e8e210ba362a7",
@@ -211,9 +211,9 @@
       "styled_source_sha256": "aaccc3cf33abfcba9d549601cb02c68ea7c1add3abc3692e238247ffae08dc08"
     },
     "ch08-acquisition-match": {
-      "png_sha256": "d807deed2b15cdc3ddae94490e51ae52002cd913c025c6b21efcf17d16580cda",
-      "source_sha256": "d383bef1bb5baf3867bd345a0a0402e9de69ff41c41f3f5e911d852b5ea5293a",
-      "styled_source_sha256": "c03e27a0a5eb9e5cf7e332138e1a831a3311c4d440e49b2e7a40deee224b664f"
+      "png_sha256": "dd566f26be624b8a7055ca08c135071068380adc7cb6ea39566e38c0ae8e7688",
+      "source_sha256": "7dff904c52ccae4052f01a19fd802c50531a121051824cb6d8b7a55c58e9686f",
+      "styled_source_sha256": "d10d753f6dc86e375887bad48ae7f0e43af06ec0090b8e68b993e91307c1390a"
     },
     "ch08-golden": {
       "png_sha256": "f72178b9f586e105789c867ff6e6e1f3434e56d8ea030627c1d8b9d49b9f81ad",
@@ -261,9 +261,9 @@
       "styled_source_sha256": "3e652925d980029659d748a77f5550cb4dab19589dbe79e2a84b60e30efdbd6e"
     },
     "ch09-margin-trace": {
-      "png_sha256": "05ec4241b7d9e6aa2a71fec1b866acd877e197d04cdb1fd1721f4948e0f063d8",
-      "source_sha256": "2cc99f72ccdc98a6fa5a967a27acdab157cdf2e3ffbf1c3ea05358690eadddcb",
-      "styled_source_sha256": "29b8bbaec8639289d14e85f549a1fa35848a1b402c7ca1bbedc2000022ed02a4"
+      "png_sha256": "7e63bdf7cbb2d19a7e5ffca6290753e41a0a7ae1b7fb5a695493f06df2cd4acf",
+      "source_sha256": "dbb27019335a8e93a3dad0b391f3938472a9c3c4876b47da1617d02ace0c6de3",
+      "styled_source_sha256": "bac958a604787bddcebd036125d79bd1c1ea611c808813c4a29e589a64098127"
     },
     "ch09-provenance": {
       "png_sha256": "d4ae918388fbad7698ec12f4aac2f3e16d7fd14aa3af153198755ab6a7f8e656",
@@ -281,9 +281,9 @@
       "styled_source_sha256": "b550e4c90fc042a72bd87796f5dad926b61b1b4b7cd498e1a6370698b1ea06ad"
     },
     "ch10-dsr-programme": {
-      "png_sha256": "bd27eeefee0773dea67eb9560d7323aebc0beb1387cc3adc4edcb77cc96e878f",
-      "source_sha256": "889188e2d461a0fa2c13e606101699dbb6b637cc2cee2de49adbf3c7f194dc2d",
-      "styled_source_sha256": "07999512f0dc12bd9de49f1d42090459b781e43828ec22a6bcd224dac57e0dd6"
+      "png_sha256": "c00e00499ed27c7294cce2a0d2e7f689c3613b74e84c467008c442c4fd238cbd",
+      "source_sha256": "6268cfa88576fbc3e6874ca0253db5f9574927b1a1c5164cf26b3853e085ffd8",
+      "styled_source_sha256": "dd54b440c504bc61ad74ede715ed9e310cad7637491cd2150f9ca648c3ad1299"
     },
     "ch10-principles": {
       "png_sha256": "43b94e1bb8535084155b14a2ba62ea01b0c79329d9f0db92c2097a2e21f0d436",
