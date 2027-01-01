@@ -680,7 +680,7 @@ feed missed, and verified by a monthly test. Prompts and answers were kept 30 da
 De-identified samples were kept for a year for evaluation. The index holds about 410,000 passages.
 The *Data Architecture Handbook* designs it in [Chapter 21 (Retrieval over Enterprise
 Storage)]({DA:21}). The *Data Engineering Handbook* builds it in [Chapter 21 (Building Ingestion for
-Retrieval)]({DE:21}; Figure 19.6).
+Retrieval)]({DE:21}). See Figure 19.6.
 
 **Step 4 — Feedback to owners.** Employees could flag an answer as outdated. Each flag went to the
 steward of the cited document. The flags became a quality signal for the library, and stewards fixed
