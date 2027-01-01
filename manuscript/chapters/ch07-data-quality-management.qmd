@@ -165,7 +165,7 @@ Choose the reference for accuracy.
 Quality becomes manageable when it is expressed as rules with thresholds. This section shows how to
 write them and where to concentrate (Figure 7.2).
 
-![Figure 7.2 — A quality rule tests data against an expectation with a threshold](../../assets/diagrams/rendered/ch07-rules.png){#fig-7-2 width="100%"}
+![Figure 7.2 — A quality rule tests data against an expectation with a threshold, with the retailer's example](../../assets/diagrams/rendered/ch07-rules.png){#fig-7-2 width="100%"}
 
 ### 7.2.1 Quality Rules
 
@@ -484,7 +484,7 @@ Choose where to fix a quality issue.
 Consumers need to know what quality they can rely on. This section describes quality commitments
 between producers and consumers of data (Figure 7.5).
 
-![Figure 7.5 — A quality service level is a promise from producer to consumer](../../assets/diagrams/rendered/ch07-qsl.png){#fig-7-5 width="100%"}
+![Figure 7.5 — A quality service level is a promise from producer to consumer, with the retailer's example](../../assets/diagrams/rendered/ch07-qsl.png){#fig-7-5 width="100%"}
 
 ### 7.5.1 Quality Service Level
 

@@ -411,7 +411,7 @@ Choose how legal holds are applied in systems.
 Retention rules are usually written for the system of record. Copies in backups, logs and indexes
 follow their own technical defaults. This section brings them under the schedule (Figure 16.4).
 
-![Figure 16.4 — Data deleted at the source survives in backups, logs and indexes unless rules reach them](../../assets/diagrams/rendered/ch16-copies.png){#fig-16-4 width="100%"}
+![Figure 16.4 — Data deleted at the source survives in backups, logs and indexes unless rules reach them, with the retailer's example](../../assets/diagrams/rendered/ch16-copies.png){#fig-16-4 width="100%"}
 
 ### 16.4.1 Retention in Backups
 

@@ -285,7 +285,7 @@ Choose how to handle a transfer that the assessment finds risky.
 Sharing data with partners creates value and obligations at once. This section sets out what a data
 sharing agreement must contain and how governance decides whether to share (Figure 13.3).
 
-![Figure 13.3 — A data sharing agreement governs sharing from request to deletion](../../assets/diagrams/rendered/ch13-sharing-lifecycle.png){#fig-13-3 width="100%"}
+![Figure 13.3 — A data sharing agreement governs sharing from request to deletion, with the retailer's example](../../assets/diagrams/rendered/ch13-sharing-lifecycle.png){#fig-13-3 width="100%"}
 
 ### 13.3.1 Data Sharing
 

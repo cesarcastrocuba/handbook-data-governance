@@ -278,7 +278,7 @@ Choose how to handle a data set with known representativeness gaps.
 Consent and transparency are the means by which people understand and steer the use of their data.
 This section sets governance rules for both and names the design practices that defeat them (Figure 14.3).
 
-![Figure 14.3 — Valid consent is informed, free, specific and as easy to withdraw as to give](../../assets/diagrams/rendered/ch14-consent-quality.png){#fig-14-3 width="100%"}
+![Figure 14.3 — Valid consent is informed, free, specific and as easy to withdraw as to give, with the retailer's example](../../assets/diagrams/rendered/ch14-consent-quality.png){#fig-14-3 width="100%"}
 
 ### 14.3.1 Consent
 

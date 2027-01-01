@@ -504,7 +504,7 @@ Choose how to manage incident notification duties.
 Data laws change every year. This section describes a method for knowing what changes, what it means
 for data sets and controls, and who acts (Figure 20.5).
 
-![Figure 20.5 — Regulatory change moves from horizon scanning to impact, controls and evidence](../../assets/diagrams/rendered/ch20-reg-change.png){#fig-20-5 width="100%"}
+![Figure 20.5 — Regulatory change moves from horizon scanning to impact, controls and evidence, with the retailer's example](../../assets/diagrams/rendered/ch20-reg-change.png){#fig-20-5 width="100%"}
 
 ### 20.5.1 Regulatory Horizon Scanning
 

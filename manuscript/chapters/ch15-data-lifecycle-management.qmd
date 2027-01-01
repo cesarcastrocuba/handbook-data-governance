@@ -503,7 +503,7 @@ Choose the default disposal method at the end of retention.
 Documents, e-mail, chat, images and recordings hold most of the personal and confidential data in
 many enterprises. This section applies lifecycle rules to them, starting with ownership (Figure 15.5).
 
-![Figure 15.5 — Unstructured data needs owners, labels and default expiry like any data set](../../assets/diagrams/rendered/ch15-unstructured.png){#fig-15-5 width="100%"}
+![Figure 15.5 — Unstructured data needs owners, labels and default expiry like any data set, with the retailer's example](../../assets/diagrams/rendered/ch15-unstructured.png){#fig-15-5 width="100%"}
 
 ### 15.5.1 Unstructured Data in the Lifecycle
 

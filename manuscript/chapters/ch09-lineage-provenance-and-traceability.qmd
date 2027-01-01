@@ -159,7 +159,7 @@ Choose the first scope of lineage.
 
 Lineage is only useful if it is complete and current. This section describes how to capture it (Figure 9.2).
 
-![Figure 9.2 — Ways of capturing lineage](../../assets/diagrams/rendered/ch09-capture.png){#fig-9-2 width="100%"}
+![Figure 9.2 — Ways of capturing lineage, with the retailer's example](../../assets/diagrams/rendered/ch09-capture.png){#fig-9-2 width="100%"}
 
 ### 9.2.1 Lineage Capture Methods
 
@@ -412,7 +412,7 @@ Choose how to record provenance.
 
 Lineage pays back most when it is used before changes. This section describes impact analysis (Figure 9.4).
 
-![Figure 9.4 — Impact analysis follows lineage downstream](../../assets/diagrams/rendered/ch09-impact.png){#fig-9-4 width="100%"}
+![Figure 9.4 — Impact analysis follows lineage downstream, with the retailer's example](../../assets/diagrams/rendered/ch09-impact.png){#fig-9-4 width="100%"}
 
 ### 9.4.1 Impact Analysis
 

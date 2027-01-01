@@ -302,7 +302,7 @@ Choose the scope of the first collection for an assistant.
 Indexes and embeddings are copies of content in another form. This section applies classification,
 retention and deletion rules to them (Figure 19.3).
 
-![Figure 19.3 — Every index entry and embedding is a copy that follows its source](../../assets/diagrams/rendered/ch19-index-copies.png){#fig-19-3 width="100%"}
+![Figure 19.3 — Every index entry and embedding is a copy that follows its source, with the retailer's example](../../assets/diagrams/rendered/ch19-index-copies.png){#fig-19-3 width="100%"}
 
 ### 19.3.1 Indexes as Data Copies
 

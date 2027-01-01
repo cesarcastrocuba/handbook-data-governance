@@ -409,7 +409,7 @@ Choose who performs impact assessments.
 
 People have rights over their personal data. This section describes how to fulfil them at scale (Figure 10.4).
 
-![Figure 10.4 — Data subject request process](../../assets/diagrams/rendered/ch10-dsr.png){#fig-10-4 width="100%"}
+![Figure 10.4 — Data subject request process, with the retailer's example](../../assets/diagrams/rendered/ch10-dsr.png){#fig-10-4 width="100%"}
 
 ### 10.4.1 Data Subject Rights
 

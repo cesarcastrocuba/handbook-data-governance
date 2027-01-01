@@ -36,7 +36,7 @@ approves, and adopt external identifiers and code lists wherever they exist.
 Master data is organized in domains. This section describes the main domains, their owners and what
 makes them hard (Figure 8.1).
 
-![Figure 8.1 — Master data domains are shared by many processes](../../assets/diagrams/rendered/ch08-md-domains.png){#fig-8-1 width="100%"}
+![Figure 8.1 — Master data domains are shared by many processes, with the retailer's example](../../assets/diagrams/rendered/ch08-md-domains.png){#fig-8-1 width="100%"}
 
 ### 8.1.1 Master Data
 
@@ -437,7 +437,7 @@ Choose the style for customer master data.
 
 Reference data is small in volume and large in impact. This section describes how to govern it (Figure 8.4).
 
-![Figure 8.4 — Reference data gives values their meaning across systems](../../assets/diagrams/rendered/ch08-reference.png){#fig-8-4 width="100%"}
+![Figure 8.4 — Reference data gives values their meaning across systems, with the retailer's example](../../assets/diagrams/rendered/ch08-reference.png){#fig-8-4 width="100%"}
 
 ### 8.4.1 Reference Data
 

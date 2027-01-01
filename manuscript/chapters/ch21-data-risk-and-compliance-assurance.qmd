@@ -165,7 +165,7 @@ Choose where data risks are recorded.
 A control that is not tested may not work. This section sets out how data controls are tested, from
 automated checks to sample-based reviews (Figure 21.2).
 
-![Figure 21.2 — Controls are tested by automated checks, owner reviews and independent tests](../../assets/diagrams/rendered/ch21-control-testing.png){#fig-21-2 width="100%"}
+![Figure 21.2 — Controls are tested by automated checks, owner reviews and independent tests, with the retailer's example](../../assets/diagrams/rendered/ch21-control-testing.png){#fig-21-2 width="100%"}
 
 ### 21.2.1 Control Testing
 
@@ -392,7 +392,7 @@ Choose whether to certify data practices.
 When a data breach happens, the first hours decide its cost. This section sets out what governance
 must have ready before a breach, and how notification decisions are made (Figure 21.4).
 
-![Figure 21.4 — Breach response runs on prepared roles, facts and clocks](../../assets/diagrams/rendered/ch21-breach-flow.png){#fig-21-4 width="100%"}
+![Figure 21.4 — Breach response runs on prepared roles, facts and clocks, with the retailer's example](../../assets/diagrams/rendered/ch21-breach-flow.png){#fig-21-4 width="100%"}
 
 ### 21.4.1 Personal Data Breach
 

@@ -35,7 +35,7 @@ the tests where possible, and handle exceptions quickly, visibly and with an end
 Rules about data come at several levels of detail and stability. This section describes the levels
 and how they relate (Figure 4.1).
 
-![Figure 4.1 — From stable policy to automated controls](../../assets/diagrams/rendered/ch04-hierarchy.png){#fig-4-1 width="100%"}
+![Figure 4.1 — From stable policy to automated controls, with the retailer's example](../../assets/diagrams/rendered/ch04-hierarchy.png){#fig-4-1 width="100%"}
 
 ### 4.1.1 Data Policy
 

@@ -405,7 +405,7 @@ Choose the ambition for external data value.
 Data work competes with other investments. This section treats data initiatives as a portfolio that
 is balanced, reviewed and pruned (Figure 2.4).
 
-![Figure 2.4 — The data investment portfolio balances use cases, foundations and obligations](../../assets/diagrams/rendered/ch02-portfolio.png){#fig-2-4 width="100%"}
+![Figure 2.4 — The data investment portfolio balances use cases, foundations and obligations, with the retailer's example](../../assets/diagrams/rendered/ch02-portfolio.png){#fig-2-4 width="100%"}
 
 ### 2.4.1 The Data Portfolio
 
