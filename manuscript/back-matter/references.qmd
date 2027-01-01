@@ -291,7 +291,7 @@ of market examples, which are examples and not recommendations.
 - [Apache Iceberg]{product=apache-iceberg}. *Product documentation*.
 - Apache Software Foundation. *[Apache Ranger]{product=apache-ranger} Documentation*.
 - [Apache Superset]{product=apache-superset}. *Product documentation*.
-- [Apptio Cloudability]{product=apptio-cloudability} (IBM). *Product documentation*.
+- [IBM Cloudability]{product=apptio-cloudability} (IBM). *Product documentation*.
 - [Archer]{product=archer}. *Product documentation*.
 - [Archive360]{product=archive360}. *Product documentation*.
 - [ARX]{product=arx}. *ARX Data Anonymization Tool Documentation*.

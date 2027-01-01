@@ -778,7 +778,7 @@ waste and lock-in within a few years.
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Cost tools of cloud platforms | [AWS Cost Explorer]{product=aws-cost-explorer}, [Google Cloud Billing reports]{product=google-cloud-billing}, [Microsoft Cost Management]{product=microsoft-cost-management} | Native to each provider; no cost data for other clouds |
-| Multi-cloud cost platforms | [Apptio Cloudability]{product=apptio-cloudability} (IBM), [CloudZero]{product=cloudzero}, [Flexera One]{product=flexera-one} | Several clouds, allocation rules and budgets in one view |
+| Multi-cloud cost platforms | [IBM Cloudability]{product=apptio-cloudability} (IBM), [CloudZero]{product=cloudzero}, [Flexera One]{product=flexera-one} | Several clouds, allocation rules and budgets in one view |
 | Open source | [OpenCost]{product=opencost} | Cost allocation for Kubernetes workloads, run in house |
 
 : Market examples of tools for cloud cost visibility and allocation (December 2026)
