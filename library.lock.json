@@ -1,5 +1,5 @@
 {
-  "commit": "8d87b4635364fc69ff97be3785d0147cb9741888",
+  "commit": "ff793ea1481a3d0ccea32c23c547ba3d44492291",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "actian-nosql": {
@@ -1009,6 +1009,7 @@
       "category": "search-engine",
       "licence": "Apache-2.0",
       "name": "OpenSearch",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://opensearch.org/"
     },
@@ -1037,6 +1038,7 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
       "name": "OVHcloud",
+      "reviewed": "2026-12-31",
       "status": "active",
       "url": "https://www.ovhcloud.com/"
     },
@@ -1151,6 +1153,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service",
       "name": "S3NS",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.s3ns.io/"
     },
@@ -1158,6 +1161,7 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
       "name": "Scaleway",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.scaleway.com/"
     },
@@ -1226,6 +1230,7 @@
       "category": "data-quality",
       "licence": "open-source core and commercial",
       "name": "Soda",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.soda.io/"
     },
@@ -1233,8 +1238,9 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
       "name": "STACKIT",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://www.stackit.de/en/"
+      "url": "https://stackit.com/"
     },
     "stibo-systems-step": {
       "aliases": [
@@ -1845,6 +1851,7 @@
       "citation": "FinOps Foundation. *FinOps Framework*. Consulted December 2026.",
       "kind": "framework",
       "label": "FinOps Framework",
+      "reviewed": "2027-01-01",
       "title": "FinOps Framework",
       "url": "https://www.finops.org/framework/",
       "year": 2026
@@ -1853,6 +1860,7 @@
       "citation": "FinOps Foundation. *FinOps Open Cost and Usage Specification (FOCUS)*. Consulted December 2026.",
       "kind": "standard",
       "label": "FOCUS",
+      "reviewed": "2027-01-01",
       "title": "FinOps Open Cost and Usage Specification (FOCUS)",
       "url": "https://focus.finops.org/",
       "year": 2026
@@ -2001,10 +2009,14 @@
       "year": 2019
     },
     "iso-31000": {
+      "aliases": [
+        "ISO 31000"
+      ],
       "citation": "ISO 31000:2018. *Risk Management — Guidelines*.",
       "edition": "2018",
       "kind": "standard",
       "label": "ISO 31000:2018",
+      "reviewed": "2027-01-01",
       "title": "Risk Management — Guidelines",
       "url": "https://www.iso.org/standard/31000",
       "year": 2018
@@ -2022,6 +2034,7 @@
       "citation": "ISO. ISO 4217, *Codes for the representation of currencies*.",
       "kind": "standard",
       "label": "ISO 4217",
+      "reviewed": "2026-12-31",
       "title": "Codes for the representation of currencies"
     },
     "iso-8000": {
@@ -2065,6 +2078,7 @@
       "citation": "ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.",
       "kind": "standard",
       "label": "ISO/IEC 21031:2024",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — Software Carbon Intensity (SCI) Specification",
       "url": "https://www.iso.org/standard/86612.html",
       "year": 2024
