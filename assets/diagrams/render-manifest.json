@@ -411,9 +411,9 @@
       "styled_source_sha256": "0769788870e1a4bf78f6bd496df59c7e649220ebcb0f22a6e19ce9d8999339d6"
     },
     "ch14-retailer-footfall": {
-      "png_sha256": "c541978fca25873615a12b14efdadd47a2883cf4bf01d2d193071b80299356e1",
-      "source_sha256": "d8a14a7222a446e5c9018bd2b4c461bde61c2c0dc95eda8bd09adb47bb95815e",
-      "styled_source_sha256": "39e9d739dc2ec367ffea479092ecbe120c5c606ff9444d72340badeefa28a15b"
+      "png_sha256": "19057a3dc04a00daa5679a0e99b21bf5f18b2c9003d8fd97e3b83c42e9ce8ee6",
+      "source_sha256": "40b7ef8f751b42d99f9ea523d1b516e600e219866517246a1e9563ea86e7943b",
+      "styled_source_sha256": "c98d6e76e15eebaff7c40e75f2b7ab8d5a6f0b7d4fb56e5a9a6dc2ee54c5ed5b"
     },
     "ch14-review-flow": {
       "png_sha256": "162f33efccbfb6361d887e15f4830f0c6e8920d8b60d7afc297e2f79eedb716f",
@@ -496,9 +496,9 @@
       "styled_source_sha256": "d5163db4aa41f622dd4d587c7eb4cceabbb0d0380432dbd9e568ca1056869ce8"
     },
     "ch17-retailer-recovery": {
-      "png_sha256": "09a977c9980a5491be9597f0b5be17388a34412d7779b1957af1b15b06686be7",
-      "source_sha256": "1c4874fff8127a8555b9516976ffcbdab049677687742b35a42b7cab3e6a1023",
-      "styled_source_sha256": "c4e22f69b5777a6850e309205cbf9d057516fed7130ffee1152f5d9346c68a3a"
+      "png_sha256": "159939d2e632ffd91419594bbd6dbf2f3145a10c16cf0dc47e162d6d5c0c39b6",
+      "source_sha256": "32b9c90c247f90a119e9a21384b182bbed38981ad0c62ee2f8ad906b192e8247",
+      "styled_source_sha256": "4e74ca9d4c83dc65fdbe4f4cf663023427f3de7e72f2d9dc50010655f60a5aad"
     },
     "ch17-rpo-rto": {
       "png_sha256": "333332cfbf7bfdd9be0c223147def8ecde43f19a4bda871f1dcb8970e8b522d3",
@@ -516,9 +516,9 @@
       "styled_source_sha256": "d8e89e2b2494f096ad0de9f42eb9c041a0d1583c6ed0d7ef4f8da05c4b06cbf2"
     },
     "ch18-engine-review": {
-      "png_sha256": "7566d3c2fc112d7872a19dbdb51153b981b095032e00a11944180e59846394d0",
-      "source_sha256": "365f5d7878fed39d9f58335091b1a0406766fad346fedbd83cc7f67acd55eb70",
-      "styled_source_sha256": "07585a94894a2af908a256f8aa15997d0017891c7fcbcd0b43f711d06b0a33e0"
+      "png_sha256": "6334c152d19e0c49d80f4bc4fce9d58e4371c4676a0dc88312299c64e70145e0",
+      "source_sha256": "05d413565070260292a387de192746f0523e2a976ae5637dae16991792da03ef",
+      "styled_source_sha256": "bb5a3bbe70754d6c137f767deb5efaef79904d178c14a2521ebd6f35b4d2f3e1"
     },
     "ch18-exit": {
       "png_sha256": "71d01d620688ca0af7dc9d18d8d7e7b71c9eddfc398095b835f79279f2224f50",

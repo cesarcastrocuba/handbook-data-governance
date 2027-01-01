@@ -36,7 +36,7 @@ maintain it.
 Before data can be described, it must be found. This section covers what to inventory, how to
 discover it and how deep to go.
 
-![Figure 5.1 — Data assets are found from several sources and merged into one inventory](../../assets/diagrams/rendered/ch05-discovery.png){#fig-5-1 width="54%"}
+![Figure 5.1 — Data assets are found from several sources and merged into one inventory](../../assets/diagrams/rendered/ch05-discovery.png){#fig-5-1 width="100%"}
 
 ### 5.1.1 Data Asset
 
@@ -166,7 +166,7 @@ Choose how to build the first inventory.
 Data is only useful when people agree on what it means. This section describes the business
 glossary, how terms are defined and how they connect to data.
 
-![Figure 5.2 — A glossary term connects meaning to data and rules](../../assets/diagrams/rendered/ch05-glossary.png){#fig-5-2 width="60%"}
+![Figure 5.2 — A glossary term connects meaning to data and rules](../../assets/diagrams/rendered/ch05-glossary.png){#fig-5-2 width="100%"}
 
 ### 5.2.1 Business Glossary
 
@@ -282,7 +282,7 @@ Choose how to handle a term that differs between domains.
 Metadata describes data. This section distinguishes the kinds of metadata, their sources and the
 standards that make them exchangeable.
 
-![Figure 5.3 — Four kinds of metadata describe one data asset](../../assets/diagrams/rendered/ch05-metadata-kinds.png){#fig-5-3 width="50%"}
+![Figure 5.3 — Four kinds of metadata describe one data asset](../../assets/diagrams/rendered/ch05-metadata-kinds.png){#fig-5-3 width="100%"}
 
 ### 5.3.1 Business Metadata
 
@@ -387,7 +387,7 @@ Choose the source of truth for business metadata.
 A data catalog brings inventory, glossary and metadata together in one searchable place. This
 section describes what catalogs do, how to choose one and how they relate to other tools.
 
-![Figure 5.4 — A data catalog connects people to data, meaning and rules](../../assets/diagrams/rendered/ch05-catalog.png){#fig-5-4 width="81%"}
+![Figure 5.4 — A data catalog connects people to data, meaning and rules](../../assets/diagrams/rendered/ch05-catalog.png){#fig-5-4 width="100%"}
 
 ### 5.4.1 Data Catalog
 

@@ -404,7 +404,7 @@ Choose the deletion target for content removed from sources.
 Models and assistants are only as trustworthy as the data behind them. This section sets the
 documentation that governance requires for data used in AI.
 
-![Figure 19.4 — Documentation travels with data from source to model to answer](../../assets/diagrams/rendered/ch19-documentation.png){#fig-19-4 width="79%"}
+![Figure 19.4 — Documentation travels with data from source to model to answer](../../assets/diagrams/rendered/ch19-documentation.png){#fig-19-4 width="100%"}
 
 ### 19.4.1 Data Documentation for AI
 
@@ -669,7 +669,7 @@ folders.
 
 : Gates for the procedures library
 
-![Figure 19.6 — The procedures library passed a readiness gate before indexing, and deletion reaches the index within a guaranteed limit](../../assets/diagrams/rendered/ch19-retailer-library.png){#fig-19-6 width="99%"}
+![Figure 19.6 — The procedures library passed a readiness gate before indexing, and deletion reaches the index within a guaranteed limit](../../assets/diagrams/rendered/ch19-retailer-library.png){#fig-19-6 width="100%"}
 
 **Step 3 — Index rules.** The indexer read the four library drives, not every drive. The index
 inherited the Internal class and stayed in a European region of the search service. Freshness was

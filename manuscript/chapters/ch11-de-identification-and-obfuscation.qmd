@@ -174,7 +174,7 @@ Choose the default for analytics data.
 The right technique depends on what the data is for and who receives it. This section describes how
 to choose.
 
-![Figure 11.2 — Choosing a technique by purpose and recipient](../../assets/diagrams/rendered/ch11-choose.png){#fig-11-2 width="48%"}
+![Figure 11.2 — Choosing a technique by purpose and recipient](../../assets/diagrams/rendered/ch11-choose.png){#fig-11-2 width="100%"}
 
 ### 11.2.1 Purpose-Based Selection
 
@@ -302,7 +302,7 @@ Choose the default for test data.
 De-identified data can sometimes be re-identified. This section describes the risk and how to assess
 it.
 
-![Figure 11.3 — Ways de-identified data is re-identified](../../assets/diagrams/rendered/ch11-reid.png){#fig-11-3 width="52%"}
+![Figure 11.3 — Ways de-identified data is re-identified](../../assets/diagrams/rendered/ch11-reid.png){#fig-11-3 width="100%"}
 
 ### 11.3.1 Re-identification
 
@@ -549,7 +549,7 @@ Choose when to use synthetic data.
 
 Some technologies allow analysis without exposing the underlying data. This section describes them.
 
-![Figure 11.5 — Privacy-enhancing technologies](../../assets/diagrams/rendered/ch11-pets.png){#fig-11-5 width="56%"}
+![Figure 11.5 — Privacy-enhancing technologies](../../assets/diagrams/rendered/ch11-pets.png){#fig-11-5 width="100%"}
 
 ### 11.5.1 Privacy-Enhancing Technologies
 
@@ -694,7 +694,7 @@ size were suppressed. The retailer operated the clean room through its platform 
 processor. The supplier saw only results above the threshold. A legitimate-interest assessment and
 an updated privacy notice covered the joint promotion analysis.
 
-![Figure 11.6 — Basket analysis for a supplier: the need decided the option, and an output review held the line](../../assets/diagrams/rendered/ch11-basket-sharing.png){#fig-11-6 width="96%"}
+![Figure 11.6 — Basket analysis for a supplier: the need decided the option, and an output review held the line](../../assets/diagrams/rendered/ch11-basket-sharing.png){#fig-11-6 width="100%"}
 
 **Step 4 — Contract and review.** The contract banned re-identification attempts and onward sharing
 and gave audit rights. The privacy office reviewed the first three months of outputs.

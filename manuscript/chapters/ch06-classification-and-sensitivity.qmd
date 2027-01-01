@@ -150,7 +150,7 @@ Choose the default class for unlabelled data.
 Some kinds of data carry legal obligations. This section describes the main categories and how they
 map to classes.
 
-![Figure 6.2 — Legal categories add obligations on top of the sensitivity class](../../assets/diagrams/rendered/ch06-categories.png){#fig-6-2 width="77%"}
+![Figure 6.2 — Legal categories add obligations on top of the sensitivity class](../../assets/diagrams/rendered/ch06-categories.png){#fig-6-2 width="100%"}
 
 ### 6.2.1 Personal Data in the Classification Scheme
 
@@ -270,7 +270,7 @@ Choose how to handle inferred sensitive data.
 Classification by hand does not scale. This section describes how tools find sensitive data and
 apply labels, and how to keep their errors under control.
 
-![Figure 6.3 — Classifiers suggest labels, stewards confirm, platforms enforce](../../assets/diagrams/rendered/ch06-autolabel.png){#fig-6-3 width="45%"}
+![Figure 6.3 — Classifiers suggest labels, stewards confirm, platforms enforce](../../assets/diagrams/rendered/ch06-autolabel.png){#fig-6-3 width="100%"}
 
 ### 6.3.1 Content Classifiers
 
@@ -390,7 +390,7 @@ Choose when labels are applied automatically.
 A class means nothing until it determines what people and systems do. This section describes
 handling rules and how they are applied.
 
-![Figure 6.4 — Each class has rules for the full lifecycle of data](../../assets/diagrams/rendered/ch06-handling.png){#fig-6-4 width="46%"}
+![Figure 6.4 — Each class has rules for the full lifecycle of data](../../assets/diagrams/rendered/ch06-handling.png){#fig-6-4 width="100%"}
 
 ### 6.4.1 Handling Rules
 

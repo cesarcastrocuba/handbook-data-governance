@@ -139,7 +139,7 @@ Choose how lifecycle rules are executed.
 The cheapest data to govern is data never collected. This section sets rules that limit what enters
 the enterprise and record why it entered.
 
-![Figure 15.2 — A collection gate checks purpose, necessity and lifecycle before data enters](../../assets/diagrams/rendered/ch15-collection-gate.png){#fig-15-2 width="95%"}
+![Figure 15.2 — A collection gate checks purpose, necessity and lifecycle before data enters](../../assets/diagrams/rendered/ch15-collection-gate.png){#fig-15-2 width="100%"}
 
 ### 15.2.1 Purpose Specification
 
@@ -235,7 +235,7 @@ Choose where collection is reviewed.
 Archiving moves data out of active use while keeping it available for retention, legal or historical
 needs. This section treats an archive as a governed state, not as a place to forget data.
 
-![Figure 15.3 — An archive keeps data that is no longer active, with its context and its own rules](../../assets/diagrams/rendered/ch15-archive.png){#fig-15-3 width="95%"}
+![Figure 15.3 — An archive keeps data that is no longer active, with its context and its own rules](../../assets/diagrams/rendered/ch15-archive.png){#fig-15-3 width="100%"}
 
 ### 15.3.1 Archiving
 
@@ -503,7 +503,7 @@ Choose the default disposal method at the end of retention.
 Documents, e-mail, chat, images and recordings hold most of the personal and confidential data in
 many enterprises. This section applies lifecycle rules to them, starting with ownership.
 
-![Figure 15.5 — Unstructured data needs owners, labels and default expiry like any data set](../../assets/diagrams/rendered/ch15-unstructured.png){#fig-15-5 width="97%"}
+![Figure 15.5 — Unstructured data needs owners, labels and default expiry like any data set](../../assets/diagrams/rendered/ch15-unstructured.png){#fig-15-5 width="100%"}
 
 ### 15.5.1 Unstructured Data in the Lifecycle
 

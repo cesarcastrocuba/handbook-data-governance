@@ -38,7 +38,7 @@ providers through contracts, keys and exit plans.
 Residency, localization and sovereignty are often used as synonyms. They are different demands with
 different answers. This section separates them so that the enterprise asks for what it really needs.
 
-![Figure 13.1 — Residency, localization and sovereignty are three levels of control over data](../../assets/diagrams/rendered/ch13-sovereignty-layers.png){#fig-13-1 width="75%"}
+![Figure 13.1 — Residency, localization and sovereignty are three levels of control over data](../../assets/diagrams/rendered/ch13-sovereignty-layers.png){#fig-13-1 width="100%"}
 
 ### 13.1.1 Data Residency
 
@@ -517,7 +517,7 @@ Choose how to take part in sector data sharing.
 Most data that leaves the enterprise goes to its own providers. This section treats processors and
 cloud services as part of data governance, with registers, contracts, reviews and exit plans.
 
-![Figure 13.5 — Each processor and sub-processor extends the reach of the enterprise's data](../../assets/diagrams/rendered/ch13-processor-chain.png){#fig-13-5 width="68%"}
+![Figure 13.5 — Each processor and sub-processor extends the reach of the enterprise's data](../../assets/diagrams/rendered/ch13-processor-chain.png){#fig-13-5 width="100%"}
 
 ### 13.5.1 Processor Governance
 

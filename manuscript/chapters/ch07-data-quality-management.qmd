@@ -35,7 +35,7 @@ commit to quality service levels for the data that matters most.
 Quality has several aspects that must be named before they can be measured. This section describes
 the dimensions most used in practice.
 
-![Figure 7.1 — Common dimensions of data quality](../../assets/diagrams/rendered/ch07-dimensions.png){#fig-7-1 width="42%"}
+![Figure 7.1 — Common dimensions of data quality](../../assets/diagrams/rendered/ch07-dimensions.png){#fig-7-1 width="100%"}
 
 ### 7.1.1 Data Quality
 
@@ -165,7 +165,7 @@ Choose the reference for accuracy.
 Quality becomes manageable when it is expressed as rules with thresholds. This section shows how to
 write them and where to concentrate.
 
-![Figure 7.2 — A quality rule tests data against an expectation with a threshold](../../assets/diagrams/rendered/ch07-rules.png){#fig-7-2 width="90%"}
+![Figure 7.2 — A quality rule tests data against an expectation with a threshold](../../assets/diagrams/rendered/ch07-rules.png){#fig-7-2 width="100%"}
 
 ### 7.2.1 Quality Rules
 
@@ -278,7 +278,7 @@ Choose what happens when a quality rule fails.
 Measurement makes quality visible. This section describes how to measure continuously and report so
 that people act.
 
-![Figure 7.3 — Quality scores flow from checks to owners and consumers](../../assets/diagrams/rendered/ch07-measuring.png){#fig-7-3 width="87%"}
+![Figure 7.3 — Quality scores flow from checks to owners and consumers](../../assets/diagrams/rendered/ch07-measuring.png){#fig-7-3 width="100%"}
 
 ### 7.3.1 Continuous Measurement
 
@@ -381,7 +381,7 @@ Choose who sees quality scores.
 Fixing errors is not enough; their causes must be removed. This section describes how to find causes
 and choose remedies.
 
-![Figure 7.4 — Fix the cause at the source, not only the symptom downstream](../../assets/diagrams/rendered/ch07-rootcause.png){#fig-7-4 width="26%"}
+![Figure 7.4 — Fix the cause at the source, not only the symptom downstream](../../assets/diagrams/rendered/ch07-rootcause.png){#fig-7-4 width="100%"}
 
 ### 7.4.1 Data Quality Issues
 
@@ -484,7 +484,7 @@ Choose where to fix a quality issue.
 Consumers need to know what quality they can rely on. This section describes quality commitments
 between producers and consumers of data.
 
-![Figure 7.5 — A quality service level is a promise from producer to consumer](../../assets/diagrams/rendered/ch07-qsl.png){#fig-7-5 width="80%"}
+![Figure 7.5 — A quality service level is a promise from producer to consumer](../../assets/diagrams/rendered/ch07-qsl.png){#fig-7-5 width="100%"}
 
 ### 7.5.1 Quality Service Level
 

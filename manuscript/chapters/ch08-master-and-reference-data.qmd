@@ -36,7 +36,7 @@ approves, and adopt external identifiers and code lists wherever they exist.
 Master data is organized in domains. This section describes the main domains, their owners and what
 makes them hard.
 
-![Figure 8.1 — Master data domains are shared by many processes](../../assets/diagrams/rendered/ch08-md-domains.png){#fig-8-1 width="58%"}
+![Figure 8.1 — Master data domains are shared by many processes](../../assets/diagrams/rendered/ch08-md-domains.png){#fig-8-1 width="100%"}
 
 ### 8.1.1 Master Data
 
@@ -302,7 +302,7 @@ Choose the matching approach.
 Master data can be managed in several architectural styles. This section describes them and the
 governance each needs.
 
-![Figure 8.3 — Four MDM implementation styles](../../assets/diagrams/rendered/ch08-styles.png){#fig-8-3 width="28%"}
+![Figure 8.3 — Four MDM implementation styles](../../assets/diagrams/rendered/ch08-styles.png){#fig-8-3 width="100%"}
 
 ### 8.3.1 MDM Implementation Styles
 
@@ -554,7 +554,7 @@ Choose how reference data is distributed.
 
 Identifiers connect records across systems. This section describes how to govern them.
 
-![Figure 8.5 — One enterprise identifier per entity, mapped to system identifiers](../../assets/diagrams/rendered/ch08-identifiers.png){#fig-8-5 width="60%"}
+![Figure 8.5 — One enterprise identifier per entity, mapped to system identifiers](../../assets/diagrams/rendered/ch08-identifiers.png){#fig-8-5 width="100%"}
 
 ### 8.5.1 Identifiers
 

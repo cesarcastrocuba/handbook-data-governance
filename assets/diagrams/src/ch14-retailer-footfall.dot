@@ -1,3 +1,13 @@
-digraph G { rankdir=LR;
- rankdir=TB; pr [label="Proposal: hashed\nphone\nidentifiers,\npaths over\nweeks, repeat-\nvisit rate"]; q [shape=diamond, label="Which decision\ndoes each output\nsupport?"]; nd [label="Repeat visits:\nno decision,\ndropped"]; pp [shape=diamond, label="Proportionate?\nHashes are\npseudonymous;\nprobe requests\nand ePrivacy"]; z [class="focal", label="Overhead\nsensors: counts\nper zone per 15\nminutes; no\nimages, no\nidentifiers, no\nlink to loyalty"]; subgraph cluster_u {label="Uses"; labelloc=b; st [label="Staffing"]; cl [label="Cleaning rounds"]; pl [label="Promotion layout"];} wc [label="Signs at\nentrances; works\ncouncil agreed"]; r [label="Pilot in 12\nstores: shorter\npeak queues\nwithin a\nquarter; no\ncomplaints"]; x [label="Vendor update\nre- enabled\ncalibration\nsnapshots"]; fx [label="Contract: notice\nand approval for\nfeature changes;\nupdates trigger\na check"]; pr -> q; q -> nd; q -> pp; pp -> z [label="no: redesign"]; wc -> z; z -> st; z -> cl; z -> pl; st -> r; z -> x [style=dashed, label="pilot"]; x -> fx;
+digraph G { rankdir=TB;
+ pr [label="Proposal: hashed phone\nidentifiers, paths over\nweeks, repeat-visit rate"];
+ q [shape=diamond, label="Decision\nper output?"];
+ nd [label="Repeat visits: no\ndecision, dropped"];
+ pp [shape=diamond, label="Proportionate?"];
+ z [class="focal", label="Overhead sensors: counts\nper zone per 15 minutes;\nno images, no identifiers,\nno link to loyalty"];
+ u [label="Uses: staffing, cleaning\nrounds, promotion layout"];
+ wc [label="Signs at entrances;\nworks council agreed"];
+ r [label="Pilot in 12 stores: shorter\npeak queues within a\nquarter; no complaints"];
+ x [label="Vendor update re-enabled\ncalibration snapshots"];
+ fx [label="Contract: notice and approval\nfor feature changes;\nupdates trigger a check"];
+ pr -> q; q -> nd [label=" none"]; q -> pp; pp -> z [label=" no: hashes are pseudonymous;\n probe requests and ePrivacy"]; wc -> z; z -> u -> r; z -> x [style=dashed, label=" pilot"]; x -> fx;
 }

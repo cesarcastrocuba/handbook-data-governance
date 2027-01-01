@@ -34,7 +34,7 @@ are fulfilled through repeatable processes that reach every copy.
 Privacy laws share a set of principles. This section describes them and the requirement for a lawful
 basis.
 
-![Figure 10.1 — Privacy principles in data governance](../../assets/diagrams/rendered/ch10-principles.png){#fig-10-1 width="47%"}
+![Figure 10.1 — Privacy principles in data governance](../../assets/diagrams/rendered/ch10-principles.png){#fig-10-1 width="100%"}
 
 ### 10.1.1 Personal Data
 
@@ -156,7 +156,7 @@ Choose where the privacy office sits.
 Accountability requires knowing what the enterprise does with personal data. This section describes
 records of processing and how to keep them current.
 
-![Figure 10.2 — Records of processing link purposes, data and systems](../../assets/diagrams/rendered/ch10-ropa.png){#fig-10-2 width="47%"}
+![Figure 10.2 — Records of processing link purposes, data and systems](../../assets/diagrams/rendered/ch10-ropa.png){#fig-10-2 width="100%"}
 
 ### 10.2.1 Records of Processing Activities
 
@@ -528,7 +528,7 @@ Choose the approach to fulfilling requests.
 Some personal data needs extra protection. This section describes children's data and special
 category data.
 
-![Figure 10.5 — Extra protection for sensitive data](../../assets/diagrams/rendered/ch10-special.png){#fig-10-5 width="51%"}
+![Figure 10.5 — Extra protection for sensitive data](../../assets/diagrams/rendered/ch10-special.png){#fig-10-5 width="100%"}
 
 ### 10.5.1 Special Category Data
 

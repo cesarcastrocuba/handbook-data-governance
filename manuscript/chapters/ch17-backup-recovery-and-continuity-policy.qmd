@@ -39,7 +39,7 @@ recovery priorities before the crisis.
 Recovery objectives turn a vague wish for safety into two numbers that systems can be designed for.
 This section explains the objectives, who sets them and how data sets are grouped into tiers.
 
-![Figure 17.1 — RPO looks back to the last good copy; RTO looks forward to restored service](../../assets/diagrams/rendered/ch17-rpo-rto.png){#fig-17-1 width="99%"}
+![Figure 17.1 — RPO looks back to the last good copy; RTO looks forward to restored service](../../assets/diagrams/rendered/ch17-rpo-rto.png){#fig-17-1 width="100%"}
 
 ### 17.1.1 Recovery Point Objective
 
@@ -174,7 +174,7 @@ Choose how recovery objectives are set.
 A backup policy states which copies must exist, where, for how long and under whose control. This
 section sets out the 3-2-1-1-0 rule and the decisions a policy must make.
 
-![Figure 17.2 — The 3-2-1-1-0 rule: copies, media, location, isolation and verified restores](../../assets/diagrams/rendered/ch17-rule-32110.png){#fig-17-2 width="51%"}
+![Figure 17.2 — The 3-2-1-1-0 rule: copies, media, location, isolation and verified restores](../../assets/diagrams/rendered/ch17-rule-32110.png){#fig-17-2 width="100%"}
 
 ### 17.2.1 Backup Policy
 
@@ -491,7 +491,7 @@ Choose the depth of restore testing for tier 1 data.
 Business continuity plans often list applications and people, but not the data that both depend on.
 This section places data in continuity planning and in the decisions taken during a crisis.
 
-![Figure 17.5 — In a crisis, data decisions follow priorities agreed beforehand](../../assets/diagrams/rendered/ch17-crisis-data.png){#fig-17-5 width="83%"}
+![Figure 17.5 — In a crisis, data decisions follow priorities agreed beforehand](../../assets/diagrams/rendered/ch17-crisis-data.png){#fig-17-5 width="100%"}
 
 ### 17.5.1 Data in Business Continuity Plans
 
@@ -622,7 +622,7 @@ catalog.
 
 : Tier 1 data sets of the retailer
 
-![Figure 17.6 — Owners set tiers from the services that depend on their data; policy, vault scope and tests follow](../../assets/diagrams/rendered/ch17-retailer-recovery.png){#fig-17-6 width="89%"}
+![Figure 17.6 — Owners set tiers from the services that depend on their data; policy, vault scope and tests follow](../../assets/diagrams/rendered/ch17-retailer-recovery.png){#fig-17-6 width="100%"}
 
 **Step 3 — Policy and vault scope.** The backup policy applied the 3-2-1-1-0 rule to tiers 1 to 3.
 Tier 4 received a simpler rule. The vault scope was set to tiers 1 and 2, with configuration,

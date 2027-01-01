@@ -37,7 +37,7 @@ copies, count the energy behind storage and keep an exit route open for every ma
 An enterprise holds data on many kinds of storage, bought at different times for different reasons.
 This section describes the portfolio and the governance questions it raises.
 
-![Figure 18.1 — The storage portfolio spans kinds of storage, locations and copies](../../assets/diagrams/rendered/ch18-storage-portfolio.png){#fig-18-1 width="54%"}
+![Figure 18.1 — The storage portfolio spans kinds of storage, locations and copies](../../assets/diagrams/rendered/ch18-storage-portfolio.png){#fig-18-1 width="100%"}
 
 ### 18.1.1 Storage Portfolio
 
@@ -590,7 +590,7 @@ Choose how storage cost reaches owners.
 Every unnecessary copy costs money, adds risk and consumes energy. This section treats duplication
 and environmental impact as governance concerns.
 
-![Figure 18.5 — Reducing copies cuts cost, risk and energy together](../../assets/diagrams/rendered/ch18-footprint.png){#fig-18-5 width="47%"}
+![Figure 18.5 — Reducing copies cuts cost, risk and energy together](../../assets/diagrams/rendered/ch18-footprint.png){#fig-18-5 width="100%"}
 
 ### 18.5.1 Data Duplication
 
@@ -707,7 +707,7 @@ Choose the first target for reducing storage footprint.
 Storage strategies end with platforms that are hard to leave. This section governs the consolidation
 of storage platforms and the ability to exit them.
 
-![Figure 18.6 — Consolidation reduces platforms; exit planning keeps the remaining ones replaceable](../../assets/diagrams/rendered/ch18-exit.png){#fig-18-6 width="89%"}
+![Figure 18.6 — Consolidation reduces platforms; exit planning keeps the remaining ones replaceable](../../assets/diagrams/rendered/ch18-exit.png){#fig-18-6 width="100%"}
 
 ### 18.6.1 Storage Consolidation
 

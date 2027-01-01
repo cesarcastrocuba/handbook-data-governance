@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; n [label="New or existing data store:\nengine, data sets, regions"]; q1 [shape=diamond, label="Class and owner\nrecorded per data set?"]; q2 [shape=diamond, label="Deletion reaches replicas,\ntombstones, segments\nand snapshots?"]; q3 [shape=diamond, label="Backup consistent across\nshards and restore tested?"]; q4 [shape=diamond, label="Keys owned and escrowed\nin every region?"]; q5 [shape=diamond, label="Harvested into the catalog\nwith lineage?"]; ok [class="focal", label="Approved for its class"]; ex [label="Dated exception: owner accepts,\ncompensating control, end date"]; fo [label="Forum reviews exceptions\nevery quarter"]; n -> q1; q1 -> q2 [label="yes"]; q2 -> q3 [label="yes"]; q3 -> q4 [label="yes"]; q4 -> q5 [label="yes"]; q5 -> ok [label="yes"]; q1 -> ex [label="no"]; q2 -> ex [label="no"]; q3 -> ex [label="no"]; q4 -> ex [label="no"]; q5 -> ex [label="no"]; ex -> fo;
+digraph G { rankdir=TB;
+ n [class="titled", label="New or existing data store\nengine, data sets, regions"];
+ q [shape=diamond, label="All five\nchecks pass?"];
+ c [label="Five checks\l- class and owner recorded per data set\l- deletion reaches replicas, tombstones,\l  segments and snapshots\l- backup consistent across shards,\l  restore tested\l- keys owned and escrowed in every region\l- harvested into the catalog with lineage\l"];
+ ok [class="focal", label="Approved for its class"];
+ ex [class="titled", label="Dated exception\nowner accepts, compensating\ncontrol, end date"];
+ fo [label="Forum reviews exceptions\nevery quarter"];
+ n -> q; c -> q [style=dashed, arrowhead=none]; q -> ok [label="yes"]; q -> ex [label="no"]; ex -> fo;
+ {rank=same; q; c}
 }

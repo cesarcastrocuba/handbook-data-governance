@@ -38,7 +38,7 @@ A classification scheme is useful only when each class carries a known set of co
 turns the four classes of the retailer into requirements that a platform can implement and an
 auditor can test.
 
-![Figure 12.1 — Each class carries one set of protection requirements, applied wherever the data goes](../../assets/diagrams/rendered/ch12-class-controls.png){#fig-12-1 width="91%"}
+![Figure 12.1 — Each class carries one set of protection requirements, applied wherever the data goes](../../assets/diagrams/rendered/ch12-class-controls.png){#fig-12-1 width="100%"}
 
 ### 12.1.1 Protection Requirements
 
@@ -158,7 +158,7 @@ Encryption is the control that most policies mention and fewest define. This sec
 decisions that a data encryption policy must make, and leaves the engineering to the architecture
 books.
 
-![Figure 12.2 — Encryption policy covers data in three states and the keys behind them](../../assets/diagrams/rendered/ch12-encryption-states.png){#fig-12-2 width="53%"}
+![Figure 12.2 — Encryption policy covers data in three states and the keys behind them](../../assets/diagrams/rendered/ch12-encryption-states.png){#fig-12-2 width="100%"}
 
 ### 12.2.1 Data Encryption Policy
 
@@ -453,7 +453,7 @@ Encryption protects data from people who should not reach it. Access governance 
 This section treats access to data as a decision owned by the data owner, granted for a purpose,
 reviewed and withdrawn.
 
-![Figure 12.4 — Access to sensitive data is requested, approved, granted, reviewed and removed](../../assets/diagrams/rendered/ch12-access-cycle.png){#fig-12-4 width="23%"}
+![Figure 12.4 — Access to sensitive data is requested, approved, granted, reviewed and removed](../../assets/diagrams/rendered/ch12-access-cycle.png){#fig-12-4 width="100%"}
 
 ### 12.4.1 Data Access Policy
 
@@ -575,7 +575,7 @@ Rules and reviews prevent most misuse. Monitoring finds the rest, and it finds t
 rules missed. This section sets what governance should require from monitoring, not how a security
 operations centre builds it.
 
-![Figure 12.5 — Monitoring watches where sensitive data is, who touches it and where it goes](../../assets/diagrams/rendered/ch12-monitoring.png){#fig-12-5 width="49%"}
+![Figure 12.5 — Monitoring watches where sensitive data is, who touches it and where it goes](../../assets/diagrams/rendered/ch12-monitoring.png){#fig-12-5 width="100%"}
 
 ### 12.5.1 Data Access Monitoring
 

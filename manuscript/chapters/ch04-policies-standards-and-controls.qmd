@@ -35,7 +35,7 @@ the tests where possible, and handle exceptions quickly, visibly and with an end
 Rules about data come at several levels of detail and stability. This section describes the levels
 and how they relate.
 
-![Figure 4.1 — From stable policy to automated controls](../../assets/diagrams/rendered/ch04-hierarchy.png){#fig-4-1 width="90%"}
+![Figure 4.1 — From stable policy to automated controls](../../assets/diagrams/rendered/ch04-hierarchy.png){#fig-4-1 width="100%"}
 
 ### 4.1.1 Data Policy
 
@@ -169,7 +169,7 @@ Choose who approves data standards.
 Most data policies fail not for lack of authority but for lack of precision. This section shows how
 to write requirements that can be enforced and tested.
 
-![Figure 4.2 — An enforceable requirement has scope, condition, measure and evidence](../../assets/diagrams/rendered/ch04-enforceable.png){#fig-4-2 width="95%"}
+![Figure 4.2 — An enforceable requirement has scope, condition, measure and evidence](../../assets/diagrams/rendered/ch04-enforceable.png){#fig-4-2 width="100%"}
 
 ### 4.2.1 Testable Requirements
 
@@ -280,7 +280,7 @@ Choose how strict new standards are for existing systems.
 A data policy is implemented through a set of standards. This section proposes a core set and shows
 how external standards feed them.
 
-![Figure 4.3 — A core set of data standards under one policy](../../assets/diagrams/rendered/ch04-standards-set.png){#fig-4-3 width="42%"}
+![Figure 4.3 — A core set of data standards under one policy](../../assets/diagrams/rendered/ch04-standards-set.png){#fig-4-3 width="100%"}
 
 ### 4.3.1 The Core Set of Data Standards
 
@@ -398,7 +398,7 @@ Choose how to handle overlapping external frameworks.
 Rules that can be expressed precisely can be checked and enforced by software. This section explains
 policy as code for data and its limits.
 
-![Figure 4.4 — Policy as code turns requirements into checks that run in the platform](../../assets/diagrams/rendered/ch04-pac.png){#fig-4-4 width="98%"}
+![Figure 4.4 — Policy as code turns requirements into checks that run in the platform](../../assets/diagrams/rendered/ch04-pac.png){#fig-4-4 width="100%"}
 
 ### 4.4.1 Policy as Code
 
@@ -533,7 +533,7 @@ Choose where data policies are enforced in code.
 No set of rules fits every case. This section describes a process for exceptions that keeps rules
 credible and risks visible.
 
-![Figure 4.5 — An exception is requested, assessed, approved with an end date and reviewed](../../assets/diagrams/rendered/ch04-exceptions.png){#fig-4-5 width="23%"}
+![Figure 4.5 — An exception is requested, assessed, approved with an end date and reviewed](../../assets/diagrams/rendered/ch04-exceptions.png){#fig-4-5 width="100%"}
 
 ### 4.5.1 The Exception Process
 
