@@ -37,7 +37,7 @@ default expiry.
 ## 15.1 Lifecycle Stages {#sec-lifecycle-stages}
 
 A lifecycle model gives everyone the same names for the states that data passes through. This
-section defines the stages and the decisions that move data from one to the next.
+section defines the stages and the decisions that move data from one to the next (Figure 15.1).
 
 ![Figure 15.1 — Data moves through stages; each transition is a governed decision](../../assets/diagrams/rendered/ch15-lifecycle.png){#fig-15-1 width="100%"}
 
@@ -137,9 +137,9 @@ Choose how lifecycle rules are executed.
 ## 15.2 Rules for Collection and Creation {#sec-rules-for-collection}
 
 The cheapest data to govern is data never collected. This section sets rules that limit what enters
-the enterprise and record why it entered.
+the enterprise and record why it entered (Figure 15.2).
 
-![Figure 15.2 — A collection gate checks purpose, necessity and lifecycle before data enters](../../assets/diagrams/rendered/ch15-collection-gate.png){#fig-15-2 width="95%"}
+![Figure 15.2 — A collection gate checks purpose, necessity and lifecycle before data enters](../../assets/diagrams/rendered/ch15-collection-gate.png){#fig-15-2 width="100%"}
 
 ### 15.2.1 Purpose Specification
 
@@ -233,9 +233,9 @@ Choose where collection is reviewed.
 ## 15.3 Archiving {#sec-archiving}
 
 Archiving moves data out of active use while keeping it available for retention, legal or historical
-needs. This section treats an archive as a governed state, not as a place to forget data.
+needs. This section treats an archive as a governed state, not as a place to forget data (Figure 15.3).
 
-![Figure 15.3 — An archive keeps data that is no longer active, with its context and its own rules](../../assets/diagrams/rendered/ch15-archive.png){#fig-15-3 width="95%"}
+![Figure 15.3 — An archive keeps data that is no longer active, with its context and its own rules](../../assets/diagrams/rendered/ch15-archive.png){#fig-15-3 width="100%"}
 
 ### 15.3.1 Archiving
 
@@ -318,14 +318,13 @@ governance.
 risk, because nobody planned what to do with their data. A retirement archive costs a fraction of
 that.
 
-**Market examples (as of December 2026).** Platforms for archiving data from retired applications
-and communications:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Application archiving platforms | [Archive360]{product=archive360}, [OpenText InfoArchive]{product=opentext-infoarchive} | Structured data of retired systems, with search and retention |
 | Archiving of communications | [Mimecast]{product=mimecast}, [Proofpoint Archive]{product=proofpoint-archive}, [Smarsh]{product=smarsh} | E-mail, chat and messaging kept for retention and discovery |
 | Archive tiers of cloud object storage | Amazon S3 Glacier Deep Archive, Azure Blob Storage archive tier, Google Cloud Storage Archive class | Low-cost storage with slow retrieval |
+
+: Market examples of platforms for archiving data from retired applications and communications (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -333,8 +332,7 @@ Examples, not recommendations; check the provider's current documentation.
 of data. About 40 % had not been read in 18 months. When the cluster was retired into the lakehouse,
 the owners applied the lifecycle rules. About 150 terabytes moved to the lakehouse as active data.
 About 70 terabytes went to an archive in open formats, with definitions. The rest was deleted with
-the owners' approval. The *Data Architecture Handbook*, [Chapter 12 (Data Lakes and the Hadoop
-Ecosystem)]({DA:12}), describes the migration.
+the owners' approval. The *Data Architecture Handbook*, [Chapter 12 (Data Lakes and the Hadoop Ecosystem)]({DA:12}), describes the migration.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Using backups as the archive. Backups of the order database are kept for ten years "because tax law
@@ -357,7 +355,7 @@ Choose how to keep data from a retired application.
 ## 15.4 Disposal and Defensible Deletion {#sec-disposal-and-defensible-deletion}
 
 Deleting data is a governed act. It must happen when rules require, must not happen when holds apply
-and must leave evidence. This section sets out how.
+and must leave evidence. This section sets out how (Figure 15.4).
 
 ![Figure 15.4 — Defensible deletion follows a rule, checks holds, executes and keeps evidence](../../assets/diagrams/rendered/ch15-disposal.png){#fig-15-4 width="100%"}
 
@@ -465,13 +463,13 @@ breach.
 
 : Media sanitization methods
 
-**Market examples (as of December 2026).** Tools for sanitizing storage media:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Commercial erasure software | [Blancco Drive Eraser]{product=blancco-drive-eraser}, [WhiteCanyon WipeDrive]{product=whitecanyon-wipedrive} | Certificates and reports for audits; many device types |
 | Erasure by device makers | Secure erase and sanitize commands of drive vendors | Built into drives; varies by model |
 | Open source | [nwipe]{product=nwipe} | Free overwrite tool for disks, without certified reporting |
+
+: Market examples of tools for sanitizing storage media (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -502,9 +500,9 @@ Choose the default disposal method at the end of retention.
 ## 15.5 Lifecycle of Unstructured Data {#sec-lifecycle-of-unstructured-data}
 
 Documents, e-mail, chat, images and recordings hold most of the personal and confidential data in
-many enterprises. This section applies lifecycle rules to them, starting with ownership.
+many enterprises. This section applies lifecycle rules to them, starting with ownership (Figure 15.5).
 
-![Figure 15.5 — Unstructured data needs owners, labels and default expiry like any data set](../../assets/diagrams/rendered/ch15-unstructured.png){#fig-15-5 width="97%"}
+![Figure 15.5 — Unstructured data needs owners, labels and default expiry like any data set, with the retailer's example](../../assets/diagrams/rendered/ch15-unstructured.png){#fig-15-5 width="100%"}
 
 ### 15.5.1 Unstructured Data in the Lifecycle
 
@@ -571,13 +569,13 @@ meeting summaries are new records and need their own rule.
 increases discovery costs and exposure. Deleting too soon may destroy records the enterprise needed.
 A clear rule protects both sides.
 
-**Market examples (as of December 2026).** Tools for analysing and managing the lifecycle of files:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Lifecycle features of collaboration suites | [Google Vault]{product=google-vault}, [Microsoft Purview Data Lifecycle Management]{product=microsoft-purview} | Retention labels and policies inside the suite |
 | File analysis and data access governance | [Netwrix]{product=netwrix}, [Varonis]{product=varonis} | Ownership, permissions and stale data across file shares |
 | Records management for documents | [Gimmal]{product=gimmal}, [OpenText Content Management]{product=opentext-content-management} | Retention schedules applied to document repositories |
+
+: Market examples of tools for analysing and managing the lifecycle of files (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -642,7 +640,7 @@ findings from Chapter 6.
 **Step 3 — Disposal runs.** The platform team built disposal jobs for the lakehouse and the main
 databases. Each job checks the legal hold register before deleting. The collaboration suite applied
 retention labels and default policies. Each run produced a report by owner and by rule. The first
-runs were small and supervised. Later runs became routine monthly jobs.
+runs were small and supervised. Later runs became routine monthly jobs (Figure 15.6).
 
 **Results after two years.** All 60 critical data sets had a retention class. The 54 with automated
 disposal since the first year still ran without manual steps. About 2.9 million old files were

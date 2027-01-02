@@ -34,7 +34,7 @@ need attention. The label must travel with the data and drive controls in every 
 ## 6.1 Classification Schemes {#sec-classification-schemes}
 
 A classification scheme is the set of classes and their meaning. This section describes how to
-design one that people can apply.
+design one that people can apply (Figure 6.1).
 
 ![Figure 6.1 — A four-level scheme with handling rules per class](../../assets/diagrams/rendered/ch06-scheme.png){#fig-6-1 width="100%"}
 
@@ -148,9 +148,9 @@ Choose the default class for unlabelled data.
 ## 6.2 Personal, Confidential and Regulated Data {#sec-personal-confidential-regulated}
 
 Some kinds of data carry legal obligations. This section describes the main categories and how they
-map to classes.
+map to classes (Figure 6.2).
 
-![Figure 6.2 — Legal categories add obligations on top of the sensitivity class](../../assets/diagrams/rendered/ch06-categories.png){#fig-6-2 width="77%"}
+![Figure 6.2 — Legal categories add obligations on top of the sensitivity class](../../assets/diagrams/rendered/ch06-categories.png){#fig-6-2 width="100%"}
 
 ### 6.2.1 Personal Data in the Classification Scheme
 
@@ -268,9 +268,9 @@ Choose how to handle inferred sensitive data.
 ## 6.3 Automated Discovery and Labelling {#sec-automated-discovery}
 
 Classification by hand does not scale. This section describes how tools find sensitive data and
-apply labels, and how to keep their errors under control.
+apply labels, and how to keep their errors under control (Figure 6.3).
 
-![Figure 6.3 — Classifiers suggest labels, stewards confirm, platforms enforce](../../assets/diagrams/rendered/ch06-autolabel.png){#fig-6-3 width="45%"}
+![Figure 6.3 — Classifiers suggest labels, stewards confirm, platforms enforce](../../assets/diagrams/rendered/ch06-autolabel.png){#fig-6-3 width="100%"}
 
 ### 6.3.1 Content Classifiers
 
@@ -296,9 +296,9 @@ about each result.
 **Purpose.** They decide which results can be applied automatically and which need review.
 
 **What it includes.** Precision: the share of detections that are correct. Recall: the share of real
-cases found. Confidence scores per result. Thresholds: high confidence applied automatically, medium
-reviewed, low ignored. Testing on samples of the enterprise's own data. Tuning by adding rules for
-local formats, such as loyalty card numbers.
+cases found. Confidence scores per result. Thresholds: results above the threshold applied
+automatically, all others queued for review by stewards. Testing on samples of the enterprise's own
+data. Tuning by adding rules for local formats, such as loyalty card numbers.
 
 **Why it is needed.** A classifier with low precision floods stewards with false alarms. One with
 low recall leaves sensitive data unlabelled. Both must be measured on real data.
@@ -348,8 +348,6 @@ classifiers. Audit trails of who changed which label and why.
 invisible without review. A small review effort, focused on low confidence and high impact, keeps
 quality acceptable.
 
-**Market examples (as of December 2026).** Sensitive data discovery and classification products:
-
 | Product | Type | Typical scope | Licence |
 | :--- | :--- | :--- | :--- |
 | [Amazon Macie]{product=amazon-macie} | Cloud discovery service | Object storage in one cloud | Commercial |
@@ -358,6 +356,8 @@ quality acceptable.
 | [Microsoft Presidio]{product=microsoft-presidio} | Open-source detection library | Text and images, embedded in pipelines | Open source |
 | [Microsoft Purview]{product=microsoft-purview} | Classification and labelling suite | Files, mail, databases, Microsoft ecosystem | Commercial |
 | [Varonis]{product=varonis} | Data security platform | File shares, collaboration suites, permissions | Commercial |
+
+: Market examples of sensitive data discovery and classification products (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -388,9 +388,9 @@ Choose when labels are applied automatically.
 ## 6.4 Handling Rules per Class {#sec-handling-rules}
 
 A class means nothing until it determines what people and systems do. This section describes
-handling rules and how they are applied.
+handling rules and how they are applied (Figure 6.4).
 
-![Figure 6.4 — Each class has rules for the full lifecycle of data](../../assets/diagrams/rendered/ch06-handling.png){#fig-6-4 width="46%"}
+![Figure 6.4 — Each class has rules for the full lifecycle of data](../../assets/diagrams/rendered/ch06-handling.png){#fig-6-4 width="100%"}
 
 ### 6.4.1 Handling Rules
 
@@ -503,7 +503,7 @@ Choose how handling rules are enforced for documents.
 ## 6.5 Files, Mailboxes and Shared Drives {#sec-unstructured-classification}
 
 Unstructured data is where most sensitive data hides and where classification is hardest. This
-section describes a practical approach.
+section describes a practical approach (Figure 6.5).
 
 ![Figure 6.5 — Classify collections first, then find the files that need attention](../../assets/diagrams/rendered/ch06-unstructured.png){#fig-6-5 width="100%"}
 
@@ -633,7 +633,7 @@ earlier.
 
 **Step 3 — Hot spots.** 120 folders open to all employees held 41,000 files with personal data,
 including salary lists and sickness notes. They were locked within a week and reviewed by their
-owners.
+owners (Figure 6.6).
 
 ![Figure 6.6 — Owners by rule, then a scan: most risk sat in 120 open folders](../../assets/diagrams/rendered/ch06-file-hotspots.png){#fig-6-6 width="100%"}
 

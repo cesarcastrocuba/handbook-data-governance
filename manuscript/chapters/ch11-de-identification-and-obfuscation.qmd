@@ -11,8 +11,7 @@ need loyalty numbers. De-identification removes or hides identity so that data c
 risk. It is not one technique but a family: pseudonymization, masking, generalization, aggregation,
 noise, synthetic data and privacy-enhancing technologies. Each protects against some risks and not
 others. Chapter 14 of the *Security Architecture Handbook* ({SEC:14}) covers the cryptography behind
-tokenization and encryption. The *Data Engineering Handbook*, [Chapter 16 (Privacy Engineering in
-Pipelines)]({DE:16}), covers how masking runs in pipelines. This chapter covers the governance: the
+tokenization and encryption. The *Data Engineering Handbook*, [Chapter 16 (Privacy Engineering in Pipelines)]({DE:16}), covers how masking runs in pipelines. This chapter covers the governance: the
 techniques and their legal status, choosing a technique by purpose, re-identification risk,
 synthetic data and privacy-enhancing technologies. It closes with the retailer sharing basket data
 with a large supplier.
@@ -33,7 +32,7 @@ keys, the release decisions and the residual risk.
 
 ## 11.1 Pseudonymization, Anonymization and Masking {#sec-pseudonymization-anonymization}
 
-The terms are often confused. This section defines them and their legal status.
+The terms are often confused. This section defines them and their legal status (Figure 11.1).
 
 ![Figure 11.1 — From identified to anonymous data](../../assets/diagrams/rendered/ch11-spectrum.png){#fig-11-1 width="100%"}
 
@@ -114,8 +113,7 @@ protected mapping service.
 
 **What it includes.** A token vault or a cryptographic method without a vault. Format-preserving
 tokens for systems that expect a certain format. Detokenization restricted to specific services and
-roles. Common for payment card numbers under the [PCI DSS]{source=pci-dss-4-0-1} standard. Chapter 14 of the *Security
-Architecture Handbook* ({SEC:14}) covers the cryptography.
+roles. Common for payment card numbers under the [PCI DSS]{source=pci-dss-4-0-1} standard. Chapter 14 of the *Security Architecture Handbook* ({SEC:14}) covers the cryptography.
 
 **Why it is needed.** A system that holds only tokens cannot leak the real values. Tokenization
 shrinks the scope of protection to the vault and the few services that detokenize.
@@ -172,9 +170,9 @@ Choose the default for analytics data.
 ## 11.2 Choosing a Technique by Purpose {#sec-technique-by-purpose}
 
 The right technique depends on what the data is for and who receives it. This section describes how
-to choose.
+to choose (Figure 11.2).
 
-![Figure 11.2 — Choosing a technique by purpose and recipient](../../assets/diagrams/rendered/ch11-choose.png){#fig-11-2 width="48%"}
+![Figure 11.2 — Choosing a technique by purpose and recipient](../../assets/diagrams/rendered/ch11-choose.png){#fig-11-2 width="100%"}
 
 ### 11.2.1 Purpose-Based Selection
 
@@ -300,9 +298,9 @@ Choose the default for test data.
 ## 11.3 Re-identification Risk {#sec-re-identification-risk}
 
 De-identified data can sometimes be re-identified. This section describes the risk and how to assess
-it.
+it (Figure 11.3).
 
-![Figure 11.3 — Ways de-identified data is re-identified](../../assets/diagrams/rendered/ch11-reid.png){#fig-11-3 width="52%"}
+![Figure 11.3 — Ways de-identified data is re-identified](../../assets/diagrams/rendered/ch11-reid.png){#fig-11-3 width="100%"}
 
 ### 11.3.1 Re-identification
 
@@ -419,7 +417,7 @@ Choose the release threshold for external sharing.
 ## 11.4 Synthetic Data {#sec-synthetic-data}
 
 Synthetic data is generated to resemble real data without describing real people. This section
-describes its uses and governance.
+describes its uses and governance (Figure 11.4).
 
 ![Figure 11.4 — Synthetic data generation and checks](../../assets/diagrams/rendered/ch11-synthetic.png){#fig-11-4 width="100%"}
 
@@ -511,8 +509,6 @@ with masked data where realism matters most.
 **Why it is needed.** Synthetic test data can be created for systems that have no production data
 yet. It also removes the need for exceptions to the test data rule.
 
-**Market examples (as of December 2026).** De-identification and synthetic data tools:
-
 | Product | Focus | Licence |
 | :--- | :--- | :--- |
 | [ARX]{product=arx} | Anonymization of tabular data with privacy models | Open source (Apache 2.0) |
@@ -520,6 +516,8 @@ yet. It also removes the need for exceptions to the test data rule.
 | [MOSTLY AI]{product=mostly-ai} | Synthetic data generation | Commercial, with open-source SDK |
 | [Perforce Delphix]{product=perforce-delphix} | Test data management and masking | Commercial |
 | [Tonic.ai]{product=tonic-ai} | Test data masking and synthesis | Commercial |
+
+: Market examples of de-identification and synthetic data tools (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -547,9 +545,9 @@ Choose when to use synthetic data.
 
 ## 11.5 Privacy-Enhancing Technologies {#sec-privacy-enhancing-technologies}
 
-Some technologies allow analysis without exposing the underlying data. This section describes them.
+Some technologies allow analysis without exposing the underlying data. This section describes them (Figure 11.5).
 
-![Figure 11.5 — Privacy-enhancing technologies](../../assets/diagrams/rendered/ch11-pets.png){#fig-11-5 width="56%"}
+![Figure 11.5 — Privacy-enhancing technologies](../../assets/diagrams/rendered/ch11-pets.png){#fig-11-5 width="100%"}
 
 ### 11.5.1 Privacy-Enhancing Technologies
 
@@ -692,9 +690,9 @@ customers. Promotion analysis used the clean room with three approved templates.
 its promotion calendar; the retailer loaded pseudonymized baskets. Results below the minimum group
 size were suppressed. The retailer operated the clean room through its platform provider as
 processor. The supplier saw only results above the threshold. A legitimate-interest assessment and
-an updated privacy notice covered the joint promotion analysis.
+an updated privacy notice covered the joint promotion analysis (Figure 11.6).
 
-![Figure 11.6 — Basket analysis for a supplier: the need decided the option, and an output review held the line](../../assets/diagrams/rendered/ch11-basket-sharing.png){#fig-11-6 width="96%"}
+![Figure 11.6 — Basket analysis for a supplier: the need decided the option, and an output review held the line](../../assets/diagrams/rendered/ch11-basket-sharing.png){#fig-11-6 width="100%"}
 
 **Step 4 — Contract and review.** The contract banned re-identification attempts and onward sharing
 and gave audit rights. The privacy office reviewed the first three months of outputs.

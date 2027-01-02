@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- e [label="Critical data\nelement"]; r [class="focal", label="Rule:\ncondition on data"]; t [label="Threshold:\nacceptable score"]; s [label="Score and\nstatus"]; a [label="Action:\nalert, block,\nfix"]; e -> r -> s; t -> s; s -> a;
+digraph G { rankdir=TB;
+ e [class="titled", label="85 critical\ndata elements"];
+ r [class="focal titled", label="240 rules\nin six months"];
+ g [class="titled", label="About 60 percent generated\nvalidity and completeness\nfrom schema and reference data"];
+ b [class="titled", label="About 40 percent business rules\nwritten with stewards: a fresh\nproduct needs a shelf life"];
+ t [class="titled", label="Threshold\nacceptable score"];
+ s [class="titled", label="Score and status"];
+ a [class="titled", label="Action\nalert, block, fix"];
+ e -> r; r -> g; r -> b; g -> s; b -> s; t -> s; s -> a;
 }

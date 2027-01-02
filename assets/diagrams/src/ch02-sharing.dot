@@ -1,3 +1,9 @@
 digraph G { rankdir=LR;
- e [class="focal", label="Enterprise data"]; i [label="Internal use:\nbetter decisions"]; s [label="Sharing with partners:\nbetter terms"]; p [label="Data products\nfor customers"]; m [label="Retail media and\ninsight services"]; e -> i; e -> s; e -> p; e -> m;
+ e [class="titled", label="Enterprise data\nsales and stock by store"];
+ i [class="titled", label="Internal use\nbetter decisions"];
+ s [class="titled", label="Free weekly reports\n1,100 suppliers; small\nsuppliers keep them"];
+ m [class="focal titled", label="Paid insight in a clean room\n40 large suppliers that\nnegotiated with the reports"];
+ p [class="titled", label="Data products\nfor customers"];
+ a [label="Store-level data leaves\nonly aggregated"];
+ e -> i; e -> s; e -> m; e -> p; s -> a [style=dashed, arrowhead=none]; m -> a [style=dashed, arrowhead=none];
 }

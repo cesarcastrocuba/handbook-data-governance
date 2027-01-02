@@ -44,6 +44,6 @@ or this table drift.
 | Python in CI | 3.14 |
 | Quarto | 1.11.9 |
 | Runner | ubuntu-24.04 |
-| CoreForge | v0.25.3 |
-| HandbookForge | v0.53.0 |
+| CoreForge | v0.27.0 |
+| HandbookForge | v0.54.1 |
 <!-- coreforge:stack:end -->

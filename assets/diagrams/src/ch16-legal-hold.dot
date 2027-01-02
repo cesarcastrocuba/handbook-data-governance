@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; t [label="Trigger:\nlitigation reasonably\nanticipated"]; s [class="focal", label="Hold notice:\nscope, custodians,\nsystems"]; p [label="Preservation in\nsystems; deletion\nsuspended"]; e [label="Collection and\nreview (eDiscovery)"]; r [label="Release and\nresume schedule"]; t -> s -> p -> e -> r;
+digraph G { rankdir=TB;
+ t [class="titled", label="Trigger\nlitigation reasonably\nanticipated"];
+ s [class="titled", label="Hold notice\nscope, custodians, systems"];
+ g [class="focal titled", label="Hold register\nabout twelve active holds;\nfeeds every disposal job"];
+ p [class="titled", label="Preservation\ndeletion suspended"];
+ e [class="titled", label="Collection and review\neDiscovery"];
+ r [label="Release and\nresume schedule"];
+ o [class="titled", label="Before the register\nholds by e-mail; a job deleted\ndelivery records under hold:\nrebuilt from supplier copies"];
+ t -> s -> g -> p -> e -> r; o -> g [style=dashed, label=" replaced by"];
 }

@@ -1,0 +1,8 @@
+type: steps
+title: In a crisis, data decisions follow priorities agreed beforehand
+alt: "Recovery priorities approved after the second vault exercise: identity first; then payments reconciliation, available stock and the order database; then payroll exports and the customer data product; then product and price data. The minimum viable company recovered in about 22 hours; the list is kept offline."
+items:
+  - {label: Identity, text: "first", highlight: true}
+  - {label: "Payments reconciliation, available stock, order database"}
+  - {label: "Payroll exports, customer data product"}
+  - {label: "Product and price data", text: "minimum viable company in about 22 hours; list kept offline"}

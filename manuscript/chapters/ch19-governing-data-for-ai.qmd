@@ -14,11 +14,8 @@ chapter sets out the data decisions that AI raises. It starts with the right to 
 training and for grounding answers. It then governs which documents assistants may expose, and
 treats indexes and embeddings as copies that follow the rules of their sources. It covers
 documentation of data for models and the data requirements of AI regulation. The governance of AI
-systems as a whole is the subject of the *Enterprise AI Governance Handbook* ({AIG:17.1}). The *AI
-Systems Architecture Handbook* ({AIS:6.5}) designs retrieval with permissions, freshness and
-citations. The *Data Architecture Handbook* designs the retailer's index in [Chapter 21 (Retrieval
-over Enterprise Storage)]({DA:21}). The *Data Engineering Handbook* builds it in [Chapter 21
-(Building Ingestion for Retrieval)]({DE:21}). The chapter closes with the retailer opening its
+systems as a whole is the subject of the *Enterprise AI Governance Handbook* ({AIG:17.1}). The *AI Systems Architecture Handbook* ({AIS:6.5}) designs retrieval with permissions, freshness and
+citations. The *Data Architecture Handbook* designs the retailer's index in [Chapter 21 (Retrieval over Enterprise Storage)]({DA:21}). The *Data Engineering Handbook* builds it in [Chapter 21 (Building Ingestion for Retrieval)]({DE:21}). The chapter closes with the retailer opening its
 procedures library to the store assistant.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
@@ -39,7 +36,7 @@ regulation to data controls owned by data owners.
 ## 19.1 Rights to Use Data for Training and Grounding {#sec-rights-to-use-data}
 
 An AI use is a new purpose for data. This section separates training from grounding and sets out the
-questions that decide whether the enterprise may use data for each.
+questions that decide whether the enterprise may use data for each (Figure 19.1).
 
 ![Figure 19.1 — Data reaches AI in two ways: shaping the model or grounding its answers](../../assets/diagrams/rendered/ch19-ai-uses.png){#fig-19-1 width="100%"}
 
@@ -190,7 +187,7 @@ Choose the default way to bring enterprise knowledge to an assistant.
 ## 19.2 Documents Exposed to Assistants {#sec-documents-exposed-to-assistants}
 
 An assistant that searches documents turns old permission mistakes into instant exposure. This
-section sets the conditions a document collection must meet before an indexer may read it.
+section sets the conditions a document collection must meet before an indexer may read it (Figure 19.2).
 
 ![Figure 19.2 — Retrieval over files: the indexer copies content and permissions; answers are only as safe as both](../../assets/diagrams/rendered/ch19-exposure.png){#fig-19-2 width="100%"}
 
@@ -300,9 +297,9 @@ Choose the scope of the first collection for an assistant.
 ## 19.3 Indexes, Embeddings and Their Retention {#sec-indexes-embeddings-retention}
 
 Indexes and embeddings are copies of content in another form. This section applies classification,
-retention and deletion rules to them.
+retention and deletion rules to them (Figure 19.3).
 
-![Figure 19.3 — Every index entry and embedding is a copy that follows its source](../../assets/diagrams/rendered/ch19-index-copies.png){#fig-19-3 width="100%"}
+![Figure 19.3 — Every index entry and embedding is a copy that follows its source, with the retailer's example](../../assets/diagrams/rendered/ch19-index-copies.png){#fig-19-3 width="100%"}
 
 ### 19.3.1 Indexes as Data Copies
 
@@ -351,8 +348,7 @@ index, including deletions and permission changes.
 set as a guaranteed upper bound that a reconciliation run enforces, even when most deletions arrive
 faster. A target for permission changes, which affect exposure immediately. Monitoring of the delay.
 Full re-indexing runs that remove entries whose sources no longer exist. Tests that delete a sample
-document and confirm that it disappears from answers. The *Data Architecture Handbook*, [Chapter 21
-(Retrieval over Enterprise Storage)]({DA:21}), sets the retailer's freshness target at 15 minutes.
+document and confirm that it disappears from answers. The *Data Architecture Handbook*, [Chapter 21 (Retrieval over Enterprise Storage)]({DA:21}), sets the retailer's freshness target at 15 minutes.
 
 **Why it is needed.** A person who exercises the right to erasure, or a manager who withdraws a
 document, expects it gone. If the index keeps serving it for weeks, the enterprise has not deleted
@@ -402,9 +398,9 @@ Choose the deletion target for content removed from sources.
 ## 19.4 Provenance and Data Documentation for Models {#sec-provenance-and-documentation}
 
 Models and assistants are only as trustworthy as the data behind them. This section sets the
-documentation that governance requires for data used in AI.
+documentation that governance requires for data used in AI (Figure 19.4).
 
-![Figure 19.4 — Documentation travels with data from source to model to answer](../../assets/diagrams/rendered/ch19-documentation.png){#fig-19-4 width="79%"}
+![Figure 19.4 — Documentation travels with data from source to model to answer](../../assets/diagrams/rendered/ch19-documentation.png){#fig-19-4 width="100%"}
 
 ### 19.4.1 Data Documentation for AI
 
@@ -418,7 +414,8 @@ which groups and periods. Collection: how, by whom, under which terms. Processin
 labelling and filtering. Known gaps and biases (Chapter 14). Rights and licences. Maintenance: who
 updates it and how. Gebru and colleagues proposed *Datasheets for Datasets* in 2018, published in
 *Communications of the ACM* in 2021. Google researchers proposed Data Cards in 2022. MLCommons
-published the [Croissant]{source=mlcommons-2024-croissant} metadata format for machine learning data sets in 2024.
+published the [Croissant]{source=mlcommons-2024-croissant} metadata format for machine learning data sets in 2024, and
+[Croissant 1.1]{source=mlcommons-2026-croissant-1-1} added provenance and usage policies for consent and licences in 2026.
 
 **Why it is needed.** Without documentation, a data set is used for purposes it cannot support, and
 the limits are discovered after a harm. Documentation also answers the first questions of any audit.
@@ -513,7 +510,7 @@ Choose the level of data documentation for AI uses.
 
 AI regulation adds explicit duties for data. This section maps the main ones to data governance
 controls, without repeating the full regulatory treatment of the *Enterprise AI Governance
-Handbook*.
+Handbook* (Figure 19.5).
 
 ![Figure 19.5 — AI law places data duties on providers and deployers; data governance supplies the controls](../../assets/diagrams/rendered/ch19-ai-law-data.png){#fig-19-5 width="100%"}
 
@@ -600,15 +597,14 @@ answers for it.
 
 : AI data duties and the controls that meet them
 
-**Market examples (as of December 2026).** Services that index files in storage for search and
-assistants:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Search services with indexers over cloud storage | [Amazon Kendra]{product=amazon-kendra}, [Azure AI Search]{product=azure-ai-search}, [Search in Gemini Enterprise Agent Platform]{product=search-gemini-enterprise-agent-platform} (formerly Vertex AI Search) | Connectors to storage and business applications; permission trimming |
+| Search services with indexers over cloud storage | [Amazon Bedrock Knowledge Bases]{product=amazon-bedrock-knowledge-bases}, [Azure AI Search]{product=azure-ai-search}, [Search in Gemini Enterprise Agent Platform]{product=search-gemini-enterprise-agent-platform} (formerly Vertex AI Search) | Connectors to storage and business applications; permission trimming |
 | Managed retrieval for agents | [Amazon Bedrock Knowledge Bases]{product=amazon-bedrock-knowledge-bases}, [RAG Engine in Gemini Enterprise Agent Platform]{product=rag-engine-gemini-enterprise-agent-platform} | Ingestion, chunking and vector storage handled by the platform |
 | Search engines with vectors, run or bought | [Elasticsearch]{product=elasticsearch}, [OpenSearch]{product=opensearch}, [Vespa]{product=vespa} | Full control of indexing, ranking and deletion |
-| Assistants over workplace content | [Glean]{product=glean}, [Microsoft 365 Copilot]{product=microsoft-365-copilot}, [NotebookLM Enterprise]{product=notebooklm-enterprise} | Ready-made assistants over mail, files and sites |
+| Assistants over workplace content | [Glean]{product=glean}, [Microsoft 365 Copilot]{product=microsoft-365-copilot}, [Gemini Notebook for business]{product=notebooklm-enterprise} | Ready-made assistants over mail, files and sites |
+
+: Market examples of services that index files in storage for search and assistants (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -670,7 +666,7 @@ folders.
 
 : Gates for the procedures library
 
-![Figure 19.6 — The procedures library passed a readiness gate before indexing, and deletion reaches the index within a guaranteed limit](../../assets/diagrams/rendered/ch19-retailer-library.png){#fig-19-6 width="99%"}
+![Figure 19.6 — The procedures library passed a readiness gate before indexing, and deletion reaches the index within a guaranteed limit](../../assets/diagrams/rendered/ch19-retailer-library.png){#fig-19-6 width="100%"}
 
 **Step 3 — Index rules.** The indexer read the four library drives, not every drive. The index
 inherited the Internal class and stayed in a European region of the search service. Freshness was
@@ -678,9 +674,7 @@ set at 15 minutes for changes. Deletions usually reached the index with the 15-m
 The guaranteed limit was 24 hours, enforced by a nightly reconciliation that caught deletions the
 feed missed, and verified by a monthly test. Prompts and answers were kept 30 days for operations.
 De-identified samples were kept for a year for evaluation. The index holds about 410,000 passages.
-The *Data Architecture Handbook* designs it in [Chapter 21 (Retrieval over Enterprise
-Storage)]({DA:21}). The *Data Engineering Handbook* builds it in [Chapter 21 (Building Ingestion for
-Retrieval)]({DE:21}).
+The *Data Architecture Handbook* designs it in [Chapter 21 (Retrieval over Enterprise Storage)]({DA:21}). The *Data Engineering Handbook* builds it in [Chapter 21 (Building Ingestion for Retrieval)]({DE:21}). See Figure 19.6.
 
 **Step 4 — Feedback to owners.** Employees could flag an answer as outdated. Each flag went to the
 steward of the cited document. The flags became a quality signal for the library, and stewards fixed
@@ -694,8 +688,7 @@ answers in the monthly sample.
 **What went wrong.** Six weeks after the pilot started, the assistant cited draft HR procedures. A
 "temporary" group, added months earlier to share one approved document during a migration, gave all
 staff read access to the HR drive. That drive was one of the four library drives. The drive held
-about 230 drafts. The *Data Architecture Handbook*, [Chapter 21 (Retrieval over Enterprise
-Storage)]({DA:21}), records the technical side. The drafts were removed within a day. The forum
+about 230 drafts. The *Data Architecture Handbook*, [Chapter 21 (Retrieval over Enterprise Storage)]({DA:21}), records the technical side. The drafts were removed within a day. The forum
 added a monthly permission review of all 14 drives, because grants change and drives join the
 library. It also added an alert on any new group that grants access to all staff.
 
@@ -749,6 +742,7 @@ can raise the quality of the sources, not only of the answers.
 - Pushkarna, M., Zaldivar, A. and Kjartansson, O. "Data Cards: Purposeful and Transparent Dataset
   Documentation for Responsible AI". *ACM FAccT*, 2022.
 - MLCommons. *Croissant Format Specification*, version 1.0. 2024.
+- MLCommons. *Croissant Format Specification*, version 1.1. mlcommons.org, February 2026.
 - Longpre, S. et al. "Consent in Crisis: The Rapid Decline of the AI Data Commons". *NeurIPS
   Datasets and Benchmarks Track*, 2024.
 - OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.

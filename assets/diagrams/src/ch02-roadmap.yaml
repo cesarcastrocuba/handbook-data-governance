@@ -1,0 +1,11 @@
+type: timeline
+title: "The retailer's three-year data roadmap"
+alt: "Year one delivers the stock view and the fresh food forecast on product master data, the catalog and the lakehouse; year two adds markdown timing and supplier insight with customer master data; year three plans personalization on domain data products."
+items:
+  - label: "Year 1"
+    text: "Stock view, fresh food forecast; product master data, catalog, lakehouse."
+  - label: "Year 2"
+    text: "Markdown timing, supplier insight; customer master data."
+    highlight: true
+  - label: "Year 3"
+    text: "Personalization on domain data products."

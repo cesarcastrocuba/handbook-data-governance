@@ -1,0 +1,8 @@
+type: steps
+title: "Monitoring ranges from aggregate counts to continuous tracking of individuals"
+alt: "Four steps of rising intrusion, each needing a stronger justification: aggregate counts, sampled or pseudonymized data, individual data for a clear need and continuous tracking of individuals; the warehouse picking proposal settled on team figures on screens and individual figures only in private coaching, kept for 30 days."
+items:
+  - {label: Aggregate counts, text: "team figures on warehouse screens", highlight: true}
+  - {label: Sampled or pseudonymized data}
+  - {label: Individual data for a clear need, text: "coaching new staff, private, kept 30 days"}
+  - {label: Continuous tracking of individuals, text: "daily speed ranking of pickers: rejected"}

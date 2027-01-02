@@ -1,3 +1,8 @@
 digraph G { rankdir=LR;
- i [label="Inventory:\ndata, users,\ncopies, holds"]; k [label="Keep:\narchive with\nretention class"]; d [label="Delete:\nwith evidence"]; s [class="focal", label="Switch off\nsystem and\ncontracts"]; i -> k -> s; i -> d -> s;
+ i [class="titled", label="Acquired chain's\nold order system\ndata migrated"];
+ k [class="titled", label="Keep\nseven years of orders in an\nopen format, searchable"];
+ d [class="titled", label="Delete\norders of closed accounts\nbeyond retention"];
+ s [class="focal titled", label="Switch off\nlicence, two servers, eleven\nservice accounts removed"];
+ t [class="titled", label="A month later\nfirst tax authority request\nanswered from the archive"];
+ i -> k -> s; i -> d -> s; k -> t [style=dashed];
 }

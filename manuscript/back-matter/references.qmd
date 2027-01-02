@@ -118,7 +118,8 @@ of market examples, which are examples and not recommendations.
 - Article 29 Working Party. *Opinion 05/2014 on Anonymisation Techniques*. WP216, 2014.
 - Cavoukian, A. *Privacy by Design: The 7 Foundational Principles*. Information and Privacy
   Commissioner of Ontario, 2009.
-- Central Digital and Data Office. *Data Ethics Framework*. UK Government, updated 2020.
+- UK Government. *Data and AI Ethics Framework* (formerly the Data Ethics Framework). GOV.UK,
+  updated 18 December 2025.
 - Confidential Computing Consortium. *A Technical Analysis of Confidential Computing*. Linux
   Foundation, 2022.
 - Court of Justice of the European Union. Judgment of 1 August 2022, *OT v Vyriausioji tarnybinės
@@ -140,7 +141,7 @@ of market examples, which are examples and not recommendations.
 - European Data Protection Board. *Guidelines 05/2021 on the interplay between Article 3 and Chapter
   V of the GDPR*, version 2.0. 2023.
 - European Data Protection Board. *Guidelines 1/2024 on processing of personal data based on Article
-  6(1)(f) GDPR*. EDPB, 2024.
+  6(1)(f) GDPR*, version 2.0. EDPB, November 2026.
 - European Data Protection Board. *Recommendations 01/2020 on measures that supplement transfer
   tools*, version 2.0. 2021.
 - European Parliament and Council. *Directive (EU) 2024/2831 on improving working conditions in
@@ -150,7 +151,8 @@ of market examples, which are examples and not recommendations.
 - Information Commissioner's Office. *Age Appropriate Design Code*. ICO, 2020.
 - Information Commissioner's Office. *Anonymisation, pseudonymisation and privacy enhancing
   technologies guidance*. ICO.
-- International Data Spaces Association. *IDS Reference Architecture Model*, version 4. IDSA.
+- International Data Spaces Association. *IDS Reference Architecture Model (IDS-RAM)*, Release
+  2026-3. IDSA, October 2026.
 - ISO/IEC 20889:2018. *Privacy enhancing data de-identification terminology and classification of
   techniques*. ISO, 2018.
 - ISO/IEC 5259-2:2024. *Artificial intelligence — Data quality for analytics and machine learning —
@@ -185,7 +187,7 @@ of market examples, which are examples and not recommendations.
 - Cybersecurity and Infrastructure Security Agency and Multi-State Information Sharing and Analysis
   Center. *#StopRansomware Guide*. 2023.
 - DLM Forum. *MoReq2010: Modular Requirements for Records Systems*. DLM Forum Foundation, 2011.
-- EDRM. *Electronic Discovery Reference Model*. EDRM, Duke Law.
+- EDRM. *Electronic Discovery Reference Model (EDRM 2.0)*. EDRM, September 2026.
 - Commission Delegated Regulation (EU) 2024/1364 of 14 March 2024 on the first phase of the
   establishment of a common Union rating scheme for data centres.
 - European Data Protection Board. *Opinion 28/2024 on Certain Data Protection Aspects Related to the
@@ -203,7 +205,8 @@ of market examples, which are examples and not recommendations.
   (OAIS) — Reference model*. ISO, 2025.
 - ISO 19005-4:2020. *Document management — Electronic document file format for long-term
   preservation — Part 4: Use of ISO 32000-2 (PDF/A-4)*. ISO, 2020.
-- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*,
+  with Amendment 1:2024 (climate action changes).
 - ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.
 - ISO/IEC 27031:2025. *Cybersecurity — Information and communication technology readiness for
   business continuity*. ISO, 2025.
@@ -213,6 +216,7 @@ of market examples, which are examples and not recommendations.
 - Longpre, S. et al. "Consent in Crisis: The Rapid Decline of the AI Data Commons". *NeurIPS
   Datasets and Benchmarks Track*, 2024.
 - MLCommons. *Croissant Format Specification*, version 1.0. 2024.
+- MLCommons. *Croissant Format Specification*, version 1.1. mlcommons.org, February 2026.
 - Swanson, M. et al. *NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information
   Systems*. NIST, May 2010.
 - NIST. *Data Integrity: Recovering from Ransomware and Other Destructive Events*. SP 1800-11, 2020.
@@ -278,7 +282,6 @@ of market examples, which are examples and not recommendations.
 - [Amazon Bedrock Knowledge Bases]{product=amazon-bedrock-knowledge-bases}. *Product documentation*.
 - [Amazon DynamoDB]{product=amazon-dynamodb}. *Product documentation*.
 - [Amazon EMR]{product=amazon-emr}. *Product documentation*.
-- [Amazon Kendra]{product=amazon-kendra}. *Product documentation*.
 - [Amazon Macie]{product=amazon-macie}. *Product documentation*.
 - [Amazon Neptune]{product=amazon-neptune}. *Product documentation*.
 - Amazon S3 Glacier Deep Archive. *Product documentation*.
@@ -288,7 +291,7 @@ of market examples, which are examples and not recommendations.
 - [Apache Iceberg]{product=apache-iceberg}. *Product documentation*.
 - Apache Software Foundation. *[Apache Ranger]{product=apache-ranger} Documentation*.
 - [Apache Superset]{product=apache-superset}. *Product documentation*.
-- [Apptio Cloudability]{product=apptio-cloudability} (IBM). *Product documentation*.
+- [IBM Cloudability]{product=apptio-cloudability} (IBM). *Product documentation*.
 - [Archer]{product=archer}. *Product documentation*.
 - [Archive360]{product=archive360}. *Product documentation*.
 - [ARX]{product=arx}. *ARX Data Anonymization Tool Documentation*.
@@ -345,7 +348,7 @@ of market examples, which are examples and not recommendations.
 - [Google Cloud Backup and DR Service]{product=google-backup-and-dr}. *Product documentation*.
 - [Google Cloud Bigtable]{product=google-cloud-bigtable}. *Product documentation*.
 - [Google Cloud Billing reports]{product=google-cloud-billing}. *Product documentation*.
-- [Google Cloud Dataproc]{product=google-cloud-dataproc}. *Product documentation*.
+- [Google Cloud Managed Service for Apache Spark]{product=google-cloud-dataproc}. *Product documentation*.
 - [Google Cloud HSM]{product=google-cloud-hsm}. *Product documentation*.
 - [Google Cloud Key Management Service]{product=google-cloud-kms}. *Product documentation*.
 - [Google Cloud Knowledge Catalog]{product=google-cloud-knowledge-catalog} (formerly Dataplex Universal Catalog). *Product documentation*.
@@ -358,7 +361,7 @@ of market examples, which are examples and not recommendations.
 - [Google Vault]{product=google-vault}. *Product documentation*.
 - [Great Expectations]{product=great-expectations}. *GX Documentation*.
 - [HashiCorp Vault]{product=hashicorp-vault}. *Product documentation*.
-- IBM. *[IBM Manta Data Lineage]{product=ibm-manta} Documentation*.
+- IBM. *[IBM watsonx.data intelligence Data Lineage]{product=ibm-manta} Documentation*.
 - [Immuta]{product=immuta}. *Immuta Documentation*.
 - [Informatica]{product=informatica-idmc} (Salesforce). *Product documentation*.
 - Informatica. *[Cloud Data Quality]{product=informatica-cloud-data-quality} Documentation*.
@@ -383,14 +386,14 @@ of market examples, which are examples and not recommendations.
 - Microsoft. *[Presidio]{product=microsoft-presidio} Documentation*.
 - [Milvus]{product=milvus}. *Product documentation*.
 - [Mimecast]{product=mimecast}. *Product documentation*.
-- [MongoDB Atlas Vector Search]{product=mongodb-atlas-vector-search}. *Product documentation*.
+- [MongoDB Vector Search]{product=mongodb-atlas-vector-search}. *Product documentation*.
 - [MongoDB]{product=mongodb}. *Product documentation*.
 - [Monte Carlo]{product=monte-carlo}. *Monte Carlo Documentation*.
 - [MOSTLY AI]{product=mostly-ai}. *MOSTLY AI Documentation*.
 - [Neo4j]{product=neo4j}. *Product documentation*.
 - [Netskope]{product=netskope-one}. *Product documentation*.
 - [Netwrix]{product=netwrix}. *Product documentation*.
-- [NotebookLM Enterprise]{product=notebooklm-enterprise}. *Product documentation*.
+- [Gemini Notebook for business]{product=notebooklm-enterprise}. *Product documentation*.
 - [nwipe]{product=nwipe}. *Product documentation*.
 - [ObjectDB]{product=objectdb}. *Product documentation*.
 - [OneTrust]{product=onetrust}. *OneTrust Documentation*.

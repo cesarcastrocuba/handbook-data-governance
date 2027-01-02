@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- d [class="focal", label="Data element"]; p [label="Personal data"]; s [label="Special category\npersonal data"]; c [label="Payment card data"]; t [label="Trade secrets and\ncontract data"]; d -> p; p -> s; d -> c; d -> t;
+digraph G { rankdir=TB;
+ d [class="titled", label="Data element\nclass plus legal category"];
+ p [class="titled", label="Personal data"];
+ s [class="focal titled", label="Special category personal data\npharmacy sales lines in 24 stores\nlinked to loyalty accounts: restricted"];
+ c [class="titled", label="Payment card data"];
+ t [class="titled", label="Trade secrets\nand contract data"];
+ x [class="titled", label="Effects\nmarketing loses access; pharmacy\nlines removed from personalization"];
+ d -> p; p -> s; d -> c; d -> t; s -> x;
 }

@@ -1,3 +1,7 @@
 digraph G { rankdir=LR;
- e [class="focal", label="Enterprise identifier:\npersistent, meaningless"]; s1 [label="CRM id"]; s2 [label="Web shop id"]; s3 [label="Loyalty number"]; x [label="External identifiers:\nGTIN, GLN, LEI"]; e -> s1; e -> s2; e -> s3; e -> x;
+ sys [class="titled", label="43 systems\nholding customer data"];
+ e [class="focal titled", label="Enterprise customer identifier\npersistent, meaningless;\nfirst use: access requests"];
+ pz [class="titled", label="Pseudonymous identifier\nfor analytics; analysts\ncannot resolve it"];
+ x [class="titled", label="External identifiers\nGTIN, GLN, LEI"];
+ sys -> e [dir=back, label=" mapped"]; e -> pz [style=dashed]; e -> x [arrowhead=none, style=dotted];
 }

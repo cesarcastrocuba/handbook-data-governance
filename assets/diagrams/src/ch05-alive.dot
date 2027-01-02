@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- w [label="Workflows:\naccess requests,\npublication, change"]; h [label="Automatic harvest\nand checks"]; s [label="Stewards with time\nand targets"]; c [class="focal", label="Current, used\ncatalog"]; m [label="Adoption and\nfreshness measures"]; w -> c; h -> c; s -> c; c -> m; m -> s [style=dashed];
+digraph G { rankdir=TB;
+ w [class="titled", label="Access requests\nmoved into the catalog"];
+ h [class="titled", label="Publication rule\nlakehouse requires an entry"];
+ s [class="titled", label="Board reports\nlink to glossary terms"];
+ c [class="focal titled", label="Current, used catalog\n40 active users in month one;\n900 within a year"];
+ m [class="titled", label="Adoption and freshness\nmeasures for stewards"];
+ w -> c; h -> c; s -> c; c -> m;
 }

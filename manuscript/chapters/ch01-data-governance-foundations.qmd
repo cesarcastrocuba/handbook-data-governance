@@ -35,9 +35,9 @@ committees.
 ## 1.1 What Data Governance Is For {#sec-what-data-governance-is-for}
 
 Data governance is often explained by its bodies and roles. This section starts from its purpose:
-the decisions that have to be made about data, and the trust that follows when they are made well.
+the decisions that have to be made about data, and the trust that follows when they are made well (Figure 1.1).
 
-![Figure 1.1 — Data governance turns decisions about data into accountable, checked rules](../../assets/diagrams/rendered/ch01-purpose.png){#fig-1-1 width="41%"}
+![Figure 1.1 — Data governance turns decisions about data into accountable, checked rules](../../assets/diagrams/rendered/ch01-purpose.png){#fig-1-1 width="100%"}
 
 ### 1.1.1 Data Governance
 
@@ -174,9 +174,9 @@ Choose the first focus of data governance.
 ## 1.2 Data as Asset and Liability {#sec-asset-and-liability}
 
 Data creates value and risk at the same time. This section shows why governance must weigh both, and
-why keeping data is never free.
+why keeping data is never free (Figure 1.2).
 
-![Figure 1.2 — Every data set has a value side and a liability side](../../assets/diagrams/rendered/ch01-asset-liability.png){#fig-1-2 width="86%"}
+![Figure 1.2 — Every data set has a value side and a liability side](../../assets/diagrams/rendered/ch01-asset-liability.png){#fig-1-2 width="100%"}
 
 ### 1.2.1 Data as an Asset
 
@@ -303,9 +303,9 @@ Choose how to express the value of data.
 ## 1.3 Governance, Management and Architecture {#sec-governance-management-architecture}
 
 Governance is often confused with data management or with data architecture. This section separates
-them and shows how they work together.
+them and shows how they work together (Figure 1.3).
 
-![Figure 1.3 — Governance directs management and coordinates security, privacy and records; architecture designs](../../assets/diagrams/rendered/ch01-disciplines.png){#fig-1-3 width="92%"}
+![Figure 1.3 — Governance directs management and coordinates security, privacy and records; architecture designs](../../assets/diagrams/rendered/ch01-disciplines.png){#fig-1-3 width="100%"}
 
 ### 1.3.1 Data Management
 
@@ -405,7 +405,7 @@ Governance Handbook*. This book covers the data side in Chapter 19.
 now read in seconds. A document that was hard to find is exposed to everyone once it is indexed.
 
 **Example.** The retailer had a security policy, a privacy policy and a records policy, each with
-its own inventory. The privacy inventory listed 140 systems with personal data, the security
+its own inventory. The privacy inventory listed 140 systems with personal data (not the 140 data sets of Section 1.2), the security
 inventory 96 and the records inventory 51. One shared inventory in the catalog replaced all three.
 It found 173 systems and data stores, counting applications, file shares and cloud storage accounts,
 because each list had missed some that another had found.
@@ -431,9 +431,9 @@ Choose where data governance sits in the organization.
 ## 1.4 Principles of Data Governance {#sec-principles}
 
 Principles are short, durable statements that guide decisions when no specific rule exists. This
-section proposes principles that have held across many programmes and explains each one.
+section proposes principles that have held across many programmes and explains each one (Figure 1.4).
 
-![Figure 1.4 — Six principles guide decisions where no rule exists](../../assets/diagrams/rendered/ch01-principles.png){#fig-1-4 width="45%"}
+![Figure 1.4 — Six principles guide decisions where no rule exists](../../assets/diagrams/rendered/ch01-principles.png){#fig-1-4 width="100%"}
 
 ### 1.4.1 Data Governance Principles
 
@@ -460,6 +460,9 @@ reviews and funding decisions shape thousands of small choices that no committee
 | Transparent and traceable | Users can see meaning, quality and origin | Lineage and glossary entries are published |
 
 : Six principles of data governance
+
+The units below develop four of the principles. Chapter 6 develops protection by classification, and
+Chapter 9 develops transparency and traceability.
 
 ### 1.4.2 Accountability per Data Set
 
@@ -517,8 +520,8 @@ checked by software, continuously.
 **What it includes.** Policies written with a testable condition. Checks for classification,
 retention, access and quality in pipelines and platforms. Policy as code (Chapter 4). Dashboards fed
 by checks instead of questionnaires. Human review reserved for decisions that need judgement. The
-idea is often called computational governance in data mesh writing, which Zhamak Dehghani describes
-as one of its four principles.
+idea is called federated computational governance in data mesh writing, one of Zhamak Dehghani's
+four principles.
 
 **Why it is needed.** Manual approvals do not scale. A governance team that reviews every access
 request becomes the bottleneck and is bypassed. Automated checks are faster and leave better
@@ -549,9 +552,9 @@ Choose how principles are enforced.
 ## 1.5 Maturity and Starting Points {#sec-maturity-and-starting}
 
 No enterprise starts from zero, and none can do everything at once. This section shows how to assess
-where governance stands and how to start with a minimum that grows.
+where governance stands and how to start with a minimum that grows (Figure 1.5).
 
-![Figure 1.5 — Start from pain, build minimum viable governance, then grow](../../assets/diagrams/rendered/ch01-starting.png){#fig-1-5 width="48%"}
+![Figure 1.5 — Start from pain, build minimum viable governance, then grow](../../assets/diagrams/rendered/ch01-starting.png){#fig-1-5 width="100%"}
 
 ### 1.5.1 Maturity Models
 
@@ -582,7 +585,7 @@ the next step.
 
 [DCAM]{source=dcam-3} uses its own six-level scale, from Not Initiated through Conceptual,
 Developmental, Defined and Achieved to Enhanced. The retailer's scores in this book use the DCAM
-scale, not the table above.
+scale, not Table 1.5.
 
 ### 1.5.2 Assessing the Current State
 
@@ -709,7 +712,7 @@ four-level classification scheme and a glossary of 40 disputed terms. Until a sc
 dated interim rule kept the existing periods and barred new indefinite stores; Chapter 16 explains
 why a blanket period is a trap. A forum brought together the four domain owners, the chief data
 officer, the privacy officer and the security chief. The forum would meet monthly for six months and
-then only when decisions were pending.
+then only when decisions were pending (Figure 1.6).
 
 ![Figure 1.6 — From pain points to decisions: the retailer's minimum viable governance and the owners it could not assign](../../assets/diagrams/rendered/ch01-retailer-scope.png){#fig-1-6 width="100%"}
 

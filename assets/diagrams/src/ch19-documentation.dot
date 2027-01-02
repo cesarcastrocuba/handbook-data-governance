@@ -1,3 +1,8 @@
 digraph G { rankdir=LR;
- s [label="Source and\nprovenance"]; d [class="focal", label="Data documentation:\npurpose, composition,\nrights, limits"]; m [label="Model or\nindex"]; e [label="Evidence for\nreview and audit"]; s -> d -> m; d -> e;
+ s [class="titled", label="Procedures library\nfour topic areas\nwith owners"];
+ c [class="focal titled", label="Collection record\nreadiness checks, exclusions,\nfreshness target, review date\nper document"];
+ q [class="titled", label="Datasheet\nevaluation set of\n300 test questions"];
+ m [label="Index of the\nstore assistant"];
+ e [class="titled", label="AI governance board\napproval for all stores"];
+ s -> c -> m; q -> m [style=dashed, arrowhead=none]; c -> e; q -> e;
 }

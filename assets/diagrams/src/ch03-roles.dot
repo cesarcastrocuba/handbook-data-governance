@@ -1,3 +1,7 @@
-digraph G { rankdir=LR;
- o [class="focal", label="Data owner:\naccountable, decides"]; s [label="Data steward:\ndefines, monitors,\nresolves issues"]; t [label="Technical steward:\nmodels, pipelines,\nmetadata"]; c [label="Data custodian:\nruns systems,\nimplements controls"]; o -> s; o -> c; s -> t;
+digraph G { rankdir=TB;
+ o [class="focal titled", label="Data owner\naccountable, decides"];
+ s [class="titled", label="Data steward\ndefines, monitors, resolves issues;\nproduct data: one day a week,\n22 mandatory attributes in a quarter"];
+ c [class="titled", label="Data custodian\nruns systems, implements controls"];
+ t [class="titled", label="Technical steward\nmodels, pipelines, metadata;\nchecks at the supplier interface"];
+ o -> s; o -> c; s -> t;
 }

@@ -1,0 +1,13 @@
+type: pyramid
+title: "Skills grow from general literacy to specialist roles"
+alt: "All 1,200 office staff take a two-hour literacy module; data users learn analysis, quality and privacy; 38 stewards take a two-day course and 31 are active each month after a year; specialists cover engineering, privacy and architecture."
+items:
+  - label: Specialists
+    text: "Engineering, privacy, architecture."
+  - label: Stewards and owners
+    text: "Two-day course for 38 stewards; 31 active each month after a year."
+    highlight: true
+  - label: Data users
+    text: "Analysis, quality, privacy."
+  - label: All employees
+    text: "Two-hour literacy module for all 1,200 office staff."

@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- f [label="File shares,\ndrives, sites"]; o [class="focal", label="Owner per\nshare or site"]; l [label="Labels and\nretention class"]; x [label="Default expiry\nwith owner review"]; f -> o -> l -> x;
+digraph G { rankdir=TB;
+ f [class="titled", label="File shares and 14 shared drives\nabout 12 million files; about 8 %\nwith personal data"];
+ w [class="titled", label="First sweep\n410 shares and folders without\na living owner (Section 6.6)"];
+ o [class="focal titled", label="Owner per share or site"];
+ l [label="Labels and\nretention class"];
+ x [class="titled", label="Default expiry with owner review\nabout 4.3 million files unmodified\nfor more than seven years"];
+ f -> w -> o -> l -> x;
 }

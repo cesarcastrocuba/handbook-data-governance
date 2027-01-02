@@ -1,5 +1,5 @@
 {
-  "commit": "9468ad211aaad7e2451ce6bd080dac7d683b9a6b",
+  "commit": "ff793ea1481a3d0ccea32c23c547ba3d44492291",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "actian-nosql": {
@@ -9,6 +9,7 @@
       "category": "databases",
       "licence": "proprietary",
       "name": "Actian NoSQL",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.actian.com/"
     },
@@ -16,6 +17,7 @@
       "category": "data-catalogs",
       "licence": "proprietary",
       "name": "Alation",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.alation.com/"
     },
@@ -23,6 +25,7 @@
       "category": "databases",
       "licence": "proprietary cloud service",
       "name": "Amazon Aurora DSQL",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/rds/aurora/dsql/"
     },
@@ -30,6 +33,7 @@
       "category": "retrieval-services",
       "licence": "proprietary cloud service",
       "name": "Amazon Bedrock Knowledge Bases",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/bedrock/knowledge-bases/"
     },
@@ -37,6 +41,7 @@
       "category": "databases",
       "licence": "proprietary cloud service",
       "name": "Amazon DynamoDB",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/dynamodb/"
     },
@@ -44,20 +49,15 @@
       "category": "data-processing",
       "licence": "proprietary service",
       "name": "Amazon EMR",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/emr/"
-    },
-    "amazon-kendra": {
-      "category": "retrieval-services",
-      "licence": "proprietary cloud service",
-      "name": "Amazon Kendra",
-      "status": "active",
-      "url": "https://aws.amazon.com/kendra/"
     },
     "amazon-macie": {
       "category": "data-discovery",
       "licence": "proprietary cloud service",
       "name": "Amazon Macie",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/macie/"
     },
@@ -65,6 +65,7 @@
       "category": "databases",
       "licence": "proprietary cloud service",
       "name": "Amazon Neptune",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/neptune/"
     },
@@ -75,6 +76,7 @@
       "category": "data-catalogs",
       "licence": "proprietary cloud service",
       "name": "Amazon SageMaker Catalog",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/sagemaker/catalog/"
     },
@@ -82,6 +84,7 @@
       "category": "databases",
       "licence": "Apache-2.0",
       "name": "Apache Cassandra",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cassandra.apache.org/"
     },
@@ -89,6 +92,7 @@
       "category": "table-format",
       "licence": "Apache-2.0",
       "name": "Apache Hudi",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://hudi.apache.org/"
     },
@@ -96,6 +100,7 @@
       "category": "table-format",
       "licence": "Apache-2.0",
       "name": "Apache Iceberg",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://iceberg.apache.org/"
     },
@@ -103,6 +108,7 @@
       "category": "data-access-governance",
       "licence": "Apache-2.0",
       "name": "Apache Ranger",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://ranger.apache.org/"
     },
@@ -110,20 +116,26 @@
       "category": "bi-analytics",
       "licence": "Apache-2.0",
       "name": "Apache Superset",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://superset.apache.org/"
     },
     "apptio-cloudability": {
+      "aliases": [
+        "Apptio Cloudability"
+      ],
       "category": "cost-management",
       "licence": "proprietary",
-      "name": "Apptio Cloudability",
+      "name": "IBM Cloudability",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://www.apptio.com/products/cloudability/"
+      "url": "https://www.ibm.com/products/cloudability"
     },
     "archer": {
       "category": "grc-platforms",
       "licence": "proprietary",
       "name": "Archer",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.archerirm.com/"
     },
@@ -131,6 +143,7 @@
       "category": "archiving-and-records",
       "licence": "proprietary",
       "name": "Archive360",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.archive360.com/"
     },
@@ -138,6 +151,7 @@
       "category": "de-identification",
       "licence": "Apache-2.0",
       "name": "ARX",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://arx.deidentifier.org/"
     },
@@ -145,6 +159,7 @@
       "category": "data-quality",
       "licence": "proprietary",
       "name": "Ataccama ONE",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.ataccama.com/"
     },
@@ -152,6 +167,7 @@
       "category": "data-catalogs",
       "licence": "proprietary",
       "name": "Atlan",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://atlan.com/"
     },
@@ -159,6 +175,7 @@
       "category": "backup-and-recovery",
       "licence": "proprietary cloud service",
       "name": "AWS Backup",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/backup/"
     },
@@ -166,6 +183,7 @@
       "category": "key-management",
       "licence": "proprietary cloud service",
       "name": "AWS CloudHSM",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/cloudhsm/"
     },
@@ -173,6 +191,7 @@
       "category": "cost-management",
       "licence": "proprietary service",
       "name": "AWS Cost Explorer",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/aws-cost-management/aws-cost-explorer/"
     },
@@ -180,6 +199,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service (GA Jan 2026)",
       "name": "AWS European Sovereign Cloud",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/compliance/europe-digital-sovereignty/"
     },
@@ -190,13 +210,19 @@
       "category": "key-management",
       "licence": "proprietary service",
       "name": "AWS Key Management Service",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/kms/"
     },
     "azure-ai-search": {
+      "aliases": [
+        "Foundry IQ"
+      ],
       "category": "vector-search",
       "licence": "commercial service",
       "name": "Azure AI Search",
+      "notes": "Documentation titled \"Foundry IQ (Azure AI Search)\" in 2026.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/search/"
     },
@@ -204,6 +230,7 @@
       "category": "backup-and-recovery",
       "licence": "proprietary cloud service",
       "name": "Azure Backup",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://azure.microsoft.com/products/backup/"
     },
@@ -211,6 +238,7 @@
       "category": "databases",
       "licence": "proprietary cloud service",
       "name": "Azure Cosmos DB",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://azure.microsoft.com/products/cosmos-db/"
     },
@@ -218,6 +246,7 @@
       "category": "key-management",
       "licence": "proprietary service",
       "name": "Azure Key Vault",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/key-vault/"
     },
@@ -225,6 +254,7 @@
       "category": "key-management",
       "licence": "proprietary cloud service",
       "name": "Azure Managed HSM",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/key-vault/managed-hsm/"
     },
@@ -232,6 +262,7 @@
       "category": "backup-and-recovery",
       "licence": "open source community edition and commercial enterprise edition",
       "name": "Bacula",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.bacula.org/"
     },
@@ -239,6 +270,7 @@
       "category": "data-discovery",
       "licence": "proprietary",
       "name": "BigID",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://bigid.com/"
     },
@@ -246,6 +278,7 @@
       "category": "media-sanitization",
       "licence": "proprietary",
       "name": "Blancco Drive Eraser",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.blancco.com/"
     },
@@ -253,6 +286,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service",
       "name": "Bleu",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.bleucloud.fr/"
     },
@@ -267,6 +301,7 @@
       "category": "grc-platforms",
       "licence": "open source community edition and commercial edition",
       "name": "CISO Assistant",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://intuitem.com/"
     },
@@ -274,6 +309,7 @@
       "category": "data-processing",
       "licence": "proprietary",
       "name": "Cloudera Data Platform",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cloudera.com/"
     },
@@ -281,6 +317,7 @@
       "category": "cost-management",
       "licence": "proprietary",
       "name": "CloudZero",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cloudzero.com/"
     },
@@ -288,6 +325,7 @@
       "category": "databases",
       "licence": "source-available and commercial",
       "name": "CockroachDB",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cockroachlabs.com/"
     },
@@ -298,6 +336,7 @@
       "category": "backup-and-recovery",
       "licence": "proprietary",
       "name": "Cohesity",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cohesity.com/"
     },
@@ -305,6 +344,7 @@
       "category": "data-catalogs",
       "licence": "proprietary",
       "name": "Collibra",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.collibra.com/"
     },
@@ -312,6 +352,7 @@
       "category": "backup-and-recovery",
       "licence": "proprietary",
       "name": "Commvault",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.commvault.com/"
     },
@@ -319,6 +360,7 @@
       "category": "databases",
       "licence": "source-available and commercial",
       "name": "Couchbase",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.couchbase.com/"
     },
@@ -326,6 +368,7 @@
       "category": "data-discovery",
       "licence": "proprietary",
       "name": "Cyera",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cyera.com/"
     },
@@ -340,6 +383,7 @@
       "category": "privacy-management",
       "licence": "proprietary",
       "name": "DataGrail",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.datagrail.io/"
     },
@@ -347,6 +391,7 @@
       "category": "data-catalogs",
       "licence": "Apache-2.0 open source and commercial cloud",
       "name": "DataHub",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://datahub.com/"
     },
@@ -354,6 +399,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service",
       "name": "Delos Cloud",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.deloscloud.de/"
     },
@@ -361,6 +407,7 @@
       "category": "table-format",
       "licence": "Apache-2.0",
       "name": "Delta Lake",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://delta.io/"
     },
@@ -368,6 +415,7 @@
       "category": "consent-management",
       "licence": "proprietary",
       "name": "Didomi",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.didomi.io/"
     },
@@ -375,6 +423,7 @@
       "category": "grc-platforms",
       "licence": "proprietary",
       "name": "Drata",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://drata.com/"
     },
@@ -382,6 +431,7 @@
       "category": "data-sharing",
       "licence": "Apache-2.0",
       "name": "Eclipse Dataspace Components",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://projects.eclipse.org/projects/technology.edc"
     },
@@ -391,6 +441,7 @@
       "category": "search-engine",
       "licence": "AGPL-3.0",
       "name": "Elasticsearch",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.elastic.co/elasticsearch"
     },
@@ -398,8 +449,9 @@
       "category": "key-management",
       "licence": "proprietary",
       "name": "Entrust KeyControl",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://www.entrust.com/"
+      "url": "https://www.entrust.com/products/key-management/keycontrol"
     },
     "eramba": {
       "aliases": [
@@ -408,6 +460,7 @@
       "category": "grc-platforms",
       "licence": "no-cost community edition and commercial edition",
       "name": "Eramba",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.eramba.org/"
     },
@@ -418,6 +471,7 @@
       "category": "privacy-management",
       "licence": "open source core and commercial",
       "name": "Ethyca Fides",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://ethyca.com/"
     },
@@ -425,6 +479,7 @@
       "category": "ediscovery",
       "licence": "proprietary",
       "name": "Everlaw",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.everlaw.com/"
     },
@@ -432,6 +487,7 @@
       "category": "ediscovery",
       "licence": "proprietary",
       "name": "Exterro",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.exterro.com/"
     },
@@ -442,6 +498,7 @@
       "category": "vector-search",
       "licence": "MIT",
       "name": "FAISS",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/facebookresearch/faiss"
     },
@@ -449,6 +506,7 @@
       "category": "it-asset-and-discovery-suites",
       "licence": "proprietary",
       "name": "Flexera One",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.flexera.com/flexera-one"
     },
@@ -456,6 +514,7 @@
       "category": "data-loss-prevention",
       "licence": "proprietary",
       "name": "Forcepoint",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.forcepoint.com/"
     },
@@ -463,6 +522,7 @@
       "category": "key-management",
       "licence": "proprietary",
       "name": "Fortanix Data Security Manager",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.fortanix.com/"
     },
@@ -470,13 +530,16 @@
       "category": "archiving-and-records",
       "licence": "proprietary",
       "name": "Gimmal",
+      "notes": "Acquired by Morae in 2025; gimmal.com redirects to morae.com (Information Governance).",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://www.gimmal.com/"
+      "url": "https://www.morae.com/"
     },
     "glean": {
       "category": "document-assistants",
       "licence": "commercial service",
       "name": "Glean",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.glean.com/"
     },
@@ -488,6 +551,7 @@
       "category": "disaster-recovery",
       "licence": "proprietary service",
       "name": "Backup and DR Service",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.google.com/backup-disaster-recovery"
     },
@@ -499,6 +563,7 @@
       "category": "databases",
       "licence": "proprietary cloud service",
       "name": "Google Cloud Bigtable",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.google.com/bigtable"
     },
@@ -506,13 +571,19 @@
       "category": "cost-management",
       "licence": "proprietary service",
       "name": "Google Cloud Billing reports",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://cloud.google.com/billing/docs/reports"
+      "url": "https://docs.cloud.google.com/billing/docs/reports"
     },
     "google-cloud-dataproc": {
+      "aliases": [
+        "Google Cloud Dataproc"
+      ],
       "category": "data-processing",
       "licence": "proprietary service",
-      "name": "Google Cloud Dataproc",
+      "name": "Google Cloud Managed Service for Apache Spark",
+      "notes": "Dataproc and Serverless for Apache Spark were unified as Managed Service for Apache Spark (formerly Dataproc) by 2026.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.google.com/dataproc"
     },
@@ -520,8 +591,9 @@
       "category": "key-management",
       "licence": "proprietary cloud service",
       "name": "Google Cloud HSM",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://cloud.google.com/kms/docs/hsm"
+      "url": "https://docs.cloud.google.com/kms/docs/hsm"
     },
     "google-cloud-kms": {
       "aliases": [
@@ -531,8 +603,9 @@
       "category": "key-management",
       "licence": "proprietary service",
       "name": "Cloud KMS",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://cloud.google.com/kms/docs"
+      "url": "https://docs.cloud.google.com/kms/docs"
     },
     "google-cloud-knowledge-catalog": {
       "aliases": [
@@ -541,6 +614,7 @@
       "category": "data-catalogs",
       "licence": "proprietary cloud service",
       "name": "Google Cloud Knowledge Catalog",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.google.com/dataplex"
     },
@@ -551,6 +625,7 @@
       "category": "databases",
       "licence": "proprietary cloud service",
       "name": "Google Cloud Spanner",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.google.com/spanner"
     },
@@ -561,6 +636,7 @@
       "category": "data-discovery",
       "licence": "proprietary cloud service",
       "name": "Google Sensitive Data Protection",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.google.com/security/products/sensitive-data-protection"
     },
@@ -568,6 +644,7 @@
       "category": "archiving-and-records",
       "licence": "proprietary cloud service",
       "name": "Google Vault",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://workspace.google.com/products/vault/"
     },
@@ -578,6 +655,7 @@
       "category": "data-quality",
       "licence": "Apache-2.0 open source and commercial cloud",
       "name": "Great Expectations",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://greatexpectations.io/"
     },
@@ -585,16 +663,20 @@
       "category": "secrets",
       "licence": "BUSL-1.1; enterprise editions are commercial",
       "name": "HashiCorp Vault",
+      "reviewed": "2026-12-23",
       "status": "active",
       "url": "https://developer.hashicorp.com/vault"
     },
     "ibm-manta": {
       "aliases": [
-        "IBM Manta Data Lineage"
+        "IBM Manta Data Lineage",
+        "IBM Manta"
       ],
       "category": "data-lineage",
       "licence": "proprietary",
-      "name": "IBM Manta",
+      "name": "IBM watsonx.data intelligence Data Lineage",
+      "notes": "IBM sells the former Manta lineage as the Data Lineage capability of watsonx.data intelligence.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.ibm.com/products/manta-data-lineage"
     },
@@ -602,6 +684,7 @@
       "category": "data-access-governance",
       "licence": "proprietary",
       "name": "Immuta",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.immuta.com/"
     },
@@ -612,6 +695,8 @@
       "category": "data-quality",
       "licence": "proprietary",
       "name": "Informatica Cloud Data Quality",
+      "notes": "Informatica is part of Salesforce (\"Informatica from Salesforce\") since 2025.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.informatica.com/"
     },
@@ -622,6 +707,8 @@
       "category": "integration-platforms",
       "licence": "proprietary service",
       "name": "Informatica Intelligent Data Management Cloud",
+      "notes": "Informatica is part of Salesforce (\"Informatica from Salesforce\") since 2025.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.informatica.com/platform.html"
     },
@@ -629,6 +716,8 @@
       "category": "master-data-management",
       "licence": "proprietary",
       "name": "Informatica MDM",
+      "notes": "Informatica is part of Salesforce (\"Informatica from Salesforce\") since 2025.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.informatica.com/"
     },
@@ -636,6 +725,7 @@
       "category": "databases",
       "licence": "proprietary",
       "name": "InterSystems IRIS",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.intersystems.com/"
     },
@@ -646,6 +736,7 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
       "name": "IONOS Cloud",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.ionos.com/"
     },
@@ -653,6 +744,7 @@
       "category": "databases",
       "licence": "Apache-2.0",
       "name": "JanusGraph",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://janusgraph.org/"
     },
@@ -660,6 +752,8 @@
       "category": "consent-management",
       "licence": "open source and commercial service",
       "name": "Klaro",
+      "notes": "Latest open-source release 0.7.21 (npm, March 2024); the hosted service is still offered.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://klaro.org/"
     },
@@ -667,6 +761,7 @@
       "category": "bi-analytics",
       "licence": "proprietary",
       "name": "Looker",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.google.com/looker"
     },
@@ -674,6 +769,8 @@
       "category": "data-lineage",
       "licence": "Apache-2.0",
       "name": "Marquez",
+      "notes": "Latest release 0.51.1 (Docker Hub, March 2025); no release since, the site is still online.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://marquezproject.ai/"
     },
@@ -681,6 +778,7 @@
       "category": "bi-analytics",
       "licence": "open source edition and commercial editions",
       "name": "Metabase",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.metabase.com/"
     },
@@ -688,6 +786,7 @@
       "category": "grc-platforms",
       "licence": "proprietary",
       "name": "MetricStream",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.metricstream.com/"
     },
@@ -695,6 +794,7 @@
       "category": "document-assistants",
       "licence": "proprietary cloud service",
       "name": "Microsoft 365 Copilot",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.microsoft.com/microsoft-365/copilot"
     },
@@ -702,6 +802,7 @@
       "category": "cost-management",
       "licence": "proprietary service",
       "name": "Microsoft Cost Management",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/cost-management-billing/"
     },
@@ -709,6 +810,7 @@
       "category": "data-processing",
       "licence": "proprietary service",
       "name": "Microsoft Fabric",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.microsoft.com/en-us/microsoft-fabric"
     },
@@ -719,6 +821,7 @@
       "category": "bi-analytics",
       "licence": "proprietary",
       "name": "Microsoft Power BI",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.microsoft.com/power-platform/products/power-bi"
     },
@@ -729,6 +832,7 @@
       "category": "de-identification",
       "licence": "MIT",
       "name": "Microsoft Presidio",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://microsoft.github.io/presidio/"
     },
@@ -741,6 +845,7 @@
       "category": "data-catalogs",
       "licence": "proprietary cloud service",
       "name": "Microsoft Purview",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.microsoft.com/security/business/microsoft-purview"
     },
@@ -748,6 +853,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service",
       "name": "Microsoft Sovereign Cloud",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.microsoft.com/en-us/industry/sovereignty/cloud"
     },
@@ -755,6 +861,7 @@
       "category": "vector-search",
       "licence": "Apache-2.0",
       "name": "Milvus",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://milvus.io/"
     },
@@ -762,6 +869,8 @@
       "category": "archiving-and-records",
       "licence": "proprietary",
       "name": "Mimecast",
+      "notes": "Communications archiving is sold as the Data Governance product (capture, retain, search, investigate) in 2026.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.mimecast.com/"
     },
@@ -769,13 +878,19 @@
       "category": "databases",
       "licence": "SSPL community server and commercial",
       "name": "MongoDB",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.mongodb.com/"
     },
     "mongodb-atlas-vector-search": {
+      "aliases": [
+        "MongoDB Atlas Vector Search"
+      ],
       "category": "vector-search",
       "licence": "commercial service",
-      "name": "MongoDB Atlas Vector Search",
+      "name": "MongoDB Vector Search",
+      "notes": "Generally available in Atlas, Enterprise Advanced and Community Edition by 2026.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.mongodb.com/products/platform/atlas-vector-search"
     },
@@ -783,13 +898,17 @@
       "category": "data-quality",
       "licence": "proprietary",
       "name": "Monte Carlo",
+      "notes": "Site moved to montecarlo.ai in 2026; positioned as data and AI agent observability.",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://www.montecarlodata.com/"
+      "url": "https://montecarlo.ai/"
     },
     "mostly-ai": {
       "category": "de-identification",
       "licence": "open-source SDK and commercial platform",
       "name": "MOSTLY AI",
+      "notes": "Site says \"powered by Syntho\"; open-source Synthetic Data SDK (Apache-2.0, pypi mostlyai 6.3.2, December 2026).",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://mostly.ai/"
     },
@@ -797,6 +916,7 @@
       "category": "databases",
       "licence": "GPL-3.0 community edition and commercial",
       "name": "Neo4j",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://neo4j.com/"
     },
@@ -807,6 +927,7 @@
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Netskope One",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.netskope.com/netskope-one"
     },
@@ -814,15 +935,21 @@
       "category": "data-discovery",
       "licence": "proprietary",
       "name": "Netwrix",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.netwrix.com/"
     },
     "notebooklm-enterprise": {
+      "aliases": [
+        "NotebookLM Enterprise"
+      ],
       "category": "document-assistants",
       "licence": "commercial service",
-      "name": "NotebookLM Enterprise",
+      "name": "Gemini Notebook for business",
+      "notes": "NotebookLM Enterprise was renamed Gemini Notebook Enterprise, then Gemini Notebook for business (Google docs, December 2026); sold alone or within Gemini Enterprise.",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://cloud.google.com/agentspace/notebooklm-enterprise/docs/overview"
+      "url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview"
     },
     "nwipe": {
       "category": "media-sanitization",
@@ -835,6 +962,7 @@
       "category": "databases",
       "licence": "proprietary",
       "name": "ObjectDB",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.objectdb.com/"
     },
@@ -842,6 +970,7 @@
       "category": "privacy-management",
       "licence": "proprietary",
       "name": "OneTrust",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.onetrust.com/"
     },
@@ -856,6 +985,7 @@
       "category": "secrets",
       "licence": "MPL-2.0",
       "name": "OpenBao",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://openbao.org/"
     },
@@ -863,6 +993,7 @@
       "category": "cost-management",
       "licence": "Apache-2.0",
       "name": "OpenCost",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://opencost.io/"
     },
@@ -870,6 +1001,7 @@
       "category": "data-catalogs",
       "licence": "Apache-2.0",
       "name": "OpenMetadata",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://open-metadata.org/"
     },
@@ -877,6 +1009,7 @@
       "category": "search-engine",
       "licence": "Apache-2.0",
       "name": "OpenSearch",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://opensearch.org/"
     },
@@ -905,6 +1038,7 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
       "name": "OVHcloud",
+      "reviewed": "2026-12-31",
       "status": "active",
       "url": "https://www.ovhcloud.com/"
     },
@@ -953,6 +1087,7 @@
       "category": "vector-search",
       "licence": "Apache-2.0",
       "name": "Qdrant",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://qdrant.tech/"
     },
@@ -996,6 +1131,7 @@
       "category": "backup-and-recovery",
       "licence": "BSD-2-Clause",
       "name": "restic",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://restic.net/"
     },
@@ -1017,6 +1153,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service",
       "name": "S3NS",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.s3ns.io/"
     },
@@ -1024,6 +1161,7 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
       "name": "Scaleway",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.scaleway.com/"
     },
@@ -1092,6 +1230,7 @@
       "category": "data-quality",
       "licence": "open-source core and commercial",
       "name": "Soda",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.soda.io/"
     },
@@ -1099,8 +1238,9 @@
       "category": "regional-and-european-providers",
       "licence": "proprietary service",
       "name": "STACKIT",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://www.stackit.de/en/"
+      "url": "https://stackit.com/"
     },
     "stibo-systems-step": {
       "aliases": [
@@ -1171,6 +1311,7 @@
       "category": "data-catalogs",
       "licence": "Apache-2.0 open source core; commercial in Databricks",
       "name": "Unity Catalog",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.unitycatalog.io/"
     },
@@ -1213,6 +1354,7 @@
       "category": "kubernetes-backup",
       "licence": "Apache-2.0",
       "name": "Velero",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://velero.io/"
     },
@@ -1220,6 +1362,7 @@
       "category": "search-engine",
       "licence": "Apache-2.0",
       "name": "Vespa",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://vespa.ai/"
     },
@@ -1227,6 +1370,7 @@
       "category": "vector-search",
       "licence": "BSD-3-Clause",
       "name": "Weaviate",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://weaviate.io/"
     },
@@ -1241,6 +1385,7 @@
       "category": "databases",
       "licence": "Apache-2.0 and commercial",
       "name": "YugabyteDB",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.yugabyte.com/"
     },
@@ -1284,6 +1429,7 @@
       "citation": "Basel Committee on Banking Supervision. *Principles for Effective Risk Data Aggregation and Risk Reporting* (BCBS 239). Bank for International Settlements, 2013.",
       "kind": "guideline",
       "label": "BCBS 239",
+      "reviewed": "2027-01-01",
       "title": "Principles for Effective Risk Data Aggregation and Risk Reporting",
       "year": 2013
     },
@@ -1304,11 +1450,16 @@
       "year": 2022
     },
     "cddo-2020-data-ethics-framework": {
-      "citation": "Central Digital and Data Office. *Data Ethics Framework*. UK Government, updated 2020.",
+      "aliases": [
+        "Data Ethics Framework"
+      ],
+      "citation": "UK Government. *Data and AI Ethics Framework* (formerly the Data Ethics Framework). GOV.UK, updated 18 December 2025.",
       "kind": "framework",
-      "label": "Data Ethics Framework",
-      "title": "Data Ethics Framework",
-      "year": 2020
+      "label": "Data and AI Ethics Framework",
+      "reviewed": "2027-01-01",
+      "title": "Data and AI Ethics Framework",
+      "url": "https://www.gov.uk/government/publications/data-ethics-framework",
+      "year": 2025
     },
     "ch-fadp": {
       "aliases": [
@@ -1328,6 +1479,7 @@
     "cjeu-2022-case-c-184": {
       "citation": "Court of Justice of the European Union. Judgment of 1 August 2022, *OT v Vyriausioji tarnybinės etikos komisija*, C-184/20.",
       "kind": "law",
+      "reviewed": "2027-01-01",
       "title": "OT v Vyriausioji tarnybinės etikos komisija",
       "year": 2022
     },
@@ -1340,6 +1492,7 @@
     "cjeu-2025-case-c-413": {
       "citation": "Court of Justice of the European Union. Judgment of 4 September 2025, *EDPS v SRB*, C-413/23 P.",
       "kind": "law",
+      "reviewed": "2027-01-01",
       "title": "EDPS v SRB",
       "year": 2025
     },
@@ -1350,6 +1503,7 @@
       "citation": "COSO. *Internal Control — Integrated Framework*. Committee of Sponsoring Organizations of the Treadway Commission, 2013.",
       "kind": "framework",
       "label": "COSO Internal Control — Integrated Framework",
+      "reviewed": "2027-01-01",
       "title": "Internal Control — Integrated Framework",
       "year": 2013
     },
@@ -1381,6 +1535,7 @@
       "citation": "EDM Council. *Data Management Capability Assessment Model (DCAM)*, version 3. EDM Council.",
       "kind": "framework",
       "label": "DCAM",
+      "reviewed": "2027-01-01",
       "title": "Data Management Capability Assessment Model (DCAM)"
     },
     "dehghani-2022-data-mesh-delivering": {
@@ -1392,6 +1547,7 @@
     "dwork-2014-algorithmic-foundations-differential": {
       "citation": "Dwork, C. and Roth, A. *The Algorithmic Foundations of Differential Privacy*. Foundations and Trends in Theoretical Computer Science, 2014.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "The Algorithmic Foundations of Differential Privacy",
       "year": 2014
     },
@@ -1409,6 +1565,7 @@
     "edpb-2020-guidelines-05-2020": {
       "citation": "European Data Protection Board. *Guidelines 05/2020 on Consent under Regulation 2016/679*. 2020.",
       "kind": "guideline",
+      "reviewed": "2026-12-03",
       "title": "Guidelines 05/2020 on Consent under Regulation 2016/679",
       "year": 2020
     },
@@ -1430,14 +1587,17 @@
       "year": 2023
     },
     "edpb-guidelines-01-2024": {
-      "citation": "European Data Protection Board. *Guidelines 1/2024 on processing of personal data based on Article 6(1)(f) GDPR*. EDPB, 2024.",
+      "citation": "European Data Protection Board. *Guidelines 1/2024 on processing of personal data based on Article 6(1)(f) GDPR*, version 2.0. EDPB, November 2026.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "Guidelines 1/2024 on processing of personal data based on Article 6(1)(f) GDPR",
-      "year": 2024
+      "url": "https://www.edpb.europa.eu/documents/guidelines/guidelines-12024-on-processing-of-personal-data-based-on-article-61f-gdpr_en",
+      "year": 2026
     },
     "edpb-guidelines-01-2025": {
       "citation": "European Data Protection Board. *Guidelines 01/2025 on Pseudonymisation*. EDPB, 2025.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "Guidelines 01/2025 on Pseudonymisation",
       "year": 2025
     },
@@ -1470,15 +1630,19 @@
       "aliases": [
         "Electronic Discovery Reference Model"
       ],
-      "citation": "EDRM. *Electronic Discovery Reference Model*. EDRM, Duke Law.",
+      "citation": "EDRM. *Electronic Discovery Reference Model (EDRM 2.0)*. EDRM, September 2026.",
       "kind": "framework",
       "label": "EDRM",
-      "title": "Electronic Discovery Reference Model"
+      "reviewed": "2027-01-01",
+      "title": "Electronic Discovery Reference Model",
+      "url": "https://edrm.net/resources/frameworks-and-standards/edrm-model/",
+      "year": 2026
     },
     "eu-com-2025-837-digital-omnibus": {
       "citation": "European Commission. *Digital Omnibus: proposal for a regulation amending the GDPR, the Data Act and other acts*. COM(2025) 837, November 2025.",
       "kind": "guideline",
       "label": "Digital Omnibus proposal",
+      "reviewed": "2027-01-01",
       "title": "Digital Omnibus: proposal for a regulation amending the GDPR, the Data Act and other acts",
       "year": 2025
     },
@@ -1530,6 +1694,7 @@
       "citation": "Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2).",
       "kind": "law",
       "label": "Directive (EU) 2022/2555",
+      "reviewed": "2026-12-31",
       "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
       "year": 2022
     },
@@ -1550,6 +1715,7 @@
       "citation": "European Parliament and Council. *Directive (EU) 2024/2831 on improving working conditions in platform work*. Official Journal of the EU, 2024.",
       "kind": "law",
       "label": "Platform Work Directive",
+      "reviewed": "2027-01-01",
       "title": "Directive (EU) 2024/2831 on improving working conditions in platform work",
       "year": 2024
     },
@@ -1570,6 +1736,7 @@
       "citation": "Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.",
       "kind": "law",
       "label": "Regulation (EU) 2016/679",
+      "reviewed": "2026-12-31",
       "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
       "year": 2016
     },
@@ -1592,6 +1759,7 @@
       "citation": "Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).",
       "kind": "law",
       "label": "Regulation (EU) 2022/2554",
+      "reviewed": "2026-10-19",
       "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
       "year": 2022
     },
@@ -1603,6 +1771,7 @@
       "citation": "European Parliament and Council. *Regulation (EU) 2022/868 (Data Governance Act)*. Official Journal of the EU, 2022.",
       "kind": "law",
       "label": "Data Governance Act",
+      "reviewed": "2027-01-01",
       "title": "Regulation (EU) 2022/868 (Data Governance Act)",
       "year": 2022
     },
@@ -1623,6 +1792,7 @@
       "citation": "Regulation (EU) 2023/2854. *Data Act*. 2023.",
       "kind": "law",
       "label": "Regulation (EU) 2023/2854",
+      "reviewed": "2026-12-31",
       "title": "Data Act",
       "url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj",
       "year": 2023
@@ -1643,6 +1813,7 @@
       "citation": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).",
       "kind": "law",
       "label": "AI Act",
+      "reviewed": "2027-01-01",
       "status": "current",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
       "year": 2026
@@ -1654,6 +1825,7 @@
       "citation": "Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital elements (Cyber Resilience Act).",
       "kind": "law",
       "label": "Regulation (EU) 2024/2847",
+      "reviewed": "2026-10-19",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
       "year": 2024
     },
@@ -1665,6 +1837,7 @@
       "citation": "European Parliament and Council. *Regulation (EU) 2025/327 on the European Health Data Space*. Official Journal of the EU, 2025.",
       "kind": "law",
       "label": "European Health Data Space Regulation",
+      "reviewed": "2027-01-01",
       "title": "Regulation (EU) 2025/327 on the European Health Data Space",
       "year": 2025
     },
@@ -1678,6 +1851,7 @@
       "citation": "FinOps Foundation. *FinOps Framework*. Consulted December 2026.",
       "kind": "framework",
       "label": "FinOps Framework",
+      "reviewed": "2027-01-01",
       "title": "FinOps Framework",
       "url": "https://www.finops.org/framework/",
       "year": 2026
@@ -1686,6 +1860,7 @@
       "citation": "FinOps Foundation. *FinOps Open Cost and Usage Specification (FOCUS)*. Consulted December 2026.",
       "kind": "standard",
       "label": "FOCUS",
+      "reviewed": "2027-01-01",
       "title": "FinOps Open Cost and Usage Specification (FOCUS)",
       "url": "https://focus.finops.org/",
       "year": 2026
@@ -1700,6 +1875,7 @@
       "citation": "United States Courts. *Federal Rules of Civil Procedure*, Rule 37(e). 2015 amendment.",
       "kind": "law",
       "label": "Federal Rules of Civil Procedure",
+      "reviewed": "2027-01-01",
       "title": "Federal Rules of Civil Procedure",
       "year": 2015
     },
@@ -1739,21 +1915,24 @@
     "ico-anonymisation-guidance": {
       "citation": "Information Commissioner's Office. *Anonymisation, pseudonymisation and privacy enhancing technologies guidance*. ICO.",
       "kind": "guideline",
-      "title": "Anonymisation, pseudonymisation and privacy enhancing technologies guidance"
+      "reviewed": "2027-01-01",
+      "title": "Anonymisation, pseudonymisation and privacy enhancing technologies guidance",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/anonymisation/"
     },
-    "idsa-ram-4": {
-      "aliases": [
-        "IDS-RAM"
-      ],
-      "citation": "International Data Spaces Association. *IDS Reference Architecture Model*, version 4. IDSA.",
+    "idsa-ram-2026-3": {
+      "citation": "International Data Spaces Association. *IDS Reference Architecture Model (IDS-RAM)*, Release 2026-3. IDSA, October 2026.",
       "kind": "framework",
       "label": "IDS Reference Architecture Model",
-      "title": "IDS Reference Architecture Model"
+      "reviewed": "2027-01-01",
+      "title": "IDS Reference Architecture Model",
+      "url": "https://internationaldataspaces.org/offers/reference-architecture/",
+      "year": 2026
     },
     "ieee-2883": {
       "citation": "IEEE. *IEEE Standard for Sanitizing Storage*. IEEE 2883-2022, 2022.",
       "kind": "standard",
       "label": "IEEE 2883",
+      "reviewed": "2027-01-01",
       "title": "IEEE Standard for Sanitizing Storage",
       "year": 2022
     },
@@ -1767,6 +1946,7 @@
       "citation": "The Institute of Internal Auditors. *Global Internal Audit Standards*. IIA, 2024.",
       "kind": "standard",
       "label": "Global Internal Audit Standards",
+      "reviewed": "2027-01-01",
       "title": "Global Internal Audit Standards",
       "year": 2024
     },
@@ -1778,6 +1958,7 @@
       "edition": "2025",
       "kind": "standard",
       "label": "ISO 14721",
+      "reviewed": "2027-01-01",
       "title": "Space data and information transfer systems — Open archival information system (OAIS) — Reference model",
       "year": 2025
     },
@@ -1786,6 +1967,7 @@
       "edition": "2016",
       "kind": "standard",
       "label": "ISO 15489-1",
+      "reviewed": "2027-01-01",
       "title": "Information and documentation — Records management — Part 1: Concepts and principles",
       "year": 2016
     },
@@ -1797,6 +1979,7 @@
       "edition": "2020",
       "kind": "standard",
       "label": "ISO 17442-1",
+      "reviewed": "2027-01-01",
       "title": "Financial services — Legal entity identifier (LEI) — Part 1: Assignment",
       "year": 2020
     },
@@ -1808,6 +1991,7 @@
       "edition": "2020",
       "kind": "standard",
       "label": "ISO 19005-4",
+      "reviewed": "2027-01-01",
       "title": "Document management — Electronic document file format for long-term preservation — Part 4: Use of ISO 32000-2 (PDF/A-4)",
       "year": 2020
     },
@@ -1815,19 +1999,24 @@
       "aliases": [
         "ISO 22301"
       ],
-      "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.",
+      "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*, with Amendment 1:2024 (climate action changes).",
       "edition": "2019",
       "kind": "standard",
       "label": "ISO 22301:2019",
+      "reviewed": "2027-01-01",
       "title": "Security and Resilience — Business Continuity Management Systems — Requirements",
       "url": "https://www.iso.org/standard/22301",
       "year": 2019
     },
     "iso-31000": {
+      "aliases": [
+        "ISO 31000"
+      ],
       "citation": "ISO 31000:2018. *Risk Management — Guidelines*.",
       "edition": "2018",
       "kind": "standard",
       "label": "ISO 31000:2018",
+      "reviewed": "2027-01-01",
       "title": "Risk Management — Guidelines",
       "url": "https://www.iso.org/standard/31000",
       "year": 2018
@@ -1837,6 +2026,7 @@
       "edition": "2020",
       "kind": "standard",
       "label": "ISO 3166-1",
+      "reviewed": "2027-01-01",
       "title": "Codes for the representation of names of countries and their subdivisions — Part 1: Country code",
       "year": 2020
     },
@@ -1844,13 +2034,22 @@
       "citation": "ISO. ISO 4217, *Codes for the representation of currencies*.",
       "kind": "standard",
       "label": "ISO 4217",
+      "reviewed": "2026-12-31",
       "title": "Codes for the representation of currencies"
+    },
+    "iso-8000": {
+      "citation": "ISO 8000. *Data quality*, several parts.",
+      "kind": "standard",
+      "label": "ISO 8000",
+      "reviewed": "2027-01-01",
+      "title": "Data quality"
     },
     "iso-8000-8": {
       "citation": "ISO 8000-8:2015. *Data quality — Part 8: Information and data quality: Concepts and measuring*. ISO, 2015.",
       "edition": "2015",
       "kind": "standard",
       "label": "ISO 8000-8",
+      "reviewed": "2027-01-01",
       "title": "Data quality — Part 8: Information and data quality: Concepts and measuring",
       "year": 2015
     },
@@ -1859,6 +2058,7 @@
       "edition": "2023",
       "kind": "standard",
       "label": "ISO/IEC 11179-1",
+      "reviewed": "2027-01-01",
       "title": "Information technology — Metadata registries (MDR) — Part 1: Framework",
       "year": 2023
     },
@@ -1867,6 +2067,7 @@
       "edition": "2018",
       "kind": "standard",
       "label": "ISO/IEC 20889",
+      "reviewed": "2027-01-01",
       "title": "Privacy enhancing data de-identification terminology and classification of techniques",
       "year": 2018
     },
@@ -1877,6 +2078,7 @@
       "citation": "ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.",
       "kind": "standard",
       "label": "ISO/IEC 21031:2024",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — Software Carbon Intensity (SCI) Specification",
       "url": "https://www.iso.org/standard/86612.html",
       "year": 2024
@@ -1886,6 +2088,7 @@
       "edition": "2008",
       "kind": "standard",
       "label": "ISO/IEC 25012",
+      "reviewed": "2027-01-01",
       "title": "Software engineering — Software product Quality Requirements and Evaluation (SQuaRE) — Data quality model",
       "year": 2008
     },
@@ -1897,24 +2100,33 @@
       "edition": "2022",
       "kind": "standard",
       "label": "ISO/IEC 27001:2022",
+      "reviewed": "2027-01-01",
       "title": "Information Security, Cybersecurity and Privacy Protection — Information Security Management Systems — Requirements",
       "url": "https://www.iso.org/standard/27001",
       "year": 2022
     },
     "iso-iec-27002": {
+      "aliases": [
+        "ISO/IEC 27002"
+      ],
       "citation": "ISO/IEC 27002:2022. *Information Security, Cybersecurity and Privacy Protection — Information Security Controls*.",
       "edition": "2022",
       "kind": "standard",
       "label": "ISO/IEC 27002:2022",
+      "reviewed": "2027-01-01",
       "title": "Information Security, Cybersecurity and Privacy Protection — Information Security Controls",
       "url": "https://www.iso.org/standard/75652.html",
       "year": 2022
     },
     "iso-iec-27005": {
+      "aliases": [
+        "ISO/IEC 27005"
+      ],
       "citation": "ISO/IEC 27005:2022. *Guidance on Managing Information Security Risks*.",
       "edition": "2022",
       "kind": "standard",
       "label": "ISO/IEC 27005:2022",
+      "reviewed": "2027-01-01",
       "title": "Guidance on Managing Information Security Risks",
       "url": "https://www.iso.org/standard/80585.html",
       "year": 2022
@@ -1924,6 +2136,7 @@
       "edition": "2025",
       "kind": "standard",
       "label": "ISO/IEC 27031",
+      "reviewed": "2027-01-01",
       "title": "Cybersecurity — Information and communication technology readiness for business continuity",
       "year": 2025
     },
@@ -1932,14 +2145,19 @@
       "edition": "2024",
       "kind": "standard",
       "label": "ISO/IEC 27040",
+      "reviewed": "2027-01-01",
       "title": "Information technology — Security techniques — Storage security",
       "year": 2024
     },
     "iso-iec-27701": {
+      "aliases": [
+        "ISO/IEC 27701"
+      ],
       "citation": "ISO/IEC 27701:2025. *Privacy Information Management Systems — Requirements and Guidance*.",
       "edition": "2025",
       "kind": "standard",
       "label": "ISO/IEC 27701:2025",
+      "reviewed": "2027-01-01",
       "title": "Privacy Information Management Systems — Requirements and Guidance",
       "year": 2025
     },
@@ -1948,6 +2166,7 @@
       "edition": "2026",
       "kind": "standard",
       "label": "ISO/IEC 38505-1",
+      "reviewed": "2027-01-01",
       "title": "Information technology — Governance of data — Part 1: Application of ISO/IEC 38500 to the governance of data",
       "year": 2026
     },
@@ -1956,14 +2175,23 @@
       "edition": "2024",
       "kind": "standard",
       "label": "ISO/IEC 5259-2",
+      "reviewed": "2027-01-01",
       "title": "Artificial intelligence — Data quality for analytics and machine learning — Part 2: Data quality measures",
       "year": 2024
+    },
+    "iso-iec-5259-series": {
+      "citation": "ISO/IEC 5259 series. *Artificial intelligence — Data quality for analytics and machine learning (ML)*, Parts 1 to 5. 2024 and 2025.",
+      "kind": "standard",
+      "label": "ISO/IEC 5259 series",
+      "title": "Artificial intelligence — Data quality for analytics and machine learning (ML)",
+      "year": 2025
     },
     "iso-iec-8183": {
       "citation": "ISO/IEC 8183:2023. *Information technology — Artificial intelligence — Data life cycle framework*. ISO, 2023.",
       "edition": "2023",
       "kind": "standard",
       "label": "ISO/IEC 8183",
+      "reviewed": "2027-01-01",
       "title": "Information technology — Artificial intelligence — Data life cycle framework",
       "year": 2023
     },
@@ -2023,8 +2251,18 @@
       "citation": "MLCommons. *Croissant Format Specification*, version 1.0. 2024.",
       "kind": "standard",
       "label": "Croissant",
+      "reviewed": "2027-01-01",
       "title": "Croissant Format Specification",
       "year": 2024
+    },
+    "mlcommons-2026-croissant-1-1": {
+      "citation": "MLCommons. *Croissant Format Specification*, version 1.1. mlcommons.org, February 2026.",
+      "kind": "standard",
+      "label": "Croissant 1.1",
+      "reviewed": "2027-01-01",
+      "title": "Croissant Format Specification",
+      "url": "https://mlcommons.org/2026/02/croissant-1-1-standard/",
+      "year": 2026
     },
     "moreq2010": {
       "citation": "DLM Forum. *MoReq2010: Modular Requirements for Records Systems*. DLM Forum Foundation, 2011.",
@@ -2055,6 +2293,7 @@
       "citation": "National Institute of Standards and Technology. *Transition to Post-Quantum Cryptography Standards*. NIST IR 8547, 2026.",
       "kind": "report",
       "label": "NIST IR 8547",
+      "reviewed": "2027-01-01",
       "title": "Transition to Post-Quantum Cryptography Standards",
       "year": 2026
     },
@@ -2062,6 +2301,7 @@
       "citation": "NIST. *Data Integrity: Recovering from Ransomware and Other Destructive Events*. SP 1800-11, 2020.",
       "kind": "standard",
       "label": "NIST SP 1800-11",
+      "reviewed": "2027-01-01",
       "title": "Data Integrity: Recovering from Ransomware and Other Destructive Events",
       "year": 2020
     },
@@ -2072,6 +2312,7 @@
       "citation": "Scarfone, K., Souppaya, M. and Sexton, M. *Guide to Storage Encryption Technologies for End User Devices*. NIST Special Publication 800-111, 2007.",
       "kind": "guideline",
       "label": "NIST SP 800-111",
+      "reviewed": "2026-12-31",
       "title": "Guide to Storage Encryption Technologies for End User Devices",
       "year": 2007
     },
@@ -2079,6 +2320,7 @@
       "citation": "NIST SP 800-122. *Guide to Protecting the Confidentiality of Personally Identifiable Information (PII)*. National Institute of Standards and Technology, 2010.",
       "kind": "standard",
       "label": "NIST SP 800-122",
+      "reviewed": "2027-01-01",
       "title": "Guide to Protecting the Confidentiality of Personally Identifiable Information (PII)",
       "year": 2010
     },
@@ -2089,6 +2331,7 @@
       "citation": "Hu, V. C., Ferraiolo, D., Kuhn, R., Schnitzer, A., Sandlin, K., Miller, R. and Scarfone, K. *Guide to Attribute Based Access Control (ABAC) Definition and Considerations*. NIST Special Publication 800-162, 2014.",
       "kind": "guideline",
       "label": "NIST SP 800-162",
+      "reviewed": "2026-12-28",
       "title": "Guide to Attribute Based Access Control (ABAC) Definition and Considerations",
       "year": 2014
     },
@@ -2096,6 +2339,7 @@
       "citation": "NIST. *Guideline for Using Cryptographic Standards in the Federal Government: Cryptographic Mechanisms*. SP 800-175B Rev. 1, 2020.",
       "kind": "standard",
       "label": "NIST SP 800-175B",
+      "reviewed": "2027-01-01",
       "title": "Guideline for Using Cryptographic Standards in the Federal Government: Cryptographic Mechanisms",
       "year": 2020
     },
@@ -2103,6 +2347,7 @@
       "citation": "NIST. *Security Guidelines for Storage Infrastructure*. SP 800-209, 2020.",
       "kind": "standard",
       "label": "NIST SP 800-209",
+      "reviewed": "2027-01-01",
       "title": "Security Guidelines for Storage Infrastructure",
       "year": 2020
     },
@@ -2118,6 +2363,7 @@
       "citation": "Barker, E. *NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General*. NIST, May 2020.",
       "kind": "standard",
       "label": "NIST SP 800-57 Part 1",
+      "reviewed": "2026-12-29",
       "title": "NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General",
       "url": "https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final",
       "year": 2020
@@ -2126,6 +2372,7 @@
       "citation": "NIST. *Recommendation for Key Management: Part 2 — Best Practices for Key Management Organizations*. SP 800-57 Part 2 Rev. 1, 2019.",
       "kind": "standard",
       "label": "NIST SP 800-57 Part 2",
+      "reviewed": "2027-01-01",
       "title": "Recommendation for Key Management: Part 2 — Best Practices for Key Management Organizations",
       "year": 2019
     },
@@ -2133,6 +2380,7 @@
       "citation": "NIST SP 800-60 Vol. 1 Rev. 1. *Guide for Mapping Types of Information and Information Systems to Security Categories*. National Institute of Standards and Technology, 2008.",
       "kind": "standard",
       "label": "NIST SP 800-60",
+      "reviewed": "2027-01-01",
       "title": "Guide for Mapping Types of Information and Information Systems to Security Categories",
       "year": 2008
     },
@@ -2143,6 +2391,7 @@
       "citation": "National Institute of Standards and Technology. *Guidelines for Media Sanitization*. NIST Special Publication 800-88 Revision 2, 2025.",
       "kind": "guideline",
       "label": "NIST SP 800-88",
+      "reviewed": "2026-12-31",
       "title": "Guidelines for Media Sanitization",
       "year": 2025
     },
@@ -2150,6 +2399,7 @@
       "citation": "Open Data Institute. *Data Ethics Canvas*. ODI, 2021.",
       "kind": "framework",
       "label": "Data Ethics Canvas",
+      "reviewed": "2027-01-01",
       "title": "Data Ethics Canvas",
       "year": 2021
     },
@@ -2167,6 +2417,7 @@
       "citation": "OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.",
       "kind": "guideline",
       "label": "OWASP Top 10 for LLM Applications",
+      "reviewed": "2027-01-01",
       "title": "OWASP Top 10 for LLM Applications 2026",
       "year": 2026
     },
@@ -2185,6 +2436,7 @@
       "citation": "OpenLineage. *OpenLineage Specification*. LF AI and Data Foundation.",
       "kind": "standard",
       "label": "OpenLineage",
+      "reviewed": "2027-01-01",
       "title": "OpenLineage Specification"
     },
     "pci-dss-4-0-1": {
@@ -2195,6 +2447,7 @@
       "citation": "PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and Testing Procedures, Version 4.0.1*. PCI SSC, 2024.",
       "kind": "standard",
       "label": "PCI DSS",
+      "reviewed": "2027-01-01",
       "title": "Payment Card Industry Data Security Standard: Requirements and Testing Procedures, Version 4.0.1",
       "year": 2024
     },
@@ -2213,6 +2466,7 @@
     "ray-2024-policy-as-code": {
       "citation": "Ray, J. *Policy as Code: Improving Cloud Native Security*. O'Reilly, 2024.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Policy as Code: Improving Cloud Native Security",
       "year": 2024
     },
@@ -2249,6 +2503,7 @@
     "skelton-2025-team-topologies-organizing": {
       "citation": "Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast Flow*, 2nd ed. IT Revolution, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Team Topologies: Organizing Business and Technology Teams for Fast Flow",
       "year": 2025
     },
@@ -2281,6 +2536,7 @@
     "tranquillin-2023-architecting-data-machine": {
       "citation": "Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning Platforms*. O'Reilly Media, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Architecting Data and Machine Learning Platforms",
       "year": 2023
     },
@@ -2296,6 +2552,7 @@
       "citation": "W3C. *Data Catalog Vocabulary (DCAT) — Version 3*. W3C Recommendation, 2024.",
       "kind": "standard",
       "label": "DCAT",
+      "reviewed": "2027-01-01",
       "title": "Data Catalog Vocabulary (DCAT) — Version 3",
       "year": 2024
     },
@@ -2306,6 +2563,7 @@
       "citation": "W3C. *PROV-DM: The PROV Data Model*. W3C Recommendation, 2013.",
       "kind": "standard",
       "label": "PROV-DM",
+      "reviewed": "2027-01-01",
       "title": "PROV-DM: The PROV Data Model",
       "year": 2013
     },
@@ -2443,6 +2701,7 @@
         "DG": "AI literacy is the ability of staff to understand how AI systems use data, what they can do and which rules apply."
       },
       "definition": "The ability of people to use, question and limit AI in their own tasks.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:8.2",
       "term": "AI literacy"
     },
@@ -2602,6 +2861,7 @@
       ],
       "definition": "Basel Committee on Banking Supervision",
       "full_name": "Basel Committee on Banking Supervision",
+      "reviewed": "2027-01-01",
       "term": "BCBS"
     },
     "benefit-tracking": {
@@ -3042,6 +3302,7 @@
       },
       "definition": "Making data unreadable by destroying the keys that encrypt it, used for deletion in streams and backups.",
       "note": "Deletes by destroying keys, which reaches copies in streams and backups that cannot be edited.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:16.4.2",
       "term": "Crypto-shredding"
     },
@@ -3075,6 +3336,7 @@
       ],
       "definition": "Data Management Association International",
       "full_name": "Data Management Association International",
+      "reviewed": "2027-01-01",
       "term": "DAMA"
     },
     "dark-data": {
@@ -3660,6 +3922,7 @@
         "DG": "Data sovereignty is the principle that data is subject to the laws and control of the jurisdictions that can reach it."
       },
       "definition": "Control over where data is stored and processed, and who may access it.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:17.1.1",
       "term": "Data sovereignty"
     },
@@ -3790,6 +4053,7 @@
       ],
       "definition": "Data Management Capability Assessment Model",
       "full_name": "Data Management Capability Assessment Model",
+      "reviewed": "2027-01-01",
       "term": "DCAM"
     },
     "dcat-acronym": {
@@ -3798,6 +4062,7 @@
       ],
       "definition": "Data Catalog Vocabulary",
       "full_name": "Data Catalog Vocabulary",
+      "reviewed": "2027-01-01",
       "term": "DCAT"
     },
     "de-identification": {
@@ -3955,6 +4220,7 @@
       ],
       "definition": "Data Management Body of Knowledge",
       "full_name": "Data Management Body of Knowledge",
+      "reviewed": "2027-01-01",
       "term": "DMBOK"
     },
     "document-exposure": {
@@ -4007,6 +4273,7 @@
         "SA": "Digital Operational Resilience Act (EU Regulation 2022/2554): ICT risk and resilience obligations for financial entities."
       },
       "definition": "DevOps Research and Assessment; also the Digital Operational Resilience Act of the European Union",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:3.1.5",
       "term": "DORA"
     },
@@ -4016,6 +4283,7 @@
       ],
       "definition": "Data protection officer",
       "full_name": "Data protection officer",
+      "reviewed": "2027-01-01",
       "term": "DPO"
     },
     "edpb-acronym": {
@@ -4025,6 +4293,7 @@
       ],
       "definition": "European Data Protection Board",
       "full_name": "European Data Protection Board",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:11.3",
       "term": "EDPB"
     },
@@ -4034,6 +4303,7 @@
       ],
       "definition": "European Economic Area",
       "full_name": "European Economic Area",
+      "reviewed": "2027-01-01",
       "term": "EEA"
     },
     "electronic-discovery": {
@@ -4076,6 +4346,7 @@
       ],
       "definition": "Enterprise resource planning",
       "full_name": "Enterprise resource planning",
+      "reviewed": "2027-01-01",
       "term": "ERP"
     },
     "escalation-paths": {
@@ -4174,6 +4445,7 @@
       ],
       "definition": "Swiss Federal Act on Data Protection",
       "full_name": "Swiss Federal Act on Data Protection",
+      "reviewed": "2027-01-01",
       "term": "FADP"
     },
     "fairness-requirements": {
@@ -4281,6 +4553,7 @@
       },
       "definition": "General Data Protection Regulation",
       "full_name": "General Data Protection Regulation",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:11.3",
       "term": "GDPR"
     },
@@ -4402,6 +4675,7 @@
         "DG": "Horizon scanning watches law, technology and practice for changes that will affect data governance, and decides when to act on each."
       },
       "definition": "Regular observation of technology, regulation and research, with a filter and a link to decisions.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:23.1",
       "term": "Horizon scanning"
     },
@@ -4649,6 +4923,7 @@
       ],
       "definition": "Legal Entity Identifier",
       "full_name": "Legal Entity Identifier",
+      "reviewed": "2027-01-01",
       "term": "LEI"
     },
     "lifecycle-automation": {
@@ -4992,6 +5267,7 @@
       },
       "definition": "National Institute of Standards and Technology, United States",
       "full_name": "National Institute of Standards and Technology",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:13.2.1",
       "term": "NIST"
     },
@@ -5025,6 +5301,7 @@
       ],
       "definition": "Open Archival Information System",
       "full_name": "Open Archival Information System",
+      "reviewed": "2027-01-01",
       "term": "OAIS"
     },
     "online-marketplace-rules": {
@@ -5137,6 +5414,7 @@
       ],
       "definition": "Personally identifiable information",
       "full_name": "Personally identifiable information",
+      "reviewed": "2027-01-01",
       "term": "PII"
     },
     "placement-policy": {
@@ -5148,6 +5426,7 @@
         "DG": "A placement policy is a set of rules that assigns data sets to tiers by their access pattern, recovery objectives, retention and classification."
       },
       "definition": "The rules that decide where each type of workload runs: defaults, tests, exceptions and records.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:5.5.1",
       "term": "Placement policy"
     },
@@ -5175,6 +5454,7 @@
       },
       "definition": "Public-key algorithms believed secure against quantum computers.",
       "note": "Replaces public-key algorithms; symmetric encryption mostly needs longer keys only.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:15.4",
       "term": "Post-quantum cryptography (PQC)"
     },
@@ -5319,6 +5599,7 @@
         "differential-privacy"
       ],
       "note": "Pseudonymized data is still personal data under the GDPR.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:14.4.3",
       "term": "Pseudonymization"
     },
@@ -5434,7 +5715,8 @@
       },
       "definition": "Retrieval-augmented generation: a model answers with passages that a search has supplied",
       "full_name": "Retrieval-augmented generation",
-      "source": "book:AIG:15.1.2",
+      "reviewed": "2027-01-01",
+      "source": "book:SEC:20.2.4",
       "term": "RAG"
     },
     "re-identification": {
@@ -5517,6 +5799,7 @@
         "DG": "A recovery point objective is the maximum amount of data, measured in time, that may be lost when a data set is recovered."
       },
       "definition": "The maximum data loss, expressed as a time, that a service or data store may suffer in a disaster (RPO).",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:2.1.3",
       "term": "Recovery point objective"
     },
@@ -5557,6 +5840,7 @@
         "DG": "A recovery time objective is the maximum time within which a data set must be restored to a usable state after an incident."
       },
       "definition": "The maximum time allowed to restore a service or data store after a disaster (RTO).",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:2.1.3",
       "term": "Recovery time objective"
     },

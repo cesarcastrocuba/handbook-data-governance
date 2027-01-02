@@ -33,7 +33,7 @@ that need them, and say clearly what the enterprise will not do yet.
 ## 2.1 From Business Strategy to Data Strategy {#sec-business-to-data-strategy}
 
 A data strategy is a means to business ends. This section shows how to derive it, how to balance
-protection and use, and how to write it in a form that people read.
+protection and use, and how to write it in a form that people read (Figure 2.1).
 
 ![Figure 2.1 — A data strategy is derived from business outcomes and constrained by risk appetite](../../assets/diagrams/rendered/ch02-derivation.png){#fig-2-1 width="100%"}
 
@@ -141,8 +141,7 @@ that executives read and remember.
 **What it includes.** Purpose and ambition in two sentences. Three to five focus areas linked to
 business outcomes. Six to ten principles. Red lines that the enterprise will not cross. A *Not now*
 list. The main capabilities and their order. Owners and measures. Detail goes into supporting
-documents. The same format is used for the AI strategy in Chapter 2 of the *Enterprise AI Governance
-Handbook* ({AIG:2}), so that both read alike.
+documents. The same format is used for the AI strategy in Chapter 2 of the *Enterprise AI Governance Handbook* ({AIG:2}), so that both read alike.
 
 **Why it is needed.** Long strategy documents are approved and forgotten. A short one can be put on
 the wall of every project room and quoted in every funding request.
@@ -173,9 +172,9 @@ Choose the balance between defence and offence.
 ## 2.2 Use Cases and Value {#sec-use-cases-value}
 
 Data creates value only when it is used. This section shows how to describe data use cases, estimate
-their value and rank them.
+their value and rank them (Figure 2.2).
 
-![Figure 2.2 — A value tree links business outcomes to use cases and to the data they need](../../assets/diagrams/rendered/ch02-value-tree.png){#fig-2-2 width="84%"}
+![Figure 2.2 — A value tree links business outcomes to use cases and to the data they need](../../assets/diagrams/rendered/ch02-value-tree.png){#fig-2-2 width="100%"}
 
 ### 2.2.1 Data Use Case
 
@@ -289,9 +288,9 @@ Choose how to fund foundations.
 ## 2.3 Sharing, Monetization and Data Partnerships {#sec-sharing-monetization}
 
 Data can create value outside the enterprise, with suppliers, partners and customers. This section
-treats sharing and monetization as strategic choices with their own risks.
+treats sharing and monetization as strategic choices with their own risks (Figure 2.3).
 
-![Figure 2.3 — Ways to create value from data with others](../../assets/diagrams/rendered/ch02-sharing.png){#fig-2-3 width="54%"}
+![Figure 2.3 — Ways to create value from data with others](../../assets/diagrams/rendered/ch02-sharing.png){#fig-2-3 width="100%"}
 
 ### 2.3.1 Data Monetization
 
@@ -403,9 +402,9 @@ Choose the ambition for external data value.
 ## 2.4 The Data Investment Portfolio {#sec-investment-portfolio}
 
 Data work competes with other investments. This section treats data initiatives as a portfolio that
-is balanced, reviewed and pruned.
+is balanced, reviewed and pruned (Figure 2.4).
 
-![Figure 2.4 — The data investment portfolio balances use cases, foundations and obligations](../../assets/diagrams/rendered/ch02-portfolio.png){#fig-2-4 width="75%"}
+![Figure 2.4 — The data investment portfolio balances use cases, foundations and obligations, with the retailer's example](../../assets/diagrams/rendered/ch02-portfolio.png){#fig-2-4 width="100%"}
 
 ### 2.4.1 The Data Portfolio
 
@@ -504,7 +503,7 @@ Choose how often to review the data portfolio.
 ## 2.5 Roadmaps and Funding {#sec-roadmaps-funding}
 
 A strategy becomes real through a roadmap that people can follow. This section shows how to sequence
-data work, make the business case and keep the roadmap current.
+data work, make the business case and keep the roadmap current (Figure 2.5).
 
 ![Figure 2.5 — A roadmap sequences use cases and the foundations they need](../../assets/diagrams/rendered/ch02-roadmap.png){#fig-2-5 width="100%"}
 
@@ -656,7 +655,7 @@ privacy risk was high.
 and the principles of Chapter 1. It added three red lines. The retailer would not sell personal data
 or rank employees by location data. It would make no new copy of customer data outside the
 lakehouse. Page two held the roadmap of the previous section, the funding model, the owners and six
-measures.
+measures (Figure 2.6).
 
 ![Figure 2.6 — The retailer's strategy: seven questions ranked into use cases, bounded by red lines and a Not now list](../../assets/diagrams/rendered/ch02-two-pages.png){#fig-2-6 width="100%"}
 

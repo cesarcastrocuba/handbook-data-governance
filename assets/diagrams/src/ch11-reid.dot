@@ -1,3 +1,7 @@
-digraph G { rankdir=LR;
- s [label="Singling out:\nunique records"]; l [label="Linkage:\njoining other data"]; f [label="Inference:\ndeducing attributes"]; r [class="focal", label="Re-identification\nrisk"]; s -> r; l -> r; f -> r;
+digraph G { rankdir=TB;
+ s [class="titled", label="Singling out\nunique records"]; l [class="titled", label="Linkage\njoining other data"]; f [class="titled", label="Inference\ndeducing attributes"];
+ r [class="focal titled", label="Motivated intruder test\npseudonymized basket data set\nfor a research partner"];
+ m [class="titled", label="Store, date and two rare products\n9 of 40 sampled baskets matched to\nstaff receipts on social media"];
+ g [class="titled", label="Generalized before release\nweek and region"];
+ s -> r; l -> r; f -> r; r -> m -> g;
 }

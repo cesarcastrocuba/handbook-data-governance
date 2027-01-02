@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- d [class="focal", label="Data set"]; v [label="Value:\ndecisions, operations,\nproducts, AI"]; l [label="Liability:\nbreach, fines,\nstorage, legal hold"]; d -> v; d -> l; v -> b [label="weighed in"]; l -> b; b [label="Keep, improve,\nshare or delete"];
+ d [class="focal", label="Data set"]; v [class="titled", label="Value\ndecisions, operations,\nproducts, AI"]; l [class="titled", label="Liability\nbreach, fines,\nstorage, legal hold"]; d -> v; d -> l; v -> b [label="weighed in"]; l -> b; b [label="Keep, improve,\nshare or delete"];
 }

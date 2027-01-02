@@ -34,9 +34,9 @@ maintain it.
 ## 5.1 Discovering Data Assets {#sec-discovering-data-assets}
 
 Before data can be described, it must be found. This section covers what to inventory, how to
-discover it and how deep to go.
+discover it and how deep to go (Figure 5.1).
 
-![Figure 5.1 — Data assets are found from several sources and merged into one inventory](../../assets/diagrams/rendered/ch05-discovery.png){#fig-5-1 width="54%"}
+![Figure 5.1 — Data assets are found from several sources and merged into one inventory, with the retailer's example](../../assets/diagrams/rendered/ch05-discovery.png){#fig-5-1 width="100%"}
 
 ### 5.1.1 Data Asset
 
@@ -164,9 +164,9 @@ Choose how to build the first inventory.
 ## 5.2 The Business Glossary {#sec-business-glossary}
 
 Data is only useful when people agree on what it means. This section describes the business
-glossary, how terms are defined and how they connect to data.
+glossary, how terms are defined and how they connect to data (Figure 5.2).
 
-![Figure 5.2 — A glossary term connects meaning to data and rules](../../assets/diagrams/rendered/ch05-glossary.png){#fig-5-2 width="60%"}
+![Figure 5.2 — A glossary term connects meaning to data and rules](../../assets/diagrams/rendered/ch05-glossary.png){#fig-5-2 width="100%"}
 
 ### 5.2.1 Business Glossary
 
@@ -178,8 +178,7 @@ definitions, owners and relationships.
 **What it includes.** Terms such as customer, order, net sales, available stock, active member. A
 definition in plain language. A calculation rule where the term is a measure. Synonyms and related
 terms. Owner and steward. Status: draft, approved, deprecated. Links to the data assets and reports
-that implement the term. The glossary of Chapter 10 of the *Enterprise Architecture Handbook*
-({EA:10}) provides the enterprise information model behind it.
+that implement the term. The glossary of Chapter 10 of the *Enterprise Architecture Handbook* ({EA:10}) provides the enterprise information model behind it.
 
 **Why it is needed.** Without a glossary, disputes about numbers are disputes about definitions in
 disguise. With one, a disagreement can be traced to a term and resolved by its owner.
@@ -280,9 +279,9 @@ Choose how to handle a term that differs between domains.
 ## 5.3 Technical and Operational Metadata {#sec-technical-operational-metadata}
 
 Metadata describes data. This section distinguishes the kinds of metadata, their sources and the
-standards that make them exchangeable.
+standards that make them exchangeable (Figure 5.3).
 
-![Figure 5.3 — Four kinds of metadata describe one data asset](../../assets/diagrams/rendered/ch05-metadata-kinds.png){#fig-5-3 width="50%"}
+![Figure 5.3 — Four kinds of metadata describe one data asset, with the retailer's example](../../assets/diagrams/rendered/ch05-metadata-kinds.png){#fig-5-3 width="100%"}
 
 ### 5.3.1 Business Metadata
 
@@ -353,8 +352,7 @@ that metadata can be exchanged between tools and organizations.
 **What it includes.** DCAT, the [Data Catalog Vocabulary]{source=w3c-dcat-3} of the World Wide Web Consortium, describes
 data sets and services; its version 3 became a recommendation in 2024. Dublin Core for general
 resource description. ISO/IEC 11179 for metadata registries. [OpenLineage]{source=openlineage-specification} for lineage events (Chapter
-9). The Open Data Contract Standard for data contracts, treated in the *Data Engineering Handbook*,
-[Chapter 12 (Data Contracts in Code)]({DE:12}). Schema registries for event formats.
+9). The Open Data Contract Standard for data contracts, treated in the *Data Engineering Handbook*, [Chapter 12 (Data Contracts in Code)]({DE:12}). Schema registries for event formats.
 
 **Why it is needed.** Catalogs change every few years. Metadata in a standard form can move with the
 enterprise. Partners and data spaces (Chapter 13) increasingly expect DCAT descriptions.
@@ -385,9 +383,9 @@ Choose the source of truth for business metadata.
 ## 5.4 Data Catalogs {#sec-data-catalogs}
 
 A data catalog brings inventory, glossary and metadata together in one searchable place. This
-section describes what catalogs do, how to choose one and how they relate to other tools.
+section describes what catalogs do, how to choose one and how they relate to other tools (Figure 5.4).
 
-![Figure 5.4 — A data catalog connects people to data, meaning and rules](../../assets/diagrams/rendered/ch05-catalog.png){#fig-5-4 width="81%"}
+![Figure 5.4 — A data catalog connects people to data, meaning and rules](../../assets/diagrams/rendered/ch05-catalog.png){#fig-5-4 width="100%"}
 
 ### 5.4.1 Data Catalog
 
@@ -451,8 +449,6 @@ users, judged on search quality and adoption, not on demos.
 **Why it is needed.** Catalog failures are rarely technical. A proof of concept with real users
 shows whether people will use it.
 
-**Market examples (as of December 2026).** Data catalogs:
-
 | Product | Type | Typical strengths | Licence |
 | :--- | :--- | :--- | :--- |
 | [Alation]{product=alation} | Independent catalog | Search, glossary, stewardship workflows | Commercial |
@@ -464,6 +460,8 @@ shows whether people will use it.
 | [Google Cloud Knowledge Catalog]{product=google-cloud-knowledge-catalog} | Platform catalog | Discovery and metadata within one cloud | Commercial |
 | [Microsoft Purview]{product=microsoft-purview} | Platform suite | Scanning, classification, Microsoft ecosystem | Commercial |
 | [OpenMetadata]{product=openmetadata} | Independent catalog | Unified metadata model, quality, lineage | Open source and commercial |
+
+: Market examples of data catalogs (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -525,7 +523,7 @@ Choose the catalog approach.
 ## 5.5 Keeping the Catalog Alive {#sec-keeping-catalog-alive}
 
 Most catalogs are filled at launch and decay within a year. This section describes the practices
-that keep a catalog current and used.
+that keep a catalog current and used (Figure 5.5).
 
 ![Figure 5.5 — A catalog stays alive when it is part of daily work](../../assets/diagrams/rendered/ch05-alive.png){#fig-5-5 width="100%"}
 
@@ -651,7 +649,7 @@ Technical metadata was harvested from 22 sources. The 180,000 old entries were n
 
 **Step 4 — Workflows.** Access requests moved into the catalog in month four. Publication rules in
 the lakehouse required owner, class and description in month six. Board reports linked to glossary
-terms in month eight.
+terms in month eight (Figure 5.6).
 
 ![Figure 5.6 — Real questions chose the catalog, and three workflow changes made people use it](../../assets/diagrams/rendered/ch05-catalog-adoption.png){#fig-5-6 width="100%"}
 

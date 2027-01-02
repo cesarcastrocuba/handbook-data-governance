@@ -14,8 +14,7 @@ principles that make ethics practical. It treats fairness and bias in data, whic
 decision built on it. It covers consent and transparency and the design tricks that undermine them.
 It gives special attention to employee and location data, where power is unequal and tracking is
 easy. It ends with a review process that decides quickly and leaves a record. The governance of
-privacy and ethics at enterprise level is introduced in Chapter 10 of the *Enterprise Architecture
-Handbook* ({EA:10.6}). The chapter closes with the retailer's review of a project to count shoppers
+privacy and ethics at enterprise level is introduced in Chapter 10 of the *Enterprise Architecture Handbook* ({EA:10.6}). The chapter closes with the retailer's review of a project to count shoppers
 in its stores.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
@@ -37,9 +36,9 @@ and record each decision with its conditions.
 
 Ethics becomes useful in an enterprise when it is written as principles that guide real decisions.
 This section proposes such principles and shows how they relate to law and to the governance
-principles of Chapter 1.
+principles of Chapter 1 (Figure 14.1).
 
-![Figure 14.1 — Data ethics covers the space between what is lawful and what is acceptable](../../assets/diagrams/rendered/ch14-ethics-scope.png){#fig-14-1 width="77%"}
+![Figure 14.1 — Data ethics covers the space between what is lawful and what is acceptable](../../assets/diagrams/rendered/ch14-ethics-scope.png){#fig-14-1 width="100%"}
 
 ### 14.1.1 Data Ethics
 
@@ -53,7 +52,7 @@ unexpected.
 fairness across groups. Questions about autonomy: whether people can understand and choose.
 Questions about power: whether the enterprise uses its position against weaker parties. Questions
 about transparency: whether the use could be explained in public. Frameworks such as the United
-Kingdom government's *[Data Ethics Framework]{source=cddo-2020-data-ethics-framework}* and the Open Data Institute's *[Data Ethics Canvas]{source=odi-2021-data-ethics-canvas}* turn
+Kingdom government's *[Data and AI Ethics Framework]{source=cddo-2020-data-ethics-framework}* and the Open Data Institute's *[Data Ethics Canvas]{source=odi-2021-data-ethics-canvas}* turn
 these questions into structured checklists.
 
 **Why it is needed.** Laws lag behind technology. Many harmful practices were lawful before they
@@ -149,9 +148,9 @@ Choose where ethical questions are decided.
 ## 14.2 Fairness and Bias in Data {#sec-fairness-and-bias}
 
 Decisions built on data inherit its gaps and distortions. This section explains the main kinds of
-bias in data and what governance should require before data is used to decide about people.
+bias in data and what governance should require before data is used to decide about people (Figure 14.2).
 
-![Figure 14.2 — Bias enters at collection, labelling, selection and use](../../assets/diagrams/rendered/ch14-bias-sources.png){#fig-14-2 width="63%"}
+![Figure 14.2 — Bias enters at collection, labelling, selection and use](../../assets/diagrams/rendered/ch14-bias-sources.png){#fig-14-2 width="100%"}
 
 ### 14.2.1 Bias in Data
 
@@ -204,8 +203,7 @@ gaps for parental leave, shopping patterns for health. Tests that compare outcom
 where the law permits processing the protected attribute for this purpose. Article 10(5) of the AI
 Act allows special category data to be processed to detect and correct bias in high-risk systems.
 The 2026 amendment extended this to other AI systems and models, under strict conditions. Decisions
-to remove, constrain or keep a proxy with justification. The *Enterprise AI Governance Handbook*
-({AIG:13.1}) treats bias in AI systems.
+to remove, constrain or keep a proxy with justification. The *Enterprise AI Governance Handbook* ({AIG:13.1}) treats bias in AI systems.
 
 **Why it is needed.** Removing protected attributes from a data set is not enough. Models find the
 same information in proxies, and the discrimination becomes harder to see.
@@ -276,9 +274,9 @@ Choose how to handle a data set with known representativeness gaps.
 ## 14.3 Consent, Transparency and Dark Patterns {#sec-consent-and-transparency}
 
 Consent and transparency are the means by which people understand and steer the use of their data.
-This section sets governance rules for both and names the design practices that defeat them.
+This section sets governance rules for both and names the design practices that defeat them (Figure 14.3).
 
-![Figure 14.3 — Valid consent is informed, free, specific and as easy to withdraw as to give](../../assets/diagrams/rendered/ch14-consent-quality.png){#fig-14-3 width="44%"}
+![Figure 14.3 — Valid consent is informed, free, specific and as easy to withdraw as to give, with the retailer's example](../../assets/diagrams/rendered/ch14-consent-quality.png){#fig-14-3 width="100%"}
 
 ### 14.3.1 Consent
 
@@ -350,13 +348,13 @@ clicks. Tests that a withdrawal actually stops the use in every system.
 **Why it is needed.** A consent rate of 98 percent rarely means that people want tracking. It
 usually means that refusing is hard. An ethics review reads the numbers before it trusts them.
 
-**Market examples (as of December 2026).** Consent and preference management platforms:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Consent management platforms | [Didomi]{product=didomi}, [OneTrust]{product=onetrust}, [Usercentrics]{product=usercentrics} | Banners, consent records and preference centres for web and apps |
 | Suites for privacy programmes | OneTrust, [Securiti]{product=securiti}, [TrustArc]{product=trustarc} | Consent together with records of processing, assessments and rights requests |
 | Open source | [Klaro]{product=klaro} | Consent banner and manager run on the enterprise's own site |
+
+: Market examples of consent and preference management platforms (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -387,7 +385,7 @@ Choose the lawful basis for a new marketing use of customer data.
 
 Two kinds of data need extra care: data about employees, because the employer holds power over them,
 and location data, because it reveals patterns of life. This section sets the governance rules for
-both.
+both (Figure 14.4).
 
 ![Figure 14.4 — Monitoring ranges from aggregate counts to continuous tracking of individuals](../../assets/diagrams/rendered/ch14-monitoring-scale.png){#fig-14-4 width="100%"}
 
@@ -489,7 +487,7 @@ Choose the form of data for monitoring staff or locations.
 ## 14.5 Ethics Review in Practice {#sec-ethics-review-in-practice}
 
 Principles help only when someone applies them to real proposals. This section describes a review
-process that is light for most cases, thorough for the hard ones and quick enough that teams use it.
+process that is light for most cases, thorough for the hard ones and quick enough that teams use it (Figure 14.5).
 
 ![Figure 14.5 — An ethics review triages proposals and spends time only on the hard ones](../../assets/diagrams/rendered/ch14-review-flow.png){#fig-14-5 width="100%"}
 
@@ -638,7 +636,7 @@ The forum approved this design with conditions. Counts are kept per 15 minutes p
 are stored. Signs at entrances explain the counting. The data is not linked to loyalty or payment
 data. Staff are counted like everyone else, without separation. Because the sensors still process
 images for a moment, the privacy officer recorded a legitimate-interest assessment, with the
-vendor's evidence that no frame is kept. The works council reviewed the design and agreed.
+vendor's evidence that no frame is kept. The works council reviewed the design and agreed (Figure 14.6).
 
 **Results.** The review took five weeks from questionnaire to decision. The pilot in 12 stores
 delivered staffing improvements within a quarter: queues at peak hours fell, and cleaning rounds
@@ -692,7 +690,8 @@ must back them.
 ## 14.8 Further Reading
 
 <!-- library:further-reading ch14 -->
-- Central Digital and Data Office. *Data Ethics Framework*. UK Government, updated 2020.
+- UK Government. *Data and AI Ethics Framework* (formerly the Data Ethics Framework). GOV.UK,
+  updated 18 December 2025.
 - Open Data Institute. *Data Ethics Canvas*. ODI, 2021.
 - European Data Protection Board. *Guidelines 05/2020 on Consent under Regulation 2016/679*. 2020.
 - European Data Protection Board. *Guidelines 03/2022 on deceptive design patterns in social media

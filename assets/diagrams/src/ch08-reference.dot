@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- r [class="focal", label="Reference data:\ncode lists"]; e [label="External:\ncountries, currencies,\nunits"]; i [label="Internal:\ncategories, reasons,\nstatuses"]; m [label="Mappings between\nsystem codes"]; s [label="Systems use\nthe same codes"]; e -> r; i -> r; r -> m -> s;
+digraph G { rankdir=TB;
+ s [class="titled", label="211 return reasons\nin five systems"];
+ m [class="titled", label="Mappings\nfrom each system"];
+ r [class="focal titled", label="14 enterprise reasons\nowned by the returns steward"];
+ c [class="titled", label="Comparable reports\nacross channels"];
+ f [class="titled", label="Largest reason\n\"not as described\": product\ndata work of Chapter 7"];
+ s -> m -> r -> c -> f;
 }

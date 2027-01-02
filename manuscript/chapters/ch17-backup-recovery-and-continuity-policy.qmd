@@ -15,8 +15,7 @@ policy around the 3-2-1-1-0 rule, and explains why immutable and isolated copies
 requirement. It sets the rules for testing restores, because an untested backup is a hope. It places
 data in business continuity and crisis management, where decisions about which data to restore first
 are made under pressure. The *Security Architecture Handbook* ({SEC:21.2}) describes the cyber
-recovery vault and clean rooms. The *Data Architecture Handbook*, [Chapter 18 (Backup, Restore and
-Disaster Recovery)]({DA:18}), designs the backup and disaster recovery of each store. The chapter
+recovery vault and clean rooms. The *Data Architecture Handbook*, [Chapter 18 (Backup, Restore and Disaster Recovery)]({DA:18}), designs the backup and disaster recovery of each store. The chapter
 closes with the retailer setting recovery objectives for forty critical data sets.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
@@ -37,9 +36,9 @@ recovery priorities before the crisis.
 ## 17.1 Recovery Objectives per Data Set {#sec-recovery-objectives}
 
 Recovery objectives turn a vague wish for safety into two numbers that systems can be designed for.
-This section explains the objectives, who sets them and how data sets are grouped into tiers.
+This section explains the objectives, who sets them and how data sets are grouped into tiers (Figure 17.1).
 
-![Figure 17.1 — RPO looks back to the last good copy; RTO looks forward to restored service](../../assets/diagrams/rendered/ch17-rpo-rto.png){#fig-17-1 width="99%"}
+![Figure 17.1 — RPO looks back to the last good copy; RTO looks forward to restored service](../../assets/diagrams/rendered/ch17-rpo-rto.png){#fig-17-1 width="100%"}
 
 ### 17.1.1 Recovery Point Objective
 
@@ -69,8 +68,7 @@ restored to a usable state after an incident.
 usable: restored, consistent with related data, checked for integrity and available to applications.
 Dependencies on other data sets and services, which may lengthen the real time. Different objectives
 for different events. The objective must fit inside the maximum tolerable downtime of the business
-service, which business continuity sets. Chapter 15 of the *Enterprise Architecture Handbook*
-({EA:15.6}) describes impact tolerances for important business services.
+service, which business continuity sets. Chapter 15 of the *Enterprise Architecture Handbook* ({EA:15.6}) describes impact tolerances for important business services.
 
 **Why it is needed.** Recovery time is often estimated from the speed of copying data back. Real
 recoveries take longer: data must be checked, related systems aligned and applications restarted. An
@@ -145,10 +143,8 @@ lost orders in every scenario. A zone failure is covered by automatic failover t
 to four minutes. After the loss of its region, recovery has four hours, the service's tolerance.
 Failover does not help against corruption, which replicates. A point-in-time restore was set at one
 hour, well inside the six-hour tolerance for corruption. Cyber recovery from the vault was set at 24
-hours, the board's tolerance for that scenario. The *Data Architecture Handbook*, [Chapter 18
-(Backup, Restore and Disaster Recovery)]({DA:18}), shows the point-in-time restore behind the
-corruption objective. The *Data Engineering Handbook*, [Chapter 18 (Backup, Restore and Recovery
-Drills)]({DE:18}), reports a restore drill of the whole database from backup copies. It took three
+hours, the board's tolerance for that scenario. The *Data Architecture Handbook*, [Chapter 18 (Backup, Restore and Disaster Recovery)]({DA:18}), shows the point-in-time restore behind the
+corruption objective. The *Data Engineering Handbook*, [Chapter 18 (Backup, Restore and Recovery Drills)]({DE:18}), reports a restore drill of the whole database from backup copies. It took three
 hours and ten minutes, within the four-hour objective for the loss of a region.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -172,9 +168,9 @@ Choose how recovery objectives are set.
 ## 17.2 Backup Policy and the 3-2-1-1-0 Rule {#sec-backup-policy}
 
 A backup policy states which copies must exist, where, for how long and under whose control. This
-section sets out the 3-2-1-1-0 rule and the decisions a policy must make.
+section sets out the 3-2-1-1-0 rule and the decisions a policy must make (Figure 17.2).
 
-![Figure 17.2 — The 3-2-1-1-0 rule: copies, media, location, isolation and verified restores](../../assets/diagrams/rendered/ch17-rule-32110.png){#fig-17-2 width="51%"}
+![Figure 17.2 — The 3-2-1-1-0 rule: copies, media, location, isolation and verified restores](../../assets/diagrams/rendered/ch17-rule-32110.png){#fig-17-2 width="100%"}
 
 ### 17.2.1 Backup Policy
 
@@ -248,13 +244,13 @@ year.
 than the time to detection means that every copy is already infected. A retention of years turns
 backups into an unmanageable archive.
 
-**Market examples (as of December 2026).** Backup and recovery software and services:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Enterprise backup platforms | [Cohesity]{product=cohesity} (including NetBackup), [Commvault]{product=commvault}, [Rubrik]{product=rubrik}, [Veeam]{product=veeam} | Many sources, immutable storage options, recovery orchestration |
 | Backup services of cloud platforms | [AWS Backup]{product=aws-backup}, [Azure Backup]{product=azure-backup}, [Google Cloud Backup and DR Service]{product=google-backup-and-dr} | Native to the platform; policies across its services |
 | Open source | [Bacula]{product=bacula}, [restic]{product=restic}, [Velero]{product=velero} | Run in house; Velero for Kubernetes workloads |
+
+: Market examples of backup and recovery software and services (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -284,7 +280,7 @@ Choose how long operational backups are kept.
 ## 17.3 Immutable and Isolated Copies {#sec-immutable-and-isolated-copies}
 
 Backups are now a primary target of attackers. This section sets the governance requirements for
-copies that an attacker cannot change, delete or reach.
+copies that an attacker cannot change, delete or reach (Figure 17.3).
 
 ![Figure 17.3 — The recovery vault: pulled, immutable copies in a separate organization, with escrowed keys and a clean room](../../assets/diagrams/rendered/ch17-isolation.png){#fig-17-3 width="100%"}
 
@@ -316,8 +312,7 @@ production by identity, network and administration.
 **What it includes.** A separate cloud organization or account, with its own identities and no trust
 to production. Copies pulled by the vault, not pushed by production. Administration by a small,
 separate team with strong authentication. Network isolation or tightly controlled transfer paths.
-Physical isolation for tape or offline media where used. The *Security Architecture Handbook*
-({SEC:21.2}) describes cyber recovery vaults and clean rooms in detail.
+Physical isolation for tape or offline media where used. The *Security Architecture Handbook* ({SEC:21.2}) describes cyber recovery vaults and clean rooms in detail.
 
 **Why it is needed.** Immutability protects against deletion, but not against an attacker who
 controls the backup system's administration and simply stops new copies. Isolation adds a second
@@ -360,8 +355,7 @@ by checking first.
 **Example.** The acquired chain's head-office file servers were outside the vault scope, because
 they were due for migration. Ransomware encrypted about 9 terabytes and about 4.2 million files on
 them. Immutable snapshots allowed recovery with at most 24 hours of loss. The restore took about 31
-hours instead of the planned six, because of small files and metadata. The *Data Architecture
-Handbook*, [Chapter 18 (Backup, Restore and Disaster Recovery)]({DA:18}), tells the story. The
+hours instead of the planned six, because of small files and metadata. The *Data Architecture Handbook*, [Chapter 18 (Backup, Restore and Disaster Recovery)]({DA:18}), tells the story. The
 governance forum added all file servers of the acquired chain to the vault scope the following
 month.
 
@@ -386,7 +380,7 @@ Choose the level of isolation for recovery copies.
 ## 17.4 Restore Testing Requirements {#sec-restore-testing}
 
 A backup is worth only what it restores. This section sets the requirements for testing restores,
-from single files to whole services, and for reporting the results.
+from single files to whole services, and for reporting the results (Figure 17.4).
 
 ![Figure 17.4 — Restore tests grow from files to data sets to whole services under attack scenarios](../../assets/diagrams/rendered/ch17-restore-tests.png){#fig-17-4 width="100%"}
 
@@ -489,9 +483,9 @@ Choose the depth of restore testing for tier 1 data.
 ## 17.5 Data in Business Continuity and Crisis {#sec-data-in-continuity-and-crisis}
 
 Business continuity plans often list applications and people, but not the data that both depend on.
-This section places data in continuity planning and in the decisions taken during a crisis.
+This section places data in continuity planning and in the decisions taken during a crisis (Figure 17.5).
 
-![Figure 17.5 — In a crisis, data decisions follow priorities agreed beforehand](../../assets/diagrams/rendered/ch17-crisis-data.png){#fig-17-5 width="83%"}
+![Figure 17.5 — In a crisis, data decisions follow priorities agreed beforehand](../../assets/diagrams/rendered/ch17-crisis-data.png){#fig-17-5 width="100%"}
 
 ### 17.5.1 Data in Business Continuity Plans
 
@@ -622,12 +616,12 @@ catalog.
 
 : Tier 1 data sets of the retailer
 
-![Figure 17.6 — Owners set tiers from the services that depend on their data; policy, vault scope and tests follow](../../assets/diagrams/rendered/ch17-retailer-recovery.png){#fig-17-6 width="89%"}
+![Figure 17.6 — Owners set tiers from the services that depend on their data; policy, vault scope and tests follow](../../assets/diagrams/rendered/ch17-retailer-recovery.png){#fig-17-6 width="100%"}
 
 **Step 3 — Policy and vault scope.** The backup policy applied the 3-2-1-1-0 rule to tiers 1 to 3.
 Tier 4 received a simpler rule. The vault scope was set to tiers 1 and 2, with configuration,
 identity data and escrowed keys. Fourteen software-as-a-service applications were reviewed, and six
-received third-party backup.
+received third-party backup (Figure 17.6).
 
 **Step 4 — Testing.** The first round of restore tests covered all 40 data sets. Staff who had not
 built the systems used written procedures and escrowed keys. Thirty-one passed. Nine failed for
@@ -687,7 +681,8 @@ where the next incident lands, so they must be visible and owned.
 ## 17.8 Further Reading
 
 <!-- library:further-reading ch17 -->
-- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*,
+  with Amendment 1:2024 (climate action changes).
 - ISO/IEC 27031:2025. *Cybersecurity — Information and communication technology readiness for
   business continuity*. ISO, 2025.
 - ISO/IEC 27040:2024. *Information technology — Security techniques — Storage security*. ISO, 2024.

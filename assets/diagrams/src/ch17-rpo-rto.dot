@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- l [label="Last good\ncopy"]; i [class="focal", label="Incident"]; r [label="Data restored\nand usable"]; l -> i [label="RPO:\ndata that may be lost"]; i -> r [label="RTO:\ntime to recover"];
+ l [label="Last good\ncopy"]; i [class="focal", label="Incident"]; r [label="Data restored\nand usable"]; l -> i [class="titled", label="RPO\ndata that may be lost"]; i -> r [class="titled", label="RTO\ntime to recover"];
 }

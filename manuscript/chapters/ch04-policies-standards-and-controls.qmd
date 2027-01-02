@@ -33,9 +33,9 @@ the tests where possible, and handle exceptions quickly, visibly and with an end
 ## 4.1 The Policy Hierarchy {#sec-policy-hierarchy}
 
 Rules about data come at several levels of detail and stability. This section describes the levels
-and how they relate.
+and how they relate (Figure 4.1).
 
-![Figure 4.1 — From stable policy to automated controls](../../assets/diagrams/rendered/ch04-hierarchy.png){#fig-4-1 width="90%"}
+![Figure 4.1 — From stable policy to automated controls, with the retailer's example](../../assets/diagrams/rendered/ch04-hierarchy.png){#fig-4-1 width="100%"}
 
 ### 4.1.1 Data Policy
 
@@ -167,9 +167,9 @@ Choose who approves data standards.
 ## 4.2 Writing Enforceable Data Policies {#sec-writing-enforceable}
 
 Most data policies fail not for lack of authority but for lack of precision. This section shows how
-to write requirements that can be enforced and tested.
+to write requirements that can be enforced and tested (Figure 4.2).
 
-![Figure 4.2 — An enforceable requirement has scope, condition, measure and evidence](../../assets/diagrams/rendered/ch04-enforceable.png){#fig-4-2 width="95%"}
+![Figure 4.2 — An enforceable requirement has scope, condition, a check and evidence](../../assets/diagrams/rendered/ch04-enforceable.png){#fig-4-2 width="100%"}
 
 ### 4.2.1 Testable Requirements
 
@@ -278,9 +278,9 @@ Choose how strict new standards are for existing systems.
 ## 4.3 Standards and Guidelines {#sec-standards-guidelines}
 
 A data policy is implemented through a set of standards. This section proposes a core set and shows
-how external standards feed them.
+how external standards feed them (Figure 4.3).
 
-![Figure 4.3 — A core set of data standards under one policy](../../assets/diagrams/rendered/ch04-standards-set.png){#fig-4-3 width="42%"}
+![Figure 4.3 — A core set of data standards under one policy](../../assets/diagrams/rendered/ch04-standards-set.png){#fig-4-3 width="100%"}
 
 ### 4.3.1 The Core Set of Data Standards
 
@@ -323,8 +323,7 @@ interfaces and tools that make data consistent across systems.
 
 **What it includes.** Identifier standards, such as one customer key and one product key. Date,
 currency and unit formats. Allowed data stores and platforms. Interface and event formats. Naming
-conventions. These are usually owned by architecture, as described in Chapter 13 of the *Enterprise
-Architecture Handbook* ({EA:13}), and referenced from the data standards.
+conventions. These are usually owned by architecture, as described in Chapter 13 of the *Enterprise Architecture Handbook* ({EA:13}), and referenced from the data standards.
 
 **Why it is needed.** Governance rules assume that data can be found and joined. Without technical
 standards, the same customer appears under five keys, and deletion requests miss four of them.
@@ -396,9 +395,9 @@ Choose how to handle overlapping external frameworks.
 ## 4.4 Policy as Code {#sec-policy-as-code}
 
 Rules that can be expressed precisely can be checked and enforced by software. This section explains
-policy as code for data and its limits.
+policy as code for data and its limits (Figure 4.4).
 
-![Figure 4.4 — Policy as code turns requirements into checks that run in the platform](../../assets/diagrams/rendered/ch04-pac.png){#fig-4-4 width="98%"}
+![Figure 4.4 — Policy as code turns requirements into checks that run in the platform](../../assets/diagrams/rendered/ch04-pac.png){#fig-4-4 width="100%"}
 
 ### 4.4.1 Policy as Code
 
@@ -458,8 +457,7 @@ the indexes that assistants search.
 Rules that block labelled content from leaving approved locations. Rules that keep restricted
 documents out of search indexes for assistants, or that carry permissions into the index. Checks on
 prompts and outputs for personal data. Logs of what was blocked and why. Chapter 19 treats the data
-rules for AI. The *Data Architecture Handbook*, [Chapter 21 (Retrieval over Enterprise
-Storage)]({DA:21}), designs retrieval over storage.
+rules for AI. The *Data Architecture Handbook*, [Chapter 21 (Retrieval over Enterprise Storage)]({DA:21}), designs retrieval over storage.
 
 **Why it is needed.** Rules for tables protect a minority of sensitive data. Documents hold much of
 the rest, and assistants can now read them at scale. Automated rules are the only way to keep up.
@@ -493,8 +491,6 @@ continued monitoring.
 **Why it is needed.** Immediate enforcement of a new rule breaks work and creates resentment.
 Warnings with a date build compliance.
 
-**Market examples (as of December 2026).** Data policy enforcement products:
-
 | Product | Type | Typical use | Licence |
 | :--- | :--- | :--- | :--- |
 | [Apache Ranger]{product=apache-ranger} | Access policy framework | Policies for Hadoop and open data platforms | Open source |
@@ -502,6 +498,8 @@ Warnings with a date build compliance.
 | [Microsoft Purview]{product=microsoft-purview} | Data governance and protection suite | Classification, access and compliance policies | Commercial |
 | [Open Policy Agent]{product=open-policy-agent} | General-purpose policy engine | Policy decisions for platforms, pipelines and services | Open source |
 | [Unity Catalog]{product=unity-catalog} | Catalog with governance | Access, lineage and tagging for lakehouse data | Open source and commercial |
+
+: Market examples of data policy enforcement products (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -531,9 +529,9 @@ Choose where data policies are enforced in code.
 ## 4.5 Exceptions and Waivers {#sec-exceptions-waivers}
 
 No set of rules fits every case. This section describes a process for exceptions that keeps rules
-credible and risks visible.
+credible and risks visible (Figure 4.5).
 
-![Figure 4.5 — An exception is requested, assessed, approved with an end date and reviewed](../../assets/diagrams/rendered/ch04-exceptions.png){#fig-4-5 width="23%"}
+![Figure 4.5 — An exception is requested, assessed, approved with an end date and reviewed](../../assets/diagrams/rendered/ch04-exceptions.png){#fig-4-5 width="100%"}
 
 ### 4.5.1 The Exception Process
 
@@ -673,7 +671,7 @@ classes. The retention standard adopted a schedule format, completed later in Ch
 
 **Step 4 — Controls and code.** Each requirement was linked to a control. 41 of 76 requirements had
 automated controls by the end of year one, mostly in the lakehouse publication workflow and in
-storage scans.
+storage scans (Figure 4.6).
 
 ![Figure 4.6 — The retailer's policy set: from 46 pages of conflicting rules to one policy, eight standards and a transition rule](../../assets/diagrams/rendered/ch04-policy-set.png){#fig-4-6 width="100%"}
 

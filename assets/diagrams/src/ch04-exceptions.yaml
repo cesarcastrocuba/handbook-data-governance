@@ -1,0 +1,9 @@
+type: steps
+title: "An exception is requested, assessed, approved with an end date and reviewed"
+alt: "A request names the rule, reason, risk and measures; steward, security and privacy assess it; the decision level follows the risk; the exception is registered with an expiry date and reviewed; in the first year 63 exceptions were approved, 21 on encryption of legacy store systems and 15 on retention in an old warehouse."
+items:
+  - {label: Request, text: "rule, reason, risk, measures"}
+  - {label: Assessment, text: "steward, security, privacy"}
+  - {label: Decision by level of risk, text: "63 approved in year one", highlight: true}
+  - {label: Register with expiry date, text: "21 on legacy store encryption; 15 on warehouse retention"}
+  - {label: Review or close, text: "patterns lead to a project or a change of standard"}

@@ -33,9 +33,9 @@ commit to quality service levels for the data that matters most.
 ## 7.1 Quality Dimensions {#sec-quality-dimensions}
 
 Quality has several aspects that must be named before they can be measured. This section describes
-the dimensions most used in practice.
+the dimensions most used in practice (Figure 7.1).
 
-![Figure 7.1 — Common dimensions of data quality](../../assets/diagrams/rendered/ch07-dimensions.png){#fig-7-1 width="42%"}
+![Figure 7.1 — Common dimensions of data quality](../../assets/diagrams/rendered/ch07-dimensions.png){#fig-7-1 width="100%"}
 
 ### 7.1.1 Data Quality
 
@@ -163,9 +163,9 @@ Choose the reference for accuracy.
 ## 7.2 Rules, Thresholds and Critical Data Elements {#sec-rules-thresholds}
 
 Quality becomes manageable when it is expressed as rules with thresholds. This section shows how to
-write them and where to concentrate.
+write them and where to concentrate (Figure 7.2).
 
-![Figure 7.2 — A quality rule tests data against an expectation with a threshold](../../assets/diagrams/rendered/ch07-rules.png){#fig-7-2 width="90%"}
+![Figure 7.2 — A quality rule tests data against an expectation with a threshold, with the retailer's example](../../assets/diagrams/rendered/ch07-rules.png){#fig-7-2 width="100%"}
 
 ### 7.2.1 Quality Rules
 
@@ -276,9 +276,9 @@ Choose what happens when a quality rule fails.
 ## 7.3 Measuring and Reporting Quality {#sec-measuring-reporting}
 
 Measurement makes quality visible. This section describes how to measure continuously and report so
-that people act.
+that people act (Figure 7.3).
 
-![Figure 7.3 — Quality scores flow from checks to owners and consumers](../../assets/diagrams/rendered/ch07-measuring.png){#fig-7-3 width="87%"}
+![Figure 7.3 — Quality scores flow from checks to owners and consumers](../../assets/diagrams/rendered/ch07-measuring.png){#fig-7-3 width="100%"}
 
 ### 7.3.1 Continuous Measurement
 
@@ -290,8 +290,7 @@ changed.
 **What it includes.** Checks embedded in pipelines and data platforms. Scheduled checks for data
 that changes without pipelines. Results stored with timestamps. Alerts when thresholds are breached.
 Data observability tools that also detect unexpected changes in volume, schema or distribution. The
-*Data Architecture Handbook* describes them in [Chapter 22 (Data Operations and
-Observability)]({DA:22}).
+*Data Architecture Handbook* describes them in [Chapter 22 (Data Operations and Observability)]({DA:22}).
 
 **Why it is needed.** Annual quality assessments describe last year's data. Continuous measurement
 describes today's.
@@ -379,9 +378,9 @@ Choose who sees quality scores.
 ## 7.4 Root Causes and Remediation {#sec-root-causes}
 
 Fixing errors is not enough; their causes must be removed. This section describes how to find causes
-and choose remedies.
+and choose remedies (Figure 7.4).
 
-![Figure 7.4 — Fix the cause at the source, not only the symptom downstream](../../assets/diagrams/rendered/ch07-rootcause.png){#fig-7-4 width="26%"}
+![Figure 7.4 — Fix the cause at the source, not only the symptom downstream](../../assets/diagrams/rendered/ch07-rootcause.png){#fig-7-4 width="100%"}
 
 ### 7.4.1 Data Quality Issues
 
@@ -482,9 +481,9 @@ Choose where to fix a quality issue.
 ## 7.5 Quality Service Levels {#sec-quality-service-levels}
 
 Consumers need to know what quality they can rely on. This section describes quality commitments
-between producers and consumers of data.
+between producers and consumers of data (Figure 7.5).
 
-![Figure 7.5 — A quality service level is a promise from producer to consumer](../../assets/diagrams/rendered/ch07-qsl.png){#fig-7-5 width="80%"}
+![Figure 7.5 — A quality service level is a promise from producer to consumer, with the retailer's example](../../assets/diagrams/rendered/ch07-qsl.png){#fig-7-5 width="100%"}
 
 ### 7.5.1 Quality Service Level
 
@@ -560,8 +559,6 @@ treats these requirements.
 **Why it is needed.** A retrieval system that finds an outdated procedure gives a confident wrong
 answer. Quality rules for documents, such as review dates and owners, prevent it.
 
-**Market examples (as of December 2026).** Data quality and observability products:
-
 | Product | Type | Typical use | Licence |
 | :--- | :--- | :--- | :--- |
 | [Ataccama ONE]{product=ataccama-one} | Data quality and governance platform | Profiling, rules, master data | Commercial |
@@ -569,6 +566,8 @@ answer. Quality rules for documents, such as review dates and owners, prevent it
 | [Informatica Cloud Data Quality]{product=informatica-cloud-data-quality} | Data quality suite | Profiling, cleansing, rules at scale | Commercial |
 | [Monte Carlo]{product=monte-carlo} | Data observability platform | Anomaly detection on freshness, volume, schema | Commercial |
 | [Soda]{product=soda} | Data quality checks | Checks as code and monitoring | Open source and commercial |
+
+: Market examples of data quality and observability products (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -625,7 +624,7 @@ the remaining 12 percent.
 **Step 3 — Fix at the source.** The supplier portal was changed to require units and to separate
 packaging and product dimensions. Records without them were rejected with a message to the supplier.
 Warehouse overrides now flowed back to the product system. Suppliers received a monthly scorecard.
-The 50 suppliers with the worst scores were asked to correct their catalogues within three months.
+The 50 suppliers with the worst scores were asked to correct their catalogues within three months (Figure 7.6).
 
 ![Figure 7.6 — Product data errors were fixed where they entered: at the supplier interface](../../assets/diagrams/rendered/ch07-product-fix.png){#fig-7-6 width="100%"}
 

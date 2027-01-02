@@ -1,3 +1,9 @@
 digraph G { rankdir=LR;
- g [class="focal", label="Data governance\ncontrols and evidence"]; i [label="Internal audit"]; e [label="External and\nregulatory audit"]; c [label="Certification:\nISO, SOC 2"]; g -> i; g -> e; g -> c;
+ g [class="focal titled", label="Evidence index\nstarted with the 52 controls of\nthe register of obligations"];
+ i [class="titled", label="Internal audit"];
+ e [label="External and\nregulatory audit"];
+ c1 [class="titled", label="ISO/IEC 27001\ncertified: online trade\nand marketplace"];
+ c2 [class="titled", label="ISO/IEC 42001\nmanagement system\nextended to AI"];
+ c3 [class="titled", label="ISO/IEC 27701\ncontrols aligned,\nno certification for now"];
+ g -> i; g -> e; g -> c1; g -> c2; g -> c3;
 }

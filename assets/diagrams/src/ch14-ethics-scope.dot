@@ -1,3 +1,8 @@
 digraph G { rankdir=LR;
- l [label="Lawful:\nlegal basis,\nrights, security"]; e [class="focal", label="Ethical:\nfair, expected,\nproportionate"]; t [label="Trusted use\nof data"]; l -> e -> t; p [label="People affected:\ncustomers, employees,\ncommunities"]; p -> e;
+ l [class="titled", label="Lawful\nlegal basis, rights, security"];
+ e [class="focal titled", label="Ethical\nfair, expected, proportionate"];
+ t [class="titled", label="Trusted use of data"];
+ p [class="titled", label="People affected\ncustomers, employees,\ncommunities"];
+ x [class="titled", label="Pregnancy inference proposal\ntest group of 12 found it\n\"creepy\": stopped before\nany model"];
+ l -> e -> t; p -> e; e -> x [style=dashed];
 }

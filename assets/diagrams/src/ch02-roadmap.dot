@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- y1 [label="Year 1:\nstock view, forecast;\nproduct data, lakehouse"]; y2 [class="focal", label="Year 2:\nmarkdowns, supplier insight;\ncustomer master data"]; y3 [label="Year 3:\npersonalization;\ndomain data products"]; y1 -> y2 -> y3;
-}

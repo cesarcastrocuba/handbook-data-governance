@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- c [label="Checks in pipelines\nand platforms"]; s [class="focal", label="Scores per rule,\nelement, data set"]; d [label="Dashboards for\nowners and stewards"]; g [label="Scores shown\nin the catalog"]; t [label="Trends and\nincidents"]; c -> s; s -> d; s -> g; s -> t;
+digraph G { rankdir=TB;
+ c [class="titled", label="Checks\nin pipelines and platforms"];
+ s [class="focal", label="Scores per rule,\nelement and data set"];
+ v1 [class="titled", label="First dashboard\ndata set scores only: owners saw\ngreen; shelf life at 72 percent"];
+ v2 [class="titled", label="Second dashboard\nfailing critical elements first;\nmonthly review by domain councils"];
+ g [class="titled", label="Catalog\nscores beside each data set"];
+ c -> s; s -> v1; v1 -> v2 [style=dashed, label=" replaced by"]; s -> g;
 }

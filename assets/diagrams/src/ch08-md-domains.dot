@@ -1,3 +1,7 @@
 digraph G { rankdir=LR;
- c [label="Party:\ncustomers, suppliers,\nemployees"]; p [label="Product and\nservice"]; l [label="Location:\nstores, warehouses,\naddresses"]; a [label="Asset and\naccount"]; m [class="focal", label="Master data:\nshared core entities"]; c -> m; p -> m; l -> m; a -> m;
+ s [class="titled", label="Customer accounts in 7 systems of record\nCRM, web shop, app, loyalty, contact\ncentre tool, marketplace connector,\nacquired chain's shop"];
+ c [class="focal titled", label="Party domain\ncustomers, suppliers, employees;\nabout 7.2 million accounts,\ndistinct people unknown"];
+ m [class="titled", label="Master data\nshared core entities"];
+ p [class="titled", label="Product and service"]; l [class="titled", label="Location\nstores, warehouses, addresses"]; a [class="titled", label="Asset and account"];
+ s -> c -> m; p -> m; l -> m; a -> m;
 }

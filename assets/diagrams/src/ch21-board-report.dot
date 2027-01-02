@@ -1,3 +1,6 @@
 digraph G { rankdir=LR;
- r [label="Risk register"]; c [label="Control tests"]; i [label="Incidents and\nbreaches"]; o [label="Obligations\nand changes"]; b [class="focal", label="One-page data\nrisk report"]; r -> b; c -> b; i -> b; o -> b;
+ r [class="titled", label="Risk register\ntop ten data risks"]; t [class="titled", label="Tolerance\nsix measures"]; i [class="titled", label="Breaches\nof the quarter"]; c [class="titled", label="Control tests"]; o [class="titled", label="Regulatory change\nthree items"];
+ b [class="focal titled", label="One-page quarterly report\nto the audit committee"];
+ d [class="titled", label="Decision in year two\nextend the recovery vault to file\nservers: approved in the meeting"];
+ r -> b; t -> b; i -> b; c -> b; o -> b; b -> d;
 }

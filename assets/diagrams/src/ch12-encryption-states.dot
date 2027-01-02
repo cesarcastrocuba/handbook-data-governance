@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- r [label="At rest:\nstorage, backups,\nfiles"]; t [label="In transit:\nnetworks, services,\nreplication"]; u [label="In use:\nmemory, enclaves,\nfields"]; k [class="focal", label="Keys and\nalgorithms policy"]; k -> r; k -> t; k -> u;
+digraph G { rankdir=TB;
+ k [class="focal titled", label="Keys and algorithms policy"];
+ r [class="titled", label="At rest\ngap: 9 database instances\nunencrypted, incl. the warehouse\nsystem's object database"];
+ t [class="titled", label="In transit\ngap: 23 internal connections\nwithout TLS, mostly\nreporting tools"];
+ i [class="titled", label="In use\nconfidential computing, field-level\nencryption, tokenization; only\nwhere risk justifies"];
+ u [class="titled", label="Long-term confidentiality\ngap: no data set assessed;\npayroll archives and contracts\nneed it beyond 2035"];
+ q [label="First on the security team's\npost-quantum migration list"];
+ k -> r; k -> t; k -> i; k -> u; u -> q;
 }

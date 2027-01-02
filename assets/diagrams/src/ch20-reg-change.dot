@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- s [label="Horizon\nscanning"]; a [label="Applicability\nassessment"]; i [class="focal", label="Impact on\ndata sets and\ncontrols"]; c [label="Control\nchanges with\nowners"]; e [label="Evidence\nupdated"]; s -> a -> i -> c -> e;
+digraph G { rankdir=TB;
+ s [class="titled", label="Horizon scanning\nwatch owners for five areas;\nmonthly one-page summary"];
+ a [class="focal titled", label="Applicability assessment\n31 items in the first year"];
+ c [class="titled", label="11 control changes\nmarketplace trader data,\nAI log retention, one national\nemployee data change"];
+ p [class="titled", label="12 pending\nDigital Omnibus,\npayments package"];
+ n [class="titled", label="8 not applicable"];
+ e [label="Controls with owners,\nevidence updated"];
+ s -> a; a -> c; a -> p; a -> n; c -> e;
 }

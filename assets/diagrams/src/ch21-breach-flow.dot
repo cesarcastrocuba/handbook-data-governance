@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; d [label="Detection and\nawareness"]; t [label="Triage:\nwhat data,\nwhose, how much"]; a [class="focal", label="Risk assessment\nand notification\ndecision"]; n [label="Notify authority\nand people"]; l [label="Lessons and\ncontrol changes"]; d -> t -> a -> n -> l;
+digraph G { rankdir=TB;
+ d [class="titled", label="Breach log\n41 breaches in a year: mostly\nmisdirected e-mails, encrypted\nlost devices"];
+ t [class="focal titled", label="Triage\nwhat data, whose, how much"];
+ a [class="titled", label="Risk assessment\nand notification decision"];
+ n [class="titled", label="3 notified to the authority\n1 with people informed"];
+ x [class="titled", label="Exercise: stolen loyalty extract\nscoping 14 hours; 4 hours next\nyear with lineage and posture scans"];
+ d -> t -> a -> n; x -> t [style=dashed];
 }

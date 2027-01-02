@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- f [label="File and\nrecord restores"]; d [label="Full data set\nrestore"]; s [label="Service restore\nwith dependencies"]; c [class="focal", label="Cyber recovery\nexercise from vault"]; f -> d -> s -> c;
+digraph G { rankdir=TB;
+ r1 [class="focal titled", label="First round\n40 data sets with recovery objectives;\n31 passed, 9 failed"];
+ k [class="titled", label="3: keys\nnot in escrow"];
+ d [class="titled", label="2: reference data\nnobody backed up"];
+ s [class="titled", label="2: snapshot expiry\nshorter than the\nbackup promise"];
+ p [class="titled", label="2: recovery time\nexceeded, procedures\nmissing"];
+ r2 [class="titled", label="Second round\nall nine passed"];
+ r1 -> k; r1 -> d; r1 -> s; r1 -> p; k -> r2; d -> r2; s -> r2; p -> r2;
 }

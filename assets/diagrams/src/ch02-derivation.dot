@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- b [label="Business strategy:\noutcomes and priorities"]; q [label="Strategic data\nquestions"]; s [class="focal", label="Data strategy:\nambition, focus,\nprinciples, not now"]; r [label="Risk appetite\nand regulation"]; c [label="Capabilities\nand roadmap"]; b -> q -> s; r -> s; s -> c;
+digraph G { rankdir=TB;
+ b [class="titled", label="Business strategy\noutcomes and priorities"];
+ q [class="titled", label="7 strategic data questions\n2 on stock and replenishment;\ncustomers, delivery cost, suppliers,\npromotions, prices"];
+ r [class="titled", label="Risk appetite\nand regulation"];
+ s [class="focal titled", label="Data strategy\nambition, focus, principles,\nnot now; on two pages"];
+ c [class="titled", label="Capabilities\nand roadmap"];
+ b -> q -> s; r -> s; s -> c;
 }

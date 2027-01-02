@@ -13,8 +13,7 @@ decisions with owners and evidence. It separates residency, which is about where
 sovereignty, which is about whose law and control apply. It sets out how personal data may leave the
 European Union and what a transfer impact assessment must show. It covers agreements for sharing
 data with partners and the new European rules for data spaces and connected products. It ends with
-processors and cloud providers, where most transfers actually happen. Chapter 16 of the *Security
-Architecture Handbook* ({SEC:16.5}) describes the technical side of transfers and residency. The
+processors and cloud providers, where most transfers actually happen. Chapter 16 of the *Security Architecture Handbook* ({SEC:16.5}) describes the technical side of transfers and residency. The
 chapter closes with the retailer, when the provider of its loyalty platform announced a move of
 processing to another region.
 
@@ -36,9 +35,9 @@ providers through contracts, keys and exit plans.
 ## 13.1 Residency and Sovereignty {#sec-residency-and-sovereignty}
 
 Residency, localization and sovereignty are often used as synonyms. They are different demands with
-different answers. This section separates them so that the enterprise asks for what it really needs.
+different answers. This section separates them so that the enterprise asks for what it really needs (Figure 13.1).
 
-![Figure 13.1 — Residency, localization and sovereignty are three levels of control over data](../../assets/diagrams/rendered/ch13-sovereignty-layers.png){#fig-13-1 width="75%"}
+![Figure 13.1 — Residency, localization and sovereignty are three levels of control over data](../../assets/diagrams/rendered/ch13-sovereignty-layers.png){#fig-13-1 width="100%"}
 
 ### 13.1.1 Data Residency
 
@@ -149,7 +148,7 @@ Choose how to meet sovereignty demands for sensitive data.
 ## 13.2 International Transfers {#sec-international-transfers}
 
 Privacy law does not forbid sending personal data abroad. It requires that the protection travels
-with it. This section explains the mechanisms and the assessment that governance must own.
+with it. This section explains the mechanisms and the assessment that governance must own (Figure 13.2).
 
 ![Figure 13.2 — A transfer is lawful when a mechanism exists and the assessment shows it works in practice](../../assets/diagrams/rendered/ch13-transfer-steps.png){#fig-13-2 width="100%"}
 
@@ -283,9 +282,9 @@ Choose how to handle a transfer that the assessment finds risky.
 ## 13.3 Data Sharing Agreements {#sec-data-sharing-agreements}
 
 Sharing data with partners creates value and obligations at once. This section sets out what a data
-sharing agreement must contain and how governance decides whether to share.
+sharing agreement must contain and how governance decides whether to share (Figure 13.3).
 
-![Figure 13.3 — A data sharing agreement governs sharing from request to deletion](../../assets/diagrams/rendered/ch13-sharing-lifecycle.png){#fig-13-3 width="100%"}
+![Figure 13.3 — A data sharing agreement governs sharing from request to deletion, with the retailer's example](../../assets/diagrams/rendered/ch13-sharing-lifecycle.png){#fig-13-3 width="100%"}
 
 ### 13.3.1 Data Sharing
 
@@ -394,7 +393,7 @@ Choose the default form of data for sharing with partners.
 
 The European Union is building rules for sharing data across companies and sectors. This section
 explains what the [Data Act]{source=eu-regulation-2023-2854}, the [Data Governance Act]{source=eu-regulation-2022-868} and data spaces mean for a data governance
-programme.
+programme (Figure 13.4).
 
 ![Figure 13.4 — A data space lets participants share data under common rules while each keeps control](../../assets/diagrams/rendered/ch13-data-space.png){#fig-13-4 width="100%"}
 
@@ -476,15 +475,14 @@ remain the main protection.
 **Why it is needed.** Without usage control, sharing is all or nothing. With it, data holders can
 offer data for narrow uses that they would not allow in full. More data can then be shared safely.
 
-**Market examples (as of December 2026).** Cloud offerings that address sovereignty demands, and
-open components for data spaces:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Sovereign offerings of global providers | [AWS European Sovereign Cloud]{product=aws-european-sovereign-cloud}, Google Cloud sovereign offerings, [Microsoft Sovereign Cloud]{product=microsoft-sovereign-cloud} | Most services of the provider, with EU operation and controls |
 | Clouds run by European partners | [Bleu]{product=bleu}, [Delos Cloud]{product=delos-cloud}, [S3NS]{product=s3ns} | Provider technology operated by a European company |
 | European cloud providers | [IONOS]{product=ionos-cloud}, [OVHcloud]{product=ovhcloud}, [Scaleway]{product=scaleway}, [STACKIT]{product=stackit} | European ownership and law; narrower service range |
 | Open source for data spaces | [Eclipse Dataspace Components]{product=eclipse-dataspace-components} | Connectors that implement the [Dataspace Protocol]{source=eclipse-dataspace-protocol-1-0} |
+
+: Market examples of cloud offerings that address sovereignty demands, and open components for data spaces (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -516,9 +514,9 @@ Choose how to take part in sector data sharing.
 ## 13.5 Processors and Cloud Providers {#sec-processors-and-cloud-providers}
 
 Most data that leaves the enterprise goes to its own providers. This section treats processors and
-cloud services as part of data governance, with registers, contracts, reviews and exit plans.
+cloud services as part of data governance, with registers, contracts, reviews and exit plans (Figure 13.5).
 
-![Figure 13.5 — Each processor and sub-processor extends the reach of the enterprise's data](../../assets/diagrams/rendered/ch13-processor-chain.png){#fig-13-5 width="68%"}
+![Figure 13.5 — Each processor and sub-processor extends the reach of the enterprise's data](../../assets/diagrams/rendered/ch13-processor-chain.png){#fig-13-5 width="100%"}
 
 ### 13.5.1 Processor Governance
 
@@ -653,7 +651,7 @@ flags, without name, address or e-mail.
 keep the retailer's analytics in its European region, at a modest surcharge, for the rest of the
 contract. It built the pseudonymized support view within two months. One of its sub-processors, a
 ticketing service, refused to commit to the retailer's terms for breach notice. The provider
-replaced it for European customers.
+replaced it for European customers (Figure 13.6).
 
 **Step 4 — Records and notice.** The transfer register received two updated entries, each with its
 assessment. The records of processing were updated. The privacy notice for members was revised to
@@ -723,7 +721,8 @@ effect, so notice processes must actually reach the owner.
 - Regulation (EU) 2023/2854. *Data Act*. 2023.
 - European Parliament and Council. *Regulation (EU) 2022/868 (Data Governance Act)*. Official
   Journal of the EU, 2022.
-- International Data Spaces Association. *IDS Reference Architecture Model*, version 4. IDSA.
+- International Data Spaces Association. *IDS Reference Architecture Model (IDS-RAM)*, Release
+  2026-3. IDSA, October 2026.
 - Eclipse Foundation. *Eclipse Dataspace Protocol*, version 1.0. 2025.
 
 <!-- /library -->

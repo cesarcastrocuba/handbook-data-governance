@@ -11,8 +11,7 @@ protection requirements that every store and every team can follow. It sets the 
 encryption at rest, in transit and in use, and it decides who owns keys and who holds them. It
 treats access as a governed decision with reviews, not as a ticket that is granted once and
 forgotten. It ends with monitoring, because a rule nobody watches is a wish. The design of controls
-belongs to security architecture. Chapters 14 and 15 of the *Security Architecture Handbook*
-({SEC:14.3}, {SEC:15.2}) describe how encryption and key management are built. This chapter is about
+belongs to security architecture. Chapters 14 and 15 of the *Security Architecture Handbook* ({SEC:14.3}, {SEC:15.2}) describe how encryption and key management are built. This chapter is about
 the decisions behind them: what is required, for which data, owned by whom, and proved how. The
 chapter closes with the retailer as it writes one encryption standard for about 310 database
 instances, its object storage and its file shares.
@@ -36,9 +35,9 @@ teams, and prove recovery of keys before you need it.
 
 A classification scheme is useful only when each class carries a known set of controls. This section
 turns the four classes of the retailer into requirements that a platform can implement and an
-auditor can test.
+auditor can test (Figure 12.1).
 
-![Figure 12.1 — Each class carries one set of protection requirements, applied wherever the data goes](../../assets/diagrams/rendered/ch12-class-controls.png){#fig-12-1 width="91%"}
+![Figure 12.1 — Each class carries one set of protection requirements, applied wherever the data goes](../../assets/diagrams/rendered/ch12-class-controls.png){#fig-12-1 width="100%"}
 
 ### 12.1.1 Protection Requirements
 
@@ -156,9 +155,9 @@ Choose how to express protection requirements.
 
 Encryption is the control that most policies mention and fewest define. This section sets the
 decisions that a data encryption policy must make, and leaves the engineering to the architecture
-books.
+books (Figure 12.2).
 
-![Figure 12.2 — Encryption policy covers data in three states and the keys behind them](../../assets/diagrams/rendered/ch12-encryption-states.png){#fig-12-2 width="53%"}
+![Figure 12.2 — Encryption policy covers data in three states and the keys behind them](../../assets/diagrams/rendered/ch12-encryption-states.png){#fig-12-2 width="100%"}
 
 ### 12.2.1 Data Encryption Policy
 
@@ -170,8 +169,7 @@ algorithms and keys, and under whose accountability.
 **What it includes.** Scope by class and state. Approved algorithms and minimum key lengths,
 referenced to a cryptographic standard. Rules for key types and ownership (Section 12.3). Rules for
 exceptions. Evidence requirements: configuration reports, key inventories and test results. Links to
-the key management standard of the security function, described in the *Security Architecture
-Handbook* ({SEC:15.2}). [NIST SP 800-175B]{source=nist-sp-800-175b-r1} gives guidance on using approved algorithms, and NIST SP
+the key management standard of the security function, described in the *Security Architecture Handbook* ({SEC:15.2}). [NIST SP 800-175B]{source=nist-sp-800-175b-r1} gives guidance on using approved algorithms, and NIST SP
 800-57 Part 1 on key management.
 
 **Why it is needed.** Encryption is now cheap and often switched on by default. The difficult
@@ -255,8 +253,7 @@ protocols without redesigning the systems that use them.
 **Purpose.** It keeps protection valid as algorithms weaken and as quantum computing threatens
 today's public-key cryptography.
 
-**What it includes.** An inventory of where cryptography is used, which Chapter 15 of the *Security
-Architecture Handbook* ({SEC:15.1}) calls a cryptographic inventory. Central key and certificate
+**What it includes.** An inventory of where cryptography is used, which Chapter 15 of the *Security Architecture Handbook* ({SEC:15.1}) calls a cryptographic inventory. Central key and certificate
 services instead of keys embedded in code. Configuration rather than hard-coded algorithms. A plan
 for post-quantum migration. NIST published its first post-quantum standards, FIPS 203, 204 and 205,
 in August 2024. NIST IR 8547, finalized in 2026, sets the timeline: quantum-vulnerable public-key
@@ -268,10 +265,8 @@ dates. Attackers can harvest encrypted data today and decrypt it later.
 later". Health records, contracts and personal data kept for decades fall in this group. Governance
 must name those data sets, so that migration starts with them.
 
-**Example.** The retailer's first encryption review found three gaps. Nine database instances were
-not encrypted at rest, among them the object database of the warehouse management system.
-Twenty-three internal connections ran without TLS, most of them from reporting tools. No data set
-had been assessed for long-term confidentiality. Payroll archives and contracts were the only data
+**Example.** The first encryption review, described in Section 12.6, also assessed long-term
+confidentiality. No data set had been assessed for it before. Payroll archives and contracts were the only data
 sets that needed protection beyond 2035. They were placed first on the post-quantum migration list
 of the security team. The test was retention plus confidentiality need beyond 2035; customer data
 failed it because its retention ends earlier.
@@ -297,7 +292,7 @@ Choose the default level of encryption for sensitive data.
 ## 12.3 Key Ownership and Custody {#sec-key-ownership-and-custody}
 
 Whoever controls the keys controls the data. This section separates the owner who decides about keys
-from the custodian who runs them, and sets rules for escrow, recovery and deliberate destruction.
+from the custodian who runs them, and sets rules for escrow, recovery and deliberate destruction (Figure 12.3).
 
 ![Figure 12.3 — Key roles in a hierarchy: the owner decides, the custodian operates, escrow and the vault keep keys recoverable](../../assets/diagrams/rendered/ch12-key-roles.png){#fig-12-3 width="100%"}
 
@@ -348,6 +343,7 @@ the data is unreadable.
 | Customer-managed in provider service | Customer, in provider's service | Restricted data, regulated workloads | Accidental disabling or deletion |
 | Bring your own key | Customer generates, provider stores | Contracts that require origin of keys | Import and rotation processes |
 | Hold your own key | Customer, outside the provider | Strict sovereignty demands | Outage when the external service fails |
+| Customer-supplied | Customer, sent with each request | Batch processing with strict control | Key loss means data loss |
 
 : Key custody models and their trade-offs
 
@@ -411,14 +407,14 @@ before a key is gone.
 certificates, keys deleted by an automated clean-up and rotations that broke a forgotten job.
 Governance of the lifecycle prevents them.
 
-**Market examples (as of December 2026).** Services and products for key management:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Key service of a cloud platform | [AWS Key Management Service]{product=aws-kms}, [Azure Key Vault]{product=azure-key-vault}, [Google Cloud Key Management Service]{product=google-cloud-kms} | Integrated with the platform's storage and databases |
 | Hardware security modules as a service | [AWS CloudHSM]{product=aws-cloudhsm}, [Azure Managed HSM]{product=azure-managed-hsm}, [Google Cloud HSM]{product=google-cloud-hsm} | Keys in dedicated hardware under the customer's control |
 | External key management | [Entrust KeyControl]{product=entrust-keycontrol}, [Fortanix Data Security Manager]{product=fortanix-dsm}, [Thales CipherTrust Manager]{product=thales-ciphertrust-manager} | Keys held outside the cloud, for several providers |
 | Self-hosted | [HashiCorp Vault]{product=hashicorp-vault} (IBM; Business Source License), [OpenBao]{product=openbao} (open source) | Run in house; secrets and keys for applications |
+
+: Market examples of services and products for key management (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -451,9 +447,9 @@ Choose who holds the keys for Restricted data in a public cloud.
 
 Encryption protects data from people who should not reach it. Access governance decides who should.
 This section treats access to data as a decision owned by the data owner, granted for a purpose,
-reviewed and withdrawn.
+reviewed and withdrawn (Figure 12.4).
 
-![Figure 12.4 — Access to sensitive data is requested, approved, granted, reviewed and removed](../../assets/diagrams/rendered/ch12-access-cycle.png){#fig-12-4 width="23%"}
+![Figure 12.4 — Access to sensitive data is requested, approved, granted, reviewed and removed](../../assets/diagrams/rendered/ch12-access-cycle.png){#fig-12-4 width="100%"}
 
 ### 12.4.1 Data Access Policy
 
@@ -501,7 +497,7 @@ person that each access right to a data set is still needed.
 
 **What it includes.** A list of who can access each sensitive data set, including through groups and
 service accounts. A reviewer: the data owner or a delegate who knows the users. A frequency by
-class, as in the baseline table of Section 12.1. Default removal of rights that are not confirmed.
+class, as in Table 12.1. Default removal of rights that are not confirmed.
 Evidence of the review for auditors. Event-driven reviews when people move or leave, fed by the
 human resources system. Identity governance tools automate the campaigns.
 
@@ -573,9 +569,9 @@ Choose the main model for access to sensitive data.
 
 Rules and reviews prevent most misuse. Monitoring finds the rest, and it finds the copies that the
 rules missed. This section sets what governance should require from monitoring, not how a security
-operations centre builds it.
+operations centre builds it (Figure 12.5).
 
-![Figure 12.5 — Monitoring watches where sensitive data is, who touches it and where it goes](../../assets/diagrams/rendered/ch12-monitoring.png){#fig-12-5 width="49%"}
+![Figure 12.5 — Monitoring watches where sensitive data is, who touches it and where it goes](../../assets/diagrams/rendered/ch12-monitoring.png){#fig-12-5 width="100%"}
 
 ### 12.5.1 Data Access Monitoring
 
@@ -588,7 +584,7 @@ did not stop.
 **What it includes.** Logs of access to Restricted and Confidential data in databases, the lakehouse
 and file platforms. Baselines of normal volume and timing per user and service. Alerts for large
 exports, access outside working patterns and access to many customers by one person. Retention of
-the logs as set by the baseline table. Routing of alerts to the security operations centre, with
+the logs as set by Table 12.1. Routing of alerts to the security operations centre, with
 owners informed for decisions. Chapter 14 of the *Security Architecture Handbook* ({SEC:14.2})
 describes data-centric controls, and the *Detection and Incident Response Handbook* covers the
 detection side.
@@ -651,9 +647,6 @@ decision.
 exfiltration that nobody acted on, the enterprise knew and did nothing. Governance must size
 monitoring to what the organization can handle.
 
-**Market examples (as of December 2026).** Tools for discovering sensitive data and controlling its
-movement:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Data security posture management | [BigID]{product=bigid}, [Cyera]{product=cyera}, [Varonis]{product=varonis} | Discovery and exposure across many stores and services |
@@ -661,11 +654,14 @@ movement:
 | Data loss prevention | [Forcepoint]{product=forcepoint}, [Netskope]{product=netskope-one}, [Symantec]{product=symantec-dlp} (Broadcom) | Control of movement over e-mail, web, endpoints and cloud services |
 | Open source | [Microsoft Presidio]{product=microsoft-presidio} | Detection and anonymization of personal data in text, run in house |
 
+: Market examples of tools for discovering sensitive data and controlling its movement (December 2026)
+
 Examples, not recommendations; check the provider's current documentation.
 
 **Example.** The retailer started posture scans in its cloud accounts and file shares in the second
-quarter of the standard. The first scan found 17 copies of customer data. Three were the governed
-copies that Chapter 18 keeps. Fourteen lay outside the catalog: eight full copies and six extracts,
+quarter of the standard. The first scan found 17 copies of customer data: the eleven full copies that
+Chapter 18 counts and six extracts. Three were the governed copies that Chapter 18 keeps. Fourteen
+lay outside the catalog: the other eight full copies and the six extracts,
 in test databases, object storage and a shared drive. Each finding went to the owner of the source
 data, who chose deletion, masking or registration. All fourteen were deleted within a month. The alert rules started small, with eight rules for Restricted data, and grew only as the
 security operations centre showed it could handle them.
@@ -735,12 +731,11 @@ and it tracks post-quantum key exchange. Exceptions are dated, owned and reviewe
 catalog. Owners were asked to confirm their keys. Several were surprised to learn that they owned
 anything cryptographic. A short guide explained the decisions they would be asked to make: approving
 the key type, approving any disablement or destruction, and reviewing who may use the key. The
-custodian role went to the central data platform team.
+custodian role went to the central data platform team (Figure 12.6).
 
 **Step 4 — Migration.** The move to customer-managed keys ran in waves by engine. It started with
 cloud databases, where a setting and a re-encryption sufficed. The lakehouse followed. Its design,
-with one key-encryption key per domain and class, is described in the *Data Architecture Handbook*,
-[Chapter 17 (Encryption and Key Management for Data)]({DA:17}). The connections without TLS were
+with one key-encryption key per domain and class, is described in the *Data Architecture Handbook*, [Chapter 17 (Encryption and Key Management for Data)]({DA:17}). The connections without TLS were
 fixed by replacing two old reporting drivers. The last three Restricted instances could not move.
 Two were in a payroll package awaiting replacement, and one was the object database of the warehouse
 management system. Each received a dated exception with compensating controls: network isolation,

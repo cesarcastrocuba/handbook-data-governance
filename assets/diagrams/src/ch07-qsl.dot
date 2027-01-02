@@ -1,3 +1,7 @@
-digraph G { rankdir=LR;
- p [label="Producer:\ndata owner"]; s [class="focal", label="Quality service level:\nthresholds, freshness,\nsupport"]; c [label="Consumers:\nreports, products,\nAI"]; m [label="Monitoring and\nbreach handling"]; p -> s -> c; s -> m;
+digraph G { rankdir=TB;
+ p [class="titled", label="Producer\nstock view owner"];
+ s [class="focal titled", label="Quality service level\n60 seconds freshness;\n99.5 percent completeness"];
+ c [class="titled", label="Consumers\norder orchestration,\nreports, AI"];
+ m [class="titled", label="Breach handling\n4 freshness breaches in month one;\nnotice within 15 minutes;\nlast good snapshot as fallback"];
+ p -> s -> c; s -> m; m -> c [style=dashed];
 }

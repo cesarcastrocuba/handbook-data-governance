@@ -13,8 +13,7 @@ starts with a register of data risks that the business owns. It describes how da
 tested, continuously where possible and by people where necessary. It covers audits and
 certifications, and what they can and cannot prove. It sets out breach readiness, because the first
 hours after a breach decide most of its cost. It ends with reporting to the board, which must
-understand data risk well enough to set its appetite. Chapter 22 of the *Security Architecture
-Handbook* ({SEC:22.3}) treats compliance as code and continuous control monitoring. The *Detection
+understand data risk well enough to set its appetite. Chapter 22 of the *Security Architecture Handbook* ({SEC:22.3}) treats compliance as code and continuous control monitoring. The *Detection
 and Incident Response Handbook* covers incident handling in depth. The chapter closes with the
 retailer preparing for an inspection by its data protection authority.
 
@@ -36,9 +35,9 @@ report data risk to the board against an appetite it has approved.
 ## 21.1 The Data Risk Register {#sec-data-risk-register}
 
 A risk register turns worries about data into decisions about risk. This section defines data risk,
-the register and the appetite that tells owners how much risk is acceptable.
+the register and the appetite that tells owners how much risk is acceptable (Figure 21.1).
 
-![Figure 21.1 — Data risks are identified, assessed, treated and monitored against appetite](../../assets/diagrams/rendered/ch21-risk-cycle.png){#fig-21-1 width="97%"}
+![Figure 21.1 — Data risks are identified, assessed, treated and monitored against appetite](../../assets/diagrams/rendered/ch21-risk-cycle.png){#fig-21-1 width="100%"}
 
 ### 21.1.1 Data Risk
 
@@ -70,8 +69,7 @@ board.
 **What it includes.** One entry per risk: description, scenario, data sets affected, owner, inherent
 and residual rating, treatment, controls, indicators and review date. Links to obligations in the
 register of Chapter 20 and to controls in the policy set (Chapter 4). Integration with the
-enterprise risk register, so that data risks appear among other risks. Chapter 15 of the *Enterprise
-Architecture Handbook* ({EA:15.2}) describes enterprise risk management. A manageable size: thirty
+enterprise risk register, so that data risks appear among other risks. Chapter 15 of the *Enterprise Architecture Handbook* ({EA:15.2}) describes enterprise risk management. A manageable size: thirty
 to fifty risks, not hundreds.
 
 **Why it is needed.** Risk registers with hundreds of entries are never read. A register of a few
@@ -163,9 +161,9 @@ Choose where data risks are recorded.
 ## 21.2 Testing Data Controls {#sec-testing-data-controls}
 
 A control that is not tested may not work. This section sets out how data controls are tested, from
-automated checks to sample-based reviews.
+automated checks to sample-based reviews (Figure 21.2).
 
-![Figure 21.2 — Controls are tested by automated checks, owner reviews and independent tests](../../assets/diagrams/rendered/ch21-control-testing.png){#fig-21-2 width="69%"}
+![Figure 21.2 — Controls are tested by automated checks, owner reviews and independent tests, with the retailer's example](../../assets/diagrams/rendered/ch21-control-testing.png){#fig-21-2 width="100%"}
 
 ### 21.2.1 Control Testing
 
@@ -193,8 +191,7 @@ data from systems, rather than periodic manual samples.
 **What it includes.** Checks that read configuration and activity: encryption settings, public
 access, tag coverage, access review completion, deletion reports, freshness monitors. Thresholds and
 alerts. Dashboards per control and owner. Exceptions routed to owners. Evidence stored for audits.
-Controls written as code, so that the same rule enforces and tests (Chapter 4). The *Security
-Architecture Handbook* ({SEC:22.3}) describes the approach for security controls.
+Controls written as code, so that the same rule enforces and tests (Chapter 4). The *Security Architecture Handbook* ({SEC:22.3}) describes the approach for security controls.
 
 **Why it is needed.** A quarterly sample shows that a control worked on twenty cases in the past. A
 continuous check shows that it works on all cases today. Regulators increasingly expect the second.
@@ -260,9 +257,9 @@ Choose the main method for testing data controls.
 ## 21.3 Audits and Certifications {#sec-audits-and-certifications}
 
 Audits and certifications give outsiders confidence in the enterprise's data practices. This section
-explains what they cover and how to prepare without turning governance into audit theatre.
+explains what they cover and how to prepare without turning governance into audit theatre (Figure 21.3).
 
-![Figure 21.3 — Internal audit, external audit and certification look at the same controls from different angles](../../assets/diagrams/rendered/ch21-audits.png){#fig-21-3 width="54%"}
+![Figure 21.3 — Internal audit, external audit and certification look at the same controls from different angles](../../assets/diagrams/rendered/ch21-audits.png){#fig-21-3 width="100%"}
 
 ### 21.3.1 Internal Audit of Data Governance
 
@@ -352,14 +349,14 @@ control within a day?
 **Why it is needed.** Evidence collected for each audit separately costs the same effort every time.
 Evidence collected continuously costs little and is always ready.
 
-**Market examples (as of December 2026).** Platforms for governance, risk and compliance:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Integrated risk management suites | [Archer]{product=archer}, [MetricStream]{product=metricstream}, [ServiceNow Integrated Risk Management]{product=servicenow-irm} | Risks, controls, tests and evidence across the enterprise |
 | Privacy and data governance suites | [OneTrust]{product=onetrust}, [Securiti]{product=securiti}, [TrustArc]{product=trustarc} | Records of processing, assessments, rights requests, data controls |
 | Compliance automation | [Drata]{product=drata}, [Vanta]{product=vanta} | Continuous evidence collection for certifications such as [ISO/IEC 27001]{source=iso-iec-27001} and SOC 2 |
 | Open source | [CISO Assistant]{product=ciso-assistant}, [Eramba Community]{product=eramba} | Registers of risks, controls and audits, run in house |
+
+: Market examples of platforms for governance, risk and compliance (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -390,9 +387,9 @@ Choose whether to certify data practices.
 ## 21.4 Breach Readiness and Notification {#sec-breach-readiness}
 
 When a data breach happens, the first hours decide its cost. This section sets out what governance
-must have ready before a breach, and how notification decisions are made.
+must have ready before a breach, and how notification decisions are made (Figure 21.4).
 
-![Figure 21.4 — Breach response runs on prepared roles, facts and clocks](../../assets/diagrams/rendered/ch21-breach-flow.png){#fig-21-4 width="24%"}
+![Figure 21.4 — Breach response runs on prepared roles, facts and clocks, with the retailer's example](../../assets/diagrams/rendered/ch21-breach-flow.png){#fig-21-4 width="100%"}
 
 ### 21.4.1 Personal Data Breach
 
@@ -507,9 +504,9 @@ Choose who decides on breach notification.
 ## 21.5 Reporting to the Board {#sec-reporting-to-the-board}
 
 The board sets the appetite for data risk and must know whether the enterprise stays within it. This
-section describes what to report and how.
+section describes what to report and how (Figure 21.5).
 
-![Figure 21.5 — The board receives data risk against appetite, with trends and decisions needed](../../assets/diagrams/rendered/ch21-board-report.png){#fig-21-5 width="45%"}
+![Figure 21.5 — The board receives data risk against appetite, with trends and decisions needed](../../assets/diagrams/rendered/ch21-board-report.png){#fig-21-5 width="100%"}
 
 ### 21.5.1 Board Oversight of Data
 
@@ -630,13 +627,13 @@ visit. Both were also disclosed openly in the submission, with the dates of corr
 
 : Areas, evidence and findings of the inspection
 
-![Figure 21.6 — The inspection: questions answered from the register and evidence index, gaps disclosed before the visit](../../assets/diagrams/rendered/ch21-retailer-inspection.png){#fig-21-6 width="90%"}
+![Figure 21.6 — The inspection: questions answered from the register and evidence index, gaps disclosed before the visit](../../assets/diagrams/rendered/ch21-retailer-inspection.png){#fig-21-6 width="100%"}
 
 **Step 3 — The visit.** Inspectors spent two days on site. They interviewed the data protection
 officer, the commerce director as owner of customer data and two customer service agents. They asked
 to see a live access request being handled. They also chose a closed account at random and asked to
 see that its data had been deleted across systems. The team showed the deletion report entries and
-the result of the latest test across copies.
+the result of the latest test across copies (Figure 21.6).
 
 **Results.** The authority closed the inspection with two minor findings, both already corrected. It
 noted the improvement in access request times. The median had fallen from 19 days before the

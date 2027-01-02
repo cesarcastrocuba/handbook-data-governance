@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- c [label="Control in\nthe policy set"]; a [label="Automated\ncheck"]; o [label="Owner\nself-assessment"]; i [class="focal", label="Independent\ntest"]; e [label="Evidence\nand findings"]; c -> a; c -> o; c -> i; a -> e; o -> e; i -> e;
+digraph G { rankdir=TB;
+ c [class="titled", label="52 controls\nregister of obligations"];
+ a [class="titled", label="Continuous monitoring\n9 controls: encryption at rest,\ntag coverage, access reviews,\ndeletion reports, freshness"];
+ o [class="titled", label="Owner\nself-assessment"];
+ i [class="focal titled", label="Internal audit\ndesign of all 52,\noperation of 12"];
+ f [class="titled", label="Finding\n3 access reviews by delegates\nwho did not know the users:\nredone, control changed"];
+ c -> a; c -> o; c -> i; i -> f;
 }

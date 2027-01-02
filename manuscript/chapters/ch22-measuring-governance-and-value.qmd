@@ -13,9 +13,7 @@ fewer copies of sensitive data, lower storage bills and decisions that rely on t
 chapter explains how to choose and collect such measures. It starts with indicators for governance
 itself, then covers metrics for quality, privacy, retention, protection and AI data. It shows how to
 realize and report value without claiming more than the data supports. It describes dashboards and
-review cycles, and ends with the re-assessment of maturity. Chapter 21 of the *Enterprise
-Architecture Handbook* ({EA:21.1}) measures architecture practice, and the *Security Architecture
-Handbook* ({SEC:23.1}) does the same for security. The chapter closes with the retailer's review
+review cycles, and ends with the re-assessment of maturity. Chapter 21 of the *Enterprise Architecture Handbook* ({EA:21.1}) measures architecture practice, and the *Security Architecture Handbook* ({SEC:23.1}) does the same for security. The chapter closes with the retailer's review
 after two years of governance.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
@@ -36,9 +34,9 @@ every one or two years, and set the next targets from the gaps that hurt most.
 ## 22.1 Governance Indicators {#sec-governance-indicators}
 
 Governance needs a few indicators that show whether its decisions are made and its rules hold. This
-section explains the kinds of indicator and how to choose them.
+section explains the kinds of indicator and how to choose them (Figure 22.1).
 
-![Figure 22.1 — Indicators run from inputs and activities to outputs and outcomes](../../assets/diagrams/rendered/ch22-indicator-chain.png){#fig-22-1 width="100%"}
+![Figure 22.1 — The retailer cut 34 monthly indicators to 14, each with an owner](../../assets/diagrams/rendered/ch22-indicator-chain.png){#fig-22-1 width="100%"}
 
 ### 22.1.1 Measuring Data Governance
 
@@ -162,12 +160,12 @@ Choose how many indicators the enterprise-level report carries.
 | None until the programme is mature | Never | Saves effort now; no baseline and no defence of the budget |
 :::
 
-## 22.2 Quality, Privacy and Retention Metrics {#sec-quality-privacy-retention-metrics}
+## 22.2 Metrics per Governance Area {#sec-quality-privacy-retention-metrics}
 
 Each governance area has its own metrics. This section describes those for quality, privacy,
-retention, protection, recovery and AI data, and how they roll up.
+retention, protection, recovery and AI data, and how they roll up (Figure 22.2).
 
-![Figure 22.2 — Area metrics roll up into a few enterprise indicators](../../assets/diagrams/rendered/ch22-area-metrics.png){#fig-22-2 width="43%"}
+![Figure 22.2 — Area metrics roll up into a few enterprise indicators](../../assets/diagrams/rendered/ch22-area-metrics.png){#fig-22-2 width="100%"}
 
 ### 22.2.1 Data Quality Metrics
 
@@ -236,8 +234,7 @@ Data sets whose backups are outside the isolated vault. Age of open exceptions t
 standard.
 
 **Why it is needed.** These metrics belong to security and resilience as much as to data. Sharing
-them avoids two teams measuring the same thing in different ways. The *Security Architecture
-Handbook* ({SEC:23.1}) covers security metrics in general; this unit keeps to data.
+them avoids two teams measuring the same thing in different ways. The *Security Architecture Handbook* ({SEC:23.1}) covers security metrics in general; this unit keeps to data.
 
 ### 22.2.5 Metrics for AI Data
 
@@ -293,9 +290,9 @@ Choose who owns each area metric.
 ## 22.3 Value Realization {#sec-value-realization}
 
 Governance costs money and must show what it returns. This section explains how to track value from
-data and governance without claiming more than the evidence supports.
+data and governance without claiming more than the evidence supports (Figure 22.3).
 
-![Figure 22.3 — Value flows from governed data through decisions to measured effects](../../assets/diagrams/rendered/ch22-value-chain.png){#fig-22-3 width="100%"}
+![Figure 22.3 — The retailer's value register after year one: 19 rows by kind, reviewed by finance](../../assets/diagrams/rendered/ch22-value-chain.png){#fig-22-3 width="100%"}
 
 ### 22.3.1 Data Value
 
@@ -422,7 +419,7 @@ Choose how governance value is reported.
 ## 22.4 Dashboards and Reviews {#sec-dashboards-and-reviews}
 
 Indicators only matter if people see them and act. This section describes dashboards, automated
-collection, review cycles and the rules that keep measures honest.
+collection, review cycles and the rules that keep measures honest (Figure 22.4).
 
 ![Figure 22.4 — Measures are collected automatically, reviewed on a cycle and turned into actions](../../assets/diagrams/rendered/ch22-review-cycle.png){#fig-22-4 width="100%"}
 
@@ -459,8 +456,7 @@ disposal runs. A small data product that joins these sources and keeps history.
 
 **Why it is needed.** Manual surveys are slow, costly and optimistic. Owners report what they
 believe, not what systems show. Metadata measurement shows the real state every day and frees
-stewards for work that needs judgement. The *Data Architecture Handbook*, [Chapter 22 (Data
-Operations and Observability)]({DA:22}), describes the data observability that supplies many of
+stewards for work that needs judgement. The *Data Architecture Handbook*, [Chapter 22 (Data Operations and Observability)]({DA:22}), describes the data observability that supplies many of
 these signals.
 
 ### 22.4.3 Review Cadence
@@ -495,20 +491,19 @@ outcome rather than the number.
 **What it includes.** Pair each output measure with a quality check, such as owners who passed a
 short test, not just owners named. Sample the data behind good figures. Avoid single targets tied to
 pay. Rotate or retire indicators that have stopped telling the truth. Report the method beside the
-figure. Celebrate honest bad news, such as a newly found ungoverned store. The *Enterprise
-Architecture Handbook* ({EA:21.5}) discusses the same problem for architecture measures.
+figure. Celebrate honest bad news, such as a newly found ungoverned store. The *Enterprise Architecture Handbook* ({EA:21.5}) discusses the same problem for architecture measures.
 
 **Why it is needed.** Goodhart's observation applies: a measure that becomes a target stops being a
 good measure. Owners named without knowing their duties, or data sets classified by a default value,
 raise coverage and lower trust. Checks and samples keep figures meaningful.
-
-**Market examples (as of December 2026).** Tools for governance dashboards and indicators:
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Business intelligence platforms | [Looker]{product=looker}, [Microsoft Power BI]{product=microsoft-power-bi}, [Qlik Sense]{product=qlik-sense}, [Tableau]{product=tableau} | General dashboards built on a metrics data product |
 | Catalogs and governance platforms with health views | [Alation]{product=alation}, [Atlan]{product=atlan}, [Collibra]{product=collibra}, [Microsoft Purview]{product=microsoft-purview} | Coverage, ownership and quality read from the catalog itself |
 | Open source | [Apache Superset]{product=apache-superset}, [DataHub]{product=datahub}, [Metabase]{product=metabase}, [OpenMetadata]{product=openmetadata} | Dashboards or catalog metrics run in house |
+
+: Market examples of tools for governance dashboards and indicators (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -537,9 +532,9 @@ Choose how governance indicators are collected.
 ## 22.5 Benchmarks and Maturity Re-assessment {#sec-benchmarks-and-maturity}
 
 Maturity models help an enterprise see where it stands and what to improve next. This section covers
-re-assessment, frameworks, benchmarks and target setting.
+re-assessment, frameworks, benchmarks and target setting (Figure 22.5).
 
-![Figure 22.5 — Maturity is re-assessed against the same model, and the gaps set the next targets](../../assets/diagrams/rendered/ch22-maturity-loop.png){#fig-22-5 width="95%"}
+![Figure 22.5 — Maturity is re-assessed against the same model, and the gaps set the next targets](../../assets/diagrams/rendered/ch22-maturity-loop.png){#fig-22-5 width="100%"}
 
 ### 22.5.1 Maturity Re-assessment
 
@@ -702,7 +697,7 @@ first year, when the schedule was applied.
 savings, such as the storage saving of about 550,000 euros a year from Chapter 18. The controller
 also accepted the fall in late access requests. The waste reduction in the forecast pilot stores was
 accepted with the data work named as a contribution. She rejected two rows that counted the same
-deletion saving twice. Avoided losses were shown as ranges, separately from measured value.
+deletion saving twice. Avoided losses were shown as ranges, separately from measured value (Figure 22.6).
 
 **Step 4 — Maturity.** The office re-assessed the [DCAM]{source=dcam-3} components with the same model. Most
 components reached DCAM level 3, Developmental. Data quality and data architecture stayed at level 2,

@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- subgraph cluster_s {label="Less risk and less detail from left to right; only the last is outside data protection law"; i [label="Identified data"]; p [label="Pseudonymized:\nidentifiers replaced,\nkey kept"]; d [label="De-identified:\nreduced detail,\nstill personal data"]; a [class="focal", label="Anonymous:\nno reasonable\nre-identification"];} i -> p -> d -> a [style=invis];
-}

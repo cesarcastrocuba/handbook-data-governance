@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- d [label="Source document:\nclass, owner,\nretention"]; p [label="Passages"]; e [label="Embeddings"]; c [label="Caches of\nanswers"]; r [class="focal", label="Same class,\nsame retention,\ndeleted with source"]; d -> p -> e; d -> c; p -> r; e -> r; c -> r;
+digraph G { rankdir=TB;
+ t [class="titled", label="Deletion test\n10 outdated procedures deleted;\nassistant asked every hour"];
+ ok [class="titled", label="8 gone within 20 minutes\nfreshness target 15 minutes"];
+ ko [class="focal titled", label="2 still cited the next day\na second copy in an indexed\narchive folder"];
+ f [class="titled", label="Fix\narchive folder removed from the\nindex; the test became monthly"];
+ r [class="titled", label="Rule\npassages, embeddings and caches\nkeep the source's class and\nretention, deleted with it"];
+ t -> ok; t -> ko -> f; f -> r [style=dashed, arrowhead=none];
 }

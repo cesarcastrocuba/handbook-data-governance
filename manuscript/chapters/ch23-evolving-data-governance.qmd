@@ -15,8 +15,7 @@ governance during mergers, divestments and migrations, when data crosses boundar
 explains how to retire data and systems without losing records or leaving copies behind. It ends
 with directions that are likely to shape data governance in the coming years. Chapter 19 of the
 *Enterprise Architecture Handbook* ({EA:19.3}) covers mergers and divestitures from the architecture
-side. The *Security Architecture Handbook* ({SEC:23.5}) and the *Enterprise AI Governance Handbook*
-({AIG:23.1}) look ahead in their own fields. The chapter closes with the retailer's separation of
+side. The *Security Architecture Handbook* ({SEC:23.5}) and the *Enterprise AI Governance Handbook* ({AIG:23.1}) look ahead in their own fields. The chapter closes with the retailer's separation of
 data after selling a business unit.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
@@ -37,9 +36,9 @@ Scan the horizon yearly, and change policies before the change arrives.
 ## 23.1 Scaling Governance with Domains {#sec-scaling-governance-with-domains}
 
 As data use grows, central governance cannot review every decision. This section explains how to
-move decisions to domains while keeping common rules.
+move decisions to domains while keeping common rules (Figure 23.1).
 
-![Figure 23.1 — Common rules stay central while domains decide within them](../../assets/diagrams/rendered/ch23-federated-scale.png){#fig-23-1 width="48%"}
+![Figure 23.1 — Common rules stay central while domains decide within them](../../assets/diagrams/rendered/ch23-federated-scale.png){#fig-23-1 width="100%"}
 
 ### 23.1.1 Federated Governance
 
@@ -171,7 +170,7 @@ Choose how to move governance decisions to domains.
 
 Much governance work is repetitive: describing data, classifying it, checking rules and answering
 questions. This section explains what can be automated, where AI helps and where people must stay in
-charge.
+charge (Figure 23.2).
 
 ![Figure 23.2 — Machines draft, classify and check; people confirm and decide](../../assets/diagrams/rendered/ch23-governance-automation.png){#fig-23-2 width="100%"}
 
@@ -187,7 +186,8 @@ column.
 national identifiers. Machine learning and language models that suggest classes from column names,
 samples and context. Descriptions drafted from schemas, lineage and usage. Suggested glossary links.
 A confidence score and the evidence for each suggestion. Confirmation by the owner or steward before
-the class takes effect. Measurement of the suggestions' precision on a sample (Chapter 6).
+the class takes effect, unless a threshold measured on a sample allows automatic application.
+Measurement of the suggestions' precision on a sample (Chapter 6).
 
 **Why it is needed.** Manual classification cannot keep pace with thousands of new tables. Automated
 suggestions cover the volume, while confirmation keeps accountability with owners. Without
@@ -267,15 +267,14 @@ context is unclear. Responsibility for the outcome in all cases.
 governance model that lets tools decide hides who is responsible when something goes wrong. Clear
 limits keep automation useful and accountability intact.
 
-**Market examples (as of December 2026).** Catalog and governance platforms with AI assistance for
-descriptions, search and classification:
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Independent catalogs and governance platforms | [Alation]{product=alation}, [Atlan]{product=atlan}, [Collibra]{product=collibra}, [Informatica]{product=informatica-idmc} (Salesforce) | Work across many platforms and clouds |
 | Platform suites | [Microsoft Purview]{product=microsoft-purview} | Governance, classification and protection across one provider's estate |
 | Cloud and data platform catalogs | [Amazon SageMaker Catalog]{product=amazon-sagemaker-catalog}, [Databricks Unity Catalog]{product=unity-catalog}, [Google Cloud Knowledge Catalog]{product=google-cloud-knowledge-catalog}, [Snowflake Horizon Catalog]{product=snowflake-horizon-catalog} | Built into one cloud or data platform |
 | Open source | [DataHub]{product=datahub}, [OpenMetadata]{product=openmetadata}, Unity Catalog | Run in house, with commercial editions available |
+
+: Market examples of catalog and governance platforms with AI assistance for descriptions, search and classification (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -305,9 +304,9 @@ Choose how AI suggestions enter the catalog.
 ## 23.3 Mergers, Divestments and Migrations {#sec-mergers-divestments-migrations}
 
 When businesses are bought or sold and systems are moved, data crosses boundaries in bulk. This
-section explains the governance of data in these events.
+section explains the governance of data in these events (Figure 23.3).
 
-![Figure 23.3 — Acquisitions, divestments and migrations move data across boundaries](../../assets/diagrams/rendered/ch23-boundary-events.png){#fig-23-3 width="56%"}
+![Figure 23.3 — Acquisitions, divestments and migrations move data across boundaries](../../assets/diagrams/rendered/ch23-boundary-events.png){#fig-23-3 width="100%"}
 
 ### 23.3.1 Data in Due Diligence
 
@@ -324,8 +323,7 @@ capability for critical data. Clean team rules for sharing data before completio
 
 **Why it is needed.** Data liabilities move with the business. An acquired company with unlawful
 marketing lists or unreported breaches brings its fines with it. Poor master data drives up
-integration cost. Both should be known before signature. The *Enterprise Architecture Handbook*
-({EA:19.3}) covers due diligence from the architecture side.
+integration cost. Both should be known before signature. The *Enterprise Architecture Handbook* ({EA:19.3}) covers due diligence from the architecture side.
 
 ### 23.3.2 Integrating Acquired Data
 
@@ -436,9 +434,9 @@ Choose how shared data is handled in a divestment.
 ## 23.4 Retiring Data and Systems {#sec-retiring-data-and-systems}
 
 Every system and data set reaches its end. This section explains how to retire them so that records
-survive, copies disappear and costs stop.
+survive, copies disappear and costs stop (Figure 23.4).
 
-![Figure 23.4 — Retirement keeps what is required, deletes the rest and proves both](../../assets/diagrams/rendered/ch23-retirement.png){#fig-23-4 width="67%"}
+![Figure 23.4 — Retirement keeps what is required, deletes the rest and proves both](../../assets/diagrams/rendered/ch23-retirement.png){#fig-23-4 width="100%"}
 
 ### 23.4.1 Retirement of Data Sets
 
@@ -566,9 +564,9 @@ Choose how to keep data from a retired system.
 ## 23.5 Emerging Directions {#sec-emerging-directions}
 
 Data governance changes with law, technology and use. This section describes directions that are
-likely to matter in the coming years, and how to prepare without chasing every trend.
+likely to matter in the coming years, and how to prepare without chasing every trend (Figure 23.5).
 
-![Figure 23.5 — Several directions will shape data governance in the coming years](../../assets/diagrams/rendered/ch23-emerging.png){#fig-23-5 width="47%"}
+![Figure 23.5 — Several directions will shape data governance in the coming years](../../assets/diagrams/rendered/ch23-emerging.png){#fig-23-5 width="100%"}
 
 ### 23.5.1 Horizon Scanning
 
@@ -581,8 +579,7 @@ trends that fade.
 **What it includes.** Sources: official journals, regulators, standards bodies, industry groups and
 technology releases. A watch list with an owner per item. A rating of likely effect and timing. A
 rule for action: monitor, prepare or implement. A yearly review with the forum. A link to the
-register of obligations for legal items (Chapter 20). The *Enterprise AI Governance Handbook*
-({AIG:23.1}) applies the same method to AI.
+register of obligations for legal items (Chapter 20). The *Enterprise AI Governance Handbook* ({AIG:23.1}) applies the same method to AI.
 
 **Why it is needed.** Governance that reacts only when a law applies has months instead of years.
 Governance that reacts to every trend wastes effort. A watch list with owners and rules for action
@@ -639,8 +636,7 @@ Requirements in contracts with providers. The protection standard of Chapter 12 
 algorithms change.
 
 **Why it is needed.** Data kept for ten years or more may outlive the algorithms that protect it
-today. The migration of cryptography takes years in a large estate. The *Security Architecture
-Handbook* ({SEC:15.2}) covers the cryptographic side; governance decides which data goes first.
+today. The migration of cryptography takes years in a large estate. The *Security Architecture Handbook* ({SEC:15.2}) covers the cryptographic side; governance decides which data goes first.
 
 ### 23.5.5 Data Spaces and Digital Passports
 
@@ -728,7 +724,7 @@ for the statutory period.
 **Step 3 — Legal basis and notices.** The privacy officer confirmed the basis for transferring
 contact data of business customers under the sale contract. Contacts were informed by a notice from
 both companies. Legal holds affecting the unit were listed, and the related records stayed with the
-retailer.
+retailer (Figure 23.6).
 
 ![Figure 23.6 — Separating the wholesale unit: a rule for each shared data set, checked extracts and deletion with evidence](../../assets/diagrams/rendered/ch23-divestment-flow.png){#fig-23-6 width="100%"}
 

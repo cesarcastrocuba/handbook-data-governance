@@ -14,9 +14,7 @@ most for data, with a European focus and pointers to other regions. It does not 
 advice. Its aim is to show which kinds of duty each law creates, so that governance can turn them
 into controls with owners. The chapter starts with data protection law and the European data laws.
 It then covers sector rules for payments, health and finance, and resilience laws with their duties
-for data. It ends with a method for tracking regulatory change. Chapter 22 of the *Security
-Architecture Handbook* ({SEC:22.2}) maps the security regulations, and the *Enterprise AI Governance
-Handbook* ({AIG:11.1}) maps AI law. The chapter closes with the retailer's single map of data
+for data. It ends with a method for tracking regulatory change. Chapter 22 of the *Security Architecture Handbook* ({SEC:22.2}) maps the security regulations, and the *Enterprise AI Governance Handbook* ({AIG:11.1}) maps AI law. The chapter closes with the retailer's single map of data
 obligations across nine countries.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
@@ -38,9 +36,9 @@ book as the way to meet many laws at once.
 ## 20.1 Data Protection Law {#sec-data-protection-law}
 
 Data protection law is the base layer of data regulation. This section summarizes the duties it
-creates and the main frameworks an international enterprise meets.
+creates and the main frameworks an international enterprise meets (Figure 20.1).
 
-![Figure 20.1 — Data protection law creates duties across the lifecycle of personal data](../../assets/diagrams/rendered/ch20-privacy-duties.png){#fig-20-1 width="55%"}
+![Figure 20.1 — Data protection law creates duties across the lifecycle of personal data](../../assets/diagrams/rendered/ch20-privacy-duties.png){#fig-20-1 width="100%"}
 
 ### 20.1.1 The General Data Protection Regulation
 
@@ -149,9 +147,9 @@ Choose how to handle privacy laws in several jurisdictions.
 ## 20.2 The Data Act and the Data Governance Act {#sec-data-act-and-dga}
 
 The European Union's data laws go beyond privacy. They govern access, sharing and switching for all
-data. This section summarizes their duties for a typical enterprise.
+data. This section summarizes their duties for a typical enterprise (Figure 20.2).
 
-![Figure 20.2 — The European data laws cover access, sharing, intermediaries and switching](../../assets/diagrams/rendered/ch20-eu-data-laws.png){#fig-20-2 width="61%"}
+![Figure 20.2 — The European data laws cover access, sharing, intermediaries and switching](../../assets/diagrams/rendered/ch20-eu-data-laws.png){#fig-20-2 width="100%"}
 
 ### 20.2.1 Data Act Duties
 
@@ -262,9 +260,9 @@ Choose how to organize controls for data laws.
 ## 20.3 Sector Rules for Payments, Health and Finance {#sec-sector-rules}
 
 Sector rules add specific duties for specific data. This section covers the ones a retailer most
-often meets: payments, health and finance, together with rules for online marketplaces.
+often meets: payments, health and finance, together with rules for online marketplaces (Figure 20.3).
 
-![Figure 20.3 — Sector rules add duties on top of general data law](../../assets/diagrams/rendered/ch20-sector.png){#fig-20-3 width="50%"}
+![Figure 20.3 — Sector rules add duties on top of general data law](../../assets/diagrams/rendered/ch20-sector.png){#fig-20-3 width="100%"}
 
 ### 20.3.1 Payment Data Rules
 
@@ -391,9 +389,9 @@ Choose how to reduce the scope of sector rules.
 ## 20.4 Resilience Laws and Data Duties {#sec-resilience-laws}
 
 Resilience laws treat the availability and integrity of data as a matter of public interest. This
-section summarizes their data duties, especially recovery and incident reporting.
+section summarizes their data duties, especially recovery and incident reporting (Figure 20.4).
 
-![Figure 20.4 — Resilience laws require recoverable data and fast incident reporting](../../assets/diagrams/rendered/ch20-resilience-laws.png){#fig-20-4 width="58%"}
+![Figure 20.4 — Resilience laws require recoverable data and fast incident reporting](../../assets/diagrams/rendered/ch20-resilience-laws.png){#fig-20-4 width="100%"}
 
 ### 20.4.1 NIS2 and Data
 
@@ -502,9 +500,9 @@ Choose how to manage incident notification duties.
 ## 20.5 Tracking Regulatory Change {#sec-tracking-regulatory-change}
 
 Data laws change every year. This section describes a method for knowing what changes, what it means
-for data sets and controls, and who acts.
+for data sets and controls, and who acts (Figure 20.5).
 
-![Figure 20.5 — Regulatory change moves from horizon scanning to impact, controls and evidence](../../assets/diagrams/rendered/ch20-reg-change.png){#fig-20-5 width="100%"}
+![Figure 20.5 — Regulatory change moves from horizon scanning to impact, controls and evidence, with the retailer's example](../../assets/diagrams/rendered/ch20-reg-change.png){#fig-20-5 width="100%"}
 
 ### 20.5.1 Regulatory Horizon Scanning
 
@@ -628,13 +626,13 @@ national laws, for example, could share one request process.
 
 : The retailer's obligations by duty type
 
-![Figure 20.6 — About 150 obligations from 24 laws, grouped into 11 duty types and met by 52 owned controls](../../assets/diagrams/rendered/ch20-retailer-obligations.png){#fig-20-6 width="80%"}
+![Figure 20.6 — About 150 obligations from 24 laws, grouped into 11 duty types and met by 52 owned controls](../../assets/diagrams/rendered/ch20-retailer-obligations.png){#fig-20-6 width="100%"}
 
 **Step 3 — Controls and owners.** The 11 duty types were met by 52 controls. Each control had an
 owner and an evidence source, such as a deletion report, an access review record or a test result.
 Twelve obligations had no control at all. Among them were the trader data retention of the
 marketplace, log retention for AI systems and a national rule on employee monitoring notices. Owners
-were assigned to close them.
+were assigned to close them (Figure 20.6).
 
 **Step 4 — Change and reporting.** The register became the destination of regulatory change. Each
 new item was assessed against duty types and controls. The quarterly report to the audit committee

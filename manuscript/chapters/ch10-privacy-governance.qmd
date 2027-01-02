@@ -32,9 +32,9 @@ are fulfilled through repeatable processes that reach every copy.
 ## 10.1 Privacy Principles and Lawful Basis {#sec-privacy-principles}
 
 Privacy laws share a set of principles. This section describes them and the requirement for a lawful
-basis.
+basis (Figure 10.1).
 
-![Figure 10.1 — Privacy principles in data governance](../../assets/diagrams/rendered/ch10-principles.png){#fig-10-1 width="47%"}
+![Figure 10.1 — Privacy principles in data governance](../../assets/diagrams/rendered/ch10-principles.png){#fig-10-1 width="100%"}
 
 ### 10.1.1 Personal Data
 
@@ -154,9 +154,9 @@ Choose where the privacy office sits.
 ## 10.2 Records of Processing {#sec-records-of-processing}
 
 Accountability requires knowing what the enterprise does with personal data. This section describes
-records of processing and how to keep them current.
+records of processing and how to keep them current (Figure 10.2).
 
-![Figure 10.2 — Records of processing link purposes, data and systems](../../assets/diagrams/rendered/ch10-ropa.png){#fig-10-2 width="47%"}
+![Figure 10.2 — Records of processing link purposes, data and systems](../../assets/diagrams/rendered/ch10-ropa.png){#fig-10-2 width="100%"}
 
 ### 10.2.1 Records of Processing Activities
 
@@ -249,8 +249,6 @@ officer.
 **Why it is needed.** A spreadsheet works for a small organization. At thousands of requests and
 hundreds of systems, tools save time and leave evidence.
 
-**Market examples (as of December 2026).** Privacy management tools:
-
 | Product | Focus | Licence |
 | :--- | :--- | :--- |
 | [BigID]{product=bigid} | Data discovery, privacy and security | Commercial |
@@ -259,6 +257,8 @@ hundreds of systems, tools save time and leave evidence.
 | [OneTrust]{product=onetrust} | Privacy, consent and governance suite | Commercial |
 | [Securiti]{product=securiti} | Data security and privacy platform | Commercial |
 | [TrustArc]{product=trustarc} | Privacy management suite | Commercial |
+
+: Market examples of privacy management tools (December 2026)
 
 Examples, not recommendations; check the provider's current documentation.
 
@@ -286,7 +286,7 @@ Choose how to build the first records of processing.
 
 ## 10.3 Privacy Impact Assessments {#sec-privacy-impact-assessments}
 
-High-risk processing must be assessed before it starts. This section describes how.
+High-risk processing must be assessed before it starts. This section describes how (Figure 10.3).
 
 ![Figure 10.3 — Privacy impact assessment in the delivery process](../../assets/diagrams/rendered/ch10-dpia.png){#fig-10-3 width="100%"}
 
@@ -407,9 +407,9 @@ Choose who performs impact assessments.
 
 ## 10.4 Data Subject Rights at Scale {#sec-data-subject-rights}
 
-People have rights over their personal data. This section describes how to fulfil them at scale.
+People have rights over their personal data. This section describes how to fulfil them at scale (Figure 10.4).
 
-![Figure 10.4 — Data subject request process](../../assets/diagrams/rendered/ch10-dsr.png){#fig-10-4 width="100%"}
+![Figure 10.4 — Data subject request process, with the retailer's example](../../assets/diagrams/rendered/ch10-dsr.png){#fig-10-4 width="100%"}
 
 ### 10.4.1 Data Subject Rights
 
@@ -482,8 +482,7 @@ requests with little manual work.
 **What it includes.** Self-service portals for logged-in customers. Workflows that send tasks to
 each system. Integrations that export or delete data automatically. Templates for responses.
 Dashboards of open requests and deadlines. Human review of exports before sending, to remove other
-people's data. The *Data Engineering Handbook*, [Chapter 16 (Privacy Engineering in
-Pipelines)]({DE:16}), describes erasure pipelines.
+people's data. The *Data Engineering Handbook*, [Chapter 16 (Privacy Engineering in Pipelines)]({DE:16}), describes erasure pipelines.
 
 **Why it is needed.** Manual requests across forty systems take days of staff time each. Automation
 turns days into hours and reduces errors.
@@ -526,9 +525,9 @@ Choose the approach to fulfilling requests.
 ## 10.5 Children's and Special Category Data {#sec-special-category-data}
 
 Some personal data needs extra protection. This section describes children's data and special
-category data.
+category data (Figure 10.5).
 
-![Figure 10.5 — Extra protection for sensitive data](../../assets/diagrams/rendered/ch10-special.png){#fig-10-5 width="51%"}
+![Figure 10.5 — Extra protection for sensitive data](../../assets/diagrams/rendered/ch10-special.png){#fig-10-5 width="100%"}
 
 ### 10.5.1 Special Category Data
 
@@ -672,7 +671,7 @@ all requests. Its cross-references located a customer's records in each system.
 
 **Step 3 — Automation.** A workflow sent tasks to each system. Twenty-four systems were integrated
 in the first year for export and deletion. The remaining systems received manual tasks with
-deadlines. Logged-in customers could download their main data from the app.
+deadlines. Logged-in customers could download their main data from the app (Figure 10.6).
 
 ![Figure 10.6 — Privacy requests: one identifier, a workflow to 43 systems and a reviewer before anything is sent](../../assets/diagrams/rendered/ch10-dsr-programme.png){#fig-10-6 width="100%"}
 
@@ -737,7 +736,7 @@ the systems with most requests. Always review exports for data about others.
   Commissioner of Ontario, 2009.
 - Information Commissioner's Office. *Age Appropriate Design Code*. ICO, 2020.
 - European Data Protection Board. *Guidelines 1/2024 on processing of personal data based on Article
-  6(1)(f) GDPR*. EDPB, 2024.
+  6(1)(f) GDPR*, version 2.0. EDPB, November 2026.
 - Court of Justice of the European Union. Judgment of 1 August 2022, *OT v Vyriausioji tarnybinės
   etikos komisija*, C-184/20.
 - Court of Justice of the European Union. *Case C-203/22, Dun & Bradstreet Austria*. Judgment of 27
