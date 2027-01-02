@@ -1,5 +1,5 @@
 {
-  "commit": "ff793ea1481a3d0ccea32c23c547ba3d44492291",
+  "commit": "5402da3fd895d8ed3e731fad66a4460f1f7b2aac",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "actian-nosql": {
@@ -191,7 +191,7 @@
       "category": "cost-management",
       "licence": "proprietary service",
       "name": "AWS Cost Explorer",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/aws-cost-management/aws-cost-explorer/"
     },
@@ -210,7 +210,7 @@
       "category": "key-management",
       "licence": "proprietary service",
       "name": "AWS Key Management Service",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/kms/"
     },
@@ -246,7 +246,7 @@
       "category": "key-management",
       "licence": "proprietary service",
       "name": "Azure Key Vault",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/key-vault/"
     },
@@ -286,7 +286,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service",
       "name": "Bleu",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.bleucloud.fr/"
     },
@@ -294,6 +294,7 @@
       "category": "object-storage",
       "licence": "LGPL-2.1 or LGPL-3.0",
       "name": "Ceph",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://ceph.io/"
     },
@@ -376,6 +377,7 @@
       "category": "security-data-lakes",
       "licence": "proprietary service",
       "name": "Databricks",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.databricks.com/"
     },
@@ -399,7 +401,7 @@
       "category": "sovereign-offerings-with-hyperscaler-technology",
       "licence": "proprietary service",
       "name": "Delos Cloud",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.deloscloud.de/"
     },
@@ -436,10 +438,8 @@
       "url": "https://projects.eclipse.org/projects/technology.edc"
     },
     "elasticsearch": {
-      "SSPL or Elastic License 2.0": null,
-      "at the user's choice; service is commercial": null,
       "category": "search-engine",
-      "licence": "AGPL-3.0",
+      "licence": "AGPL-3.0, SSPL 1.0 or Elastic License 2.0, at the user's choice; service is commercial",
       "name": "Elasticsearch",
       "reviewed": "2027-01-01",
       "status": "active",
@@ -506,7 +506,7 @@
       "category": "it-asset-and-discovery-suites",
       "licence": "proprietary",
       "name": "Flexera One",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.flexera.com/flexera-one"
     },
@@ -551,7 +551,7 @@
       "category": "disaster-recovery",
       "licence": "proprietary service",
       "name": "Backup and DR Service",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud.google.com/backup-disaster-recovery"
     },
@@ -571,7 +571,7 @@
       "category": "cost-management",
       "licence": "proprietary service",
       "name": "Google Cloud Billing reports",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.cloud.google.com/billing/docs/reports"
     },
@@ -603,7 +603,7 @@
       "category": "key-management",
       "licence": "proprietary service",
       "name": "Cloud KMS",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.cloud.google.com/kms/docs"
     },
@@ -802,7 +802,7 @@
       "category": "cost-management",
       "licence": "proprietary service",
       "name": "Microsoft Cost Management",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/cost-management-billing/"
     },
@@ -941,7 +941,8 @@
     },
     "notebooklm-enterprise": {
       "aliases": [
-        "NotebookLM Enterprise"
+        "NotebookLM Enterprise",
+        "Gemini Notebook Enterprise"
       ],
       "category": "document-assistants",
       "licence": "commercial service",
@@ -955,6 +956,7 @@
       "category": "media-sanitization",
       "licence": "GPL-2.0",
       "name": "nwipe",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/martijnvanbrummelen/nwipe"
     },
@@ -978,6 +980,7 @@
       "category": "open-source-policy-engines-for-guardrails",
       "licence": "Apache-2.0",
       "name": "Open Policy Agent",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.openpolicyagent.org/"
     },
@@ -993,7 +996,7 @@
       "category": "cost-management",
       "licence": "Apache-2.0",
       "name": "OpenCost",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://opencost.io/"
     },
@@ -1017,13 +1020,18 @@
       "category": "archiving-and-records",
       "licence": "proprietary",
       "name": "OpenText Content Management",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.opentext.com/"
     },
     "opentext-infoarchive": {
+      "aliases": [
+        "OpenText InfoArchive"
+      ],
       "category": "archiving-and-records",
       "licence": "proprietary",
-      "name": "OpenText InfoArchive",
+      "name": "OpenText Information Archive",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.opentext.com/"
     },
@@ -1031,6 +1039,7 @@
       "category": "vector-search",
       "licence": "commercial",
       "name": "Oracle AI Vector Search",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.oracle.com/database/ai-vector-search/"
     },
@@ -1049,6 +1058,7 @@
       "category": "de-identification",
       "licence": "proprietary",
       "name": "Perforce Delphix",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.perforce.com/products/delphix"
     },
@@ -1059,6 +1069,7 @@
       "category": "vector-search",
       "licence": "PostgreSQL License",
       "name": "pgvector",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/pgvector/pgvector"
     },
@@ -1066,6 +1077,7 @@
       "category": "vector-search",
       "licence": "commercial service",
       "name": "Pinecone",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.pinecone.io/"
     },
@@ -1073,6 +1085,7 @@
       "category": "master-data-management",
       "licence": "proprietary",
       "name": "Profisee",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://profisee.com/"
     },
@@ -1080,6 +1093,7 @@
       "category": "archiving-and-records",
       "licence": "proprietary",
       "name": "Proofpoint Archive",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.proofpoint.com/"
     },
@@ -1095,6 +1109,7 @@
       "category": "bi-analytics",
       "licence": "proprietary",
       "name": "Qlik Sense",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.qlik.com/"
     },
@@ -1102,14 +1117,15 @@
       "category": "retrieval-services",
       "licence": "proprietary cloud service",
       "name": "RAG Engine in Gemini Enterprise Agent Platform",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://cloud.google.com/"
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/rag-engine/rag-overview"
     },
     "redis": {
-      "RSALv2 or SSPL for Redis Open Source; commercial": null,
       "category": "databases",
-      "licence": "AGPL-3.0",
+      "licence": "AGPL-3.0, RSALv2 or SSPL for Redis Open Source; commercial",
       "name": "Redis",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://redis.io/"
     },
@@ -1117,6 +1133,7 @@
       "category": "ediscovery",
       "licence": "proprietary",
       "name": "Relativity",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.relativity.com/"
     },
@@ -1124,6 +1141,8 @@
       "category": "master-data-management",
       "licence": "proprietary",
       "name": "Reltio",
+      "notes": "SAP completed its acquisition of Reltio in May 2026 (Reltio, an SAP company).",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.reltio.com/"
     },
@@ -1139,6 +1158,7 @@
       "category": "ediscovery",
       "licence": "proprietary",
       "name": "Reveal",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.revealdata.com/"
     },
@@ -1146,6 +1166,7 @@
       "category": "backup-and-recovery",
       "licence": "proprietary",
       "name": "Rubrik",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.rubrik.com/"
     },
@@ -1169,11 +1190,13 @@
       "category": "databases",
       "licence": "source-available and commercial",
       "name": "ScyllaDB",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.scylladb.com/"
     },
     "search-gemini-enterprise-agent-platform": {
       "aliases": [
+        "Agent Search on Gemini Enterprise Agent Platform",
         "Vertex AI Search",
         "Agent Search in Gemini Enterprise Agent Platform",
         "Agent Search"
@@ -1181,13 +1204,16 @@
       "category": "retrieval-services",
       "licence": "proprietary cloud service",
       "name": "Search in Gemini Enterprise Agent Platform",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://cloud.google.com/"
+      "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform/agent-search"
     },
     "securiti": {
       "category": "privacy-management",
       "licence": "proprietary",
       "name": "Securiti",
+      "notes": "Veeam completed its acquisition of Securiti AI in December 2025.",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://securiti.ai/"
     },
@@ -1195,6 +1221,7 @@
       "category": "master-data-management",
       "licence": "proprietary",
       "name": "Semarchy",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.semarchy.com/"
     },
@@ -1202,6 +1229,7 @@
       "category": "grc-platforms",
       "licence": "proprietary",
       "name": "ServiceNow Integrated Risk Management",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.servicenow.com/"
     },
@@ -1209,6 +1237,7 @@
       "category": "archiving-and-records",
       "licence": "proprietary",
       "name": "Smarsh",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.smarsh.com/"
     },
@@ -1216,6 +1245,7 @@
       "category": "security-data-lakes",
       "licence": "proprietary service",
       "name": "Snowflake",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.snowflake.com/"
     },
@@ -1223,8 +1253,9 @@
       "category": "data-catalogs",
       "licence": "proprietary cloud service",
       "name": "Snowflake Horizon Catalog",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://www.snowflake.com/"
+      "url": "https://docs.snowflake.com/en/user-guide/snowflake-horizon"
     },
     "soda": {
       "category": "data-quality",
@@ -1249,6 +1280,7 @@
       "category": "master-data-management",
       "licence": "proprietary",
       "name": "Stibo Systems STEP",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.stibosystems.com/"
     },
@@ -1259,13 +1291,15 @@
       "category": "data-loss-prevention",
       "licence": "proprietary",
       "name": "Symantec Data Loss Prevention",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://www.broadcom.com/products/cybersecurity"
+      "url": "https://www.broadcom.com/products/cybersecurity/information-protection/data-loss-prevention"
     },
     "tableau": {
       "category": "bi-analytics",
       "licence": "proprietary",
       "name": "Tableau",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.tableau.com/"
     },
@@ -1273,13 +1307,15 @@
       "category": "key-management",
       "licence": "proprietary",
       "name": "Thales CipherTrust Manager",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://cpl.thalesgroup.com/"
+      "url": "https://cpl.thalesgroup.com/encryption/ciphertrust-manager"
     },
     "tidb": {
       "category": "databases",
       "licence": "Apache-2.0 and commercial cloud",
       "name": "TiDB",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.pingcap.com/"
     },
@@ -1287,6 +1323,7 @@
       "category": "databases",
       "licence": "proprietary",
       "name": "TigerGraph",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.tigergraph.com/"
     },
@@ -1294,6 +1331,7 @@
       "category": "de-identification",
       "licence": "proprietary",
       "name": "Tonic.ai",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.tonic.ai/"
     },
@@ -1301,6 +1339,8 @@
       "category": "privacy-management",
       "licence": "proprietary",
       "name": "TrustArc",
+      "notes": "Main Capital Partners acquired TrustArc in October 2025.",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://trustarc.com/"
     },
@@ -1319,6 +1359,7 @@
       "category": "consent-management",
       "licence": "proprietary",
       "name": "Usercentrics",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://usercentrics.com/"
     },
@@ -1326,6 +1367,7 @@
       "category": "databases",
       "licence": "BSD-3-Clause",
       "name": "Valkey",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://valkey.io/"
     },
@@ -1333,6 +1375,7 @@
       "category": "grc-platforms",
       "licence": "proprietary",
       "name": "Vanta",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.vanta.com/"
     },
@@ -1340,6 +1383,8 @@
       "category": "data-discovery",
       "licence": "proprietary",
       "name": "Varonis",
+      "notes": "Proofpoint completed its acquisition of Varonis on 28 December 2026.",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.varonis.com/"
     },
@@ -1347,6 +1392,7 @@
       "category": "backup-and-recovery",
       "licence": "proprietary",
       "name": "Veeam",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.veeam.com/"
     },
@@ -1354,7 +1400,7 @@
       "category": "kubernetes-backup",
       "licence": "Apache-2.0",
       "name": "Velero",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://velero.io/"
     },
@@ -1378,6 +1424,7 @@
       "category": "media-sanitization",
       "licence": "proprietary",
       "name": "WhiteCanyon WipeDrive",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.whitecanyon.com/"
     },
@@ -1393,6 +1440,8 @@
       "category": "ediscovery",
       "licence": "proprietary",
       "name": "Zapproved",
+      "notes": "Exterro acquired Zapproved in January 2023.",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.zapproved.com/"
     }
@@ -1402,19 +1451,25 @@
     "aicpa-2022-trust-services-criteria": {
       "citation": "AICPA. *Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality, and Privacy*. 2017, revised points of focus 2022.",
       "kind": "web",
+      "reviewed": "2027-01-02",
       "title": "Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality, and Privacy",
+      "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
       "year": 2022
     },
     "allen-2015-multi-domain-master": {
       "citation": "Allen, M. and Cervo, D. *Multi-Domain Master Data Management: Advanced MDM and Data Governance in Practice*. Morgan Kaufmann, 2015.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Multi-Domain Master Data Management: Advanced MDM and Data Governance in Practice",
+      "url": "https://shop.elsevier.com/books/multi-domain-master-data-management/allen/978-0-12-800835-5",
       "year": 2015
     },
     "amazon-web-services-amazon-macie-user": {
       "citation": "Amazon Web Services. *Amazon Macie User Guide*.",
       "kind": "documentation",
-      "title": "Amazon Macie User Guide"
+      "reviewed": "2027-01-02",
+      "title": "Amazon Macie User Guide",
+      "url": "https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html"
     },
     "arma-recordkeeping-principles": {
       "aliases": [
@@ -1423,6 +1478,7 @@
       "citation": "ARMA International. *Generally Accepted Recordkeeping Principles*. ARMA.",
       "kind": "framework",
       "label": "Generally Accepted Recordkeeping Principles",
+      "reviewed": "2027-01-02",
       "title": "Generally Accepted Recordkeeping Principles"
     },
     "bcbs-239": {
@@ -1440,13 +1496,17 @@
       "citation": "Cavoukian, A. *Privacy by Design: The 7 Foundational Principles*. Information and Privacy Commissioner of Ontario, 2009.",
       "kind": "framework",
       "label": "Privacy by Design",
+      "reviewed": "2027-01-02",
       "title": "Privacy by Design: The 7 Foundational Principles",
       "year": 2009
     },
     "ccc-2022-technical-analysis-confidential-computing": {
       "citation": "Confidential Computing Consortium. *A Technical Analysis of Confidential Computing*. Linux Foundation, 2022.",
       "kind": "article",
+      "notes": "Latest version found is v1.3 (March 2023).",
+      "reviewed": "2027-01-02",
       "title": "A Technical Analysis of Confidential Computing",
+      "url": "https://confidentialcomputing.io/wp-content/uploads/sites/10/2023/03/CCC-A-Technical-Analysis-of-Confidential-Computing-v1.3_unlocked.pdf",
       "year": 2022
     },
     "cddo-2020-data-ethics-framework": {
@@ -1468,12 +1528,16 @@
       "citation": "Swiss Confederation. Federal Act on Data Protection (FADP). 2020, in force 2023.",
       "kind": "law",
       "label": "FADP",
+      "reviewed": "2027-01-02",
+      "url": "https://www.edoeb.admin.ch/en/legal-basis-data-protection",
       "year": 2023
     },
     "cisa-2023-stopransomware-guide": {
       "citation": "Cybersecurity and Infrastructure Security Agency and Multi-State Information Sharing and Analysis Center. *#StopRansomware Guide*. 2023.",
       "kind": "web",
+      "reviewed": "2027-01-02",
       "title": "#StopRansomware Guide",
+      "url": "https://www.cisa.gov/stopransomware/ransomware-guide",
       "year": 2023
     },
     "cjeu-2022-case-c-184": {
@@ -1486,7 +1550,9 @@
     "cjeu-2025-case-c-203": {
       "citation": "Court of Justice of the European Union. *Case C-203/22, Dun & Bradstreet Austria*. Judgment of 27 February 2025.",
       "kind": "web",
+      "reviewed": "2027-01-02",
       "title": "Case C-203/22, Dun & Bradstreet Austria",
+      "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2025-02/cp250022en.pdf",
       "year": 2025
     },
     "cjeu-2025-case-c-413": {
@@ -1510,26 +1576,34 @@
     "council-2026-digital-omnibus-mandate": {
       "citation": "Council of the European Union. *Digital Omnibus: Council negotiating mandate*. Brussels, 21 October 2026.",
       "kind": "web",
+      "reviewed": "2027-01-02",
       "title": "Digital Omnibus: Council negotiating mandate",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-14723-2026-ADD-1/en/pdf",
       "year": 2026
     },
     "dallemule-2017-what-s-your": {
       "citation": "DalleMule, L. and Davenport, T. H. \"What's Your Data Strategy?\". *Harvard Business Review*, May–June 2017.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "What's Your Data Strategy?",
+      "url": "https://store.hbr.org/product/what-s-your-data-strategy/R1703H",
       "year": 2017
     },
     "dama-dmbok-2r": {
       "citation": "DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*, 2nd ed., revised. Technics Publications, 2024.",
       "kind": "book",
       "label": "DAMA-DMBOK",
+      "notes": "DAMA runs the DMBOK 3.0 project; the 2.0 revised edition is current.",
+      "reviewed": "2027-01-02",
       "title": "DAMA-DMBOK: Data Management Body of Knowledge",
       "year": 2024
     },
     "datahub-project-datahub-documentation": {
       "citation": "DataHub Project. *DataHub Documentation*. LF AI & Data Foundation.",
       "kind": "documentation",
-      "title": "DataHub Documentation"
+      "reviewed": "2027-01-02",
+      "title": "DataHub Documentation",
+      "url": "https://docs.datahub.com/"
     },
     "dcam-3": {
       "citation": "EDM Council. *Data Management Capability Assessment Model (DCAM)*, version 3. EDM Council.",
@@ -1541,7 +1615,9 @@
     "dehghani-2022-data-mesh-delivering": {
       "citation": "Dehghani, Z. *Data Mesh: Delivering Data-Driven Value at Scale*. O'Reilly Media, 2022.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Data Mesh: Delivering Data-Driven Value at Scale",
+      "url": "https://www.oreilly.com/library/view/data-mesh/9781492092384/",
       "year": 2022
     },
     "dwork-2014-algorithmic-foundations-differential": {
@@ -1559,7 +1635,10 @@
       "citation": "Eclipse Foundation. *Eclipse Dataspace Protocol*, version 1.0. 2025.",
       "kind": "standard",
       "label": "Dataspace Protocol 1.0",
+      "notes": "The Eclipse Dataspace Working Group is taking the protocol toward ISO/IEC standardisation.",
+      "reviewed": "2027-01-02",
       "title": "Eclipse Dataspace Protocol",
+      "url": "https://projects.eclipse.org/projects/technology.dataspace-protocol-base",
       "year": 2025
     },
     "edpb-2020-guidelines-05-2020": {
@@ -1576,6 +1655,7 @@
       "citation": "European Data Protection Board. *Opinion 28/2024 on Certain Data Protection Aspects Related to the Processing of Personal Data in the Context of AI Models*. December 2024.",
       "kind": "guideline",
       "label": "EDPB Opinion 28/2024",
+      "reviewed": "2027-01-02",
       "title": "Opinion 28/2024 on Certain Data Protection Aspects Related to the Processing of Personal Data in the Context of AI Models",
       "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-282024-certain-data-protection-aspects_en",
       "year": 2024
@@ -1583,6 +1663,7 @@
     "edpb-guidelines-01-2022": {
       "citation": "European Data Protection Board. *Guidelines 01/2022 on data subject rights — Right of access*. EDPB, 2023.",
       "kind": "guideline",
+      "reviewed": "2027-01-02",
       "title": "Guidelines 01/2022 on data subject rights — Right of access",
       "year": 2023
     },
@@ -1601,15 +1682,27 @@
       "title": "Guidelines 01/2025 on Pseudonymisation",
       "year": 2025
     },
+    "edpb-guidelines-02-2026": {
+      "citation": "European Data Protection Board. *Guidelines 02/2026 on Anonymisation*, version 1 (draft for public consultation). EDPB, July 2026.",
+      "kind": "guideline",
+      "label": "Guidelines 02/2026",
+      "notes": "Draft v1; public consultation from 8 July to 30 October 2026. Update the citation when the final version is adopted.",
+      "reviewed": "2027-01-02",
+      "title": "Guidelines 02/2026 on Anonymisation",
+      "url": "https://www.edpb.europa.eu/public-consultations/guidelines-022026-on-anonymisation_en",
+      "year": 2026
+    },
     "edpb-guidelines-03-2022": {
       "citation": "European Data Protection Board. *Guidelines 03/2022 on deceptive design patterns in social media platform interfaces*, version 2.0. 2023.",
       "kind": "guideline",
+      "reviewed": "2027-01-02",
       "title": "Guidelines 03/2022 on deceptive design patterns in social media platform interfaces",
       "year": 2023
     },
     "edpb-guidelines-05-2021": {
       "citation": "European Data Protection Board. *Guidelines 05/2021 on the interplay between Article 3 and Chapter V of the GDPR*, version 2.0. 2023.",
       "kind": "guideline",
+      "reviewed": "2027-01-02",
       "title": "Guidelines 05/2021 on the interplay between Article 3 and Chapter V of the GDPR",
       "year": 2023
     },
@@ -1617,12 +1710,14 @@
       "citation": "European Data Protection Board. *Guidelines 9/2022 on personal data breach notification under GDPR*. Version 2.0, 2023.",
       "kind": "guideline",
       "label": "EDPB Guidelines 9/2022",
+      "reviewed": "2027-01-02",
       "title": "Guidelines 9/2022 on personal data breach notification under GDPR",
       "year": 2023
     },
     "edpb-recommendations-01-2020": {
       "citation": "European Data Protection Board. *Recommendations 01/2020 on measures that supplement transfer tools*, version 2.0. 2021.",
       "kind": "guideline",
+      "reviewed": "2027-01-02",
       "title": "Recommendations 01/2020 on measures that supplement transfer tools",
       "year": 2021
     },
@@ -1654,7 +1749,9 @@
       "citation": "European Commission. *Implementing Decision (EU) 2021/914 on standard contractual clauses for the transfer of personal data to third countries*. 2021.",
       "kind": "law",
       "label": "Standard contractual clauses",
+      "reviewed": "2027-01-02",
       "title": "Implementing Decision (EU) 2021/914 on standard contractual clauses for the transfer of personal data to third countries",
+      "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj",
       "year": 2021
     },
     "eu-directive-2016-943": {
@@ -1664,13 +1761,16 @@
       "citation": "Directive (EU) 2016/943 on the protection of undisclosed know-how and business information (trade secrets). *Official Journal of the European Union*, 2016.",
       "kind": "law",
       "label": "Trade Secrets Directive",
-      "title": "Official Journal of the European Union",
+      "reviewed": "2027-01-02",
+      "title": "Directive (EU) 2016/943 on the protection of undisclosed know-how and business information (trade secrets) against their unlawful acquisition, use and disclosure",
+      "url": "https://eur-lex.europa.eu/eli/dir/2016/943/oj",
       "year": 2016
     },
     "eu-directive-2019-790": {
       "citation": "Directive (EU) 2019/790. *Directive on Copyright and Related Rights in the Digital Single Market*. 2019.",
       "kind": "law",
       "label": "Directive (EU) 2019/790",
+      "reviewed": "2027-01-02",
       "title": "Directive on Copyright and Related Rights in the Digital Single Market",
       "url": "https://eur-lex.europa.eu/eli/dir/2019/790/oj",
       "year": 2019
@@ -1680,9 +1780,11 @@
         "Corporate Sustainability Reporting Directive",
         "CSRD"
       ],
-      "citation": "Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as regards corporate sustainability reporting (CSRD).",
+      "citation": "Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as regards corporate sustainability reporting (CSRD), as amended by the Omnibus I Directive published on 26 February 2026.",
       "kind": "law",
       "label": "Directive (EU) 2022/2464",
+      "notes": "Amended by Directive (EU) 2026/470 (Omnibus I), which narrowed its scope.",
+      "reviewed": "2027-01-02",
       "url": "https://eur-lex.europa.eu/eli/dir/2022/2464/oj",
       "year": 2022
     },
@@ -1705,6 +1807,7 @@
       "citation": "Directive (EU) 2023/1791 of the European Parliament and of the Council of 13 September 2023 on energy efficiency (Energy Efficiency Directive).",
       "kind": "law",
       "label": "Directive (EU) 2023/1791",
+      "reviewed": "2027-01-02",
       "url": "https://eur-lex.europa.eu/eli/dir/2023/1791/oj",
       "year": 2023
     },
@@ -1723,10 +1826,12 @@
       "aliases": [
         "Directive (EU) 2026/470"
       ],
-      "citation": "European Parliament and Council. *Directive (EU) 2026/470 (Omnibus I) amending the sustainability reporting and due diligence directives*. Official Journal of the EU, February 2026.",
+      "citation": "European Parliament and Council. *Directive (EU) 2026/470 of 24 February 2026 (Omnibus I) amending the sustainability reporting and due diligence directives*. Official Journal of the EU, February 2026.",
       "kind": "law",
       "label": "Omnibus I",
+      "reviewed": "2027-01-02",
       "title": "Directive (EU) 2026/470 (Omnibus I) amending the sustainability reporting and due diligence directives",
+      "url": "https://eur-lex.europa.eu/eli/dir/2026/470/oj",
       "year": 2026
     },
     "eu-regulation-2016-679": {
@@ -1748,7 +1853,9 @@
       "citation": "European Parliament and Council. *Regulation (EU) 2022/2065 (Digital Services Act)*. Official Journal of the EU, 2022.",
       "kind": "law",
       "label": "Digital Services Act",
+      "reviewed": "2027-01-02",
       "title": "Regulation (EU) 2022/2065 (Digital Services Act)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj",
       "year": 2022
     },
     "eu-regulation-2022-2554": {
@@ -1782,7 +1889,10 @@
       "citation": "European Union. *Regulation (EU) 2023/1542 concerning batteries and waste batteries*. 2023.",
       "kind": "law",
       "label": "Batteries Regulation",
+      "notes": "Due diligence obligations postponed by Regulation (EU) 2025/1561; battery passport dates unchanged.",
+      "reviewed": "2027-01-02",
       "title": "Regulation (EU) 2023/1542 concerning batteries and waste batteries",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
       "year": 2023
     },
     "eu-regulation-2023-2854": {
@@ -1801,6 +1911,8 @@
       "citation": "Commission Delegated Regulation (EU) 2024/1364 of 14 March 2024 on the first phase of the establishment of a common Union rating scheme for data centres.",
       "kind": "law",
       "label": "Delegated Regulation (EU) 2024/1364",
+      "notes": "First phase (reporting). The Commission adopted the second-phase rating scheme in September 2026 (Council doc ST 13444/2026).",
+      "reviewed": "2027-01-02",
       "url": "https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj",
       "year": 2024
     },
@@ -1844,6 +1956,7 @@
     "fellegi-1969-theory-record-linkage": {
       "citation": "Fellegi, I. P. and Sunter, A. B. \"A Theory for Record Linkage\". *Journal of the American Statistical Association*, 64(328), 1969.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "A Theory for Record Linkage",
       "year": 1969
     },
@@ -1868,7 +1981,9 @@
     "franks-2025-records-information-management": {
       "citation": "Franks, P. C. *Records and Information Management*, 3rd ed. ALA Neal-Schuman, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Records and Information Management",
+      "url": "https://alastore.ala.org/RIM3ed",
       "year": 2025
     },
     "frcp-rule-37e": {
@@ -1882,24 +1997,32 @@
     "gebru-2021-datasheets-datasets": {
       "citation": "Gebru, T. et al. \"Datasheets for Datasets\". *Communications of the ACM*, 64(12), 2021.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "Datasheets for Datasets",
       "year": 2021
     },
     "google-cloud-knowledge-catalog-documentation": {
       "citation": "Google Cloud. *Knowledge Catalog Documentation* (formerly Dataplex Universal Catalog).",
       "kind": "documentation",
-      "title": "Knowledge Catalog Documentation"
+      "reviewed": "2027-01-02",
+      "title": "Knowledge Catalog Documentation",
+      "url": "https://docs.cloud.google.com/dataplex"
     },
     "gs1-general-specifications": {
       "citation": "GS1. *GS1 General Specifications*. GS1.",
       "kind": "standard",
       "label": "GS1 General Specifications",
-      "title": "GS1 General Specifications"
+      "notes": "Released yearly; Release 26 is the 2026 edition.",
+      "reviewed": "2027-01-02",
+      "title": "GS1 General Specifications",
+      "url": "https://ref.gs1.org/standards/genspecs/"
     },
     "hubbard-2014-how-measure-anything": {
       "citation": "Hubbard, D. W. *How to Measure Anything: Finding the Value of Intangibles in Business*, 3rd ed. Wiley, 2014.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "How to Measure Anything: Finding the Value of Intangibles in Business",
+      "url": "https://www.oreilly.com/library/view/how-to-measure/9781118836446/",
       "year": 2014
     },
     "ico-2020-age-appropriate-design-code": {
@@ -1909,6 +2032,7 @@
       "citation": "Information Commissioner's Office. *Age Appropriate Design Code*. ICO, 2020.",
       "kind": "guideline",
       "label": "Age Appropriate Design Code",
+      "reviewed": "2027-01-02",
       "title": "Age Appropriate Design Code",
       "year": 2020
     },
@@ -1939,6 +2063,9 @@
     "iia-2020-iia-s-three": {
       "citation": "Institute of Internal Auditors. *The IIA's Three Lines Model: An Update of the Three Lines of Defense*. 2020.",
       "kind": "framework",
+      "reviewed": "2027-01-02",
+      "status": "superseded",
+      "superseded_by": "iia-2026-three-lines-model",
       "title": "The IIA's Three Lines Model: An Update of the Three Lines of Defense",
       "year": 2020
     },
@@ -2183,6 +2310,7 @@
       "citation": "ISO/IEC 5259 series. *Artificial intelligence — Data quality for analytics and machine learning (ML)*, Parts 1 to 5. 2024 and 2025.",
       "kind": "standard",
       "label": "ISO/IEC 5259 series",
+      "reviewed": "2027-01-02",
       "title": "Artificial intelligence — Data quality for analytics and machine learning (ML)",
       "year": 2025
     },
@@ -2195,57 +2323,74 @@
       "title": "Information technology — Artificial intelligence — Data life cycle framework",
       "year": 2023
     },
-    "ladley-2019-data-governance-how": {
-      "citation": "Ladley, J. *Data Governance: How to Design, Deploy, and Sustain an Effective Data Governance Program*, 2nd ed. Academic Press, 2019.",
+    "ladley-2026-data-governance-how": {
+      "citation": "Ladley, J. and Ladley, A. *Data Governance: How to Design, Deploy, and Sustain an Effective Data Governance Program*, 3rd ed. Elsevier, 2026.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Data Governance: How to Design, Deploy, and Sustain an Effective Data Governance Program",
-      "year": 2019
+      "url": "https://shop.elsevier.com/books/data-governance/ladley/978-0-443-36524-9",
+      "year": 2026
     },
     "laney-2018-infonomics-how-monetize": {
       "citation": "Laney, D. B. *Infonomics: How to Monetize, Manage, and Measure Information as an Asset for Competitive Advantage*. Routledge, 2018.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Infonomics: How to Monetize, Manage, and Measure Information as an Asset for Competitive Advantage",
+      "url": "https://www.routledge.com/Infonomics-How-to-Monetize-Manage-and-Measure-Information-as-an-Asset/Laney/p/book/9781138090385",
       "year": 2018
     },
     "longpre-2024-consent-crisis-rapid": {
       "citation": "Longpre, S. et al. \"Consent in Crisis: The Rapid Decline of the AI Data Commons\". *NeurIPS Datasets and Benchmarks Track*, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "Consent in Crisis: The Rapid Decline of the AI Data Commons",
       "year": 2024
     },
     "loshin-2009-master-data-management": {
       "citation": "Loshin, D. *Master Data Management*. Morgan Kaufmann, 2009.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Master Data Management",
+      "url": "https://shop.elsevier.com/books/master-data-management/loshin/978-0-12-374225-4",
       "year": 2009
     },
     "loshin-2010-practitioner-s-data": {
       "citation": "Loshin, D. *The Practitioner's Guide to Data Quality Improvement*. Morgan Kaufmann, 2010.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "The Practitioner's Guide to Data Quality Improvement",
+      "url": "https://shop.elsevier.com/books/the-practitioners-guide-to-data-quality-improvement/loshin/978-0-12-373717-5",
       "year": 2010
     },
-    "marr-2021-data-strategy-how": {
-      "citation": "Marr, B. *Data Strategy: How to Profit from a World of Big Data, Analytics and Artificial Intelligence*, 2nd ed. Kogan Page, 2021.",
+    "marr-2025-data-strategy": {
+      "citation": "Marr, B. *Data Strategy*, 3rd ed. Kogan Page, 2025.",
       "kind": "book",
-      "title": "Data Strategy: How to Profit from a World of Big Data, Analytics and Artificial Intelligence",
-      "year": 2021
+      "reviewed": "2027-01-02",
+      "title": "Data Strategy",
+      "url": "https://www.oreilly.com/library/view/data-strategy-3rd/9781398619609/",
+      "year": 2025
     },
     "mehrabi-2021-survey-bias-fairness": {
       "citation": "Mehrabi, N. et al. \"A Survey on Bias and Fairness in Machine Learning\". *ACM Computing Surveys* 54(6), 2021.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "A Survey on Bias and Fairness in Machine Learning",
+      "url": "https://arxiv.org/abs/1908.09635",
       "year": 2021
     },
     "microsoft-microsoft-purview-data": {
       "citation": "Microsoft. *Microsoft Purview Data Map Documentation*. Microsoft Learn.",
       "kind": "documentation",
-      "title": "Microsoft Purview Data Map Documentation"
+      "reviewed": "2027-01-02",
+      "title": "Microsoft Purview Data Map Documentation",
+      "url": "https://learn.microsoft.com/purview/data-map"
     },
     "microsoft-microsoft-purview-documentation": {
       "citation": "Microsoft. *Microsoft Purview Documentation*. Microsoft Learn.",
       "kind": "documentation",
-      "title": "Microsoft Purview Documentation"
+      "reviewed": "2027-01-02",
+      "title": "Microsoft Purview Documentation",
+      "url": "https://learn.microsoft.com/purview/"
     },
     "mlcommons-2024-croissant": {
       "citation": "MLCommons. *Croissant Format Specification*, version 1.0. 2024.",
@@ -2268,25 +2413,32 @@
       "citation": "DLM Forum. *MoReq2010: Modular Requirements for Records Systems*. DLM Forum Foundation, 2011.",
       "kind": "standard",
       "label": "MoReq2010",
+      "reviewed": "2027-01-02",
       "title": "MoReq2010: Modular Requirements for Records Systems",
       "year": 2011
     },
-    "morrow-2021-be-data-literate": {
-      "citation": "Morrow, J. *Be Data Literate: The Data Literacy Skills Everyone Needs to Succeed*. Kogan Page, 2021.",
+    "morrow-2024-be-data-literate": {
+      "citation": "Morrow, J. *Be Data Literate: The Data Literacy Skills Everyone Needs to Succeed*, 2nd ed. Kogan Page, 2024.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Be Data Literate: The Data Literacy Skills Everyone Needs to Succeed",
-      "year": 2021
+      "url": "https://www.koganpage.com/business-and-management/be-data-literate-9781398617773",
+      "year": 2024
     },
     "moses-2022-data-quality-fundamentals": {
       "citation": "Moses, B., Gavish, L. and Vorwerck, M. *Data Quality Fundamentals*. O'Reilly Media, 2022.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Data Quality Fundamentals",
+      "url": "https://www.oreilly.com/library/view/data-quality-fundamentals/9781098112035/",
       "year": 2022
     },
     "narayanan-2008-robust-de-anonymization": {
       "citation": "Narayanan, A. and Shmatikov, V. \"Robust De-anonymization of Large Sparse Datasets\". *IEEE Symposium on Security and Privacy*, 2008.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "Robust De-anonymization of Large Sparse Datasets",
+      "url": "https://collaborate.princeton.edu/en/publications/robust-de-anonymization-of-large-sparse-datasets/",
       "year": 2008
     },
     "nist-ir-8547": {
@@ -2355,6 +2507,7 @@
       "citation": "Swanson, M. et al. *NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems*. NIST, May 2010.",
       "kind": "standard",
       "label": "NIST SP 800-34 Rev. 1",
+      "reviewed": "2027-01-02",
       "title": "NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems",
       "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
       "year": 2010
@@ -2407,6 +2560,7 @@
       "citation": "OECD. *Recommendation of the Council concerning Guidelines Governing the Protection of Privacy and Transborder Flows of Personal Data*. OECD, 2013.",
       "kind": "guideline",
       "label": "OECD Privacy Guidelines",
+      "reviewed": "2027-01-02",
       "title": "Recommendation of the Council concerning Guidelines Governing the Protection of Privacy and Transborder Flows of Personal Data",
       "year": 2013
     },
@@ -2424,13 +2578,17 @@
     "olesen-bagneux-2023-enterprise-data-catalog": {
       "citation": "Olesen-Bagneux, O. *The Enterprise Data Catalog: Improve Data Discovery, Ensure Data Governance, and Enable Innovation*. O'Reilly Media, 2023.",
       "kind": "book",
+      "notes": "A second edition is in O'Reilly Early Release (free copy sponsored by Actian, June 2026); cite it when final.",
+      "reviewed": "2027-01-02",
       "title": "The Enterprise Data Catalog: Improve Data Discovery, Ensure Data Governance, and Enable Innovation",
       "year": 2023
     },
     "opa-documentation": {
       "citation": "Open Policy Agent project. *Open Policy Agent documentation*, as a labelled example. Current version.",
       "kind": "documentation",
-      "title": "Open Policy Agent documentation"
+      "reviewed": "2027-01-02",
+      "title": "Open Policy Agent documentation",
+      "url": "https://www.openpolicyagent.org/docs"
     },
     "openlineage-specification": {
       "citation": "OpenLineage. *OpenLineage Specification*. LF AI and Data Foundation.",
@@ -2454,13 +2612,17 @@
     "plotkin-2020-data-stewardship-actionable": {
       "citation": "Plotkin, D. *Data Stewardship: An Actionable Guide to Effective Data Management and Data Governance*, 2nd ed. Academic Press, 2020.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Data Stewardship: An Actionable Guide to Effective Data Management and Data Governance",
+      "url": "https://shop.elsevier.com/books/data-stewardship/plotkin/978-0-12-822132-7",
       "year": 2020
     },
     "pushkarna-2022-data-cards-purposeful": {
       "citation": "Pushkarna, M., Zaldivar, A. and Kjartansson, O. \"Data Cards: Purposeful and Transparent Dataset Documentation for Responsible AI\". *ACM FAccT*, 2022.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "Data Cards: Purposeful and Transparent Dataset Documentation for Responsible AI",
+      "url": "https://research.google/pubs/data-cards-purposeful-and-transparent-dataset-documentation-for-responsible-ai/",
       "year": 2022
     },
     "ray-2024-policy-as-code": {
@@ -2473,31 +2635,41 @@
     "redman-2016-getting-front-data": {
       "citation": "Redman, T. C. *Getting in Front on Data: Who Does What*. Technics Publications, 2016.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Getting in Front on Data: Who Does What",
+      "url": "https://technicspub.com/",
       "year": 2016
     },
     "sedona-2018-principles-3": {
       "citation": "The Sedona Conference. \"The Sedona Principles, Third Edition: Best Practices, Recommendations & Principles for Addressing Electronic Document Production\". *The Sedona Conference Journal* 19, 2018.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "The Sedona Principles, Third Edition: Best Practices, Recommendations & Principles for Addressing Electronic Document Production",
+      "url": "https://thesedonaconference.org/sites/default/files/publications/TSC%20Journal%20Vol%2019%20No%201%202018.pdf",
       "year": 2018
     },
     "sedona-2019-defensible-disposition": {
       "citation": "The Sedona Conference. \"Commentary on Defensible Disposition\". *The Sedona Conference Journal* 20, 2019.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "Commentary on Defensible Disposition",
+      "url": "https://thesedonaconference.org/publication/Commentary_on_Defensible_Disposition",
       "year": 2019
     },
     "sedona-2019-legal-holds": {
       "citation": "The Sedona Conference. \"Commentary on Legal Holds, Second Edition: The Trigger & The Process\". *The Sedona Conference Journal* 20, 2019.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "Commentary on Legal Holds, Second Edition: The Trigger & The Process",
+      "url": "https://www.thesedonaconference.org/publication/Commentary_on_Legal_Holds",
       "year": 2019
     },
     "seiner-2014-non-invasive-data": {
       "citation": "Seiner, R. S. *Non-Invasive Data Governance: The Path of Least Resistance and Greatest Success*. Technics Publications, 2014.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Non-Invasive Data Governance: The Path of Least Resistance and Greatest Success",
+      "url": "https://www.booktopia.com.au/non-invasive-data-governance-robert-seiner/book/9781935504856.html",
       "year": 2014
     },
     "skelton-2025-team-topologies-organizing": {
@@ -2510,7 +2682,9 @@
     "snia-dictionary": {
       "citation": "SNIA. *SNIA Dictionary*. Storage Networking Industry Association.",
       "kind": "documentation",
-      "title": "SNIA Dictionary"
+      "reviewed": "2027-01-02",
+      "title": "SNIA Dictionary",
+      "url": "https://www.snia.org/resources/online-dictionary"
     },
     "storment-2023-cloud-finops": {
       "aliases": [
@@ -2518,19 +2692,24 @@
       ],
       "citation": "Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Cloud FinOps",
       "year": 2023
     },
     "strengholt-2023-data-management-scale": {
       "citation": "Strengholt, P. *Data Management at Scale*, 2nd ed. O'Reilly Media, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Data Management at Scale",
+      "url": "https://www.oreilly.com/library/view/data-management-at/9781098138851/",
       "year": 2023
     },
     "sweeney-2002-k-anonymity-model": {
       "citation": "Sweeney, L. \"k-Anonymity: A Model for Protecting Privacy\". *International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems*, 10(5), 2002.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "k-Anonymity: A Model for Protecting Privacy",
+      "url": "https://dataprivacylab.org/projects/kanonymity/",
       "year": 2002
     },
     "tranquillin-2023-architecting-data-machine": {
@@ -2543,7 +2722,9 @@
     "unity-catalog-unity-catalog-documentation": {
       "citation": "Unity Catalog. *Unity Catalog Documentation*. LF AI & Data Foundation.",
       "kind": "documentation",
-      "title": "Unity Catalog Documentation"
+      "reviewed": "2027-01-02",
+      "title": "Unity Catalog Documentation",
+      "url": "https://docs.unitycatalog.io/"
     },
     "w3c-dcat-3": {
       "aliases": [
@@ -2570,19 +2751,25 @@
     "wang-1996-beyond-accuracy-what": {
       "citation": "Wang, R. Y. and Strong, D. M. \"Beyond Accuracy: What Data Quality Means to Data Consumers\". *Journal of Management Information Systems*, 12(4), 1996.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "Beyond Accuracy: What Data Quality Means to Data Consumers",
+      "url": "https://web.mit.edu/tdqm/www/tdqmpub/beyondaccuracy_files/beyondaccuracy.html",
       "year": 1996
     },
     "wixom-2023-data-is-everybody": {
       "citation": "Wixom, B. H., Beath, C. M. and Owens, L. *Data Is Everybody's Business: The Fundamentals of Data Monetization*. MIT Press, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Data Is Everybody's Business: The Fundamentals of Data Monetization",
+      "url": "https://cisr.mit.edu/publication/data-everybodys-business-book",
       "year": 2023
     },
     "wp29-wp216": {
       "citation": "Article 29 Working Party. *Opinion 05/2014 on Anonymisation Techniques*. WP216, 2014.",
       "kind": "guideline",
       "label": "WP216",
+      "notes": "EDPB Guidelines 02/2026 on anonymisation (draft v1, public consultation from July 2026) will update this opinion.",
+      "reviewed": "2027-01-02",
       "title": "Opinion 05/2014 on Anonymisation Techniques",
       "year": 2014
     },
@@ -2590,6 +2777,8 @@
       "citation": "Article 29 Working Party. *Guidelines on Data Protection Impact Assessment*. WP248 rev.01, 2017, endorsed by the EDPB.",
       "kind": "guideline",
       "label": "WP248",
+      "notes": "EDPB adopted a common DPIA template in 2026 (April 2026 template and explainer); WP248 stays the criteria reference.",
+      "reviewed": "2027-01-02",
       "title": "Guidelines on Data Protection Impact Assessment",
       "year": 2017
     },
@@ -2597,6 +2786,7 @@
       "citation": "Article 29 Data Protection Working Party. *Opinion 2/2017 on data processing at work* (WP 249). 2017.",
       "kind": "guideline",
       "label": "WP 249",
+      "reviewed": "2027-01-02",
       "title": "Opinion 2/2017 on data processing at work",
       "year": 2017
     }
@@ -2700,7 +2890,7 @@
       "book_definitions": {
         "DG": "AI literacy is the ability of staff to understand how AI systems use data, what they can do and which rules apply."
       },
-      "definition": "The ability of people to use, question and limit AI in their own tasks.",
+      "definition": "The ability to use AI sensibly and to recognize its limits in one's own work.",
       "reviewed": "2027-01-01",
       "source": "book:AIG:8.2",
       "term": "AI literacy"

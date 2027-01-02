@@ -752,8 +752,8 @@ resolves most of the rest. Add rules for the cases the default does not cover, a
 - Dehghani, Z. *Data Mesh: Delivering Data-Driven Value at Scale*. O'Reilly Media, 2022.
 - Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast
   Flow*, 2nd ed. IT Revolution, 2025.
-- Morrow, J. *Be Data Literate: The Data Literacy Skills Everyone Needs to Succeed*. Kogan Page,
-  2021.
+- Morrow, J. *Be Data Literate: The Data Literacy Skills Everyone Needs to Succeed*, 2nd ed. Kogan
+  Page, 2024.
 - ISO/IEC 38505-1:2026. *Information technology — Governance of data — Part 1: Application of
   ISO/IEC 38500 to the governance of data*. ISO, 2026.
 - DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*, 2nd ed., revised. Technics

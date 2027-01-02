@@ -721,8 +721,7 @@ return every quarter.
   May–June 2017.
 - Wixom, B. H., Beath, C. M. and Owens, L. *Data Is Everybody's Business: The Fundamentals of Data
   Monetization*. MIT Press, 2023.
-- Marr, B. *Data Strategy: How to Profit from a World of Big Data, Analytics and Artificial
-  Intelligence*, 2nd ed. Kogan Page, 2021.
+- Marr, B. *Data Strategy*, 3rd ed. Kogan Page, 2025.
 - Laney, D. B. *Infonomics: How to Monetize, Manage, and Measure Information as an Asset for
   Competitive Advantage*. Routledge, 2018.
 - Regulation (EU) 2023/2854. *Data Act*. 2023.

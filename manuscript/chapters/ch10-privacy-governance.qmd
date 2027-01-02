@@ -286,9 +286,9 @@ Choose how to build the first records of processing.
 
 ## 10.3 Privacy Impact Assessments {#sec-privacy-impact-assessments}
 
-High-risk processing must be assessed before it starts. This section describes how (Figure 10.3).
+High-risk processing must be assessed before it starts. This section describes how. Figure 10.3 follows the retailer's first year: 140 projects screened, 31 fully assessed and 3 redesigned.
 
-![Figure 10.3 — Privacy impact assessment in the delivery process](../../assets/diagrams/rendered/ch10-dpia.png){#fig-10-3 width="100%"}
+![Figure 10.3 — Screening sends only risky projects to a full assessment, and the owner decides the outcome](../../assets/diagrams/rendered/ch10-dpia.png){#fig-10-3 width="100%"}
 
 ### 10.3.1 Data Protection Impact Assessment
 

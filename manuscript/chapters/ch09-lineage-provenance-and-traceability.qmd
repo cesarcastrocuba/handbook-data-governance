@@ -728,7 +728,8 @@ key measures with the ledger.
 - Directive (EU) 2019/790. *Directive on Copyright and Related Rights in the Digital Single Market*.
   2019.
 - Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as
-  regards corporate sustainability reporting (CSRD).
+  regards corporate sustainability reporting (CSRD), as amended by the Omnibus I Directive published
+  on 26 February 2026.
 
 <!-- /library -->
 

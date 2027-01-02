@@ -320,7 +320,7 @@ that.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Application archiving platforms | [Archive360]{product=archive360}, [OpenText InfoArchive]{product=opentext-infoarchive} | Structured data of retired systems, with search and retention |
+| Application archiving platforms | [Archive360]{product=archive360}, [OpenText Information Archive]{product=opentext-infoarchive} | Structured data of retired systems, with search and retention |
 | Archiving of communications | [Mimecast]{product=mimecast}, [Proofpoint Archive]{product=proofpoint-archive}, [Smarsh]{product=smarsh} | E-mail, chat and messaging kept for retention and discovery |
 | Archive tiers of cloud object storage | Amazon S3 Glacier Deep Archive, Azure Blob Storage archive tier, Google Cloud Storage Archive class | Low-cost storage with slow retrieval |
 

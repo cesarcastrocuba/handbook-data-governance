@@ -1,8 +1,8 @@
 type: steps
 title: "From identified to anonymous data"
-alt: "Identified data, then pseudonymized data with identifiers replaced and the key kept, then de-identified data with reduced detail that is still personal data, and finally anonymous data with no reasonable re-identification, the only step outside data protection law; the retailer's lakehouse holds loyalty transactions under a pseudonymous key resolved by a separate service."
+alt: "Identified data, then pseudonymized data with identifiers replaced and the key kept, then generalized or aggregated data with reduced detail that is still personal data, and finally anonymous data with no reasonable re-identification, the only step outside data protection law; the retailer's lakehouse holds loyalty transactions under a pseudonymous key resolved by a separate service."
 items:
   - {label: Identified data, text: "names and identifiers"}
   - {label: Pseudonymized, text: "identifiers replaced, key kept; the lakehouse's loyalty key, resolved only by a separate service", highlight: true}
-  - {label: De-identified, text: "reduced detail, still personal data"}
+  - {label: Generalized or aggregated, text: "reduced detail, still personal data"}
   - {label: Anonymous, text: "no reasonable re-identification; outside data protection law"}
