@@ -703,7 +703,8 @@ debate.
   and other acts*. COM(2025) 837, November 2025.
 - Council of the European Union. *Digital Omnibus: Council negotiating mandate*. Brussels, 21
   October 2026.
-- European Parliament and Council. *Directive (EU) 2026/470 (Omnibus I) amending the sustainability
-  reporting and due diligence directives*. Official Journal of the EU, February 2026.
+- European Parliament and Council. *Directive (EU) 2026/470 of 24 February 2026 (Omnibus I) amending
+  the sustainability reporting and due diligence directives*. Official Journal of the EU, February
+  2026.
 
 <!-- /library -->

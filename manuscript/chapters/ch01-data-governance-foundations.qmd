@@ -778,8 +778,8 @@ need a tie-breaking rule from the top.
 - ISO/IEC 38505-1:2026. *Information technology — Governance of data — Part 1: Application of
   ISO/IEC 38500 to the governance of data*. ISO, 2026.
 - EDM Council. *Data Management Capability Assessment Model (DCAM)*, version 3. EDM Council.
-- Ladley, J. *Data Governance: How to Design, Deploy, and Sustain an Effective Data Governance
-  Program*, 2nd ed. Academic Press, 2019.
+- Ladley, J. and Ladley, A. *Data Governance: How to Design, Deploy, and Sustain an Effective Data
+  Governance Program*, 3rd ed. Elsevier, 2026.
 - Seiner, R. S. *Non-Invasive Data Governance: The Path of Least Resistance and Greatest Success*.
   Technics Publications, 2014.
 - Laney, D. B. *Infonomics: How to Monetize, Manage, and Measure Information as an Asset for

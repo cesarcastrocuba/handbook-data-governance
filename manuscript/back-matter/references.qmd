@@ -24,15 +24,14 @@ of market examples, which are examples and not recommendations.
   Security Controls*.
 - ISO/IEC 38505-1:2026. *Information technology — Governance of data — Part 1: Application of
   ISO/IEC 38500 to the governance of data*. ISO, 2026.
-- Ladley, J. *Data Governance: How to Design, Deploy, and Sustain an Effective Data Governance
-  Program*, 2nd ed. Academic Press, 2019.
+- Ladley, J. and Ladley, A. *Data Governance: How to Design, Deploy, and Sustain an Effective Data
+  Governance Program*, 3rd ed. Elsevier, 2026.
 - Laney, D. B. *Infonomics: How to Monetize, Manage, and Measure Information as an Asset for
   Competitive Advantage*. Routledge, 2018.
-- Marr, B. *Data Strategy: How to Profit from a World of Big Data, Analytics and Artificial
-  Intelligence*, 2nd ed. Kogan Page, 2021.
+- Marr, B. *Data Strategy*, 3rd ed. Kogan Page, 2025.
 - Microsoft. *Microsoft Purview Documentation*. Microsoft Learn.
-- Morrow, J. *Be Data Literate: The Data Literacy Skills Everyone Needs to Succeed*. Kogan Page,
-  2021.
+- Morrow, J. *Be Data Literate: The Data Literacy Skills Everyone Needs to Succeed*, 2nd ed. Kogan
+  Page, 2024.
 - Hu, V. C., Ferraiolo, D., Kuhn, R., Schnitzer, A., Sandlin, K., Miller, R. and Scarfone, K. *Guide
   to Attribute Based Access Control (ABAC) Definition and Considerations*. NIST Special Publication
   800-162, 2014.
@@ -69,7 +68,8 @@ of market examples, which are examples and not recommendations.
 - Directive (EU) 2019/790. *Directive on Copyright and Related Rights in the Digital Single Market*.
   2019.
 - Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as
-  regards corporate sustainability reporting (CSRD).
+  regards corporate sustainability reporting (CSRD), as amended by the Omnibus I Directive published
+  on 26 February 2026.
 - Fellegi, I. P. and Sunter, A. B. "A Theory for Record Linkage". *Journal of the American
   Statistical Association*, 64(328), 1969.
 - Gebru, T. et al. "Datasheets for Datasets". *Communications of the ACM*, 64(12), 2021.
@@ -116,6 +116,8 @@ of market examples, which are examples and not recommendations.
 - Article 29 Working Party. *Guidelines on Data Protection Impact Assessment*. WP248 rev.01, 2017,
   endorsed by the EDPB.
 - Article 29 Working Party. *Opinion 05/2014 on Anonymisation Techniques*. WP216, 2014.
+- European Data Protection Board. *Guidelines 02/2026 on Anonymisation*, version 1 (draft for public
+  consultation). EDPB, July 2026.
 - Cavoukian, A. *Privacy by Design: The 7 Foundational Principles*. Information and Privacy
   Commissioner of Ontario, 2009.
 - UK Government. *Data and AI Ethics Framework* (formerly the Data Ethics Framework). GOV.UK,
@@ -254,8 +256,9 @@ of market examples, which are examples and not recommendations.
   GDPR*. Version 2.0, 2023.
 - Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union
   (NIS2).
-- European Parliament and Council. *Directive (EU) 2026/470 (Omnibus I) amending the sustainability
-  reporting and due diligence directives*. Official Journal of the EU, February 2026.
+- European Parliament and Council. *Directive (EU) 2026/470 of 24 February 2026 (Omnibus I) amending
+  the sustainability reporting and due diligence directives*. Official Journal of the EU, February
+  2026.
 - European Parliament and Council. *Regulation (EU) 2022/2065 (Digital Services Act)*. Official
   Journal of the EU, 2022.
 - European Union. *Regulation (EU) 2023/1542 concerning batteries and waste batteries*. 2023.

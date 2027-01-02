@@ -80,7 +80,9 @@ identified by any means reasonably likely to be used.
 
 **What it includes.** A high standard: the [GDPR]{source=eu-regulation-2016-679}'s recital 26 considers all means reasonably likely
 to be used, by the controller or anyone else. Assessment of singling out, linkability and inference,
-as described by the Article 29 Working Party's opinion on anonymization techniques. Aggregation,
+as described by the Article 29 Working Party's opinion on anonymization techniques. The European Data
+Protection Board's draft [Guidelines 02/2026]{source=edpb-guidelines-02-2026}, published for consultation in July 2026, will update
+that opinion when adopted. Aggregation,
 generalization and noise rather than simple removal of names. Periodic reassessment, because new
 data and techniques change the risk. Courts have discussed whether data is anonymous from the
 recipient's point of view.
@@ -742,6 +744,8 @@ considering record-level sharing. Set output controls in clean rooms and review 
 
 <!-- library:further-reading ch11 -->
 - Article 29 Working Party. *Opinion 05/2014 on Anonymisation Techniques*. WP216, 2014.
+- European Data Protection Board. *Guidelines 02/2026 on Anonymisation*, version 1 (draft for public
+  consultation). EDPB, July 2026.
 - European Data Protection Board. *Guidelines 01/2025 on Pseudonymisation*. EDPB, 2025.
 - Court of Justice of the European Union. Judgment of 4 September 2025, *EDPS v SRB*, C-413/23 P.
 - ISO/IEC 20889:2018. *Privacy enhancing data de-identification terminology and classification of

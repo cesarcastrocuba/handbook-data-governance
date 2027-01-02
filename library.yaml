@@ -11,11 +11,11 @@ references:
     - iso-iec-27001
     - iso-iec-27002
     - iso-iec-38505-1
-    - ladley-2019-data-governance-how
+    - ladley-2026-data-governance-how
     - laney-2018-infonomics-how-monetize
-    - marr-2021-data-strategy-how
+    - marr-2025-data-strategy
     - microsoft-microsoft-purview-documentation
-    - morrow-2021-be-data-literate
+    - morrow-2024-be-data-literate
     - nist-sp-800-162
     - opa-documentation
     - plotkin-2020-data-stewardship-actionable
@@ -63,6 +63,7 @@ references:
     - wp29-wp249
     - wp29-wp248
     - wp29-wp216
+    - edpb-guidelines-02-2026
     - cavoukian-2009-privacy-by-design
     - cddo-2020-data-ethics-framework
     - ccc-2022-technical-analysis-confidential-computing
@@ -494,7 +495,7 @@ further_reading:
     - dama-dmbok-2r
     - iso-iec-38505-1
     - dcam-3
-    - ladley-2019-data-governance-how
+    - ladley-2026-data-governance-how
     - seiner-2014-non-invasive-data
     - laney-2018-infonomics-how-monetize
     - strengholt-2023-data-management-scale
@@ -502,7 +503,7 @@ further_reading:
     ch02:
     - dallemule-2017-what-s-your
     - wixom-2023-data-is-everybody
-    - marr-2021-data-strategy-how
+    - marr-2025-data-strategy
     - laney-2018-infonomics-how-monetize
     - eu-regulation-2023-2854
     - tranquillin-2023-architecting-data-machine
@@ -512,7 +513,7 @@ further_reading:
     - seiner-2014-non-invasive-data
     - dehghani-2022-data-mesh-delivering
     - skelton-2025-team-topologies-organizing
-    - morrow-2021-be-data-literate
+    - morrow-2024-be-data-literate
     - iso-iec-38505-1
     - dama-dmbok-2r
     ch04:
@@ -576,6 +577,7 @@ further_reading:
     - cjeu-2025-case-c-203
     ch11:
     - wp29-wp216
+    - edpb-guidelines-02-2026
     - edpb-guidelines-01-2025
     - cjeu-2025-case-c-413
     - iso-iec-20889

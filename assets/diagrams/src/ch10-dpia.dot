@@ -1,3 +1,9 @@
 digraph G { rankdir=LR;
- s [class="titled", label="Screening\nis risk high?"]; a [class="titled", label="Assessment\nnecessity, risks,\nmeasures"]; c [class="titled", label="Consultation\nDPO, owners,\nworks council"]; d [class="focal", label="Decision and\nmeasures in design"]; s -> a -> c -> d;
+ s [class="titled", label="Screening\n140 projects in year one"];
+ n [class="titled", label="No or light assessment\nthe other projects"];
+ a [class="titled", label="Full assessment\n31 projects: necessity,\nrisks, measures"];
+ c [class="titled", label="Consultation\nDPO, owners,\nworks council"];
+ d [class="focal titled", label="Owner decides\nproceed, proceed with\nmeasures, or stop"];
+ m [class="titled", label="Design changed\n3 projects"];
+ s -> n; s -> a -> c -> d -> m;
 }
